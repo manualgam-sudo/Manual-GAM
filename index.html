@@ -42907,24 +42907,344 @@ Puede diferir del habitual si, por programación, se ha ajustado la dotación pa
 
 <section class="content-section" id="content-telco-1001-listado-cartografia">
             <!-- GAM:INICIO:telco-1001-listado-cartografia -->
-                <h1>Listado cartografía</h1>
-                <div class="construction">
-                    <h3>🔲 Listado cartografía <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>TELECOMUNICACIONES</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Listado de cartografía</h1>
+
+                <figure>
+                    <img src="assets/capturas/1001 - Listado Cartografía (seleccion).png" alt="1001 - Listado Cartografía (seleccion).png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Listado de cartografía</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es un listado de las posiciones GPS que ha registrado un vehículo en un periodo. Para cada posición muestra la fecha y hora y la velocidad, junto con las coordenadas y el nivel de batería o con la dirección y la localidad, según el listado. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Listar las posiciones de un vehículo entre dos fechas del mismo mes.</li>
+                    <li>Incluir solo las posiciones en movimiento (velocidad superior a cero) o solo las de vehículo parado.</li>
+                    <li>Listar solo las posiciones que superan una velocidad determinada.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan el responsable de flota o los coordinadores para revisar el recorrido de un vehículo, comprobar excesos de velocidad o investigar una incidencia.</li>
+                    <li>Se abre desde el menú de Telecomunicaciones.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Vehículos-</td>
+                            <td>Vehículo del que se quieren listar las posiciones.</td>
+                        </tr>
+                        <tr>
+                            <td>-Histórico Km-</td>
+                            <td>Consulta de los kilómetros recorridos, con acceso al mapa.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La opción tiene dos pasos: primero se abre un menú con los listados de seguimiento disponibles (por ejemplo, Listado seguimiento (General) y Listado seguimiento (General) TABLET); haga doble clic sobre la descripción de uno para abrir su pantalla de filtros.</p>
+
+                <h3>Menú de listados de seguimiento</h3>
+
+                <figure>
+                    <img src="assets/capturas/1001 - Listado Cartografía.png" alt="1001 - Listado Cartografía.png" class="screenshot">
+                    <figcaption>Figura 2 - Menú de listados de seguimiento</figcaption>
+                </figure>
+
+                <h3>Filtros</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo del que se quieren las posiciones.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha (desde / hasta)</td>
+                            <td>Periodo del listado. Al abrir la ventana, la fecha inicial es hoy. Las dos fechas deben ser del mismo mes y año.</td>
+                        </tr>
+                        <tr>
+                            <td>Registros velocidad superior a cero</td>
+                            <td>Selector de tres estados (ver nota).</td>
+                        </tr>
+                        <tr>
+                            <td>Velocidad superior a …</td>
+                            <td>Velocidad mínima de las posiciones que se listan. Solo se tiene en cuenta si está marcada la casilla anterior.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>La casilla Registros velocidad superior a cero funciona con tres estados. Con el texto en gris lista todas las posiciones. Con clic derecho sobre el texto pasa a negrita: marcada lista solo las posiciones con velocidad mayor que cero y sin marcar, solo las de velocidad cero.</p>
                 </div>
-                        <!-- GAM:FIN:telco-1001-listado-cartografia -->
+
+                <h3>Contenido del listado</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha y hora</td>
+                            <td>Momento de la posición.</td>
+                        </tr>
+                        <tr>
+                            <td>Coordenadas</td>
+                            <td>Latitud y longitud de la posición.</td>
+                        </tr>
+                        <tr>
+                            <td>Velocidad</td>
+                            <td>Velocidad registrada.</td>
+                        </tr>
+                        <tr>
+                            <td>Batería</td>
+                            <td>Nivel de batería informado.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>En la versión del listado por direcciones, en lugar de coordenadas y batería se muestran la dirección y la localidad de cada posición.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Prepara y saca el listado con los filtros indicados.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Revisar los excesos de velocidad de un vehículo</p>
+                <ul>
+                    <li>Elija el Vehículo.</li>
+                    <li>Indique la Fecha desde y hasta (dentro del mismo mes).</li>
+                    <li>Pase a negrita la casilla Registros velocidad superior a cero (clic derecho) y márquela.</li>
+                    <li>Escriba la velocidad en Velocidad superior a … (por ejemplo, 120).</li>
+                    <li>Pulse Imprimir (F11).</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se ve el recorrido sobre el mapa: para situar posiciones use los botones de mapa de -Histórico Km- o de las ventanas de coordinación.</li>
+                    <li>No se configura el envío de posiciones del vehículo.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>El listado solo admite fechas del mismo mes. Si la fecha hasta es de otro mes o de otro año, GAM avisa y no acepta la fecha.</li>
+                    <li>El campo Velocidad superior a … no filtra nada si la casilla Registros velocidad superior a cero no está marcada.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir la ventana, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>No me deja poner la fecha hasta.</p>
+
+                <p>Las dos fechas deben estar en el mismo mes y año. Para varios meses, saque un listado por mes.</p>
+
+                <p>El listado sale vacío.</p>
+
+                <p>Compruebe el vehículo, el periodo y el estado de la casilla Registros velocidad superior a cero.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Histórico Km- · -Vehículos- · -Acciones Sobre Vehículos- · -Introducción Telecomunicaciones-</p>
+            <!-- GAM:FIN:telco-1001-listado-cartografia -->
             </section>
 
 <section class="content-section" id="content-telco-1002-configuracion-vehiculos">
             <!-- GAM:INICIO:telco-1002-configuracion-vehiculos -->
-                <h1>Configuración Vehículos</h1>
-                <div class="construction">
-                    <h3>🔲 Configuración Vehículos <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>TELECOMUNICACIONES</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Configuración de vehículos en GamDroid</h1>
+
+                <p>(-imagen ventana-)</p>
+
+                <p class="figcaption-orphan">Figura 1 - Ventana Alta GamDroid en tablas de configuración</p>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Permite dar de alta un vehículo en la configuración de GamDroid copiando la configuración de otro vehículo que ya funciona. En pantalla aparece con el título "Alta GamDroid en tablas de configuración". Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Elegir un vehículo modelo (origen) que ya está configurado en GamDroid.</li>
+                    <li>Replicar su configuración en otro vehículo (destino): la configuración del terminal, el diseño de pantallas, las opciones de menú y barra de herramientas y los estados disponibles.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el responsable de flota o de sistemas cuando incorpora un vehículo nuevo que debe trabajar con GamDroid igual que otro ya existente.</li>
+                    <li>Se abre desde la ficha del vehículo (-Ficha Vehículo-): el vehículo destino viene ya cargado con el vehículo de la ficha.</li>
+                </ul>
+
+                <h2>Antes de usar esta ventana</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Vehículos- / -Ficha Vehículo-</td>
+                            <td>El vehículo destino debe existir en GAM; la ventana se abre desde su ficha.</td>
+                        </tr>
+                        <tr>
+                            <td>Configuración de GamDroid</td>
+                            <td>El vehículo origen debe estar ya configurado en GamDroid.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Vehículo a tomar como modelo (Origen)</td>
+                            <td>Vehículo cuya configuración de GamDroid se copia.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo que se replicará su configuración (Destino)</td>
+                            <td>Vehículo que recibe la configuración. Viene cargado desde la ficha del vehículo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_ejecutar.png" alt="icon_ejecutar.png" class="icon-inline"></td>
+                            <td>Ejecutar proceso</td>
+                            <td>F8. Copia la configuración del vehículo origen en el vehículo destino.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Configurar un vehículo nuevo en GamDroid</p>
+                <ul>
+                    <li>Abra la ficha del vehículo nuevo en -Ficha Vehículo- y abra desde ella esta ventana.</li>
+                    <li>Compruebe que el vehículo destino es el correcto.</li>
+                    <li>Elija como origen un vehículo que ya trabaje con GamDroid con la configuración deseada.</li>
+                    <li>Pulse Ejecutar proceso (F8).</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:telco-1002-configuracion-vehiculos -->
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se modifica la configuración de un vehículo que ya está configurado: si el destino ya existe en la configuración de GamDroid, GAM avisa y cierra la ventana.</li>
+                    <li>No se envían datos a los terminales: se hace en -Actualiza Tablas Auxiliares a Terminales-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Si el vehículo destino ya está configurado en GamDroid, GAM avisa y no hace nada.</li>
+                    <li>Si el vehículo origen no está configurado en GamDroid, GAM avisa y no copia nada.</li>
+                    <li>Si GAM no puede conectar con la base de datos de configuración de GamDroid, avisa de que no es posible abrir la base de datos y cierra la ventana.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir la ventana, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>Me dice que el vehículo destino ya está configurado.</p>
+
+                <p>Ese vehículo ya existe en la configuración de GamDroid. Esta ventana solo sirve para vehículos nuevos.</p>
+
+                <p>¿Qué se copia exactamente?</p>
+
+                <p>La configuración del terminal del vehículo origen, el diseño de pantallas, las opciones de menú y de barra de herramientas y los estados.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Ficha Vehículo- · -Vehículos- · -Actualiza Tablas Auxiliares a Terminales- · -Introducción Telecomunicaciones-</p>
+            <!-- GAM:FIN:telco-1002-configuracion-vehiculos -->
             </section>
 
 <section class="content-section" id="content-telco-1003-configuracion-terminales">
@@ -42940,24 +43260,391 @@ Puede diferir del habitual si, por programación, se ha ajustado la dotación pa
 
 <section class="content-section" id="content-telco-1004-actualiza-tablas-auxiliares-a-terminales">
             <!-- GAM:INICIO:telco-1004-actualiza-tablas-auxiliares-a-terminales -->
-                <h1>Actualiza tablas auxiliares a Terminales</h1>
-                <div class="construction">
-                    <h3>🔲 Actualiza tablas auxiliares a Terminales <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>TELECOMUNICACIONES</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Actualizar tablas auxiliares en los terminales</h1>
+
+                <figure>
+                    <img src="assets/capturas/1004 - Actualiza Tablas Auxiliares a Terminales.png" alt="1004 - Actualiza Tablas Auxiliares a Terminales.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Actualiza datos auxiliares</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Envía a los terminales GamDroid de los vehículos la orden de actualizar sus datos auxiliares, para que trabajen con la misma información que hay en GAM. En pantalla aparece con el título "Actualiza datos auxiliares". Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Enviar la actualización a todos los terminales GamDroid v4 de la flota.</li>
+                    <li>Enviarla solo al terminal de un vehículo concreto.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el responsable de flota o de sistemas después de cambiar en GAM datos que deben llegar a los terminales, o cuando un terminal no tiene los datos al día.</li>
+                    <li>Se abre desde el menú de Telecomunicaciones.</li>
+                </ul>
+
+                <h2>Antes de usar esta ventana</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Vehículos-</td>
+                            <td>Solo reciben la actualización los vehículos activos que tienen el GPS activado y un terminal de tipo GamDroid v4.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Si se indica, la actualización se envía solo a ese vehículo. En blanco, a todos los vehículos que cumplen las condiciones.</td>
+                        </tr>
+                        <tr>
+                            <td>GamDroid v4</td>
+                            <td>Botón Actualiza datos auxiliares, que envía la orden a los terminales GamDroid v4.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>La ventana recuerda en pantalla que, para sincronizar los datos de todos los terminales, se puede hacer doble clic sobre la etiqueta del terminal.</p>
                 </div>
-                        <!-- GAM:FIN:telco-1004-actualiza-tablas-auxiliares-a-terminales -->
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_actualiza_datos_auxiliares.png" alt="icon_actualiza_datos_auxiliares.png" class="icon-inline"></td>
+                            <td>Actualiza datos auxiliares</td>
+                            <td>Envía la orden de actualización a los terminales GamDroid v4 (todos o el del vehículo indicado).</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Actualizar todos los terminales</p>
+                <ul>
+                    <li>Deje el campo Vehículo en blanco.</li>
+                    <li>Pulse Actualiza datos auxiliares junto a GamDroid v4.</li>
+                    <li>Espere el aviso de fin de proceso.</li>
+                </ul>
+
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Actualizar un solo terminal</p>
+                <ul>
+                    <li>Elija el Vehículo.</li>
+                    <li>Pulse Actualiza datos auxiliares.</li>
+                    <li>Espere el aviso de fin de proceso.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se modifican los datos que se envían: se cambian en sus propias ventanas de GAM.</li>
+                    <li>No se da de alta un vehículo en GamDroid: se hace en -Configuración Vehículos-.</li>
+                    <li>No se envían mensajes a la dotación: se hace en -Acciones Sobre Vehículos-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Los vehículos inactivos, sin GPS activado o con otro tipo de terminal no reciben la actualización.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir la ventana, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>He actualizado y un vehículo no tiene los datos nuevos.</p>
+
+                <p>Compruebe en su ficha que el vehículo está activo, que tiene el GPS activado y que su terminal es GamDroid v4. Compruebe también que el terminal está encendido y conectado.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Vehículos- · -Configuración Vehículos- · -Acciones Sobre Vehículos- · -Recepción Datos de Terminales- · -Introducción Telecomunicaciones-</p>
+            <!-- GAM:FIN:telco-1004-actualiza-tablas-auxiliares-a-terminales -->
             </section>
 
 <section class="content-section" id="content-telco-1006-recepcion-datos-de-terminales">
             <!-- GAM:INICIO:telco-1006-recepcion-datos-de-terminales -->
-                <h1>Recepción datos de Terminales</h1>
-                <div class="construction">
-                    <h3>🔲 Recepción datos de Terminales <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>TELECOMUNICACIONES</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Recepción de datos de terminales</h1>
+
+                <p>(-imagen ventana-)</p>
+
+                <p class="figcaption-orphan">Figura 1 - Ventana Datos telemáticos</p>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es una ventana de consulta de los mensajes de datos intercambiados con los terminales de los vehículos. Cada mensaje tiene un número, una fecha y un tipo, e incluye los datos que viajan con él: vehículo, dotación, servicio, paciente, origen y destino, kilómetros, importes o litros. En pantalla aparece con el título "Datos telemáticos". Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Buscar los mensajes de un periodo.</li>
+                    <li>Consultar el detalle de cada mensaje.</li>
+                </ul>
+
+                <p>La ventana es solo de consulta: no permite dar de alta, modificar ni eliminar mensajes.</p>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan los responsables de coordinación o de sistemas para comprobar qué datos ha enviado o recibido un terminal y resolver incidencias de comunicación.</li>
+                    <li>Se abre desde el menú de Telecomunicaciones.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Los datos de cada mensaje hacen referencia a otros mantenimientos:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Vehículos-</td>
+                            <td>Vehículo del mensaje.</td>
+                        </tr>
+                        <tr>
+                            <td>-Personal-</td>
+                            <td>TES conductor y TES ayudante.</td>
+                        </tr>
+                        <tr>
+                            <td>-Empresas-</td>
+                            <td>Empresa del mensaje.</td>
+                        </tr>
+                        <tr>
+                            <td>-Tipos de Traslado- / -Motivos de Traslado- / -Extra2-</td>
+                            <td>Tipo de traslado, motivo de traslado y síntoma.</td>
+                        </tr>
+                        <tr>
+                            <td>-Códigos Coordinación Vehículos-</td>
+                            <td>Clave del mensaje.</td>
+                        </tr>
+                        <tr>
+                            <td>-Mantenimiento de Servicios-</td>
+                            <td>Servicio al que se refiere el mensaje.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte izquierda está la lista de mensajes (columnas Número de mensaje y Fecha de mensaje). A la derecha, el filtro de fechas y el detalle del mensaje seleccionado.</p>
+
+                <h3>Selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fechas (desde / hasta)</td>
+                            <td>Periodo de los mensajes. Al abrir la ventana, la fecha inicial se precarga con el día anterior.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista. Haga clic en el título de una columna para ordenar la lista.</p>
+
+                <h3>Detalle del mensaje</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Núm. mensaje / Fecha mensaje</td>
+                            <td>Número y fecha del mensaje.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo mensaje</td>
+                            <td>Tipo del mensaje.</td>
+                        </tr>
+                        <tr>
+                            <td>IO</td>
+                            <td>Indicador IO del mensaje.</td>
+                        </tr>
+                        <tr>
+                            <td>Clave</td>
+                            <td>Clave del mensaje.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Fecha que transporta el mensaje.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo que envía o recibe el mensaje.</td>
+                        </tr>
+                        <tr>
+                            <td>TES Conductor / TES Ayudante</td>
+                            <td>Dotación del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa</td>
+                            <td>Empresa.</td>
+                        </tr>
+                        <tr>
+                            <td>Núm. servicio</td>
+                            <td>Servicio relacionado.</td>
+                        </tr>
+                        <tr>
+                            <td>Nombre / Apellidos</td>
+                            <td>Paciente del servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Origen / Destino</td>
+                            <td>Dirección y población de origen y de destino.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo traslado / Motivo traslado / Síntoma</td>
+                            <td>Datos del traslado.</td>
+                        </tr>
+                        <tr>
+                            <td>Km. / Importe / Litros</td>
+                            <td>Kilómetros, importe y litros que transporta el mensaje.</td>
+                        </tr>
+                        <tr>
+                            <td>Acción</td>
+                            <td>Acciones del servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>P10</td>
+                            <td>Dato P10 del mensaje.</td>
+                        </tr>
+                        <tr>
+                            <td>Texto libre / Texto CIP</td>
+                            <td>Textos que acompañan al mensaje.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista de mensajes del periodo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Comprobar los datos que ha enviado un terminal</p>
+                <ul>
+                    <li>Indique el periodo en Fechas.</li>
+                    <li>Pulse Selección (F7).</li>
+                    <li>Recorra la lista y seleccione el mensaje para ver su detalle (vehículo, servicio, datos enviados).</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:telco-1006-recepcion-datos-de-terminales -->
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se modifican ni se borran mensajes: la ventana es solo de consulta.</li>
+                    <li>No se envían mensajes a los vehículos: se hace en -Acciones Sobre Vehículos-.</li>
+                    <li>No se corrigen servicios: se hace en -Mantenimiento de Servicios-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Los botones de alta, grabar y eliminar están desactivados para todos los usuarios: los datos los generan las comunicaciones con los terminales.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir la ventana, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Puedo corregir un dato que ha llegado mal del terminal?</p>
+
+                <p>Aquí no. Corrija el dato en su ventana (por ejemplo, el servicio en -Mantenimiento de Servicios-).</p>
+
+                <p>No veo mensajes antiguos.</p>
+
+                <p>Al abrir la ventana solo se carga desde el día anterior. Cambie la fecha inicial y pulse F7.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Histórico Mensajes Terminal- · -Histórico Entrada Salida Terminal- · -Acciones Sobre Vehículos- · -Mantenimiento de Servicios- · -Actualiza Tablas Auxiliares a Terminales- · -Introducción Telecomunicaciones-</p>
+            <!-- GAM:FIN:telco-1006-recepcion-datos-de-terminales -->
             </section>
 
 <section class="content-section" id="content-rrhh-1101-personal">
