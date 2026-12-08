@@ -24253,79 +24253,2184 @@ Puede diferir del habitual si, por programación, se ha ajustado la dotación pa
 
 <section class="content-section" id="content-fact-512-tarifas">
             <!-- GAM:INICIO:fact-512-tarifas -->
-                <h1>Tarifas</h1>
-                <div class="construction">
-                    <h3>🔲 Tarifas <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>FACTURACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Tarifas</h1>
+
+                <figure>
+                    <img src="assets/capturas/0512 - Tarifas.png" alt="0512 - Tarifas.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana de mantenimiento de tarifas</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Define las tarifas con las que GAM valora los servicios para facturarlos. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Crear una tarifa con su código y descripción y, para ese mismo código, tantas variantes como combinaciones de tipo de vehículo y tipo de facturación necesite.</li>
+                    <li>Indicar los precios de cada variante: salida (interurbano), urbano, kilómetro, hora, espera, noche, festivo, médico, ATS, ayudante, oxígeno y aeropuerto, además del % de IVA.</li>
+                    <li>Marcar las reglas de noche y festivos: horario de noche, % de recargo, si el sábado es laborable y qué hacer si coinciden noche y festivo.</li>
+                    <li>Limitar la tarifa por fechas de vigencia y por kilómetros.</li>
+                    <li>Indicar qué tarifa se aplica a la vuelta del servicio.</li>
+                    <li>Fijar precios por destino (pestaña Destinos).</li>
+                    <li>Subir los precios de varias tarifas a la vez con un porcentaje (Incremento de tarifas).</li>
+                    <li>Guardar los datos contables de la tarifa: código de artículo, concepto y cuenta contable.</li>
+                </ul>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Cada servicio tiene asignado quién paga (el lote/mutua), y el lote/mutua está vinculado a una tarifa. Con esa tarifa, el tipo de vehículo y el tipo de facturación del servicio, GAM calcula el importe teniendo en cuenta variables como kilómetros, espera, nocturnidad o festivos.</p>
                 </div>
-                        <!-- GAM:FIN:fact-512-tarifas -->
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el personal de administración y facturación. Se configura al poner en marcha GAM y se revisa cada vez que cambian los precios pactados con un cliente (por ejemplo, con la actualización anual).</li>
+                    <li>La tarifa se asigna al cliente en -Lotes Mutuas- y, a través de él, a cada servicio. Los importes resultantes se ven en la pestaña Facturación de -Mantenimiento de Servicios- y se trasladan a las facturas.</li>
+                </ul>
+
+                <h2>Antes de crear / Relaciones con otras ventanas</h2>
+
+                <p>Datos que hay que tener creados antes:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Tipos Facturación-</td>
+                            <td>El tipo de facturación es obligatorio en cada tarifa y forma parte de su identificación.</td>
+                        </tr>
+                        <tr>
+                            <td>-Tipos de vehículo-</td>
+                            <td>Permite tener precios distintos según el tipo de vehículo que hace el servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>-Destinos-</td>
+                            <td>La pestaña Destinos carga la lista de destinos dados de alta ahí para poder ponerles precio.</td>
+                        </tr>
+                        <tr>
+                            <td>-Empresas-</td>
+                            <td>Cada tarifa pertenece a una empresa. Es obligatoria y GAM propone la empresa con la que ha entrado.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas que usan las tarifas:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>-Lotes Mutuas-</td>
+                            <td>En la pestaña Facturación se indica la Tarifa del cliente (y su Tarifa anterior) y su tipo de facturación por defecto.</td>
+                        </tr>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Mantenimiento de Servicios-</td>
+                            <td>Muestra los importes calculados del servicio en la pestaña Facturación. Si se cambia el lote/mutua, GAM ofrece actualizar la tarifa y el tipo de facturación.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>-Preparar Servicios Facturación Lista Grande-</td>
+                            <td>Permite revisar los servicios con su tarifa antes de facturar.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>-Generación Facturas de Clientes- / -Proceso Facturación de Clientes-</td>
+                            <td>Facturan los servicios con los importes calculados.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>-Impresión Factura Administración Autonómica-</td>
+                            <td>Comprueba que exista la tarifa del cliente para el tipo de vehículo y de facturación de los servicios.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>Listados facturación</td>
+                            <td>El "Listado incoherencias tarifas con servicios" detecta servicios cuya combinación de tarifa no existe.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La ventana tiene una zona superior con la selección y la lista de tarifas, y debajo dos pestañas: General y Destinos.</p>
+
+                <h3>Selección y lista de tarifas</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Código / Descripción</td>
+                            <td>Filtros de búsqueda. Escriba todo o parte del código o de la descripción y pulse Selección (F7).</td>
+                        </tr>
+                        <tr>
+                            <td>Inactivos</td>
+                            <td>Casilla de filtro por las tarifas marcadas como Inactivo. Se aplica al pulsar Selección (F7).</td>
+                        </tr>
+                        <tr>
+                            <td>Lista</td>
+                            <td>Muestra Código, Descripción, Tipo vehículo (TVH) y Facturación de cada tarifa. Un mismo código aparece tantas veces como variantes tenga. Haga clic en el título de una columna para ordenar la lista. Al seleccionar una fila se cargan sus datos en las pestañas.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Pestaña General</h3>
+
+                <figure>
+                    <img src="assets/capturas/0512 - Tarifas (1).png" alt="0512 - Tarifas (1).png" class="screenshot">
+                    <figcaption>Figura 2 - Pestaña General de la tarifa</figcaption>
+                </figure>
+
+                <p>Identificación de la tarifa:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Código tarifa</td>
+                            <td>Código de hasta 4 caracteres y, a su lado, la descripción de la tarifa. Es obligatorio. Es el código que se pone en la ficha del cliente, en -Lotes Mutuas-.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo vehículo</td>
+                            <td>Tipo de vehículo al que se aplican estos precios. Se elige de la lista de -Tipos de vehículo-.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo facturación</td>
+                            <td>Tipo de facturación al que se aplican estos precios. Es obligatorio. Se elige de la lista de -Tipos Facturación-.</td>
+                        </tr>
+                        <tr>
+                            <td>Inactivo</td>
+                            <td>Marca la tarifa como inactiva.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa</td>
+                            <td>Empresa a la que pertenece la tarifa. Es obligatoria. Al crear una tarifa, GAM propone la empresa con la que ha entrado.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Vigencia y datos generales:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha inicio/final tarifa</td>
+                            <td>Periodo de vigencia. Al crear una tarifa, GAM propone del 1 de enero al 31 de diciembre del año en curso.</td>
+                        </tr>
+                        <tr>
+                            <td>Tarifa válida según Km (Desde/Hasta)</td>
+                            <td>Tramo de kilómetros en el que es válida la tarifa (hasta 5 dígitos en cada casilla).</td>
+                        </tr>
+                        <tr>
+                            <td>Hora inicio/final noche</td>
+                            <td>Horas (2 dígitos cada una) que delimitan el horario de noche.</td>
+                        </tr>
+                        <tr>
+                            <td>% Noche/Festivo</td>
+                            <td>Porcentaje de recargo de noche y festivo (hasta 999,99).</td>
+                        </tr>
+                        <tr>
+                            <td>%IVA</td>
+                            <td>Porcentaje de IVA de la tarifa (hasta 99,99).</td>
+                        </tr>
+                        <tr>
+                            <td>Código artículo</td>
+                            <td>Código del artículo con el que se identifica la tarifa. Sale en el "Listado ventas agrupado por lotes / mutuas".</td>
+                        </tr>
+                        <tr>
+                            <td>Cuenta contable</td>
+                            <td>Cuenta contable de la tarifa (hasta 12 dígitos), para la contabilización de las ventas.</td>
+                        </tr>
+                        <tr>
+                            <td>Concepto</td>
+                            <td>Texto del concepto asociado a la tarifa.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Precios:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Precio km.</td>
+                            <td>Precio por kilómetro.</td>
+                        </tr>
+                        <tr>
+                            <td>Precio interurbano</td>
+                            <td>Precio de salida del servicio. En la pestaña Facturación del servicio aparece como "Salida".</td>
+                        </tr>
+                        <tr>
+                            <td>Precio urbano</td>
+                            <td>Precio del servicio urbano.</td>
+                        </tr>
+                        <tr>
+                            <td>Precio hora</td>
+                            <td>Precio por hora de servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Precio ayudante</td>
+                            <td>Precio del ayudante.</td>
+                        </tr>
+                        <tr>
+                            <td>Precio médico</td>
+                            <td>Precio del médico.</td>
+                        </tr>
+                        <tr>
+                            <td>Precio ATS</td>
+                            <td>Precio del ATS/DUE.</td>
+                        </tr>
+                        <tr>
+                            <td>Precio espera</td>
+                            <td>Precio de la espera.</td>
+                        </tr>
+                        <tr>
+                            <td>Precio festivo</td>
+                            <td>Precio en festivo.</td>
+                        </tr>
+                        <tr>
+                            <td>Precio noche</td>
+                            <td>Precio de noche.</td>
+                        </tr>
+                        <tr>
+                            <td>Precio oxígeno</td>
+                            <td>Precio del oxígeno.</td>
+                        </tr>
+                        <tr>
+                            <td>Precio aeropuerto</td>
+                            <td>Precio de los servicios de aeropuerto.</td>
+                        </tr>
+                        <tr>
+                            <td>Km. Aut. por ...</td>
+                            <td>Multiplicador de kilómetros. Si se deja a 0, GAM lo trata como 1. Se tiene en cuenta al generar las facturas.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Condiciones:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Si coinciden Noche/Festivo solo se aplica festivo</td>
+                            <td>Si el servicio es a la vez nocturno y en festivo, solo se cobra el festivo.</td>
+                        </tr>
+                        <tr>
+                            <td>Sábado laborable ?</td>
+                            <td>Indica si el sábado se considera día laborable a efectos de la tarifa.</td>
+                        </tr>
+                        <tr>
+                            <td>Si acompañante, duplicar total servicio?</td>
+                            <td>Si el servicio lleva acompañante, se duplica el total del servicio.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Tarifa para la vuelta:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Código tarifa para la vuelta</td>
+                            <td>Tarifa que se aplica al servicio de vuelta, si es distinta de la de ida.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo vehículo para la vuelta</td>
+                            <td>Tipo de vehículo de la tarifa de vuelta.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo facturación para la vuelta</td>
+                            <td>Tipo de facturación de la tarifa de vuelta.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Pestaña Destinos</h3>
+
+                <figure>
+                    <img src="assets/capturas/0512 - Tarifas (2).png" alt="0512 - Tarifas (2).png" class="screenshot">
+                    <figcaption>Figura 3 - Pestaña Destinos: precio por destino</figcaption>
+                </figure>
+
+                <p>Permite poner un precio a cada destino para la tarifa seleccionada (mismo código, tipo de vehículo y tipo de facturación).</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Destino</td>
+                            <td>Nombre del destino, tal como está en -Destinos-. No se puede modificar desde aquí.</td>
+                        </tr>
+                        <tr>
+                            <td>Precio</td>
+                            <td>Precio para ese destino (hasta 999.999,99).</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Con el botón Nuevo registro de la pestaña, GAM añade a la lista todos los destinos de -Destinos- que todavía no tiene la tarifa, mostrando una barra de progreso. Los que ya estaban no se duplican. Haga clic en el título Destino para ordenar alfabéticamente; con la tecla Ctrl pulsada, el orden es descendente.</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>El botón Nuevo registro de la pestaña Destinos solo está activo cuando la tarifa ya está grabada. Si está creando una tarifa nueva, grábela primero con F5.</p>
+                </div>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Cómo elige GAM la tarifa de cada servicio</h3>
+
+                <p>Una tarifa no es solo un código: GAM identifica cada registro por la combinación de tres datos.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Dato</th>
+                            <th>De dónde lo toma el servicio</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Código de tarifa</td>
+                            <td>De la ficha del cliente: campo Tarifa de la pestaña Facturación de -Lotes Mutuas-.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo de vehículo</td>
+                            <td>Del propio servicio (campo Tipo vehículo).</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo de facturación</td>
+                            <td>Del propio servicio (campo Facturación). Al dar de alta el servicio, GAM lo propone desde -Valores Defecto Usuario- o, si queda vacío, desde el lote/mutua. En los programados viene de la -Ficha Programados-.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Por eso, para un mismo cliente se crean varios registros con el mismo código: por ejemplo, la tarifa de una mutua puede tener un registro para ambulancia colectiva y otro para ambulancia individual, cada uno con sus precios. GAM aplica a cada servicio el registro que coincide con su tipo de vehículo y su tipo de facturación.</p>
+
+                <p>Otros puntos que influyen en la tarifa del servicio:</p>
+
+                <ul>
+                    <li>Si en -Mantenimiento de Servicios- se cambia el lote/mutua del servicio, GAM pregunta si quiere actualizar la tarifa y el tipo de facturación con los del nuevo lote.</li>
+                    <li>Si el vehículo que hace el servicio tiene un tipo de facturación en su ficha (campo Facturación de la ficha del vehículo), GAM sustituye el del servicio por el del vehículo al confirmar la adjudicación o la finalización.</li>
+                    <li>Al generar facturas, si no existe un registro para el tipo de vehículo del servicio, GAM busca el mismo código y tipo de facturación sin tipo de vehículo.</li>
+                    <li>En -Lotes Mutuas- se decide si el importe total del servicio sale de la tarifa, de la "Propuesta cliente" o de la tarifa más la "Propuesta cliente".</li>
+                </ul>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Si no existe la combinación de código, tipo de vehículo y tipo de facturación de un servicio, el servicio no se puede valorar correctamente. -Impresión Factura Administración Autonómica- se detiene con el aviso "Tarifa incorrecta. \&lt;Tarifa: …&gt; \&lt;Tipo Vhi: …&gt; \&lt;Tipo Fct: …&gt;", que indica exactamente qué combinación falta. Use el "Listado incoherencias tarifas con servicios" de los listados de facturación para localizarlos antes de facturar.</p>
+                </div>
+
+                <h3>Noche y festivos</h3>
+
+                <p>El recargo de noche y festivo se configura con varios campos de la pestaña General: Hora inicio/final noche (horario nocturno), Precio noche y Precio festivo, % Noche/Festivo y las casillas Si coinciden Noche/Festivo solo se aplica festivo y Sábado laborable ?.</p>
+
+                <h3>Tarifa para la vuelta</h3>
+
+                <p>Si el servicio de vuelta se cobra con otra tarifa (otro código, otro tipo de vehículo u otro tipo de facturación), indíquela en los tres campos de Tarifa para la vuelta.</p>
+
+                <h3>Incremento de tarifas</h3>
+
+                <p>El botón Incremento de tarifas abre una ventana para subir los precios de varias tarifas a la vez con un porcentaje. Está activo cuando hay tarifas en la lista y no se está creando una nueva.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Elemento</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Lista</td>
+                            <td>Muestra las tarifas de la selección actual: Tarifa, Tipo vehículo, Tipo facturación, Precio kilómetro, Precio salida y Marca.</td>
+                        </tr>
+                        <tr>
+                            <td>Marca</td>
+                            <td>Marque las tarifas que quiere incrementar. El botón Marcar o desmarcar todos las marca o desmarca todas de una vez.</td>
+                        </tr>
+                        <tr>
+                            <td>% Incremento</td>
+                            <td>Porcentaje que se suma a los precios (hasta 99,99).</td>
+                        </tr>
+                        <tr>
+                            <td>Dos decimales / Sin decimales</td>
+                            <td>Redondeo de los nuevos precios: a dos decimales o a la unidad.</td>
+                        </tr>
+                        <tr>
+                            <td>Ejecuta proceso (F8)</td>
+                            <td>Pide confirmación ("¿ Incrementar tarifas ?") y aplica el incremento a las tarifas marcadas. Al terminar, cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>El incremento se aplica a estos precios: kilómetro, salida (interurbano), espera, festivo, noche, oxígeno, médico, ATS, aeropuerto, urbano y hora. No cambia el Precio ayudante, los precios de la pestaña Destinos, el % Noche/Festivo ni el %IVA.</p>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>El incremento se graba directamente en las tarifas marcadas y no se puede deshacer desde la ventana. Antes de ejecutarlo, revise qué tarifas están marcadas y el porcentaje; si se equivoca, tendrá que corregir los precios a mano.</p>
+                </div>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Alta</td>
+                            <td>F2. Crea una tarifa nueva con la vigencia del año en curso y la empresa actual propuestas.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Guarda</td>
+                            <td>F5. Graba la tarifa. Si falta el código, el tipo de facturación o la empresa, avisa "Faltan datos por rellenar".</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Borra la tarifa seleccionada.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_incremento_de_tarifas.png" alt="icon_incremento_de_tarifas.png" class="icon-inline"></td>
+                            <td>Incremento de tarifas</td>
+                            <td>Abre la ventana para subir precios por porcentaje.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Impresión</td>
+                            <td>F11. Imprime el "Listado tarifas".</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Aplica los filtros de Código, Descripción e Inactivos y carga la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12 o ESC. Con el botón izquierdo se cierra la ventana; con el derecho se abre la ayuda.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_registro_pestana_destinos.png" alt="icon_nuevo_registro_pestana_destinos.png" class="icon-inline"></td>
+                            <td>Nuevo registro (pestaña Destinos)</td>
+                            <td>Añade a la tarifa los destinos que todavía no tiene.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Crear una tarifa para un cliente</p>
+                <ul>
+                    <li>Compruebe que existen los tipos de facturación y de vehículo que va a usar.</li>
+                    <li>Pulse Alta (F2).</li>
+                    <li>Escriba el Código tarifa y la descripción.</li>
+                    <li>Elija el Tipo vehículo y el Tipo facturación (obligatorio).</li>
+                    <li>Revise la vigencia propuesta (año en curso) y la Empresa.</li>
+                    <li>Introduzca los precios y el %IVA, el horario de noche y el % Noche/Festivo, y marque las condiciones que correspondan.</li>
+                    <li>Si la vuelta se cobra con otra tarifa, complete Tarifa para la vuelta.</li>
+                    <li>Pulse Guarda (F5).</li>
+                    <li>Repita el proceso con el mismo código para cada combinación de tipo de vehículo y tipo de facturación que necesite el cliente.</li>
+                    <li>En -Lotes Mutuas-, pestaña Facturación, asigne el código de tarifa al cliente.</li>
+                </ul>
+
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Poner precios por destino</p>
+                <ul>
+                    <li>Seleccione la tarifa en la lista y abra la pestaña Destinos.</li>
+                    <li>Pulse Nuevo registro para cargar los destinos que faltan.</li>
+                    <li>Escriba el precio de cada destino en la columna Precio.</li>
+                </ul>
+
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Actualizar precios con un porcentaje</p>
+                <ul>
+                    <li>Seleccione con F7 las tarifas que quiere revisar (por código o descripción).</li>
+                    <li>Pulse Incremento de tarifas.</li>
+                    <li>Marque las tarifas que se van a incrementar, o use Marcar o desmarcar todos.</li>
+                    <li>Escriba el % Incremento y elija Dos decimales o Sin decimales.</li>
+                    <li>Pulse Ejecuta proceso (F8) y confirme.</li>
+                    <li>Revise a mano el Precio ayudante y los precios por destino, que no se incrementan.</li>
+                </ul>
+
+                </div>
+
+                <h2>Acciones habituales</h2>
+
+                <ul>
+                    <li>Buscar una tarifa: escriba el código o parte de la descripción y pulse F7. Todas las variantes del código aparecen en la lista.</li>
+                    <li>Modificar precios: seleccione la fila de la variante (tipo de vehículo y tipo de facturación), cambie los precios y grabe con F5.</li>
+                    <li>Dejar de usar una tarifa: marque Inactivo y grabe.</li>
+                    <li>Imprimir: F11 genera el "Listado tarifas".</li>
+                </ul>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se asigna la tarifa a un cliente: se hace en -Lotes Mutuas-.</li>
+                    <li>No se crean los tipos de facturación, los tipos de vehículo ni los destinos: tienen sus propias ventanas.</li>
+                    <li>No se recalculan ni se facturan los servicios: eso se hace desde -Mantenimiento de Servicios-, -Preparar Servicios Facturación Lista Grande- y las ventanas de generación de facturas.</li>
+                    <li>No se añaden extras (peajes, dietas…): se definen en -Extras en Servicios-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Cada tarifa se identifica por código + tipo de vehículo + tipo de facturación. Cree una variante por cada combinación que vayan a tener los servicios del cliente.</li>
+                    <li>Son obligatorios el Código tarifa, el Tipo facturación y la Empresa.</li>
+                    <li>El incremento de tarifas no afecta al Precio ayudante ni a los precios por destino.</li>
+                    <li>Si necesita cambiar un código de tipo de facturación que ya usan las tarifas, use Utilidades → -Procesos datos- (Cambiar tipo de facturación por otro), que lo sustituye también en tarifas, precios por destino, lotes, servicios, programaciones, vehículos y valores por defecto.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, es posible que su usuario no tenga permiso para modificar tarifas. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Casos de uso comunes</h2>
+
+                <h3>Actualización de precios por porcentaje</h3>
+
+                <p>Administración selecciona las tarifas de un cliente por su código, abre Incremento de tarifas, marca todas, aplica el porcentaje con dos decimales y ejecuta. Después revisa a mano el Precio ayudante y los precios por destino, que no se incrementan.</p>
+
+                <h3>Un servicio da "Tarifa incorrecta" al facturar a la Administración</h3>
+
+                <p>El aviso indica la tarifa, el tipo de vehículo y el tipo de facturación del servicio. El administrativo comprueba en esta ventana que falta esa variante, la crea con el mismo código y los precios correspondientes, y vuelve a lanzar la impresión.</p>
+
+                <h3>Un cliente paga distinto según el vehículo</h3>
+
+                <p>La mutua paga un precio por las ambulancias colectivas y otro por las individuales. Se crean dos registros con el mismo código de tarifa, uno por cada tipo de vehículo y el mismo tipo de facturación, y se asigna ese código a la mutua en -Lotes Mutuas-.</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Por qué el mismo código de tarifa aparece varias veces en la lista?</p>
+
+                <p>Porque cada registro corresponde a una combinación de tipo de vehículo y tipo de facturación. Todas forman la tarifa de ese código.</p>
+
+                <p>Al grabar me sale "Faltan datos por rellenar".</p>
+
+                <p>Falta el Código tarifa, el Tipo facturación o la Empresa. GAM sitúa el cursor en el campo que falta.</p>
+
+                <p>No puedo usar el botón Nuevo registro de la pestaña Destinos.</p>
+
+                <p>La tarifa todavía no está grabada. Grábela con F5 y vuelva a la pestaña.</p>
+
+                <p>¿Dónde se asigna la tarifa a un cliente?</p>
+
+                <p>En -Lotes Mutuas-, pestaña Facturación, campo Tarifa.</p>
+
+                <p>He cambiado el lote/mutua de un servicio. ¿Se actualiza la tarifa?</p>
+
+                <p>En -Mantenimiento de Servicios- GAM pregunta si quiere actualizar la tarifa y el tipo de facturación con los del nuevo lote. Si acepta, se cambian.</p>
+
+                <p>¿Qué precios cambia el Incremento de tarifas?</p>
+
+                <p>Kilómetro, salida, espera, festivo, noche, oxígeno, médico, ATS, aeropuerto, urbano y hora. El ayudante y los precios por destino no cambian.</p>
+
+                <p>¿Cómo localizo los servicios que no tienen tarifa?</p>
+
+                <p>Con el "Listado incoherencias tarifas con servicios", en los listados de facturación.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Lotes Mutuas- · -Tipos Facturación- · -Tipos de vehículo- · -Destinos- · -Extras en Servicios- · -Mantenimiento de Servicios- · -Preparar Servicios Facturación Lista Grande- · -Generación Facturas de Clientes- · -Proceso Facturación de Clientes- · -Impresión Factura Administración Autonómica- · -Valores Defecto Usuario-</p>
+            <!-- GAM:FIN:fact-512-tarifas -->
             </section>
 
 <section class="content-section" id="content-fact-513-extras-en-servicios">
             <!-- GAM:INICIO:fact-513-extras-en-servicios -->
-                <h1>Extras en servicios</h1>
-                <div class="construction">
-                    <h3>🔲 Extras en servicios <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>FACTURACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Extras en servicios</h1>
+
+                <figure>
+                    <img src="assets/capturas/0513 - Extras_en_servicios.png" alt="0513 - Extras_en_servicios.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana de mantenimiento de extras</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Mantiene la lista de extras que se pueden añadir a un servicio además de lo que calcula la tarifa: por ejemplo peajes, dietas, oxígeno o limpieza. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Dar de alta cada extra con su código, descripción y precio.</li>
+                    <li>Asociar el extra a un lote/mutua concreto.</li>
+                    <li>Consultar, modificar, borrar e imprimir la lista de extras.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La configura administración/facturación.</li>
+                    <li>Los extras se eligen después en el servicio (pestaña Facturación de -Mantenimiento de Servicios-), en la -Ficha Programados- y en -Presupuesto para un Servicio-. Al elegir un extra, GAM propone su precio.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Datos que esta ventana aprovecha (deben existir antes):</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Lotes Mutuas-</td>
+                            <td>El campo Lote/Mutua del extra se elige entre los lotes/mutuas dados de alta.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas que usan los extras:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Mantenimiento de Servicios-</td>
+                            <td>En la pestaña Facturación hay cinco líneas de extra (Extra -1- a -5-) con unidades y precio. Al elegir un extra, GAM copia su precio y, si las unidades están a 0, pone 1.</td>
+                        </tr>
+                        <tr>
+                            <td>Programados</td>
+                            <td>-Ficha Programados-</td>
+                            <td>Admite dos extras con unidades y precio. La lista de extras depende del lote/mutua de la programación, y el precio solo se copia si estaba a 0.</td>
+                        </tr>
+                        <tr>
+                            <td>Programados</td>
+                            <td>-Presupuesto para un Servicio-</td>
+                            <td>Permite añadir extras al presupuesto con su precio.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>Listados facturación</td>
+                            <td>Hay listados que filtran o muestran los extras de los servicios (por ejemplo, "Fecha, Tipo Ser, Nombre, Compañía, Póliza, Origen, Destino, Extras").</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte superior están los filtros de selección y la lista de extras (código y descripción, ordenada por descripción). Debajo, los datos del extra seleccionado.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Código / Descripción (selección)</td>
+                            <td>Filtros de búsqueda. Escriba todo o parte del código o de la descripción y pulse F7.</td>
+                        </tr>
+                        <tr>
+                            <td>Código</td>
+                            <td>Código del extra, de hasta 3 caracteres. Es obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Nombre del extra tal como se verá en el servicio. Es obligatoria.</td>
+                        </tr>
+                        <tr>
+                            <td>Precio</td>
+                            <td>Precio que GAM propone al elegir el extra en un servicio. Se puede cambiar después en cada servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Lote/Mutua</td>
+                            <td>Lote/mutua asociado al extra. Se elige de la lista de lotes/mutuas.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Alta</td>
+                            <td>F2. Crea un extra nuevo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Guarda</td>
+                            <td>F5. Graba el extra.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Borra el extra seleccionado.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Impresión</td>
+                            <td>F11. Imprime el listado "Extras en servicios".</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Aplica los filtros y carga la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12 o ESC. Con el botón izquierdo se cierra la ventana; con el derecho se abre la ayuda.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Crear un extra</p>
+                <ul>
+                    <li>Pulse Alta (F2).</li>
+                    <li>Escriba el Código (hasta 3 caracteres) y la Descripción.</li>
+                    <li>Indique el Precio habitual.</li>
+                    <li>Si procede, elija el Lote/Mutua.</li>
+                    <li>Pulse Guarda (F5).</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:fact-513-extras-en-servicios -->
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>El código y la descripción son obligatorios. Si falta alguno, GAM avisa "Faltan datos por rellenar", sitúa el cursor en el campo y no graba.</p>
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se añade el extra a un servicio concreto: se hace en la pestaña Facturación de -Mantenimiento de Servicios- (o en la -Ficha Programados- para los programados).</li>
+                    <li>No se definen los precios de la tarifa (kilómetro, salida, espera…): se hacen en -Tarifas-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>El precio del extra es el que GAM propone. En cada servicio se puede ajustar el precio y las unidades.</li>
+                    <li>GAM copia el precio al servicio en el momento de elegir el extra.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, es posible que su usuario no tenga permiso para modificar esta tabla. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Cuántos extras puede llevar un servicio?</p>
+
+                <p>Hasta cinco en -Mantenimiento de Servicios- y dos en la -Ficha Programados-.</p>
+
+                <p>He elegido un extra en el servicio y las unidades han pasado a 1.</p>
+
+                <p>Es lo previsto: si las unidades estaban a 0, GAM pone 1 al elegir el extra. Cámbielas si son más.</p>
+
+                <p>En la ficha del programado no aparece un extra que sí veo aquí.</p>
+
+                <p>En la -Ficha Programados- la lista de extras depende del lote/mutua de la programación. Revise el Lote/Mutua del extra.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Mantenimiento de Servicios- · -Ficha Programados- · -Presupuesto para un Servicio- · -Tarifas- · -Lotes Mutuas-</p>
+            <!-- GAM:FIN:fact-513-extras-en-servicios -->
             </section>
 
 <section class="content-section" id="content-fact-514-formas-pago">
             <!-- GAM:INICIO:fact-514-formas-pago -->
-                <h1>Formas pago</h1>
-                <div class="construction">
-                    <h3>🔲 Formas pago <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>FACTURACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Formas de pago (Documento de pago)</h1>
+
+                <figure>
+                    <img src="assets/capturas/0514 - Formas_pago.png" alt="0514 - Formas_pago.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Documento de pago</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Mantiene la lista de documentos de pago: la forma en que el cliente (o el proveedor) paga las facturas. Aunque en el menú se llama "Formas pago", la ventana se titula Documento de pago. Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Dar de alta cada documento de pago con un código y una descripción.</li>
+                    <li>Consultar, modificar, borrar e imprimir la lista.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La configura administración al poner en marcha la facturación.</li>
+                    <li>El documento de pago se asigna a cada cliente en -Lotes Mutuas- y GAM lo traslada a sus facturas. También se usa en la ficha de los proveedores y en la de los bancos.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>-Lotes Mutuas-</td>
+                            <td>Campo Doc.Pago de la pestaña Facturación. Al elegir el banco del cliente, GAM copia los datos del banco, incluido su documento de pago.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>-Generación Facturas de Clientes-</td>
+                            <td>Campo Documento pago de la factura. Al elegir el lote/mutua, GAM lo rellena con el del cliente.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>Listados de ventas por lotes / mutuas</td>
+                            <td>Permiten filtrar por documento de pago.</td>
+                        </tr>
+                        <tr>
+                            <td>Compras</td>
+                            <td>-Proveedor-</td>
+                            <td>Documento de pago habitual del proveedor. También sale en el listado de facturas de proveedor.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>En -Lotes Mutuas- y en las facturas hay dos campos distintos: Doc.Pago (o Documento pago), que sale de esta ventana, y Forma pago (o Forma pagament), que sale de otra tabla.</p>
                 </div>
-                        <!-- GAM:FIN:fact-514-formas-pago -->
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte superior están los filtros de selección y la lista (código y descripción, ordenada por descripción). Debajo, los datos del documento de pago seleccionado.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Código / Descripción (selección)</td>
+                            <td>Filtros de búsqueda. Escriba todo o parte del código o de la descripción y pulse F7.</td>
+                        </tr>
+                        <tr>
+                            <td>Código</td>
+                            <td>Código del documento de pago, de hasta 3 caracteres. Es obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Nombre del documento de pago, tal como se verá en la ficha del cliente y en la factura. Es obligatoria.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>El código SI3</h3>
+
+                <p>Si el documento de pago de un lote/mutua tiene el código SI3, GAM marca automáticamente la casilla de Situación 2 en la pestaña Facturación de los servicios que se dan de alta para ese cliente.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Alta</td>
+                            <td>F2. Crea un documento de pago nuevo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Guarda</td>
+                            <td>F5. Graba el registro.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Borra el registro seleccionado.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Impresión</td>
+                            <td>F11. Imprime el listado "Forma de pago".</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Aplica los filtros y carga la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12 o ESC. Con el botón izquierdo se cierra la ventana; con el derecho se abre la ayuda.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Crear un documento de pago</p>
+                <ul>
+                    <li>Pulse Alta (F2).</li>
+                    <li>Escriba el Código (hasta 3 caracteres) y la Descripción.</li>
+                    <li>Pulse Guarda (F5).</li>
+                    <li>Asígnelo a los clientes que lo usen en -Lotes Mutuas-, pestaña Facturación, campo Doc.Pago.</li>
+                </ul>
+
+                </div>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>El código y la descripción son obligatorios. Si falta alguno, GAM avisa "Faltan datos por rellenar", sitúa el cursor en el campo y no graba.</p>
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se asigna el documento de pago al cliente: se hace en -Lotes Mutuas-.</li>
+                    <li>No se registran cobros ni pagos.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>El documento de pago de una factura se rellena con el del lote/mutua al elegir el cliente en la factura.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, es posible que su usuario no tenga permiso para modificar esta tabla. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Por qué la ventana se llama Documento de pago si en el menú pone Formas pago?</p>
+
+                <p>Es la misma tabla. En las fichas de cliente y en las facturas aparece como Doc.Pago o Documento pago.</p>
+
+                <p>Al elegir el banco en el cliente ha cambiado el Doc.Pago.</p>
+
+                <p>Es lo previsto: GAM copia del banco sus datos (IBAN, Swift…) y su documento de pago.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Lotes Mutuas- · -Generación Facturas de Clientes- · -Proceso Facturación de Clientes- · -Proveedor-</p>
+            <!-- GAM:FIN:fact-514-formas-pago -->
             </section>
 
 <section class="content-section" id="content-fact-515-tipos-facturacion">
             <!-- GAM:INICIO:fact-515-tipos-facturacion -->
-                <h1>Tipos facturación</h1>
-                <div class="construction">
-                    <h3>🔲 Tipos facturación <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>FACTURACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Tipos de facturación</h1>
+
+                <figure>
+                    <img src="assets/capturas/0515 - Tipos_facturacion.png" alt="0515 - Tipos_facturacion.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana de mantenimiento de tipos de facturación</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Mantiene la lista de tipos de facturación. El tipo de facturación es uno de los tres datos con los que GAM elige la tarifa de cada servicio (junto con el código de tarifa del cliente y el tipo de vehículo). Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Dar de alta cada tipo de facturación con un código y una descripción.</li>
+                    <li>Consultar, modificar, borrar e imprimir la lista.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La configura administración/facturación al poner en marcha GAM, antes de crear las tarifas.</li>
+                    <li>El tipo de facturación se asigna a las tarifas, a los clientes, a los servicios, a las programaciones, a los vehículos y a los valores por defecto de cada usuario.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>-Tarifas-</td>
+                            <td>Es obligatorio en cada tarifa y forma parte de su identificación. También se indica el tipo de facturación para la vuelta.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>-Lotes Mutuas-</td>
+                            <td>Campo Facturación de la pestaña Facturación: tipo por defecto de los servicios del cliente.</td>
+                        </tr>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>Alta de servicios / -Mantenimiento de Servicios-</td>
+                            <td>Campo Facturación del servicio. Al dar de alta el servicio, GAM lo propone desde -Valores Defecto Usuario- o, si está vacío, desde el lote/mutua. Si se cambia el lote/mutua en -Mantenimiento de Servicios-, GAM ofrece actualizarlo.</td>
+                        </tr>
+                        <tr>
+                            <td>Programados</td>
+                            <td>-Ficha Programados-</td>
+                            <td>Tipo de facturación de los servicios que se generan.</td>
+                        </tr>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Valores Defecto Usuario-</td>
+                            <td>Tipo de facturación que se propone al usuario en las altas.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>-Proceso Facturación de Clientes-</td>
+                            <td>Permite facturar solo los servicios de un tipo de facturación.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte superior están los filtros de selección y la lista (código y descripción, ordenada por descripción). Debajo, los datos del tipo seleccionado.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Código / Descripción (selección)</td>
+                            <td>Filtros de búsqueda. Escriba todo o parte del código o de la descripción y pulse F7.</td>
+                        </tr>
+                        <tr>
+                            <td>Código</td>
+                            <td>Código del tipo de facturación, de hasta 3 caracteres. Es obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Nombre del tipo de facturación. Es obligatoria.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Alta</td>
+                            <td>F2. Crea un tipo de facturación nuevo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Guarda</td>
+                            <td>F5. Graba el registro.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Borra el registro seleccionado.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Impresión</td>
+                            <td>F11. Imprime el listado "Tipos de facturación".</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Aplica los filtros y carga la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12 o ESC. Con el botón izquierdo se cierra la ventana; con el derecho se abre la ayuda.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Crear un tipo de facturación</p>
+                <ul>
+                    <li>Pulse Alta (F2).</li>
+                    <li>Escriba el Código (hasta 3 caracteres) y la Descripción.</li>
+                    <li>Pulse Guarda (F5).</li>
+                    <li>Cree en -Tarifas- las variantes de tarifa con este tipo de facturación que necesiten sus clientes.</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:fact-515-tipos-facturacion -->
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>El código y la descripción son obligatorios. Si falta alguno, GAM avisa "Faltan datos por rellenar", sitúa el cursor en el campo y no graba.</p>
+                </div>
+
+                <h3>Cambiar un código que ya se está usando</h3>
+
+                <p>Para sustituir un tipo de facturación por otro en todo GAM, use Utilidades → -Procesos datos-, opción Cambiar tipo de facturación por otro. Se indica el código de origen y el de destino y, si se quiere, un lote/mutua y un periodo. GAM cambia el código en los lotes/mutuas, los servicios del periodo, las tarifas y sus precios por destino, las programaciones, los vehículos, los valores por defecto de los usuarios y en esta tabla.</p>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>El cambio de código es masivo y afecta a muchos datos a la vez. Revise bien los códigos de origen y destino, y consúltelo con el administrador antes de lanzarlo.</p>
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se ponen precios: los precios de cada tipo de facturación se definen en -Tarifas-.</li>
+                    <li>No se cambia el código en los datos que ya lo usan: para eso está -Procesos datos-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Si un servicio tiene un tipo de facturación para el que no existe tarifa del cliente, no se valora correctamente. Al crear un tipo nuevo, cree también sus tarifas.</li>
+                    <li>Esta ventana no comprueba si el código se está usando antes de borrarlo o cambiarlo. Para sustituirlo en los datos que ya lo usan, utilice -Procesos datos-.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, es posible que su usuario no tenga permiso para modificar esta tabla. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Para qué sirve el tipo de facturación?</p>
+
+                <p>Para que un mismo cliente pueda tener precios distintos según el tipo de servicio. GAM busca la tarifa por código de tarifa del cliente, tipo de vehículo y tipo de facturación.</p>
+
+                <p>He cambiado el tipo de facturación del servicio y luego ha vuelto a cambiar solo.</p>
+
+                <p>Si el vehículo que hace el servicio tiene un tipo de facturación en su ficha, GAM lo aplica al confirmar la adjudicación o la finalización.</p>
+
+                <p>¿Puedo cambiar el código de un tipo que ya usan muchos servicios?</p>
+
+                <p>Sí, con Utilidades → -Procesos datos-, opción Cambiar tipo de facturación por otro.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Tarifas- · -Lotes Mutuas- · -Mantenimiento de Servicios- · -Ficha Programados- · -Valores Defecto Usuario- · -Proceso Facturación de Clientes-</p>
+            <!-- GAM:FIN:fact-515-tipos-facturacion -->
             </section>
 
 <section class="content-section" id="content-fact-516-grupos-lotes-mutuas">
             <!-- GAM:INICIO:fact-516-grupos-lotes-mutuas -->
-                <h1>Grupos Lotes/Mutuas</h1>
-                <div class="construction">
-                    <h3>🔲 Grupos Lotes/Mutuas <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>FACTURACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Grupos de Lotes/Mutuas</h1>
+
+                <figure>
+                    <img src="assets/capturas/0516 - Grupos_lotes_mutuas.png" alt="0516 - Grupos_lotes_mutuas.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana de mantenimiento de grupos de lotes/mutuas</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Mantiene los grupos con los que se agrupan los clientes (lotes/mutuas). Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Dar de alta cada grupo con un código y una descripción.</li>
+                    <li>Consultar, modificar, borrar e imprimir la lista.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La configura administración/facturación.</li>
+                    <li>El grupo se asigna a cada cliente en -Lotes Mutuas- y después sirve para filtrar y agrupar: en la pantalla de coordinación, al preparar y facturar servicios y en los listados.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>-Lotes Mutuas-</td>
+                            <td>Campo Grupo de la pestaña General: grupo al que pertenece el cliente.</td>
+                        </tr>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Adjudicación de Servicios-</td>
+                            <td>Filtro Grupo cliente: permite ver solo los servicios de los lotes de hasta tres grupos, por separado para pendientes y para adjudicados.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>-Preparar Servicios Facturación Lista Grande-</td>
+                            <td>Filtro por grupo para revisar solo los servicios de esos clientes.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>-Proceso Facturación de Clientes-</td>
+                            <td>Filtro Grupo: factura solo los lotes/mutuas del grupo.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>Listados facturación</td>
+                            <td>Filtro por grupo en varios listados y agrupación por grupo en el "Listado ventas agrupado por lotes / mutuas".</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte superior están los filtros de selección y la lista (código y descripción, ordenada por descripción). Debajo, los datos del grupo seleccionado.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Código / Descripción (selección)</td>
+                            <td>Filtros de búsqueda. Escriba todo o parte del código o de la descripción y pulse F7.</td>
+                        </tr>
+                        <tr>
+                            <td>Código</td>
+                            <td>Código del grupo, de hasta 3 caracteres. Es obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Nombre del grupo. Es obligatoria.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Alta</td>
+                            <td>F2. Crea un grupo nuevo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Guarda</td>
+                            <td>F5. Graba el registro.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Borra el registro seleccionado.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Impresión</td>
+                            <td>F11. Imprime el listado "Grupos Lotes/Mutua".</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Aplica los filtros y carga la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12 o ESC. Con el botón izquierdo se cierra la ventana; con el derecho se abre la ayuda.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Crear un grupo y asignarlo a los clientes</p>
+                <ul>
+                    <li>Pulse Alta (F2).</li>
+                    <li>Escriba el Código (hasta 3 caracteres) y la Descripción.</li>
+                    <li>Pulse Guarda (F5).</li>
+                    <li>En -Lotes Mutuas-, abra cada cliente del grupo y elija el grupo en el campo Grupo de la pestaña General.</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:fact-516-grupos-lotes-mutuas -->
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>El código y la descripción son obligatorios. Si falta alguno, GAM avisa "Faltan datos por rellenar", sitúa el cursor en el campo y no graba.</p>
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se asignan los clientes al grupo: se hace desde la ficha de cada cliente en -Lotes Mutuas-.</li>
+                    <li>No se ponen precios ni condiciones de facturación al grupo: se definen en cada lote/mutua y en -Tarifas-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Un cliente pertenece a un solo grupo (campo Grupo de su ficha).</li>
+                    <li>Los filtros por grupo de la pantalla de coordinación muestran los servicios de todos los lotes/mutuas que tienen ese grupo en su ficha.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, es posible que su usuario no tenga permiso para modificar esta tabla. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Casos de uso comunes</h2>
+
+                <h3>Facturar solo los lotes/mutuas de un grupo</h3>
+
+                <p>Se crea un grupo, se asigna a los lotes/mutuas correspondientes en -Lotes Mutuas- y, al facturar, se indica el grupo en el filtro Grupo de -Proceso Facturación de Clientes- para facturar solo los lotes/mutuas de ese grupo.</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Para qué sirve agrupar lotes/mutuas?</p>
+
+                <p>Para filtrar y agrupar varios clientes a la vez: en -Adjudicación de Servicios-, al preparar y facturar servicios y en los listados de ventas.</p>
+
+                <p>He creado un grupo pero el filtro no muestra servicios.</p>
+
+                <p>Compruebe que los lotes/mutuas tienen ese grupo en el campo Grupo de su ficha.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Lotes Mutuas- · -Adjudicación de Servicios- · -Preparar Servicios Facturación Lista Grande- · -Proceso Facturación de Clientes-</p>
+            <!-- GAM:FIN:fact-516-grupos-lotes-mutuas -->
             </section>
 
 <section class="content-section" id="content-fact-517-conceptos-facturacion">
             <!-- GAM:INICIO:fact-517-conceptos-facturacion -->
-                <h1>Conceptos facturación</h1>
-                <div class="construction">
-                    <h3>🔲 Conceptos facturación <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>FACTURACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Conceptos</h1>
+
+                <figure>
+                    <img src="assets/capturas/0517 - Conceptos_facturacion.png" alt="0517 - Conceptos_facturacion.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana de mantenimiento de conceptos</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Mantiene una lista de textos predefinidos (conceptos) de dos tipos: conceptos de facturación, que se eligen al crear facturas, y textos de SMS, que se eligen al enviar un SMS. Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Dar de alta cada concepto con un código, su texto y su tipo (Facturación o SMS).</li>
+                    <li>Controlar la longitud del texto: GAM cuenta los caracteres y cuántos SMS ocuparía.</li>
+                    <li>Consultar, modificar, borrar e imprimir la lista.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La configura administración/facturación.</li>
+                    <li>Los conceptos de facturación se eligen en las facturas. Los de SMS se eligen en la ventana de envío de SMS, que se abre con clic derecho sobre un teléfono en -Pacientes-, en la ficha del personal y en la -Ficha Programados-.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>-Generación Facturas de Clientes-</td>
+                            <td>Campo Concepto de la factura.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>-Proceso Facturación de Clientes-</td>
+                            <td>Campo Concepto de los datos de facturación: se aplica a las facturas que genera el proceso.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>Listados de ventas por lotes / mutuas</td>
+                            <td>Permiten filtrar por concepto.</td>
+                        </tr>
+                        <tr>
+                            <td>Programados</td>
+                            <td>-Pacientes- / -Ficha Programados-</td>
+                            <td>Clic derecho sobre un teléfono: abre el envío de SMS. Al elegir un concepto, su texto pasa al Mensaje.</td>
+                        </tr>
+                        <tr>
+                            <td>Sistema / Personal</td>
+                            <td>-Agenda del personal- / -Personal-</td>
+                            <td>Igual que en -Pacientes-: clic derecho sobre un teléfono para enviar un SMS.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte superior están los filtros de selección y la lista (código y descripción). Debajo, los datos del concepto seleccionado.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Concepto / Descripción (selección)</td>
+                            <td>Filtros de búsqueda. Escriba todo o parte del código o de la descripción y pulse F7.</td>
+                        </tr>
+                        <tr>
+                            <td>Concepto</td>
+                            <td>Código del concepto, de hasta 3 caracteres. Es obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>Texto</td>
+                            <td>Texto del concepto, en un cuadro de varias líneas. Es obligatorio. Es el texto que se lleva a la factura o al mensaje SMS.</td>
+                        </tr>
+                        <tr>
+                            <td>Contador</td>
+                            <td>Solo lectura. Muestra el número de caracteres del texto y, tras la barra, cuántos SMS ocuparía (1, 2, 3 o +3). Se actualiza mientras escribe.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo</td>
+                            <td>Tipo de concepto: Facturación o SMS.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Un SMS admite 160 caracteres; lo que supere ese número genera un segundo SMS (así lo indica la propia ventana). En la ventana de envío se avisa además de que, para no aumentar el número de SMS, solo se admiten los caracteres especiales &amp; y _.</p>
                 </div>
-                        <!-- GAM:FIN:fact-517-conceptos-facturacion -->
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Alta</td>
+                            <td>F2. Crea un concepto nuevo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Guarda</td>
+                            <td>F5. Graba el registro.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Borra el registro seleccionado.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Impresión</td>
+                            <td>F11. Impresión.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Aplica los filtros y carga la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12 o ESC. Con el botón izquierdo se cierra la ventana; con el derecho se abre la ayuda.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Crear un texto de SMS</p>
+                <ul>
+                    <li>Pulse Alta (F2).</li>
+                    <li>Escriba el código del Concepto (hasta 3 caracteres).</li>
+                    <li>Escriba el texto del mensaje y vigile el contador para no pasar de 160 caracteres si quiere que ocupe un solo SMS.</li>
+                    <li>En Tipo, elija SMS.</li>
+                    <li>Pulse Guarda (F5).</li>
+                </ul>
+
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Crear un concepto de facturación</p>
+                <ul>
+                    <li>Pulse Alta (F2).</li>
+                    <li>Escriba el código del Concepto y el texto.</li>
+                    <li>En Tipo, elija Facturación.</li>
+                    <li>Pulse Guarda (F5).</li>
+                </ul>
+
+                </div>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>El código y el texto son obligatorios. Si falta alguno, GAM avisa "Faltan datos por rellenar", sitúa el cursor en el campo y no graba.</p>
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se envían SMS: se envían desde la ventana de envío de SMS (clic derecho sobre un teléfono).</li>
+                    <li>No se crean las facturas: el concepto se elige en -Generación Facturas de Clientes- o en -Proceso Facturación de Clientes-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Aunque en el menú se llama Conceptos facturación, esta ventana guarda también los textos predefinidos de SMS.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, es posible que su usuario no tenga permiso para modificar esta tabla. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Casos de uso comunes</h2>
+
+                <h3>Enviar un SMS con un texto predefinido</h3>
+
+                <p>Administración crea un concepto de tipo SMS con el texto del mensaje, comprobando en el contador que no supera 160 caracteres. Después, desde -Pacientes-, se hace clic derecho sobre el teléfono, se elige el concepto en la ventana de envío de SMS y su texto pasa al Mensaje.</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Qué significa el contador "180/2"?</p>
+
+                <p>Que el texto tiene 180 caracteres y ocupará 2 SMS.</p>
+
+                <p>¿Dónde se elige el concepto de una factura?</p>
+
+                <p>En el campo Concepto de -Generación Facturas de Clientes- o en los datos de facturación de -Proceso Facturación de Clientes-.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Generación Facturas de Clientes- · -Proceso Facturación de Clientes- · -Pacientes- · -Ficha Programados-</p>
+            <!-- GAM:FIN:fact-517-conceptos-facturacion -->
             </section>
 
 <section class="content-section" id="content-fact-519-partes-de-accidente">
             <!-- GAM:INICIO:fact-519-partes-de-accidente -->
-                <h1>Partes de Accidente</h1>
-                <div class="construction">
-                    <h3>🔲 Partes de Accidente <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>FACTURACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Partes de accidentes</h1>
+
+                <figure>
+                    <img src="assets/capturas/0519 - Parte de accidentes.png" alt="0519 - Parte de accidentes.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana de partes de accidentes</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Registra los partes de accidente de los pacientes: los datos del accidente que origina los traslados, con las compañías y pólizas implicadas, y los servicios relacionados. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Dar de alta un parte con número automático, fecha del accidente y tipo (tráfico, laboral o vía pública).</li>
+                    <li>Recoger los datos del paciente, del vehículo siniestrado, de la empresa y del vehículo contrario, con sus compañías y pólizas.</li>
+                    <li>Ver los servicios que tienen asignado el parte.</li>
+                    <li>Buscar partes por número, por fechas o por nombre y apellidos del paciente.</li>
+                    <li>Imprimir el listado de partes o la ficha completa de un parte.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>Se usa para registrar partes de accidente de tipo tráfico, laboral o vía pública.</li>
+                    <li>El número de parte se vincula a la programación (en la -Ficha Programados-) y a los servicios (pestaña Facturación de -Mantenimiento de Servicios-). Desde esos campos se abre el parte con doble clic.</li>
+                </ul>
+
+                <h2>Antes de crear / Relaciones con otras ventanas</h2>
+
+                <p>Datos que esta ventana aprovecha (deben existir antes):</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Lotes Mutuas-</td>
+                            <td>Las compañías del vehículo siniestrado y del contrario y la mutua de la empresa se eligen de la lista de lotes/mutuas.</td>
+                        </tr>
+                        <tr>
+                            <td>-Pacientes-</td>
+                            <td>Al crear el parte desde la -Ficha Programados-, GAM copia los datos del paciente (nombre, apellidos, teléfono, domicilio, población y CP).</td>
+                        </tr>
+                        <tr>
+                            <td>-Contadores de la Aplicación-</td>
+                            <td>El número de parte lo asigna GAM con su contador.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas que usan los partes:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Programados</td>
+                            <td>-Ficha Programados-</td>
+                            <td>Botón Partes de accidentes: crea un parte para el paciente de la programación y anota su número en el campo N.Parte. Doble clic en N.Parte abre el parte.</td>
+                        </tr>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Mantenimiento de Servicios-</td>
+                            <td>Campo N.Parte de la pestaña Facturación: se escribe el número de un parte existente; doble clic lo abre.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>-Preparar Servicios Facturación Lista Grande-</td>
+                            <td>Doble clic sobre el número de parte de un servicio abre el parte.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>Listados facturación</td>
+                            <td>"Impresión partes de accidente".</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <h3>Selección y lista de partes</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Apellidos / Nombre</td>
+                            <td>Busca los servicios de los pacientes con ese nombre y apellidos y muestra los partes que tienen asignados. Se lanza con su propio botón de búsqueda.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Periodo (desde/hasta) de la fecha del parte. Al abrir la ventana se propone de hoy a mañana.</td>
+                        </tr>
+                        <tr>
+                            <td>N.Parte</td>
+                            <td>Número de parte (hasta 9 dígitos). Si escribe menos, GAM lo completa con ceros a la izquierda.</td>
+                        </tr>
+                        <tr>
+                            <td>Lista</td>
+                            <td>Muestra Parte de accidente, Fecha y Referencia. Al seleccionar un parte se cargan sus datos y sus servicios.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Para encontrar un parte antiguo, amplíe el periodo de fechas: por defecto la selección solo abarca el día de hoy.</p>
                 </div>
-                        <!-- GAM:FIN:fact-519-partes-de-accidente -->
+
+                <h3>Datos del parte</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>N.Parte</td>
+                            <td>Solo lectura. Lo asigna GAM al crear el parte (9 dígitos).</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha ACC</td>
+                            <td>Fecha y hora del accidente. Al crear el parte se propone la fecha y hora actuales.</td>
+                        </tr>
+                        <tr>
+                            <td>Observaciones</td>
+                            <td>Observaciones del parte. Es el mismo texto que el cuadro Observaciones de la parte inferior.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo de accidente</td>
+                            <td>Accidente tráfico, Accidente laboral o Vía pública.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Paciente</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Nombre / Apellidos</td>
+                            <td>Nombre y apellidos del paciente accidentado.</td>
+                        </tr>
+                        <tr>
+                            <td>Teléfono</td>
+                            <td>Teléfono de contacto del paciente.</td>
+                        </tr>
+                        <tr>
+                            <td>Domicilio / Población / CP / Provincia</td>
+                            <td>Dirección del paciente.</td>
+                        </tr>
+                        <tr>
+                            <td>Referencia Cía.</td>
+                            <td>Referencia del siniestro que da la compañía.</td>
+                        </tr>
+                        <tr>
+                            <td>L.siniestro</td>
+                            <td>Lugar del siniestro.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Vehículo siniestrado</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Vehículo / Matrícula</td>
+                            <td>Vehículo en el que viajaba el paciente y su matrícula.</td>
+                        </tr>
+                        <tr>
+                            <td>Propietario</td>
+                            <td>Propietario del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Ocupaba el</td>
+                            <td>Lugar que ocupaba el paciente en el vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Compañía</td>
+                            <td>Compañía aseguradora del vehículo. Se elige de -Lotes Mutuas-.</td>
+                        </tr>
+                        <tr>
+                            <td>Núm. póliza</td>
+                            <td>Número de póliza.</td>
+                        </tr>
+                        <tr>
+                            <td>Tramitador</td>
+                            <td>Nombre del tramitador del siniestro.</td>
+                        </tr>
+                        <tr>
+                            <td>Autorizador</td>
+                            <td>Nombre del autorizador.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Empresa siniestro</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Empresa / Teléfono</td>
+                            <td>Nombre y teléfono de la empresa.</td>
+                        </tr>
+                        <tr>
+                            <td>N.Cotización</td>
+                            <td>Número de cotización de la empresa.</td>
+                        </tr>
+                        <tr>
+                            <td>Mutua</td>
+                            <td>Mutua de la empresa. Se elige de -Lotes Mutuas-.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Vehículo contrario</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Vehículo / Matrícula / Propietario / Conductor</td>
+                            <td>Datos del otro vehículo implicado.</td>
+                        </tr>
+                        <tr>
+                            <td>Compañía / Núm. póliza</td>
+                            <td>Aseguradora del vehículo contrario (de -Lotes Mutuas-) y número de póliza.</td>
+                        </tr>
+                        <tr>
+                            <td>Domicilio / Teléfono / Población / Provincia</td>
+                            <td>Datos de contacto del contrario.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Características, observaciones y servicios</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Características</td>
+                            <td>Texto libre para describir el accidente.</td>
+                        </tr>
+                        <tr>
+                            <td>Observaciones</td>
+                            <td>Texto libre de observaciones.</td>
+                        </tr>
+                        <tr>
+                            <td>Servicios</td>
+                            <td>Solo lectura. Lista los servicios que tienen asignado este parte: número de servicio, fecha de inicio y paciente.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Alta</td>
+                            <td>F2. Crea un parte nuevo con el siguiente número y la fecha y hora actuales, y sitúa el cursor en el Nombre del paciente.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Guarda</td>
+                            <td>F5. Graba el parte.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Borra el parte seleccionado.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Impresión</td>
+                            <td>F11. Permite imprimir el "Listado partes de accidentes", la "Ficha completa parte accidente" o la "Ficha personalizada parte accidente". No está disponible mientras se crea un parte.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Busca por número y fechas. No está disponible mientras se crea un parte.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_buscar_partes_por_nombre_y_apellidos.png" alt="icon_buscar_partes_por_nombre_y_apellidos.png" class="icon-inline"></td>
+                            <td>Buscar por paciente</td>
+                            <td>Busca los partes de los servicios de los pacientes con el nombre y apellidos indicados.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12 o ESC. Con el botón izquierdo se cierra la ventana; con el derecho se abre la ayuda.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Si sale de la ventana mientras crea un parte, GAM pregunta "Se han realizado cambios. ¿Quiere guardarlos?". Si responde que sí, graba el parte antes de cerrar.</p>
+                </div>
+
+                <p>En la -Ficha Programados-, el botón para crear el parte es este:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_parte_accidente.png" alt="icon_parte_accidente.png" class="icon-inline"></td>
+                            <td>Partes de accidentes</td>
+                            <td>Abre esta ventana con un parte nuevo para el paciente de la programación. Al grabar, el número se anota en el campo N.Parte de la ficha.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Crear un parte desde la ficha del programado</p>
+                <ul>
+                    <li>En la -Ficha Programados- del paciente, pulse el botón Partes de accidentes.</li>
+                    <li>GAM abre un parte nuevo con número, fecha y los datos del paciente ya rellenados.</li>
+                    <li>Indique la Fecha ACC y el tipo de accidente.</li>
+                    <li>Complete los datos del vehículo siniestrado, de la empresa o del vehículo contrario, según el caso, con sus compañías y pólizas.</li>
+                    <li>Anote la Referencia Cía., el tramitador y el autorizador si los tiene.</li>
+                    <li>Pulse Guarda (F5). El número de parte queda anotado en el campo N.Parte de la programación.</li>
+                </ul>
+
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Vincular un parte existente a un servicio</p>
+                <ul>
+                    <li>Abra el servicio en -Mantenimiento de Servicios- y vaya a la pestaña Facturación.</li>
+                    <li>Escriba el número del parte en N.Parte (puede omitir los ceros a la izquierda).</li>
+                    <li>Grabe el servicio.</li>
+                </ul>
+
+                </div>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Si escribe en N.Parte un número que no existe, GAM avisa "Este parte no existe" y borra el campo.</p>
+                </div>
+
+                <h2>Acciones habituales</h2>
+
+                <ul>
+                    <li>Buscar un parte por número: escriba el número en N.Parte de la selección y pulse F7. Si el parte es antiguo, amplíe también las fechas.</li>
+                    <li>Buscar los partes de un paciente: escriba el nombre y los apellidos y pulse el botón de búsqueda por paciente.</li>
+                    <li>Consultar el parte de un servicio: doble clic en el campo N.Parte del servicio o de la programación.</li>
+                    <li>Imprimir la ficha del parte: selecciónelo y pulse F11.</li>
+                </ul>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se dan de alta los servicios del accidente: se hacen en Coordinación o en la -Ficha Programados-.</li>
+                    <li>No se crean las compañías o mutuas: son lotes/mutuas y se dan de alta en -Lotes Mutuas-.</li>
+                    <li>No se asigna el lote/mutua que paga el servicio: se indica en el propio servicio.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>El número de parte lo pone GAM y no se puede modificar.</li>
+                    <li>Un mismo parte puede estar asignado a varios servicios; la lista Servicios muestra todos los que lo tienen.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, es posible que su usuario no tenga permiso para gestionar partes. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Casos de uso comunes</h2>
+
+                <h3>Crear el parte de un paciente programado</h3>
+
+                <p>Desde la -Ficha Programados- del paciente se pulsa Partes de accidentes; GAM abre un parte nuevo con los datos del paciente. Se completan la fecha del accidente, el tipo de accidente, los datos del vehículo, la compañía y la póliza, y se graba. El número de parte queda anotado en el campo N.Parte de la ficha.</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>Abro la ventana y no veo ningún parte.</p>
+
+                <p>La selección propone solo el día de hoy. Amplíe las fechas o busque por número o por paciente.</p>
+
+                <p>¿Puedo cambiar el número de un parte?</p>
+
+                <p>No. Lo asigna GAM y es de solo lectura.</p>
+
+                <p>Me sale "Este parte no existe" al escribirlo en el servicio.</p>
+
+                <p>El número no corresponde a ningún parte. Búsquelo aquí por paciente o por fechas, o créelo primero.</p>
+
+                <p>¿Dónde veo qué servicios tienen este parte?</p>
+
+                <p>En la lista Servicios de la propia ventana.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Ficha Programados- · -Mantenimiento de Servicios- · -Preparar Servicios Facturación Lista Grande- · -Lotes Mutuas- · -Pacientes- · -Contadores de la Aplicación-</p>
+            <!-- GAM:FIN:fact-519-partes-de-accidente -->
             </section>
 
 
