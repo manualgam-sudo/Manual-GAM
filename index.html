@@ -39312,57 +39312,1953 @@ Puede diferir del habitual si, por programación, se ha ajustado la dotación pa
 
 <section class="content-section" id="content-info-804-facturacion">
             <!-- GAM:INICIO:info-804-facturacion -->
-                <h1>Facturación</h1>
-                <div class="construction">
-                    <h3>🔲 Facturación <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>INFORMACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Listados de facturación</h1>
+
+                <figure>
+                    <img src="assets/capturas/0804 - Facturación.png" alt="0804 - Facturación.png" class="screenshot">
+                    <figcaption>Figura 1 - Menú de listados de Facturación</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es el menú de listados de facturación. Reúne los listados de servicios para facturar o facturados, de facturas emitidas (cobros, vencimientos, contabilización) y de clientes y sus tarifas.</p>
+
+                <p>Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Listar servicios por periodo de servicio o de factura, con importes, tarifa y número de factura.</li>
+                    <li>Listar facturas emitidas por serie, número, fecha de emisión, cliente o estado (cobrada, pendiente, impagada, contabilizada).</li>
+                    <li>Listar los lotes/mutuas con su tarifa, facturación y direcciones.</li>
+                    <li>Imprimir el listado o exportarlo a otros formatos.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el personal de administración y facturación.</li>
+                    <li>Se abre desde el menú Información → Facturación.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Esta ventana es de consulta: no crea ni modifica datos. Los filtros usan los datos de otros mantenimientos.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Lotes Mutuas- / -Grupos Lotes Mutuas-</td>
+                            <td>Filtros por cliente y grupo.</td>
+                        </tr>
+                        <tr>
+                            <td>-Empresas-</td>
+                            <td>Empresa que genera y empresa que factura. En varias pantallas viene la empresa con la que ha entrado.</td>
+                        </tr>
+                        <tr>
+                            <td>-Tarifas- / -Tipos Facturación- / -Formas Pago- / -Conceptos Facturación-</td>
+                            <td>Filtros de tarifa, tipo de facturación, forma de pago y concepto.</td>
+                        </tr>
+                        <tr>
+                            <td>-Pacientes-</td>
+                            <td>Filtro por paciente o CIP.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas cuyos datos se listan desde aquí:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>-Generación Facturas de Clientes-</td>
+                            <td>Las facturas que se listan.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>-Preparar Servicios Facturación Lista Grande-</td>
+                            <td>Los servicios preparados para facturar.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La opción tiene dos pasos: primero se abre el menú con la lista de listados disponibles; al elegir uno, se abre su pantalla de selección con los filtros.</p>
+
+                <h3>Menú de listados</h3>
+
+                <p>Lista de los listados de Facturación que tiene configurados su empresa. Las líneas en negrita son títulos de grupo; las demás son listados, numerados dentro de su grupo.</p>
+
+                <ul>
+                    <li>Haga doble clic sobre un listado para abrir su pantalla de selección. El menú se cierra.</li>
+                    <li>El doble clic sobre un título de grupo no hace nada.</li>
+                </ul>
+
+                <p>Como referencia, una instalación estándar incluye:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Grupo</th>
+                            <th>Listados</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Listados generales</td>
+                            <td>Lotes/mutuas (completo, reducido y con dirección de envío).</td>
+                        </tr>
+                        <tr>
+                            <td>Listados facturación</td>
+                            <td>Ventas según servicios (general, reducido, por factura, detalle y detalle con km manuales); control de estados de facturas; hoja de ventas (también agrupada por referencia); facturas; impresión de partes de accidente; ventas agrupadas por meses y grupo; facturas y recibos pendientes de cobro.</td>
+                        </tr>
+                        <tr>
+                            <td>Listados agrupados</td>
+                            <td>Recuento de servicios por paciente y mutua (día a día); ventas por empresas; ventas por lotes/mutuas, agrupadas por lote, por meses, por grupo y por empresa.</td>
+                        </tr>
+                        <tr>
+                            <td>Listados mensuales</td>
+                            <td>Servicios con detalle de importes (también por dotación y en formato cuadrante); repaso de horarios imposibles; incoherencias de tarifas con servicios; servicios con datos en blanco; listado con fecha, tipo de servicio, nombre, compañía, póliza, origen, destino y extras.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>La lista exacta depende de la configuración de su empresa.</p>
                 </div>
-                        <!-- GAM:FIN:info-804-facturacion -->
+
+                <h3>Pantalla de selección del listado</h3>
+
+                <p>Todas las pantallas de selección tienen la misma estructura:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Título del listado</td>
+                            <td>Nombre del listado elegido en el menú. También aparece como título de la ventana. Es solo informativo.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha y hora</td>
+                            <td>Fecha y hora de emisión. GAM la rellena con el momento en que se abre la pantalla.</td>
+                        </tr>
+                        <tr>
+                            <td>Filtros</td>
+                            <td>Criterios de selección propios de cada listado (ver las tablas siguientes). Los que se dejan en blanco no filtran.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden</td>
+                            <td>Desplegable con el criterio de ordenación del listado. Las opciones dependen de la pantalla.</td>
+                        </tr>
+                        <tr>
+                            <td>Visualizar por pantalla</td>
+                            <td>Viene marcada al abrirla. Con la casilla marcada, al pulsar Imprimir (F11) el listado se abre en una vista previa en pantalla, desde la que se puede pasar de página, cambiar el zoom e imprimirlo.</td>
+                        </tr>
+                        <tr>
+                            <td>Selección impresora / Suprime detalle / Impresión usuario</td>
+                            <td>Opciones de impresión del listado. Vienen desmarcadas al abrir la pantalla.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Selección de servicios para facturación</h3>
+
+                <figure>
+                    <img src="assets/capturas/0804 - Facturación (ventas).png" alt="0804 - Facturación (ventas).png" class="screenshot">
+                    <figcaption>Figura 2 - Selección de servicios para facturación</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>F.Desde / F.Hasta</td>
+                            <td>Periodo de los servicios. Vienen precargadas desde hace 30 días hasta mañana.</td>
+                        </tr>
+                        <tr>
+                            <td>F.Factura Inicio/Final / N.Factura</td>
+                            <td>Fecha y número de la factura.</td>
+                        </tr>
+                        <tr>
+                            <td>Paciente / CIP</td>
+                            <td>Paciente (con búsqueda avanzada) o CIP.</td>
+                        </tr>
+                        <tr>
+                            <td>Pendiente / Adjudicado / Finalizado / Anulado</td>
+                            <td>Estados que se incluyen.</td>
+                        </tr>
+                        <tr>
+                            <td>Normal / Programado / Colectivo / Urgente / Siniestro/UVI/VIR / Presupuesto / Solo factura / Preventivo</td>
+                            <td>Tipos de servicio que se incluyen.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa / Empresa factura / Emp. Vehículo</td>
+                            <td>Empresas del servicio, de la factura y del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Lote/Mutua / Lote/Mutua original / Grupo / Tarifa / Facturación / Administración</td>
+                            <td>Datos de facturación del servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Referencia / Extra1 / Extra2 / Extra -1- a -4-</td>
+                            <td>Referencia y extras.</td>
+                        </tr>
+                        <tr>
+                            <td>Motivo traslado / Tipo traslado / Tipo vehículo / UP / UP Origen / UP Destino / Proc.Llamada / Departamento</td>
+                            <td>Clasificación del servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo / Vehículo alias / TES Conductor / TES Ayudante / Médico / ATS / Va ayudar</td>
+                            <td>Recursos del servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Direc.Origen / Pob.Origen / Direc.Destino / Pob.Destino / Zona servicio</td>
+                            <td>Origen, destino y zona.</td>
+                        </tr>
+                        <tr>
+                            <td>Importe / Forzar 0</td>
+                            <td>Filtro por importe.</td>
+                        </tr>
+                        <tr>
+                            <td>Abonado / Activar filtro abonos</td>
+                            <td>Filtro de servicios abonados.</td>
+                        </tr>
+                        <tr>
+                            <td>Espera / Urbano / Médico / ATS / Revisado / Administración</td>
+                            <td>Casillas de tres estados.</td>
+                        </tr>
+                        <tr>
+                            <td>Motivo anulación</td>
+                            <td>Motivo de anulación.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden</td>
+                            <td>Fecha servicio, nombre, vehículo, chófer, ayudante, lote/mutua, estado, tipo de servicio o número de factura.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Selección de facturas</h3>
+
+                <figure>
+                    <img src="assets/capturas/0804 - Facturación (facturas).png" alt="0804 - Facturación (facturas).png" class="screenshot">
+                    <figcaption>Figura 3 - Selección de facturas</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Serie / Número / F.Emisión</td>
+                            <td>Serie, número y fecha de emisión. La fecha inicial viene con el 1 de enero del año actual.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa genera / Empresa factura</td>
+                            <td>Empresas. Empresa factura viene con la empresa de entrada.</td>
+                        </tr>
+                        <tr>
+                            <td>Lote/Mutua / Grupo / Concepto / F.Pago / Referencia</td>
+                            <td>Cliente, grupo, concepto y forma de pago.</td>
+                        </tr>
+                        <tr>
+                            <td>Importe / Activar importe</td>
+                            <td>Filtro por importe.</td>
+                        </tr>
+                        <tr>
+                            <td>Vto. Facturas / Facturas cobradas</td>
+                            <td>Vencimientos y cobros.</td>
+                        </tr>
+                        <tr>
+                            <td>Cobrada / Pendiente / Impagada / Contabilizada / Factura contabilizada</td>
+                            <td>Casillas de tres estados sobre el estado de la factura.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden</td>
+                            <td>Código, descripción, importe o número de factura.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Selección de lotes/mutuas</h3>
+
+                <figure>
+                    <img src="assets/capturas/0804 - Facturación (lotes).png" alt="0804 - Facturación (lotes).png" class="screenshot">
+                    <figcaption>Figura 4 - Selección de lotes/mutuas</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Lote/Mutua / Descripción / Grupo</td>
+                            <td>Cliente.</td>
+                        </tr>
+                        <tr>
+                            <td>Tarifa / Tarifa antigua / Facturación / Empresa factura</td>
+                            <td>Datos de facturación. Empresa factura viene con la empresa de entrada.</td>
+                        </tr>
+                        <tr>
+                            <td>Dirección / Población</td>
+                            <td>Dirección del cliente.</td>
+                        </tr>
+                        <tr>
+                            <td>Dirección 0 / Dirección 1 / Dirección 2 / Todas</td>
+                            <td>Qué dirección del cliente se lista.</td>
+                        </tr>
+                        <tr>
+                            <td>Central / Lote</td>
+                            <td>Casillas de tres estados.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden</td>
+                            <td>Código, descripción o referencia.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Casillas de filtro de tres estados</h3>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Algunas casillas de filtro tienen tres estados. Con el texto en gris (estado inicial) no filtran. Con clic derecho sobre la casilla el texto pasa a negro y la casilla se activa: marcada muestra solo lo que indica el literal; desmarcada, solo lo contrario. Otro clic derecho la devuelve a gris.</p>
+                </div>
+
+                <p>En este menú las tienen: Espera, Urbano, Médico, ATS, Revisado, Administración, Cobrada, Pendiente, Impagada, Contabilizada, Factura contabilizada, Central y Lote.</p>
+
+                <h3>Texto de la selección en el listado</h3>
+
+                <p>Al imprimir, GAM recoge los filtros que se han rellenado (fechas, códigos, textos y casillas marcadas) y los incluye como texto de la selección, para que el listado indique con qué criterios se ha obtenido.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Impresión</td>
+                            <td>Genera el listado con los filtros indicados. Clic derecho: prepara los mismos datos y abre las opciones de exportación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana. Clic derecho: abre la página de ayuda en línea de GAM correspondiente a la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Obtener un listado de Facturación</p>
+                <ul>
+                    <li>Abra la opción Facturación del menú Información.</li>
+                    <li>Haga doble clic sobre el listado que necesita.</li>
+                    <li>Rellene los filtros (como mínimo, el periodo cuando lo pida) y elija el Orden.</li>
+                    <li>Pulse Impresión para obtener el listado, o haga clic derecho sobre Impresión para exportarlo.</li>
+                    <li>Pulse Salir (F12) para cerrar la pantalla.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se generan ni modifican facturas: se hace en -Generación Facturas de Clientes-.</li>
+                    <li>No se modifican importes de servicios: se corrigen en el servicio o con los procesos de -Procesos Datos-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Revise la empresa que viene precargada: limita el listado a la empresa con la que ha entrado.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir el menú o algún listado, o el botón Impresión aparece desactivado, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>No encuentro un listado en el menú.</p>
+
+                <p>El contenido del menú depende de la configuración de su empresa. Consulte con el administrador del sistema.</p>
+
+                <p>En uno de los listados de facturas el clic derecho sobre Impresión da un aviso.</p>
+
+                <p>Ese listado no admite la exportación: GAM avisa de que no es posible realizar el proceso.</p>
+
+                <p>¿Cómo saco el listado a Excel?</p>
+
+                <p>Haga clic derecho sobre el botón Impresión y elija el formato de exportación.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Generación Facturas de Clientes- · -Preparar Servicios Facturación Lista Grande- · -Lotes Mutuas- · -Tarifas- · -Servicios-</p>
+            <!-- GAM:FIN:info-804-facturacion -->
             </section>
 
 <section class="content-section" id="content-info-805-stock">
             <!-- GAM:INICIO:info-805-stock -->
-                <h1>Stock</h1>
-                <div class="construction">
-                    <h3>🔲 Stock <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>INFORMACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Listados de stock</h1>
+
+                <figure>
+                    <img src="assets/capturas/0805 - Stock.png" alt="0805 - Stock.png" class="screenshot">
+                    <figcaption>Figura 1 - Menú de listados de Stock</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es el menú de listados de stock: materiales, existencias, movimientos, pedidos a proveedor, entradas, salidas y facturas de proveedor.</p>
+
+                <p>Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Listar materiales por almacén, familia, gama, tipo, proveedor o área.</li>
+                    <li>Consultar el stock por almacén, con caducidades y lotes, excluyendo si se quiere los materiales con stock 0.</li>
+                    <li>Listar movimientos, pedidos a proveedor, entradas y salidas de material por periodo.</li>
+                    <li>Listar facturas de proveedor por estado de pago y contabilización.</li>
+                    <li>Imprimir el listado o exportarlo a otros formatos.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan los responsables de almacén y de compras.</li>
+                    <li>Se abre desde el menú Información → Stock.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Esta ventana es de consulta: no crea ni modifica datos. Los filtros usan los datos de otros mantenimientos.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Material- / -Tipos Material- / -Familias- / -Gamas-</td>
+                            <td>Filtros por material y su clasificación.</td>
+                        </tr>
+                        <tr>
+                            <td>-Almacenes- / -Proveedor- / -Tipo Proveedor-</td>
+                            <td>Filtros por almacén y proveedor.</td>
+                        </tr>
+                        <tr>
+                            <td>-Vehículos- / -Personal- / -Áreas de Trabajo-</td>
+                            <td>Filtros por vehículo, trabajador y área.</td>
+                        </tr>
+                        <tr>
+                            <td>-Tipos Intervenciones- / -Órdenes Trabajo-</td>
+                            <td>Filtros por intervención y orden de trabajo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas cuyos datos se listan desde aquí:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Pedidos Proveedor- / -Entrada Material- / -Salida de Material- / -Factura Proveedor-</td>
+                            <td>Documentos que se listan.</td>
+                        </tr>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Stock Material-</td>
+                            <td>Existencias por almacén.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La opción tiene dos pasos: primero se abre el menú con la lista de listados disponibles; al elegir uno, se abre su pantalla de selección con los filtros.</p>
+
+                <h3>Menú de listados</h3>
+
+                <p>Lista de los listados de Stock que tiene configurados su empresa. Las líneas en negrita son títulos de grupo; las demás son listados, numerados dentro de su grupo.</p>
+
+                <ul>
+                    <li>Haga doble clic sobre un listado para abrir su pantalla de selección. El menú se cierra.</li>
+                    <li>El doble clic sobre un título de grupo no hace nada.</li>
+                </ul>
+
+                <p>Como referencia, una instalación estándar incluye:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Grupo</th>
+                            <th>Listados</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Listados generales</td>
+                            <td>Materiales (completo y reducido), material por proveedor, stock de material (también por lote y caducidad), movimientos de almacén y etiquetas por lote y caducidad.</td>
+                        </tr>
+                        <tr>
+                            <td>Listados facturación</td>
+                            <td>Material con últimos precios de compra; pedidos de proveedor y sus entregas; albaranes de entrada y de salida; entregas por material, trabajador, almacén y vehículo; facturas de proveedor (simple, por número de factura y por proveedor); impresión de albaranes de entrada y de salida.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>La lista exacta depende de la configuración de su empresa.</p>
                 </div>
-                        <!-- GAM:FIN:info-805-stock -->
+
+                <h3>Pantalla de selección del listado</h3>
+
+                <figure>
+                    <img src="assets/capturas/0805 - Stock (vista previa).png" alt="0805 - Stock (vista previa).png" class="screenshot">
+                    <figcaption>Figura 2 - Vista previa de un listado en pantalla</figcaption>
+                </figure>
+
+                <p>Todas las pantallas de selección tienen la misma estructura:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Título del listado</td>
+                            <td>Nombre del listado elegido en el menú. También aparece como título de la ventana. Es solo informativo.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha y hora</td>
+                            <td>Fecha y hora de emisión. GAM la rellena con el momento en que se abre la pantalla.</td>
+                        </tr>
+                        <tr>
+                            <td>Filtros</td>
+                            <td>Criterios de selección propios de cada listado (ver las tablas siguientes). Los que se dejan en blanco no filtran.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden</td>
+                            <td>Desplegable con el criterio de ordenación del listado. Las opciones dependen de la pantalla.</td>
+                        </tr>
+                        <tr>
+                            <td>Visualizar por pantalla</td>
+                            <td>Viene marcada al abrirla. Con la casilla marcada, al pulsar Imprimir (F11) el listado se abre en una vista previa en pantalla, desde la que se puede pasar de página, cambiar el zoom e imprimirlo.</td>
+                        </tr>
+                        <tr>
+                            <td>Selección impresora / Suprime detalle / Impresión usuario</td>
+                            <td>Opciones de impresión del listado. Vienen desmarcadas al abrir la pantalla.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Selección de materiales y stock</h3>
+
+                <figure>
+                    <img src="assets/capturas/0805 - Stock (seleccion).png" alt="0805 - Stock (seleccion).png" class="screenshot">
+                    <figcaption>Figura 3 - Selección de materiales y stock</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Material / Descripción</td>
+                            <td>Código (por defecto, todo el rango) y descripción.</td>
+                        </tr>
+                        <tr>
+                            <td>Almacén / Familia / Gama / Tipo material / Proveedor / Intervención / Área</td>
+                            <td>Clasificación del material.</td>
+                        </tr>
+                        <tr>
+                            <td>N.Lote / F.caducidad</td>
+                            <td>Lote y caducidad (en los listados de stock y movimientos).</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Periodo, en los listados de movimientos.</td>
+                        </tr>
+                        <tr>
+                            <td>Excluir stock a 0</td>
+                            <td>Casilla de tres estados para dejar fuera los materiales sin existencias.</td>
+                        </tr>
+                        <tr>
+                            <td>Control stock</td>
+                            <td>Casilla de tres estados: materiales con o sin control de stock.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden</td>
+                            <td>Código, descripción, proveedor o familia.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Selección de pedidos, entradas y salidas</h3>
+
+                <figure>
+                    <img src="assets/capturas/0805 - Stock (pedidos).png" alt="0805 - Stock (pedidos).png" class="screenshot">
+                    <figcaption>Figura 4 - Selección de pedidos, entradas y salidas</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Periodo del documento. En pedidos, entradas y salidas viene precargado desde hace 31 días.</td>
+                        </tr>
+                        <tr>
+                            <td>Serie / Número / Referencia</td>
+                            <td>Identificación del documento.</td>
+                        </tr>
+                        <tr>
+                            <td>Proveedor / Tipus proveedor</td>
+                            <td>Proveedor (pedidos y entradas).</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo / Trabajador / O.T. / C.Coste vehículo / Tipo vehículo</td>
+                            <td>Destino del material (salidas).</td>
+                        </tr>
+                        <tr>
+                            <td>Material / Almacén / Familia / Tipo material / Intervención / Área / Empresa</td>
+                            <td>Clasificación.</td>
+                        </tr>
+                        <tr>
+                            <td>F.Entrega / Servida / Medio servida / Pendiente / Líneas</td>
+                            <td>Situación de los pedidos.</td>
+                        </tr>
+                        <tr>
+                            <td>N.Lote / F.caducidad</td>
+                            <td>Lote y caducidad.</td>
+                        </tr>
+                        <tr>
+                            <td>Control stock</td>
+                            <td>Casilla de tres estados.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden</td>
+                            <td>Fecha, serie+número, proveedor o vehículo (en salidas, también trabajador).</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Selección de facturas de proveedor</h3>
+
+                <figure>
+                    <img src="assets/capturas/0805 - Stock (facturas).png" alt="0805 - Stock (facturas).png" class="screenshot">
+                    <figcaption>Figura 5 - Selección de facturas de proveedor</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha / Vto. Facturas</td>
+                            <td>Periodo y vencimientos.</td>
+                        </tr>
+                        <tr>
+                            <td>Serie / Número / Proveedor / Referencia</td>
+                            <td>Factura y proveedor.</td>
+                        </tr>
+                        <tr>
+                            <td>Documento pago / Forma pago</td>
+                            <td>Pago.</td>
+                        </tr>
+                        <tr>
+                            <td>Cobrada / Pendiente / Contabilizada</td>
+                            <td>Estado de la factura.</td>
+                        </tr>
+                        <tr>
+                            <td>Material / Almacén / Familia / Tipo material / Vehículo / O.T. / Área / Empresa</td>
+                            <td>Clasificación.</td>
+                        </tr>
+                        <tr>
+                            <td>Control stock</td>
+                            <td>Casilla de tres estados.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden</td>
+                            <td>Fecha, serie+número, proveedor o vehículo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Casillas de filtro de tres estados</h3>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Algunas casillas de filtro tienen tres estados. Con el texto en gris (estado inicial) no filtran. Con clic derecho sobre la casilla el texto pasa a negro y la casilla se activa: marcada muestra solo lo que indica el literal; desmarcada, solo lo contrario. Otro clic derecho la devuelve a gris.</p>
+                </div>
+
+                <p>En este menú las tienen: Control stock y Excluir stock a 0.</p>
+
+                <h3>Texto de la selección en el listado</h3>
+
+                <p>Al imprimir, GAM recoge los filtros que se han rellenado (fechas, códigos, textos y casillas marcadas) y los incluye como texto de la selección, para que el listado indique con qué criterios se ha obtenido.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Impresión</td>
+                            <td>Genera el listado con los filtros indicados. Clic derecho: prepara los mismos datos y abre las opciones de exportación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana. Clic derecho: abre la página de ayuda en línea de GAM correspondiente a la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Obtener un listado de Stock</p>
+                <ul>
+                    <li>Abra la opción Stock del menú Información.</li>
+                    <li>Haga doble clic sobre el listado que necesita.</li>
+                    <li>Rellene los filtros (como mínimo, el periodo cuando lo pida) y elija el Orden.</li>
+                    <li>Pulse Impresión para obtener el listado, o haga clic derecho sobre Impresión para exportarlo.</li>
+                    <li>Pulse Salir (F12) para cerrar la pantalla.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se registran entradas, salidas ni pedidos: se hacen en sus ventanas del módulo Stock.</li>
+                    <li>No se regulariza el stock: se hace en -Regularización Stock-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Para ver solo lo que hay en almacén, active Excluir stock a 0.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir el menú o algún listado, o el botón Impresión aparece desactivado, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>No encuentro un listado en el menú.</p>
+
+                <p>El contenido del menú depende de la configuración de su empresa. Consulte con el administrador del sistema.</p>
+
+                <p>¿Cómo saco el listado a Excel?</p>
+
+                <p>Haga clic derecho sobre el botón Impresión y elija el formato de exportación.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Material- · -Stock Material- · -Pedidos Proveedor- · -Entrada Material- · -Salida de Material- · -Factura Proveedor- · -Regularización Stock-</p>
+            <!-- GAM:FIN:info-805-stock -->
             </section>
 
 <section class="content-section" id="content-info-806-taller">
             <!-- GAM:INICIO:info-806-taller -->
-                <h1>Taller</h1>
-                <div class="construction">
-                    <h3>🔲 Taller <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>INFORMACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Listados de taller</h1>
+
+                <figure>
+                    <img src="assets/capturas/0806 - Taller.png" alt="0806 - Taller.png" class="screenshot">
+                    <figcaption>Figura 1 - Menú de listados de Taller</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es el menú de listados de flota y taller: vehículos, avisos de revisiones y órdenes de trabajo.</p>
+
+                <p>Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Listar vehículos por empresa, zona, base, sección, tipo, modelo o facturación, incluyendo o no los inactivos.</li>
+                    <li>Listar los avisos de revisión de los vehículos para un periodo.</li>
+                    <li>Listar órdenes de trabajo por vehículo, taller, mecánico, tipo, estado o fecha prevista.</li>
+                    <li>Imprimir el listado o exportarlo a otros formatos.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan los responsables de flota y de taller.</li>
+                    <li>Se abre desde el menú Información → Taller.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Esta ventana es de consulta: no crea ni modifica datos. Los filtros usan los datos de otros mantenimientos.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Vehículos- / -Tipos de Vehículo-</td>
+                            <td>Filtros por vehículo, tipo y modelo.</td>
+                        </tr>
+                        <tr>
+                            <td>-Zonas- / -Bases- / -Sectores- / -Empresas-</td>
+                            <td>Ubicación y empresa del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>-Tipos Avisos-</td>
+                            <td>Revisiones de los avisos.</td>
+                        </tr>
+                        <tr>
+                            <td>-Taller- / -Tipos O Trabajo- / -Personal-</td>
+                            <td>Taller, tipo de OT y mecánico.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas cuyos datos se listan desde aquí:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Taller</td>
+                            <td>-Ficha Vehículo-</td>
+                            <td>Vehículos que se listan.</td>
+                        </tr>
+                        <tr>
+                            <td>Taller</td>
+                            <td>-Calendario Avisos-</td>
+                            <td>Avisos de revisión.</td>
+                        </tr>
+                        <tr>
+                            <td>Taller</td>
+                            <td>-Órdenes Trabajo-</td>
+                            <td>Órdenes de trabajo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La opción tiene dos pasos: primero se abre el menú con la lista de listados disponibles; al elegir uno, se abre su pantalla de selección con los filtros.</p>
+
+                <h3>Menú de listados</h3>
+
+                <p>Lista de los listados de Taller que tiene configurados su empresa. Las líneas en negrita son títulos de grupo; las demás son listados, numerados dentro de su grupo.</p>
+
+                <ul>
+                    <li>Haga doble clic sobre un listado para abrir su pantalla de selección. El menú se cierra.</li>
+                    <li>El doble clic sobre un título de grupo no hace nada.</li>
+                </ul>
+
+                <p>Como referencia, una instalación estándar incluye: listados de vehículos (completo, reducido y de avisos), listados de OT (general, general con detalle y mensual por tipos de OT) y el listado de tiempos de vehículo.</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>La lista exacta depende de la configuración de su empresa.</p>
                 </div>
-                        <!-- GAM:FIN:info-806-taller -->
+
+                <h3>Pantalla de selección del listado</h3>
+
+                <p>Todas las pantallas de selección tienen la misma estructura:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Título del listado</td>
+                            <td>Nombre del listado elegido en el menú. También aparece como título de la ventana. Es solo informativo.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha y hora</td>
+                            <td>Fecha y hora de emisión. GAM la rellena con el momento en que se abre la pantalla.</td>
+                        </tr>
+                        <tr>
+                            <td>Filtros</td>
+                            <td>Criterios de selección propios de cada listado (ver las tablas siguientes). Los que se dejan en blanco no filtran.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden</td>
+                            <td>Desplegable con el criterio de ordenación del listado. Las opciones dependen de la pantalla.</td>
+                        </tr>
+                        <tr>
+                            <td>Visualizar por pantalla</td>
+                            <td>Viene marcada al abrirla. Con la casilla marcada, al pulsar Imprimir (F11) el listado se abre en una vista previa en pantalla, desde la que se puede pasar de página, cambiar el zoom e imprimirlo.</td>
+                        </tr>
+                        <tr>
+                            <td>Selección impresora / Suprime detalle / Impresión usuario</td>
+                            <td>Opciones de impresión del listado. Vienen desmarcadas al abrir la pantalla.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Selección de vehículos</h3>
+
+                <figure>
+                    <img src="assets/capturas/0806 - Taller (vehiculos).png" alt="0806 - Taller (vehiculos).png" class="screenshot">
+                    <figcaption>Figura 2 - Selección de vehículos</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Vehículo / Empresa / Zona / Base / Sección</td>
+                            <td>Vehículo y ubicación.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo vehículo / Modelo / Facturación</td>
+                            <td>Clasificación.</td>
+                        </tr>
+                        <tr>
+                            <td>F.Compra</td>
+                            <td>Fecha de compra.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha servicio y estados / tipos de servicio</td>
+                            <td>En los listados de vehículos con servicios: periodo, estados (Pendiente, Adjudicado, Finalizado, Anulado) y tipos (Normal, Programado, Colectivo, Urgente, Siniestro/UVI/VIR).</td>
+                        </tr>
+                        <tr>
+                            <td>Inactivos</td>
+                            <td>Casilla de tres estados.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden</td>
+                            <td>Código, descripción o empresa.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Selección de avisos de vehículos</h3>
+
+                <figure>
+                    <img src="assets/capturas/0806 - Taller (avisos).png" alt="0806 - Taller (avisos).png" class="screenshot">
+                    <figcaption>Figura 3 - Selección de avisos de vehículos</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>F.Avisos</td>
+                            <td>Periodo de los avisos.</td>
+                        </tr>
+                        <tr>
+                            <td>Revisiones</td>
+                            <td>Revisiones que se listan.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo / Empresa / Zona / Base / Sección / Tipo vehículo / Modelo / Facturación</td>
+                            <td>Vehículos.</td>
+                        </tr>
+                        <tr>
+                            <td>Inactivos</td>
+                            <td>Casilla de tres estados.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden</td>
+                            <td>Código, descripción o empresa.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Selección de órdenes de trabajo</h3>
+
+                <figure>
+                    <img src="assets/capturas/0806 - Taller (OT).png" alt="0806 - Taller (OT).png" class="screenshot">
+                    <figcaption>Figura 4 - Selección de órdenes de trabajo</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha inicial prevista</td>
+                            <td>Periodo. Viene precargado desde hace 31 días.</td>
+                        </tr>
+                        <tr>
+                            <td>Número / Referencia / Comentario/Su albarán</td>
+                            <td>Identificación de la OT.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo / Marca / Modelo / C.Coste vehículo / Empresa</td>
+                            <td>Vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Taller / Mecánico / Tipos OT / Material</td>
+                            <td>Taller y trabajo.</td>
+                        </tr>
+                        <tr>
+                            <td>Programado / Urgente / Estado</td>
+                            <td>Tipo y estado de la OT.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Casillas de filtro de tres estados</h3>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Algunas casillas de filtro tienen tres estados. Con el texto en gris (estado inicial) no filtran. Con clic derecho sobre la casilla el texto pasa a negro y la casilla se activa: marcada muestra solo lo que indica el literal; desmarcada, solo lo contrario. Otro clic derecho la devuelve a gris.</p>
+                </div>
+
+                <p>En este menú las tienen: Inactivos.</p>
+
+                <h3>Texto de la selección en el listado</h3>
+
+                <p>Al imprimir, GAM recoge los filtros que se han rellenado (fechas, códigos, textos y casillas marcadas) y los incluye como texto de la selección, para que el listado indique con qué criterios se ha obtenido.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Impresión</td>
+                            <td>Genera el listado con los filtros indicados. Clic derecho: prepara los mismos datos y abre las opciones de exportación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana. Clic derecho: abre la página de ayuda en línea de GAM correspondiente a la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Obtener un listado de Taller</p>
+                <ul>
+                    <li>Abra la opción Taller del menú Información.</li>
+                    <li>Haga doble clic sobre el listado que necesita.</li>
+                    <li>Rellene los filtros (como mínimo, el periodo cuando lo pida) y elija el Orden.</li>
+                    <li>Pulse Impresión para obtener el listado, o haga clic derecho sobre Impresión para exportarlo.</li>
+                    <li>Pulse Salir (F12) para cerrar la pantalla.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se crean ni cierran órdenes de trabajo: se hace en -Órdenes Trabajo-.</li>
+                    <li>No se modifican los vehículos ni sus avisos.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Para incluir los vehículos dados de baja, active la casilla Inactivos.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir el menú o algún listado, o el botón Impresión aparece desactivado, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>No encuentro un listado en el menú.</p>
+
+                <p>El contenido del menú depende de la configuración de su empresa. Consulte con el administrador del sistema.</p>
+
+                <p>¿Cómo saco el listado a Excel?</p>
+
+                <p>Haga clic derecho sobre el botón Impresión y elija el formato de exportación.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Ficha Vehículo- · -Calendario Avisos- · -Órdenes Trabajo- · -Taller- · -Histórico OT-</p>
+            <!-- GAM:FIN:info-806-taller -->
             </section>
 
 <section class="content-section" id="content-info-807-personal">
             <!-- GAM:INICIO:info-807-personal -->
-                <h1>Personal</h1>
-                <div class="construction">
-                    <h3>🔲 Personal <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>INFORMACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Listados de personal</h1>
+
+                <figure>
+                    <img src="assets/capturas/0807 - Personal.png" alt="0807 - Personal.png" class="screenshot">
+                    <figcaption>Figura 1 - Menú de listados de Personal</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es el menú de listados de recursos humanos: trabajadores, cuadrante e incidencias del personal.</p>
+
+                <p>Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Listar trabajadores por empresa, categoría, base, zona, sección, turno o centro de coste, activos o no.</li>
+                    <li>Listar el cuadrante por fecha, trabajador, vehículo, turno, zona o base.</li>
+                    <li>Listar las incidencias del personal por fecha, categoría o contrato.</li>
+                    <li>Imprimir el listado o exportarlo a otros formatos.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan los responsables de recursos humanos y de cuadrantes.</li>
+                    <li>Se abre desde el menú Información → Personal.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Esta ventana es de consulta: no crea ni modifica datos. Los filtros usan los datos de otros mantenimientos.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Personal-</td>
+                            <td>Trabajadores que se listan.</td>
+                        </tr>
+                        <tr>
+                            <td>-Categorías Laborales- / -Turnos Dotación-</td>
+                            <td>Filtros por categoría y turno.</td>
+                        </tr>
+                        <tr>
+                            <td>-Zonas- / -Bases- / -Sectores- / -Empresas-</td>
+                            <td>Ubicación y empresa.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas cuyos datos se listan desde aquí:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>RRHH</td>
+                            <td>-Crear Cuadrante Mensual- / -Cuadrante Teórico Real-</td>
+                            <td>Cuadrante que se lista.</td>
+                        </tr>
+                        <tr>
+                            <td>RRHH</td>
+                            <td>-Incidencias al Personal-</td>
+                            <td>Incidencias que se listan.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La opción tiene dos pasos: primero se abre el menú con la lista de listados disponibles; al elegir uno, se abre su pantalla de selección con los filtros.</p>
+
+                <h3>Menú de listados</h3>
+
+                <p>Lista de los listados de Personal que tiene configurados su empresa. Las líneas en negrita son títulos de grupo; las demás son listados, numerados dentro de su grupo.</p>
+
+                <ul>
+                    <li>Haga doble clic sobre un listado para abrir su pantalla de selección. El menú se cierra.</li>
+                    <li>El doble clic sobre un título de grupo no hace nada.</li>
+                </ul>
+
+                <p>Como referencia, una instalación estándar incluye:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Grupo</th>
+                            <th>Listados</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Dotación</td>
+                            <td>Entradas y salidas de terminal (también con el primer y último servicio por llegada, activación u horas), de base y combinadas; tiempo efectivo de la dotación (también por lote); resumen de incidencias e incidencias por dotación; control de presencia; resumen de tiempos de dotaciones; tiempos entre final e inicio de turno.</td>
+                        </tr>
+                        <tr>
+                            <td>Usuarios</td>
+                            <td>Tiempo de sesión en GAM, recuento de acciones de servicios por usuario e histórico de llamadas de centralita.</td>
+                        </tr>
+                        <tr>
+                            <td>RRHH</td>
+                            <td>Listados de personal: currículums, reducido, general, económico y contratos.</td>
+                        </tr>
+                        <tr>
+                            <td>Cuadrantes personal</td>
+                            <td>Cuadrante semanal y resumen por trabajador; cuadrante por trabajador, ayudante y vehículo; diferencias de entradas y salidas; repaso diario según horario y repaso mensual.</td>
+                        </tr>
+                        <tr>
+                            <td>Cómputo horas</td>
+                            <td>Listados de jornada y resumen de horas para Islas Canarias.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>La lista exacta depende de la configuración de su empresa. Para abrir un listado, haga doble clic sobre su descripción.</p>
                 </div>
-                        <!-- GAM:FIN:info-807-personal -->
+
+                <h3>Pantalla de selección del listado</h3>
+
+                <p>Todas las pantallas de selección tienen la misma estructura:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Título del listado</td>
+                            <td>Nombre del listado elegido en el menú. También aparece como título de la ventana. Es solo informativo.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha y hora</td>
+                            <td>Fecha y hora de emisión. GAM la rellena con el momento en que se abre la pantalla.</td>
+                        </tr>
+                        <tr>
+                            <td>Filtros</td>
+                            <td>Criterios de selección propios de cada listado (ver las tablas siguientes). Los que se dejan en blanco no filtran.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden</td>
+                            <td>Desplegable con el criterio de ordenación del listado. Las opciones dependen de la pantalla.</td>
+                        </tr>
+                        <tr>
+                            <td>Visualizar por pantalla</td>
+                            <td>Viene marcada al abrirla. Con la casilla marcada, al pulsar Imprimir (F11) el listado se abre en una vista previa en pantalla, desde la que se puede pasar de página, cambiar el zoom e imprimirlo.</td>
+                        </tr>
+                        <tr>
+                            <td>Selección impresora / Suprime detalle / Impresión usuario</td>
+                            <td>Opciones de impresión del listado. Vienen desmarcadas al abrir la pantalla.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Selección de trabajadores</h3>
+
+                <figure>
+                    <img src="assets/capturas/0807 - Personal (personal).png" alt="0807 - Personal (personal).png" class="screenshot">
+                    <figcaption>Figura 2 - Selección de trabajadores</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Trabajador Ini./Fin.</td>
+                            <td>Rango de trabajadores.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa / Categoría / Base / Zona / Sección / Turno / C.Coste</td>
+                            <td>Clasificación.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Fecha de referencia.</td>
+                        </tr>
+                        <tr>
+                            <td>Activos</td>
+                            <td>Casilla de tres estados.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden</td>
+                            <td>Código o nombre.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Selección de cuadrante</h3>
+
+                <figure>
+                    <img src="assets/capturas/0807 - Personal (cuadrante).png" alt="0807 - Personal (cuadrante).png" class="screenshot">
+                    <figcaption>Figura 3 - Selección de cuadrante</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Periodo. Viene precargado de hoy a mañana.</td>
+                        </tr>
+                        <tr>
+                            <td>Trabajador / Vehículo</td>
+                            <td>Trabajador o vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa / Sección / Turno / Zona / Base</td>
+                            <td>Clasificación.</td>
+                        </tr>
+                        <tr>
+                            <td>Horas reales superior a 0</td>
+                            <td>Solo registros con horas reales.</td>
+                        </tr>
+                        <tr>
+                            <td>Solo dotaciones</td>
+                            <td>Solo el personal de dotación.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden</td>
+                            <td>Fecha, trabajador o vehículo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Selección de incidencias del personal</h3>
+
+                <figure>
+                    <img src="assets/capturas/0807 - Personal (incidencias).png" alt="0807 - Personal (incidencias).png" class="screenshot">
+                    <figcaption>Figura 4 - Selección de incidencias del personal</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Periodo.</td>
+                        </tr>
+                        <tr>
+                            <td>TES Conductor</td>
+                            <td>Trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa / Categoría / Contrato</td>
+                            <td>Clasificación.</td>
+                        </tr>
+                        <tr>
+                            <td>Activo</td>
+                            <td>Trabajadores activos.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Casillas de filtro de tres estados</h3>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Algunas casillas de filtro tienen tres estados. Con el texto en gris (estado inicial) no filtran. Con clic derecho sobre la casilla el texto pasa a negro y la casilla se activa: marcada muestra solo lo que indica el literal; desmarcada, solo lo contrario. Otro clic derecho la devuelve a gris.</p>
+                </div>
+
+                <p>En este menú las tienen: Activos.</p>
+
+                <h3>Texto de la selección en el listado</h3>
+
+                <p>Al imprimir, GAM recoge los filtros que se han rellenado (fechas, códigos, textos y casillas marcadas) y los incluye como texto de la selección, para que el listado indique con qué criterios se ha obtenido.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Impresión</td>
+                            <td>Genera el listado con los filtros indicados. Clic derecho: prepara los mismos datos y abre las opciones de exportación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana. Clic derecho: abre la página de ayuda en línea de GAM correspondiente a la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Obtener un listado de Personal</p>
+                <ul>
+                    <li>Abra la opción Personal del menú Información.</li>
+                    <li>Haga doble clic sobre el listado que necesita.</li>
+                    <li>Rellene los filtros (como mínimo, el periodo cuando lo pida) y elija el Orden.</li>
+                    <li>Pulse Impresión para obtener el listado, o haga clic derecho sobre Impresión para exportarlo.</li>
+                    <li>Pulse Salir (F12) para cerrar la pantalla.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se modifican trabajadores, cuadrantes ni incidencias: se hace en el módulo RRHH.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Use Solo dotaciones para centrarse en el personal que va en los vehículos.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir el menú o algún listado, o el botón Impresión aparece desactivado, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>No encuentro un listado en el menú.</p>
+
+                <p>El contenido del menú depende de la configuración de su empresa. Consulte con el administrador del sistema.</p>
+
+                <p>¿Cómo saco el listado a Excel?</p>
+
+                <p>Haga clic derecho sobre el botón Impresión y elija el formato de exportación.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Personal- · -Crear Cuadrante Mensual- · -Cuadrante Teórico Real- · -Incidencias al Personal- · -Estadísticas-</p>
+            <!-- GAM:FIN:info-807-personal -->
             </section>
 
 <section class="content-section" id="content-info-808-estadisticas">
             <!-- GAM:INICIO:info-808-estadisticas -->
-                <h1>Estadísticas</h1>
-                <div class="construction">
-                    <h3>🔲 Estadísticas <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>INFORMACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Estadísticas</h1>
+
+                <figure>
+                    <img src="assets/capturas/0808 - Estadísticas.png" alt="0808 - Estadísticas.png" class="screenshot">
+                    <figcaption>Figura 1 - Menú de listados de Estadísticas</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es el menú de listados estadísticos: actividad de las dotaciones y turnos, rendimiento de vehículos y personal, gastos y actividad de los usuarios.</p>
+
+                <p>Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Obtener estadísticas de turnos de las dotaciones por fecha, trabajador, vehículo, empresa, base, zona o categoría.</li>
+                    <li>Obtener estadísticas de servicios agrupadas por día, mes, cliente, trabajador o vehículo, con tiempos efectivos y horas de turno.</li>
+                    <li>Listar los gastos por vehículo y fecha.</li>
+                    <li>Listar la actividad de los usuarios de GAM por fecha.</li>
+                    <li>Imprimir el listado, exportarlo o, en los configurados como gráfico, obtener el gráfico.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan dirección y los responsables de coordinación y RRHH.</li>
+                    <li>Se abre desde el menú Información → Estadísticas.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Esta ventana es de consulta: no crea ni modifica datos. Los filtros usan los datos de otros mantenimientos.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Vehículos- / -Personal- / -Empresas-</td>
+                            <td>Filtros por vehículo, trabajador y empresa.</td>
+                        </tr>
+                        <tr>
+                            <td>-Zonas- / -Bases- / -Sectores- / -Tipos de Vehículo-</td>
+                            <td>Ubicación y tipo de vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>-Categorías Laborales-</td>
+                            <td>Categoría del trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td>-Lotes Mutuas-</td>
+                            <td>Cliente.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas cuyos datos se listan desde aquí:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Inicio Final de Turno Terminal- / -Inicio Final de Turno Base-</td>
+                            <td>Turnos que se analizan.</td>
+                        </tr>
+                        <tr>
+                            <td>RRHH</td>
+                            <td>-Histórico Gastos Dotación-</td>
+                            <td>Gastos.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La opción tiene dos pasos: primero se abre el menú con la lista de listados disponibles; al elegir uno, se abre su pantalla de selección con los filtros.</p>
+
+                <h3>Menú de listados</h3>
+
+                <p>Lista de los listados de Estadísticas que tiene configurados su empresa. Las líneas en negrita son títulos de grupo; las demás son listados, numerados dentro de su grupo.</p>
+
+                <ul>
+                    <li>Haga doble clic sobre un listado para abrir su pantalla de selección. El menú se cierra.</li>
+                    <li>El doble clic sobre un título de grupo no hace nada.</li>
+                </ul>
+
+                <p>Como referencia, en una instalación estándar el menú incluye el grupo Indicador y el grupo Vehículos, con los listados de gastos por vehículo en material, gastos por partidas de material y gastos por vehículo en material, combustible y OT. Las pantallas de turnos y de rendimiento que se describen más abajo solo aparecen si su empresa tiene configurados esos listados.</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>La lista exacta depende de la configuración de su empresa.</p>
                 </div>
-                        <!-- GAM:FIN:info-808-estadisticas -->
+
+                <h3>Pantalla de selección del listado</h3>
+
+                <p>Todas las pantallas de selección tienen la misma estructura:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Título del listado</td>
+                            <td>Nombre del listado elegido en el menú. También aparece como título de la ventana. Es solo informativo.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha y hora</td>
+                            <td>Fecha y hora de emisión. GAM la rellena con el momento en que se abre la pantalla.</td>
+                        </tr>
+                        <tr>
+                            <td>Filtros</td>
+                            <td>Criterios de selección propios de cada listado (ver las tablas siguientes). Los que se dejan en blanco no filtran.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden</td>
+                            <td>Desplegable con el criterio de ordenación del listado. Las opciones dependen de la pantalla.</td>
+                        </tr>
+                        <tr>
+                            <td>Visualizar por pantalla</td>
+                            <td>Viene marcada al abrirla. Con la casilla marcada, al pulsar Imprimir (F11) el listado se abre en una vista previa en pantalla, desde la que se puede pasar de página, cambiar el zoom e imprimirlo.</td>
+                        </tr>
+                        <tr>
+                            <td>Selección impresora / Suprime detalle / Impresión usuario</td>
+                            <td>Opciones de impresión del listado. Vienen desmarcadas al abrir la pantalla.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Selección de turnos de dotación</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Periodo.</td>
+                        </tr>
+                        <tr>
+                            <td>Trabajador / Vehículo</td>
+                            <td>Trabajador o vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa trabajador / Empresa vehículo / Propietario</td>
+                            <td>Empresas.</td>
+                        </tr>
+                        <tr>
+                            <td>Base / Sección / Zona vehículo / Tipo vehículo</td>
+                            <td>Vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Zona / Categoría / Contrato trabajador</td>
+                            <td>Trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td>F.Activación / F.Adjudicación</td>
+                            <td>Fechas de referencia.</td>
+                        </tr>
+                        <tr>
+                            <td>Actualizar columnas comidas?</td>
+                            <td>Opción que recalcula las columnas de comidas del listado.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden</td>
+                            <td>Fecha, nombre o vehículo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Selección de rendimiento de servicios</h3>
+
+                <p>Pantalla de los listados de dirección. Durante el cálculo GAM va mostrando los pasos (verifica fechas, flota activa, suma de tiempos efectivos por vehículo, chófer y ayudante, horas de turno, etc.).</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>F.Desde</td>
+                            <td>Periodo. Viene precargado de hoy a mañana.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa / Lote/Mutua</td>
+                            <td>Filtros.</td>
+                        </tr>
+                        <tr>
+                            <td>Anulado</td>
+                            <td>Incluye o no los servicios anulados.</td>
+                        </tr>
+                        <tr>
+                            <td>Listado</td>
+                            <td>Agrupar por día, por mes, por cliente, por trabajador o por vehículo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Selección de gastos</h3>
+
+                <figure>
+                    <img src="assets/capturas/0808 - Estadísticas (gastos).png" alt="0808 - Estadísticas (gastos).png" class="screenshot">
+                    <figcaption>Figura 2 - Selección de gastos</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Periodo.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa / Vehículo</td>
+                            <td>Filtros.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Selección de actividad de usuarios</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Periodo.</td>
+                        </tr>
+                        <tr>
+                            <td>Usuario</td>
+                            <td>Usuario de GAM.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden</td>
+                            <td>Criterio de ordenación.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Texto de la selección en el listado</h3>
+
+                <p>Al imprimir, GAM recoge los filtros que se han rellenado (fechas, códigos, textos y casillas marcadas) y los incluye como texto de la selección, para que el listado indique con qué criterios se ha obtenido.</p>
+
+                <h3>Gráficos</h3>
+
+                <p>Cuando un listado está configurado como gráfico, la pantalla muestra el botón Gráficos en lugar de Impresión.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Impresión</td>
+                            <td>Genera el listado con los filtros indicados. Clic derecho: prepara los mismos datos y abre las opciones de exportación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_graficos.png" alt="icon_graficos.png" class="icon-inline"></td>
+                            <td>Gráficos</td>
+                            <td>Solo en los listados configurados como gráfico.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana. Clic derecho: abre la página de ayuda en línea de GAM correspondiente a la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Obtener un listado de Estadísticas</p>
+                <ul>
+                    <li>Abra la opción Estadísticas del menú Información.</li>
+                    <li>Haga doble clic sobre el listado que necesita.</li>
+                    <li>Rellene los filtros (como mínimo, el periodo cuando lo pida) y elija el Orden.</li>
+                    <li>Pulse Impresión para obtener el listado, o haga clic derecho sobre Impresión para exportarlo.</li>
+                    <li>Pulse Salir (F12) para cerrar la pantalla.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se modifican turnos, servicios ni gastos.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Los listados de rendimiento hacen muchos cálculos: con periodos largos pueden tardar.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir el menú o algún listado, o el botón Impresión aparece desactivado, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>No encuentro un listado en el menú.</p>
+
+                <p>El contenido del menú depende de la configuración de su empresa. Consulte con el administrador del sistema.</p>
+
+                <p>¿Cómo saco el listado a Excel?</p>
+
+                <p>Haga clic derecho sobre el botón Impresión y elija el formato de exportación.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Servicios- · -Personal- · -Inicio Final de Turno Terminal- · -Histórico Gastos Dotación- · -Cuadro de Mando Coordinación-</p>
+            <!-- GAM:FIN:info-808-estadisticas -->
             </section>
 
 <section class="content-section" id="content-util-901-contadores-de-la-aplicacion">
