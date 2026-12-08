@@ -7079,11 +7079,403 @@ Puede diferir del habitual si, por programación, se ha ajustado la dotación pa
 
             <section class="content-section" id="content-prog-303-rutas">
             <!-- GAM:INICIO:prog-303-rutas -->
-    <div class="construction">
-        <h3>🔄 Sección en construcción</h3>
-        <p>Esta ventana será publicada desde Google Docs próximamente.</p>
-    </div>
-<!-- GAM:FIN:prog-303-rutas -->
+<h1>Rutas</h1>
+
+                <figure>
+                    <img src="assets/capturas/0303 - Rutas.png" alt="0303 - Rutas.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana de mantenimiento de rutas</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Mantiene las rutas de la empresa: agrupaciones de servicios programados que hace un mismo vehículo. Una ruta permite cambiar el vehículo de muchos pacientes a la vez sin tocar sus programaciones una a una. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Dar de alta, modificar y borrar rutas, con su código y su descripción.</li>
+                    <li>Asignar a cada ruta el vehículo que la hace, la zona y la unidad productiva.</li>
+                    <li>Indicar un destino habitual de la ruta y el vehículo por defecto para GamRuta.</li>
+                    <li>Marcar el horario de inicio y final de la ruta.</li>
+                    <li>Activar o desactivar una ruta sin borrarla.</li>
+                    <li>Anotar comentarios para la hoja de ruta, con fecha de inicio y de final.</li>
+                    <li>Asignar el vehículo de la ruta a todos sus servicios pendientes con un solo botón.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan los responsables de programados y los coordinadores que organizan los traslados periódicos (diálisis, rehabilitación, hospital de día…).</li>
+                    <li>Se consulta al preparar las programaciones: en la pestaña Horarios de -Ficha Programados- se indica, para cada día y para la ida y la vuelta, la ruta que hará el servicio.</li>
+                    <li>Se vuelve a ella cada vez que cambia el vehículo que hace una ruta (avería, cambio de turno, reorganización).</li>
+                </ul>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Trabajar con rutas es la forma más ágil de gestionar los programados: si cambia el vehículo de una ruta, basta con cambiarlo aquí o en -Asignación Vehículo a Rutas- y los servicios que se generen después lo recogerán automáticamente.</p>
+                </div>
+
+                <h2>Antes de crear / Relaciones con otras ventanas</h2>
+
+                <p>Datos que hay que tener creados antes:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Vehículos-</td>
+                            <td>Vehículo que hace la ruta y vehículo por defecto para GamRuta.</td>
+                        </tr>
+                        <tr>
+                            <td>-Zonas-</td>
+                            <td>Zona a la que pertenece la ruta.</td>
+                        </tr>
+                        <tr>
+                            <td>-Unidades Productivas-</td>
+                            <td>Unidad productiva de la ruta.</td>
+                        </tr>
+                        <tr>
+                            <td>-Direcciones Standards-</td>
+                            <td>Permite rellenar el destino de la ruta con un código de dirección estándar.</td>
+                        </tr>
+                        <tr>
+                            <td>-Poblaciones-</td>
+                            <td>Población del destino.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas que usan las rutas:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Programados</td>
+                            <td>-Ficha Programados-</td>
+                            <td>En la pestaña Horarios se asigna una ruta a la ida y a la vuelta de cada día. En la pestaña General hay también un campo Ruta.</td>
+                        </tr>
+                        <tr>
+                            <td>Programados</td>
+                            <td>-Asignación Vehículo a Rutas-</td>
+                            <td>Cambia de forma rápida el vehículo de todas las rutas en una sola pantalla.</td>
+                        </tr>
+                        <tr>
+                            <td>Programados</td>
+                            <td>-Genera Servicios Programados y Colectivos-</td>
+                            <td>Al generar los servicios, si el día tiene una ruta, GAM pone en el servicio el vehículo que tiene la ruta en ese momento.</td>
+                        </tr>
+                        <tr>
+                            <td>Programados</td>
+                            <td>-Planificación de Servicios-</td>
+                            <td>Trabaja con la ruta de cada servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Adjudicación de Servicios-</td>
+                            <td>Muestra la ruta de cada servicio en una columna.</td>
+                        </tr>
+                        <tr>
+                            <td>Mantenimientos</td>
+                            <td>-Poblaciones-</td>
+                            <td>Cada población puede tener una ruta por defecto, que GAM propone en la programación al introducir los horarios.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La ventana tiene tres zonas: el listado de rutas con sus filtros (arriba), la ficha de la ruta seleccionada (centro) y los comentarios de la hoja de ruta (abajo).</p>
+
+                <h3>Filtros y listado</h3>
+
+                <p>En la parte superior izquierda aparece el listado de rutas con su Código y su Descripción. Haga clic en el título de una columna para ordenar el listado por ella.</p>
+
+                <p>A la derecha están los filtros:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Ruta</td>
+                            <td>Código de la ruta (3 caracteres).</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Texto de la descripción de la ruta.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Muestra solo las rutas que tienen asignado este vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Activas</td>
+                            <td>Marcada por defecto: muestra solo las rutas activas.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Refrescar (F7) para aplicar los filtros.</p>
+
+                <h3>Ficha de la ruta</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Ruta</td>
+                            <td>Código de la ruta, de 3 caracteres alfanuméricos, y su descripción. El código y la descripción son obligatorios.</td>
+                        </tr>
+                        <tr>
+                            <td>Activa</td>
+                            <td>Indica si la ruta está en uso. GAM la marca automáticamente al crear una ruta nueva. Desmárquela para dejar de usar una ruta sin borrarla.</td>
+                        </tr>
+                        <tr>
+                            <td>Destino</td>
+                            <td>Dirección de destino de la ruta. Puede escribir la dirección o introducir el código de una dirección estándar: al salir del campo, GAM rellena la dirección, la población y la UP con los datos de -Direcciones Standards-.</td>
+                        </tr>
+                        <tr>
+                            <td>C.Postal</td>
+                            <td>Código postal y población del destino.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo que hace la ruta. Es el que GAM pone en los servicios de la ruta al generarlos.</td>
+                        </tr>
+                        <tr>
+                            <td>Zona</td>
+                            <td>Zona de servicio de la ruta.</td>
+                        </tr>
+                        <tr>
+                            <td>UP</td>
+                            <td>Unidad productiva de la ruta.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo defecto GamRuta</td>
+                            <td>Vehículo por defecto de la ruta para GamRuta.</td>
+                        </tr>
+                        <tr>
+                            <td>Hora Inicio/Final</td>
+                            <td>Horario de inicio y de final de la ruta (formato hh:mm).</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Un vehículo debería estar asignado a una sola ruta. Si al grabar el vehículo ya está en otra ruta, GAM avisa con el mensaje "Este vehículo está asignado a otra ruta". El aviso no impide grabar, pero conviene revisarlo: en coordinación, un vehículo en dos rutas puede dar lugar a asignaciones confusas.</p>
+                </div>
+
+                <h3>Comentarios hoja ruta</h3>
+
+                <figure>
+                    <img src="assets/capturas/0303 - Rutas (1).png" alt="0303 - Rutas (1).png" class="screenshot">
+                    <figcaption>Figura 2 - Comentarios de la hoja de ruta</figcaption>
+                </figure>
+
+                <p>En la parte inferior hay una tabla de comentarios de la ruta, cada uno con su Observaciones, Fecha inicio y Fecha final.</p>
+
+                <ul>
+                    <li>Para añadir un comentario, pulse el botón Nuevo registro de la tabla (Ctrl + F2). GAM propone como fecha de inicio y de final el momento actual: ajústelas.</li>
+                    <li>Para borrarlo, selecciónelo y pulse Borrar registro. GAM pregunta "¿Quiere eliminar este registro?" antes de borrarlo.</li>
+                </ul>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Asignar el vehículo de la ruta a sus servicios pendientes</h3>
+
+                <p>El botón Asigna el vehículo a todos los servicios pendientes con esa ruta pone el vehículo que tiene la ruta en los servicios que ya están generados y siguen pendientes.</p>
+
+                <p>Es útil cuando los servicios de los próximos días ya están generados y cambia el vehículo de la ruta: primero cambie el vehículo en la ficha de la ruta, grabe y después pulse este botón.</p>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Esta acción cambia el vehículo de muchos servicios a la vez. Revise antes que el vehículo de la ruta es el correcto y que los servicios no se han adjudicado ya manualmente a otro vehículo.</p>
+                </div>
+
+                <h3>Ruta y vehículo en la programación</h3>
+
+                <p>En -Ficha Programados-, para cada día se puede indicar una ruta, un vehículo o las dos cosas. Al generar los servicios, si el día tiene ruta, GAM pone el vehículo que tiene la ruta en ese momento aunque la programación tenga un vehículo indicado. Por eso, para cambiar el vehículo de todos los pacientes de una ruta, basta con cambiarlo en la ruta.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Nuevo</td>
+                            <td>F2. Crea una ruta nueva, ya marcada como activa.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Guarda la ruta. Si el vehículo está en otra ruta, GAM avisa.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Borra la ruta seleccionada.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Refrescar</td>
+                            <td>F7. Actualiza el listado según los filtros.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime o exporta el listado de rutas.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_asignar_vehiculo_a_servicios_pendientes_de_la_ruta.png" alt="icon_asignar_vehiculo_a_servicios_pendientes_de_la_ruta.png" class="icon-inline"></td>
+                            <td>Asignar vehículo a servicios pendientes</td>
+                            <td>Pone el vehículo de la ruta en todos sus servicios pendientes.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Cerrar</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Dar de alta una ruta</p>
+                <ul>
+                    <li>Pulse Nuevo (F2).</li>
+                    <li>Escriba el código de la ruta (3 caracteres) y su descripción. Los dos son obligatorios.</li>
+                    <li>Si la ruta va siempre al mismo centro, indique el destino o el código de dirección estándar.</li>
+                    <li>Asigne el vehículo que hace la ruta y, si lo usa su empresa, la zona, la UP, el vehículo por defecto para GamRuta y el horario.</li>
+                    <li>Pulse Grabar (F5). Si GAM avisa de que el vehículo está asignado a otra ruta, revise la otra ruta.</li>
+                    <li>Asigne la ruta a los días de cada programación en la pestaña Horarios de -Ficha Programados-.</li>
+                </ul>
+
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Cambiar el vehículo de una ruta</p>
+                <ul>
+                    <li>Busque la ruta con los filtros y selecciónela en el listado.</li>
+                    <li>Cambie el Vehículo y pulse Grabar (F5).</li>
+                    <li>Si ya hay servicios generados y pendientes de esa ruta, pulse el botón Asigna el vehículo a todos los servicios pendientes con esa ruta.</li>
+                    <li>Los servicios que se generen a partir de ahora recogerán el vehículo nuevo automáticamente.</li>
+                </ul>
+
+                </div>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Si falta el código o la descripción, GAM muestra "Faltan datos por rellenar", sitúa el cursor en el campo que falta y no graba la ruta.</p>
+                </div>
+
+                <h2>Acciones habituales</h2>
+
+                <ul>
+                    <li>Buscar una ruta: use los filtros de código, descripción o vehículo y pulse F7.</li>
+                    <li>Ver qué ruta hace un vehículo: filtre por Vehículo.</li>
+                    <li>Dejar de usar una ruta: desmarque Activa y grabe. Así se conserva el histórico.</li>
+                    <li>Cambiar varios vehículos de golpe: use -Asignación Vehículo a Rutas-, que muestra todas las rutas en una sola tabla.</li>
+                </ul>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se asignan pacientes a la ruta: la ruta se indica en cada programación, en la pestaña Horarios de -Ficha Programados-.</li>
+                    <li>No se generan servicios: eso se hace en -Genera Servicios Programados y Colectivos-.</li>
+                    <li>No se adjudican ni se siguen servicios: eso se hace en -Adjudicación de Servicios-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>El vehículo de la ruta prevalece sobre el vehículo indicado en la programación al generar los servicios.</li>
+                    <li>Cambiar el vehículo de la ruta no cambia los servicios ya generados: para eso use el botón Asigna el vehículo a todos los servicios pendientes con esa ruta.</li>
+                    <li>Antes de borrar una ruta, compruebe que ninguna programación la usa. Si solo quiere dejar de usarla, desmarque Activa.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados o no puede grabar, es posible que su usuario no tenga permiso sobre esta ventana. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Casos de uso comunes</h2>
+
+                <h3>Avería del vehículo de una ruta de diálisis</h3>
+
+                <p>La ambulancia que hace la ruta de diálisis de la mañana se avería. Los servicios de mañana ya están generados.</p>
+
+                <ul>
+                    <li>Abra la ruta, cambie el Vehículo por el de sustitución y grabe.</li>
+                    <li>Pulse Asigna el vehículo a todos los servicios pendientes con esa ruta para que los servicios ya generados pasen al vehículo nuevo.</li>
+                    <li>Cuando vuelva el vehículo habitual, repita la operación.</li>
+                </ul>
+
+                <h3>Nueva ruta para un centro de rehabilitación</h3>
+
+                <p>Se empieza a trasladar pacientes a un centro nuevo.</p>
+
+                <ul>
+                    <li>Cree la ruta con su código, descripción y destino (o el código de dirección estándar del centro).</li>
+                    <li>Asigne el vehículo y grabe.</li>
+                    <li>En cada programación, asigne la ruta a los días de tratamiento en la pestaña Horarios.</li>
+                </ul>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>He cambiado el vehículo de la ruta, pero los servicios de mañana siguen con el anterior. ¿Por qué?</p>
+
+                <p>Porque ya estaban generados. El cambio en la ruta solo afecta a los servicios que se generen después. Para los pendientes, pulse el botón Asigna el vehículo a todos los servicios pendientes con esa ruta.</p>
+
+                <p>Me sale "Este vehículo está asignado a otra ruta". ¿Qué hago?</p>
+
+                <p>El vehículo ya figura en otra ruta. GAM graba igualmente, pero revise la otra ruta y deje el vehículo solo en la que corresponda. En -Asignación Vehículo a Rutas- los vehículos repetidos se ven marcados en rojo.</p>
+
+                <p>¿Es mejor asignar una ruta o un vehículo en la programación?</p>
+
+                <p>Con rutas, un cambio de vehículo se hace una sola vez en la ruta. Con vehículos, habría que cambiar programación por programación. Asignar el vehículo directamente solo tiene sentido si el paciente debe ir siempre en la misma ambulancia.</p>
+
+                <p>¿Por qué al poner la hora en la programación aparece una ruta que no he puesto?</p>
+
+                <p>Porque la población de origen del paciente tiene una ruta por defecto en -Poblaciones-. GAM la propone si el campo de ruta del día está vacío. Puede cambiarla.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Asignación Vehículo a Rutas- · -Ficha Programados- · -Genera Servicios Programados y Colectivos- · -Planificación de Servicios- · -Vehículos- · -Poblaciones-</p>
+            <!-- GAM:FIN:prog-303-rutas -->
             </section>
 
 <section class="content-section" id="content-prog-304-asignacion-vehiculo-a-rutas">
