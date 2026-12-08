@@ -17150,134 +17150,3607 @@ Puede diferir del habitual si, por programación, se ha ajustado la dotación pa
 
 <section class="content-section" id="content-coord-416-historico-comidas-dotaciones">
             <!-- GAM:INICIO:coord-416-historico-comidas-dotaciones -->
-                <h1>Histórico comidas dotaciones</h1>
-                <div class="construction">
-                    <h3>🔲 Histórico comidas dotaciones <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>COORDINACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Histórico comidas dotaciones</h1>
+
+                <figure>
+                    <img src="assets/capturas/0416 - Historico_comidas_dotacion (datos).png" alt="0416 - Historico_comidas_dotacion (datos).png" class="screenshot">
+                    <figcaption>Figura 1 - Histórico de comidas</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Muestra los registros de comida de las dotaciones: cuándo ha empezado y terminado cada desayuno, almuerzo o cena, con qué vehículo y qué trabajador. En pantalla aparece con el título "Histórico de comidas". Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Consultar las comidas de un periodo, filtrando por trabajador o por vehículo.</li>
+                    <li>Limitar la consulta al personal activo, al inactivo o a todos.</li>
+                    <li>Situar en el mapa el registro seleccionado.</li>
+                    <li>Imprimir la lista.</li>
+                </ul>
+
+                <p>Esta misma ventana se abre también desde el módulo Taller, como -Histórico Comidas Vehículo-.</p>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan los coordinadores y los responsables de personal para comprobar las pausas de comida de las dotaciones.</li>
+                    <li>Los registros llegan desde el terminal del vehículo como mensajes de inicio y de final de cada comida.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Personal-</td>
+                            <td>Da el nombre del trabajador y si está activo (filtro Dotación activa).</td>
+                        </tr>
+                        <tr>
+                            <td>-Vehículos-</td>
+                            <td>Para filtrar las comidas de un vehículo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <h3>Filtros de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha (desde / hasta)</td>
+                            <td>Periodo de consulta. Se precarga con el día de hoy (desde las 00:00 de hoy hasta las 00:00 de mañana).</td>
+                        </tr>
+                        <tr>
+                            <td>TES Conductor</td>
+                            <td>Trabajador del que se quieren ver las comidas.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo del que se quieren ver las comidas.</td>
+                        </tr>
+                        <tr>
+                            <td>Dotación activa</td>
+                            <td>Filtro de tres estados (ver nota). Por defecto muestra solo el personal activo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>El texto Dotación activa funciona como un selector de tres estados. En gris no filtra y muestra todo el personal. Con clic derecho sobre el texto pasa a negrita: marcado muestra solo el personal activo (es la opción por defecto); sin marcar, solo el inactivo.</p>
                 </div>
-                        <!-- GAM:FIN:coord-416-historico-comidas-dotaciones -->
+
+                <h3>Lista de comidas</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo desde el que se registró la comida.</td>
+                        </tr>
+                        <tr>
+                            <td>Código</td>
+                            <td>Código del trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td>Trabajador</td>
+                            <td>Nombre del trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td>Acción</td>
+                            <td>E \= inicio de la comida; S \= final.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo</td>
+                            <td>Desayuno, Almuerzo o Cena.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Fecha y hora del registro.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>La lista es de solo lectura. Haga clic en el título de una columna para ordenarla; con Ctrl pulsado, el orden es descendente.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Seleccionar</td>
+                            <td>F7. Carga la lista con los filtros indicados.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_situar_en_mapa.png" alt="icon_situar_en_mapa.png" class="icon-inline"></td>
+                            <td>Situar en mapa</td>
+                            <td>Sitúa en el mapa el registro seleccionado (su texto de ayuda es «Situar en mapa cuando pulsó este estado»). También con clic derecho sobre la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Cerrar</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Consultar las comidas de una dotación</p>
+                <ul>
+                    <li>Indique el periodo en Fecha.</li>
+                    <li>Si quiere, elija el trabajador (TES Conductor) o el vehículo.</li>
+                    <li>Revise el filtro Dotación activa (por defecto, solo personal activo).</li>
+                    <li>Pulse Seleccionar (F7).</li>
+                    <li>Para ver dónde se registró una comida, selecciónela y pulse Situar en mapa o haga clic derecho sobre la lista.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se registran ni se corrigen comidas: los registros llegan desde el terminal.</li>
+                    <li>No se gestionan los turnos de la dotación: se consultan en -Histórico Entrada Salida Terminal-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Si no aparece un trabajador que ya no está en la empresa, cambie el filtro Dotación activa: por defecto solo se muestra el personal activo.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir la ventana, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>Busco las comidas de ayer y no salen.</p>
+
+                <p>Al abrir la ventana se carga solo el día de hoy. Cambie las fechas y pulse Seleccionar (F7).</p>
+
+                <p>¿Cómo sé si una fila es el inicio o el final de la comida?</p>
+
+                <p>Por la columna Acción: E es el inicio y S el final.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Histórico Paradas Dotación- · -Histórico Entrada Salida Terminal- · -Histórico Mensajes Terminal- · -Personal- · -Vehículos-</p>
+            <!-- GAM:FIN:coord-416-historico-comidas-dotaciones -->
             </section>
 
 <section class="content-section" id="content-coord-417-historico-paradas-dotacion">
             <!-- GAM:INICIO:coord-417-historico-paradas-dotacion -->
-                <h1>Histórico paradas dotación</h1>
-                <div class="construction">
-                    <h3>🔲 Histórico paradas dotación <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>COORDINACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Histórico paradas dotación</h1>
+
+                <figure>
+                    <img src="assets/capturas/0417 - Historico_paradas_dotacion (datos).png" alt="0417 - Historico_paradas_dotacion (datos).png" class="screenshot">
+                    <figcaption>Figura 1 - Histórico de paradas</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Muestra las paradas que registran las dotaciones: cuándo empieza y termina cada parada, con qué vehículo y de qué tipo es. En pantalla aparece con el título "Histórico de paradas". Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Consultar las paradas de un periodo, filtrando por tipo de parada, trabajador o vehículo.</li>
+                    <li>Limitar la consulta al personal activo, al inactivo o a todos.</li>
+                    <li>Imprimir la lista.</li>
+                </ul>
+
+                <p>Esta misma ventana se abre también desde el módulo RRHH, con el mismo nombre.</p>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan los coordinadores y los responsables de personal para revisar las paradas de las dotaciones durante el turno.</li>
+                    <li>Los registros llegan desde el terminal del vehículo como mensajes de inicio y de final de cada parada.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Paradas-</td>
+                            <td>Define los tipos de parada (código y descripción) que aparecen en la lista y en el filtro Código.</td>
+                        </tr>
+                        <tr>
+                            <td>-Personal-</td>
+                            <td>Da el nombre del trabajador y si está activo (filtro Dotación activa).</td>
+                        </tr>
+                        <tr>
+                            <td>-Vehículos-</td>
+                            <td>Para filtrar las paradas de un vehículo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <h3>Filtros de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha (desde / hasta)</td>
+                            <td>Periodo de consulta. Se precarga con el día de hoy (desde las 00:00 de hoy hasta las 00:00 de mañana).</td>
+                        </tr>
+                        <tr>
+                            <td>Código</td>
+                            <td>Tipo de parada, de los dados de alta en -Paradas-.</td>
+                        </tr>
+                        <tr>
+                            <td>TES Conductor</td>
+                            <td>Trabajador del que se quieren ver las paradas.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo del que se quieren ver las paradas.</td>
+                        </tr>
+                        <tr>
+                            <td>Dotación activa</td>
+                            <td>Filtro de tres estados (ver nota). Por defecto muestra solo el personal activo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>El texto Dotación activa funciona como un selector de tres estados. En gris no filtra y muestra todo el personal. Con clic derecho sobre el texto pasa a negrita: marcado muestra solo el personal activo (es la opción por defecto); sin marcar, solo el inactivo.</p>
                 </div>
-                        <!-- GAM:FIN:coord-417-historico-paradas-dotacion -->
+
+                <h3>Lista de paradas</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo que registró la parada.</td>
+                        </tr>
+                        <tr>
+                            <td>Acción</td>
+                            <td>E \= inicio de la parada; S \= final.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Fecha y hora del registro.</td>
+                        </tr>
+                        <tr>
+                            <td>Cód. Parada</td>
+                            <td>Código del tipo de parada.</td>
+                        </tr>
+                        <tr>
+                            <td>Parada</td>
+                            <td>Descripción del tipo de parada.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>La lista es de solo lectura. Haga clic en el título de una columna para ordenarla; con Ctrl pulsado, el orden es descendente.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Seleccionar</td>
+                            <td>F7. Carga la lista con los filtros indicados.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la lista ordenada por código de parada y fecha.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_situar_en_mapa.png" alt="icon_situar_en_mapa.png" class="icon-inline"></td>
+                            <td>Situar en mapa</td>
+                            <td>Sitúa en el mapa el registro seleccionado (su texto de ayuda es «Situar en mapa cuando pulsó este estado»).</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Cerrar</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Consultar las paradas de un vehículo</p>
+                <ul>
+                    <li>Indique el periodo en Fecha.</li>
+                    <li>Elija el vehículo y, si quiere, el tipo de parada (Código) o el trabajador.</li>
+                    <li>Revise el filtro Dotación activa.</li>
+                    <li>Pulse Seleccionar (F7).</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se registran ni se corrigen paradas: los registros llegan desde el terminal.</li>
+                    <li>No se crean tipos de parada: se hace en -Paradas-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Si no aparece un trabajador que ya no está en la empresa, cambie el filtro Dotación activa: por defecto solo se muestra el personal activo.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir la ventana, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Cómo sé cuánto duró una parada?</p>
+
+                <p>Busque la fila de inicio (E) y la de final (S) del mismo vehículo y tipo de parada y compare las horas.</p>
+
+                <p>En la columna Parada no sale descripción.</p>
+
+                <p>El código no existe o se ha borrado en -Paradas-.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Paradas- · -Histórico Comidas Dotaciones- · -Histórico Entrada Salida Terminal- · -Personal- · -Vehículos-</p>
+            <!-- GAM:FIN:coord-417-historico-paradas-dotacion -->
             </section>
 
 <section class="content-section" id="content-coord-418-historico-mensajes-terminal">
             <!-- GAM:INICIO:coord-418-historico-mensajes-terminal -->
-                <h1>Histórico mensajes terminal</h1>
-                <div class="construction">
-                    <h3>🔲 Histórico mensajes terminal <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>COORDINACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Histórico mensajes terminal</h1>
+
+                <figure>
+                    <img src="assets/capturas/0418 - Historico_mensajes_terminal.png" alt="0418 - Historico_mensajes_terminal.png" class="screenshot">
+                    <figcaption>Figura 1 - Histórico de mensajes del terminal</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Muestra los mensajes intercambiados entre la central y los terminales de los vehículos: los que llegan desde el terminal y los que se envían desde coordinación. Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Consultar los mensajes de un periodo, filtrando por trabajador o por vehículo.</li>
+                    <li>Elegir qué mensajes ver: recibidos, enviados y/o de servicios anulados.</li>
+                    <li>Ordenar la lista por fecha, por conductor o por ayudante.</li>
+                    <li>Ver si un mensaje se ha visto y cuándo.</li>
+                    <li>Abrir con doble clic el servicio al que se refiere el mensaje.</li>
+                    <li>Imprimir la lista.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan los coordinadores para revisar la comunicación con las dotaciones: qué se les envió, qué contestaron y a qué hora.</li>
+                    <li>Los mensajes se envían desde -Adjudicación de Servicios- (a un vehículo) o desde -Acciones Sobre Vehículos- (a varios).</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Códigos Coordinación Vehículos-</td>
+                            <td>Dan la descripción de las claves de mensaje que aparece en la columna Acción.</td>
+                        </tr>
+                        <tr>
+                            <td>-Personal-</td>
+                            <td>Da el nombre del conductor y del ayudante.</td>
+                        </tr>
+                        <tr>
+                            <td>-Vehículos-</td>
+                            <td>Para filtrar los mensajes de un vehículo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas que se abren desde aquí:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Mantenimiento de Servicios-</td>
+                            <td>Doble clic sobre el número de servicio.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <h3>Filtros de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha (desde / hasta)</td>
+                            <td>Periodo de consulta. Se precarga con el día de hoy (desde las 00:00 de hoy hasta las 00:00 de mañana).</td>
+                        </tr>
+                        <tr>
+                            <td>TES Conductor</td>
+                            <td>Trabajador del que se quieren ver los mensajes.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo del que se quieren ver los mensajes.</td>
+                        </tr>
+                        <tr>
+                            <td>Recibidos</td>
+                            <td>Incluye los mensajes que llegan desde el terminal.</td>
+                        </tr>
+                        <tr>
+                            <td>Enviados</td>
+                            <td>Incluye los mensajes enviados al terminal.</td>
+                        </tr>
+                        <tr>
+                            <td>Srv.Anulado</td>
+                            <td>Incluye los mensajes de tipo servicio anulado (en la lista aparecen en negro).</td>
+                        </tr>
+                        <tr>
+                            <td>Ordre</td>
+                            <td>Orden de la lista: Fecha, Chofer o Ayudante.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Lista de mensajes</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Fecha y hora del mensaje.</td>
+                        </tr>
+                        <tr>
+                            <td>TES Conductor</td>
+                            <td>Código y nombre del conductor.</td>
+                        </tr>
+                        <tr>
+                            <td>Ayudante</td>
+                            <td>Código y nombre del ayudante.</td>
+                        </tr>
+                        <tr>
+                            <td>Observaciones</td>
+                            <td>Texto del mensaje.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha visto</td>
+                            <td>Fecha y hora en que el mensaje se marcó como visto.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Acción</td>
+                            <td>Clave del mensaje seguida de su descripción.</td>
+                        </tr>
+                        <tr>
+                            <td>(sin título)</td>
+                            <td>Color según el tipo: azul claro \= recibido; verde \= enviado; negro \= servicio anulado.</td>
+                        </tr>
+                        <tr>
+                            <td>Servicio</td>
+                            <td>Número del servicio relacionado. Con doble clic se abre en -Mantenimiento de Servicios-.</td>
+                        </tr>
+                        <tr>
+                            <td>Usuario</td>
+                            <td>Código del usuario de GAM registrado en el mensaje.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>La lista es de solo lectura. Haga clic en el título de una columna para ordenarla; con Ctrl pulsado, el orden es descendente.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Seleccionar</td>
+                            <td>F7. Carga la lista con los filtros indicados.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_situar_en_mapa.png" alt="icon_situar_en_mapa.png" class="icon-inline"></td>
+                            <td>Situar en mapa</td>
+                            <td>Sitúa en el mapa el registro seleccionado (su texto de ayuda es «Situar en mapa cuando pulsó este estado»).</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Cerrar</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Revisar los mensajes de un vehículo</p>
+                <ul>
+                    <li>Indique el periodo en Fecha y elija el vehículo (o el conductor).</li>
+                    <li>Marque los tipos de mensaje que quiere ver: Recibidos, Enviados, Srv.Anulado.</li>
+                    <li>Elija el orden en Ordre y pulse Seleccionar (F7).</li>
+                    <li>Si un mensaje se refiere a un servicio, haga doble clic sobre el número de servicio para abrirlo.</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:coord-418-historico-mensajes-terminal -->
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se envían ni se contestan mensajes: se hace desde -Adjudicación de Servicios- o -Acciones Sobre Vehículos-.</li>
+                    <li>No se modifican los servicios: se abren con doble clic en -Mantenimiento de Servicios-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Si desmarca Recibidos, Enviados y Srv.Anulado, la lista saldrá vacía: marque al menos uno.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir la ventana, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Cómo distingo un mensaje enviado de uno recibido?</p>
+
+                <p>Por el color de la columna sin título: azul claro para los recibidos del terminal, verde para los enviados y negro para los de servicios anulados.</p>
+
+                <p>Busco los mensajes de ayer y no salen.</p>
+
+                <p>Al abrir la ventana se carga solo el día de hoy. Cambie las fechas y pulse Seleccionar (F7).</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Adjudicación de Servicios- · -Acciones Sobre Vehículos- · -Códigos Coordinación Vehículos- · -Histórico Datos Modificados Terminal- · -Histórico SMS-</p>
+            <!-- GAM:FIN:coord-418-historico-mensajes-terminal -->
             </section>
 
 <section class="content-section" id="content-coord-419-historico-entrada-salida-terminal">
             <!-- GAM:INICIO:coord-419-historico-entrada-salida-terminal -->
-                <h1>Histórico entrada/Salida terminal</h1>
-                <div class="construction">
-                    <h3>🔲 Histórico entrada/Salida terminal <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>COORDINACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Histórico entrada salida terminal</h1>
+
+                <figure>
+                    <img src="assets/capturas/0419 - Historico_entrada_salida_terminal (datos).png" alt="0419 - Historico_entrada_salida_terminal (datos).png" class="screenshot">
+                    <figcaption>Figura 1 - Histórico de entradas y salidas de turno desde el terminal</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Muestra los inicios y finales de turno de las dotaciones registrados desde el terminal: quién entró o salió, con qué vehículo, a qué hora y con cuántos kilómetros. Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Consultar los fichajes de un periodo con muchos filtros: vehículo, trabajador, empresa, zona, sector, sección, base, agrupación, recurso y tipo de contrato.</li>
+                    <li>Ver solo los registros con error, solo los correctos o todos, y cambiar su estado (error, pendiente, solucionado).</li>
+                    <li>Ordenar la lista por fecha, conductor o ayudante.</li>
+                    <li>Situar en el mapa el punto donde se hizo el fichaje.</li>
+                    <li>Imprimir la lista.</li>
+                    <li>Si su empresa lo tiene activado, corregir horas y kilómetros, borrar registros, dar de alta fichajes e incorporar los horarios reales al cuadrante.</li>
+                </ul>
+
+                <p>Esta misma ventana se abre también desde el módulo RRHH (con el mismo nombre) y desde el botón de histórico de la -Ficha Vehículo- del módulo Taller, ya filtrada por ese vehículo.</p>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan los coordinadores y los responsables de personal para comprobar los turnos realmente trabajados.</li>
+                    <li>Se abre también desde -Histórico Errores Administración-: con doble clic sobre un envío de inicio o final de turno, se abre filtrada por ese vehículo, con los últimos siete días y solo los registros con error.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Personal-</td>
+                            <td>Da el nombre y el tipo de contrato de los trabajadores, y si están activos.</td>
+                        </tr>
+                        <tr>
+                            <td>-Vehículos-</td>
+                            <td>Da la zona, el sector, la sección, la base y la agrupación del vehículo, que se usan en los filtros.</td>
+                        </tr>
+                        <tr>
+                            <td>-Zonas- / -Sectores- / -Bases- / -Agrupaciones-</td>
+                            <td>Datos por los que se puede filtrar.</td>
+                        </tr>
+                        <tr>
+                            <td>-Empresas-</td>
+                            <td>Para filtrar por empresa.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas relacionadas:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Inicio Final de Turno Terminal-</td>
+                            <td>Se abre con clic derecho sobre el botón Borrar / Alta para dar de alta un fichaje.</td>
+                        </tr>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Cuadrante Dotación-</td>
+                            <td>Recibe los horarios reales cuando se usa Incorporar al cuadrante.</td>
+                        </tr>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Histórico Errores Administración-</td>
+                            <td>Desde un error de turno se abre esta ventana filtrada.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <h3>Filtros de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha (desde / hasta)</td>
+                            <td>Periodo de consulta. Se precarga con el día de hoy (de 00:00 a 23:59).</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo del fichaje.</td>
+                        </tr>
+                        <tr>
+                            <td>Trabajador</td>
+                            <td>Trabajador del fichaje.</td>
+                        </tr>
+                        <tr>
+                            <td>Zona</td>
+                            <td>Zona del fichaje.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa</td>
+                            <td>Empresa.</td>
+                        </tr>
+                        <tr>
+                            <td>Ver registros con error</td>
+                            <td>Filtro de tres estados (ver nota): todos, solo los registros con error o solo los que no tienen error.</td>
+                        </tr>
+                        <tr>
+                            <td>T.Contracte (Trb)</td>
+                            <td>Tipo de contrato del trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td>Sector (Vhi) / Sección (Vhi) / Base (Vhi) / Agrupación (Vhi)</td>
+                            <td>Filtran por el dato correspondiente de la ficha del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Recurso</td>
+                            <td>Recurso.</td>
+                        </tr>
+                        <tr>
+                            <td>Dotación activa</td>
+                            <td>Filtro de tres estados. Por defecto muestra solo el personal activo.</td>
+                        </tr>
+                        <tr>
+                            <td>Ordre</td>
+                            <td>Orden de la lista: Fecha, Chofer o Ayudante.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Ver registros con error y Dotación activa funcionan como selectores de tres estados. En gris no filtran. Con clic derecho sobre el texto pasan a negrita: marcado muestra solo lo que dice el texto (registros con error, personal activo); sin marcar, solo lo contrario.</p>
                 </div>
-                        <!-- GAM:FIN:coord-419-historico-entrada-salida-terminal -->
+
+                <h3>Lista de fichajes</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Fecha y hora del fichaje. Editable solo si su empresa permite corregir el cuadrante.</td>
+                        </tr>
+                        <tr>
+                            <td>Código conductor / Código ayudante</td>
+                            <td>Códigos de la dotación.</td>
+                        </tr>
+                        <tr>
+                            <td>Médico / DUE</td>
+                            <td>Nombre del médico y del DUE, si los hay.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Acción</td>
+                            <td>Clave del fichaje: inicio o final de turno.</td>
+                        </tr>
+                        <tr>
+                            <td>Km.</td>
+                            <td>Kilómetros declarados. Editable solo si su empresa permite corregir el cuadrante.</td>
+                        </tr>
+                        <tr>
+                            <td>Estado</td>
+                            <td>ERR (error), PEN (pendiente) o SoL (solucionado). Se puede cambiar escribiendo en la celda.</td>
+                        </tr>
+                        <tr>
+                            <td>(casilla)</td>
+                            <td>Marca la fila para las acciones de borrar, incorporar al cuadrante o copiar fecha.</td>
+                        </tr>
+                        <tr>
+                            <td>TES Conductor / Ayudante</td>
+                            <td>Nombres de la dotación.</td>
+                        </tr>
+                        <tr>
+                            <td>IMEI</td>
+                            <td>Identificador del terminal desde el que se fichó.</td>
+                        </tr>
+                        <tr>
+                            <td>Zona / Sector / Sección / Agrupación / Base / Recurso</td>
+                            <td>Datos del fichaje.</td>
+                        </tr>
+                        <tr>
+                            <td>F.ºModificada</td>
+                            <td>Fecha y hora corregida. Editable solo si su empresa permite corregir el cuadrante.</td>
+                        </tr>
+                        <tr>
+                            <td>Código Médico / Código enfermera</td>
+                            <td>Códigos del médico y del DUE.</td>
+                        </tr>
+                        <tr>
+                            <td>Actividad</td>
+                            <td>Código de actividad asociado al fichaje.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>En algunos registros, las primeras columnas aparecen con fondo rojo. Haga clic en el título de una columna para ordenarla; con Ctrl pulsado, el orden es descendente.</p>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Cambiar el estado de un fichaje</h3>
+
+                <p>En la columna Estado puede escribir SOL sobre un registro en ERR o PEN para darlo por solucionado, o PEN sobre uno en SoL para devolverlo a pendiente.</p>
+
+                <h3>Correcciones (solo si su empresa lo tiene activado)</h3>
+
+                <p>Si su empresa permite corregir el cuadrante desde esta ventana, aparecen tres botones más y se pueden editar las columnas Fecha, Km. y F.ºModificada. Al corregir la fecha o la fecha modificada de un registro con error, pasa a pendiente.</p>
+
+                <ul>
+                    <li>Borrar / Alta: con el botón izquierdo borra los registros marcados, después de preguntar "¿Quiere eliminar este registro?". Con el derecho abre -Inicio Final de Turno Terminal- para dar de alta un fichaje.</li>
+                    <li>Incorporar al cuadrante: traslada los horarios reales (entrada y su salida siguiente) de los registros marcados al cuadrante teórico de cada trabajador (-Cuadrante Dotación-). Si hay más fichajes que turnos previstos ese día, GAM añade los que faltan.</li>
+                    <li>Copiar fecha a fecha original: después de preguntar "Va a ejecutar un proceso. Quiere continuar?", copia la fecha de los registros marcados en F.ºModificada, redondeada a la decena de minutos más próxima (por ejemplo, 08:04 → 08:00; 08:07 → 08:10).</li>
+                </ul>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Borrar fichajes no se puede deshacer y afecta al control de horas del personal. Marque solo los registros que quiera eliminar y compruébelo antes de confirmar.</p>
+                </div>
+
+                <h3>Situar en mapa</h3>
+
+                <p>Seleccione un fichaje y pulse Situar en mapa: GAM abre en el navegador el mapa de GamFleet con la posición del vehículo y su velocidad en el momento del fichaje. Si no hay posición registrada para ese instante, avisa "No existen registros con esta selección".</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Seleccionar</td>
+                            <td>F7. Carga la lista con los filtros indicados.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_marcar.png" alt="icon_marcar.png" class="icon-inline"></td>
+                            <td>Marcar / desmarcar todos</td>
+                            <td>Marca o desmarca todas las filas de la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Borrar registro / Alta</td>
+                            <td>Izquierdo: borra los registros marcados. Derecho: abre -Inicio Final de Turno Terminal-. Solo visible si su empresa permite corregir el cuadrante.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_incorporar_horarios_al_cuadrante.png" alt="icon_incorporar_horarios_al_cuadrante.png" class="icon-inline"></td>
+                            <td>Incorporar al cuadrante</td>
+                            <td>Incorpora los horarios reales marcados al cuadrante teórico. Solo visible si su empresa lo permite.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_copiar_fecha_a_fecha_original.png" alt="icon_copiar_fecha_a_fecha_original.png" class="icon-inline"></td>
+                            <td>Copiar fecha a fecha original</td>
+                            <td>Copia la fecha, redondeada, en F.ºModificada. Solo visible si su empresa lo permite.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_situar_en_mapa.png" alt="icon_situar_en_mapa.png" class="icon-inline"></td>
+                            <td>Situar en mapa</td>
+                            <td>Abre GamFleet con la posición del vehículo en el momento del fichaje.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Cerrar</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Revisar los fichajes con error</p>
+                <ul>
+                    <li>Indique el periodo en Fecha y, si quiere, el vehículo o el trabajador.</li>
+                    <li>Ponga Ver registros con error en negrita y marcado.</li>
+                    <li>Pulse Seleccionar (F7).</li>
+                    <li>Revise cada registro. Si su empresa lo permite, corrija la hora o los kilómetros en la propia lista.</li>
+                    <li>Cuando esté resuelto, escriba SOL en la columna Estado.</li>
+                </ul>
+
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Pasar los horarios reales al cuadrante (si está activado)</p>
+                <ul>
+                    <li>Seleccione el periodo y el trabajador y pulse Seleccionar (F7).</li>
+                    <li>Marque los fichajes que quiere incorporar (o use Marcar / desmarcar todos).</li>
+                    <li>Pulse Incorporar al cuadrante.</li>
+                    <li>Compruebe el resultado en -Cuadrante Dotación-.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se ficha el turno de la dotación: se hace desde el terminal o, desde coordinación, en -Inicio Final de Turno Terminal- e -Inicio Final de Turno Base-.</li>
+                    <li>No se planifica el cuadrante: se hace en -Cuadrante Dotación-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Los botones de corrección y la edición de horas y kilómetros solo aparecen si su empresa permite corregir el cuadrante desde esta ventana.</li>
+                    <li>Por defecto solo se muestra el personal activo y el día de hoy.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir la ventana o no ve los botones de corrección, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>No veo los botones de borrar ni de incorporar al cuadrante.</p>
+
+                <p>Solo aparecen si su empresa tiene activada la corrección del cuadrante desde esta ventana.</p>
+
+                <p>¿Qué hace exactamente Copiar fecha a fecha original?</p>
+
+                <p>Copia la fecha y hora del fichaje en la columna F.ºModificada, redondeada a la decena de minutos más próxima.</p>
+
+                <p>Al pulsar Situar en mapa sale "No existen registros con esta selección".</p>
+
+                <p>No hay posición GPS del vehículo guardada para el momento exacto del fichaje.</p>
+
+                <p>¿Por qué al abrirla desde un error de administración solo veo una semana?</p>
+
+                <p>Porque desde -Histórico Errores Administración- se abre filtrada por el vehículo, los últimos siete días y los registros con error. Puede cambiar los filtros y volver a seleccionar.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Inicio Final de Turno Terminal- · -Inicio Final de Turno Base- · -Cuadrante Dotación- · -Histórico Errores Administración- · -Histórico Comidas Dotaciones- · -Histórico Paradas Dotación- · -Ficha Vehículo-</p>
+            <!-- GAM:FIN:coord-419-historico-entrada-salida-terminal -->
             </section>
 
 <section class="content-section" id="content-coord-420-historico-sms">
             <!-- GAM:INICIO:coord-420-historico-sms -->
-                <h1>Histórico SMS</h1>
-                <div class="construction">
-                    <h3>🔲 Histórico SMS <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>COORDINACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Histórico SMS</h1>
+
+                <figure>
+                    <img src="assets/capturas/0420 - Historico_SMS (datos).png" alt="0420 - Historico_SMS (datos).png" class="screenshot">
+                    <figcaption>Figura 1 - Histórico de SMS y WhatsApp enviados</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Muestra los SMS y mensajes de WhatsApp que GAM ha enviado a pacientes, trabajadores o relacionados con servicios. Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Consultar los envíos de un periodo, filtrando por destinatario (pacientes, trabajadores, servicios), por texto o por paciente.</li>
+                    <li>Ver a qué teléfono se envió, el texto, el estado, el acuse de recibo y qué usuario lo envió.</li>
+                    <li>Abrir con doble clic la ficha del paciente, del trabajador o el servicio.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan los coordinadores y el personal de atención para comprobar si un paciente o un trabajador recibió un aviso.</li>
+                    <li>Los SMS/WhatsApp se envían, por ejemplo, desde el menú contextual de un servicio en -Adjudicación de Servicios- (Enviar SMS/Whatsapp, avisar al paciente).</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Programados</td>
+                            <td>-Pacientes-</td>
+                            <td>Doble clic sobre el paciente para abrir su ficha.</td>
+                        </tr>
+                        <tr>
+                            <td>RRHH</td>
+                            <td>-Personal-</td>
+                            <td>Doble clic sobre el trabajador para abrir su ficha.</td>
+                        </tr>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Mantenimiento de Servicios-</td>
+                            <td>Doble clic sobre el servicio para abrirlo.</td>
+                        </tr>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Adjudicación de Servicios-</td>
+                            <td>Desde aquí se envían SMS/WhatsApp a pacientes y dotaciones.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <h3>Filtros de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha (desde / hasta)</td>
+                            <td>Periodo de los envíos.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Busca en el texto enviado.</td>
+                        </tr>
+                        <tr>
+                            <td>Apellidos/nombre paciente</td>
+                            <td>Apellidos y nombre del paciente destinatario.</td>
+                        </tr>
+                        <tr>
+                            <td>Pacientes / Trabajadores / Servicios</td>
+                            <td>Tipos de envío que se incluyen. Por defecto vienen marcados Pacientes y Servicios.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Lista de envíos</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Fecha y hora del envío.</td>
+                        </tr>
+                        <tr>
+                            <td>F.Acuse</td>
+                            <td>Fecha y hora del acuse.</td>
+                        </tr>
+                        <tr>
+                            <td>Teléfono</td>
+                            <td>Teléfono de destino.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Texto enviado.</td>
+                        </tr>
+                        <tr>
+                            <td>Texto acuse</td>
+                            <td>Texto del acuse.</td>
+                        </tr>
+                        <tr>
+                            <td>Estado</td>
+                            <td>Estado del envío.</td>
+                        </tr>
+                        <tr>
+                            <td>Paciente</td>
+                            <td>Apellidos y nombre del paciente. Doble clic: abre -Pacientes-.</td>
+                        </tr>
+                        <tr>
+                            <td>Trabajador</td>
+                            <td>Nombre del trabajador. Doble clic: abre -Personal-.</td>
+                        </tr>
+                        <tr>
+                            <td>Servicio</td>
+                            <td>Número de servicio. Doble clic: abre -Mantenimiento de Servicios-.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa</td>
+                            <td>Empresa.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo</td>
+                            <td>SMS o WHATSAPP.</td>
+                        </tr>
+                        <tr>
+                            <td>Usuario</td>
+                            <td>Usuario de GAM que hizo el envío.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>La lista es de solo lectura. Haga clic en el título de una columna para ordenarla; con Ctrl pulsado, el orden es descendente.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Seleccionar</td>
+                            <td>F7. Carga la lista con los filtros indicados.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Cerrar</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Comprobar si se avisó a un paciente</p>
+                <ul>
+                    <li>Indique el periodo en Fecha.</li>
+                    <li>Escriba los apellidos y el nombre del paciente y deje marcados Pacientes y Servicios.</li>
+                    <li>Pulse Seleccionar (F7).</li>
+                    <li>Revise el teléfono, el texto, el estado y el acuse. Si necesita corregir el teléfono, haga doble clic sobre el paciente para abrir su ficha.</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:coord-420-historico-sms -->
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se envían SMS ni WhatsApp: se envían desde -Adjudicación de Servicios- y otras ventanas de coordinación.</li>
+                    <li>No se corrigen teléfonos: se hace en la ficha del paciente o del trabajador.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Por defecto no se muestran los envíos a trabajadores: marque Trabajadores si los necesita.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir la ventana, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Cómo sé si el mensaje fue por SMS o por WhatsApp?</p>
+
+                <p>Por la columna Tipo.</p>
+
+                <p>¿Puedo saber quién envió un SMS?</p>
+
+                <p>Sí, en la columna Usuario aparece el usuario de GAM que hizo el envío.</p>
+
+                <p>No salen los mensajes enviados a la dotación.</p>
+
+                <p>Marque la casilla Trabajadores y vuelva a pulsar Seleccionar (F7).</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Adjudicación de Servicios- · -Pacientes- · -Personal- · -Mantenimiento de Servicios- · -Histórico Mensajes Terminal-</p>
+            <!-- GAM:FIN:coord-420-historico-sms -->
             </section>
 
 <section class="content-section" id="content-coord-422-registro-diario">
             <!-- GAM:INICIO:coord-422-registro-diario -->
-                <h1>Registro diario</h1>
-                <div class="construction">
-                    <h3>🔲 Registro diario <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>COORDINACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Registro diario</h1>
+
+                <figure>
+                    <img src="assets/capturas/0422 - Registro_diario.png" alt="0422 - Registro_diario.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Registro diario</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>El Registro diario es el libro de incidencias de la sala de coordinación. Cada anotación queda fechada y asociada al usuario que la crea. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Anotar una incidencia del día, clasificada por tipo de incidencia y motivo.</li>
+                    <li>Indicar a quién afecta: un trabajador, un vehículo o una base.</li>
+                    <li>Relacionar la anotación con un servicio concreto.</li>
+                    <li>Marcar las anotaciones que deben formar parte del informe de calidad.</li>
+                    <li>Seguir el estado de cada anotación: Registrado, Pendiente o Subsanado.</li>
+                    <li>Buscar anotaciones anteriores por fecha, incidencia, descripción o marca de calidad, e imprimirlas.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan los coordinadores y los responsables de sala para dejar constancia de lo que ocurre durante el turno (por ejemplo, una avería o un problema con un trabajador).</li>
+                    <li>Los registros se pueden consultar también desde -Reclamaciones- y desde -Incidencias trabajador-: en esas ventanas, el campo N.Registro diario guarda el número de la anotación relacionada y, con doble clic, abre esta ventana.</li>
+                </ul>
+
+                <h2>Antes de crear / Relaciones con otras ventanas</h2>
+
+                <p>Datos que esta ventana utiliza (deben existir antes):</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Incidencias-</td>
+                            <td>Tipos de incidencia con los que se clasifica cada anotación (código de 3 caracteres). En cada incidencia se puede indicar un email al que avisar.</td>
+                        </tr>
+                        <tr>
+                            <td>-Motivos de incidencias-</td>
+                            <td>Motivos que detallan la incidencia. Cada motivo está asociado a una incidencia.</td>
+                        </tr>
+                        <tr>
+                            <td>-Trabajadores-</td>
+                            <td>Trabajador al que afecta la anotación.</td>
+                        </tr>
+                        <tr>
+                            <td>-Vehículos-</td>
+                            <td>Vehículo al que afecta la anotación. Al elegirlo, GAM propone su base.</td>
+                        </tr>
+                        <tr>
+                            <td>-Bases-</td>
+                            <td>Base a la que afecta la anotación.</td>
+                        </tr>
+                        <tr>
+                            <td>-E-mails Web-</td>
+                            <td>Contiene el E-mail Registro diario, la dirección general a la que se envían los avisos.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas que usan los registros creados aquí:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>—</td>
+                            <td>-Reclamaciones-</td>
+                            <td>Relaciona una reclamación con su anotación del registro diario.</td>
+                        </tr>
+                        <tr>
+                            <td>—</td>
+                            <td>-Incidencias trabajador-</td>
+                            <td>Relaciona una incidencia de un trabajador con su anotación del registro diario.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <h3>Zona de selección</h3>
+
+                <p>En la parte superior derecha se indican los criterios para buscar anotaciones. Al abrir la ventana aparecen precargadas las fechas de ayer a mañana.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha registro</td>
+                            <td>Intervalo de fechas (desde / hasta) de las anotaciones que se quieren ver. Mientras se está dando de alta una anotación, estas fechas no se pueden cambiar.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Texto que debe contener la anotación.</td>
+                        </tr>
+                        <tr>
+                            <td>Incidencia</td>
+                            <td>Código de la incidencia (3 caracteres).</td>
+                        </tr>
+                        <tr>
+                            <td>Informe Calidad</td>
+                            <td>Filtra por la marca de informe de calidad. Funciona como selector de tres estados (ver nota).</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>El literal Informe Calidad del filtro tiene tres estados. En gris (por defecto) no filtra; con clic derecho sobre el texto pasa a negrita: en negrita y sin marcar muestra solo las anotaciones que no son de calidad, y en negrita y marcado solo las que sí lo son.</p>
                 </div>
-                        <!-- GAM:FIN:coord-422-registro-diario -->
+
+                <p>La lista muestra, por cada anotación, la Fecha (de alta), la Incidencia (primera línea del texto de la descripción) y el Estado. Haga clic en el título de una columna para ordenar por ella.</p>
+
+                <h3>Datos de la anotación</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>N.Registro</td>
+                            <td>Número interno de la anotación. Solo lectura, lo asigna GAM al crearla. Es el número que se indica en otras ventanas para relacionarlas con esta anotación.</td>
+                        </tr>
+                        <tr>
+                            <td>Estado</td>
+                            <td>Situación de la anotación: Registrado, Pendiente o Subsanado. Al crearla, GAM la pone en Registrado.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha alta</td>
+                            <td>Fecha y hora en que se creó la anotación. Solo lectura, la pone GAM.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha registro</td>
+                            <td>Fecha y hora del hecho que se anota. GAM propone la fecha y hora actuales. Solo la puede modificar el usuario que creó la anotación.</td>
+                        </tr>
+                        <tr>
+                            <td>Informe Calidad</td>
+                            <td>Márquelo si la anotación debe incluirse en el informe de calidad.</td>
+                        </tr>
+                        <tr>
+                            <td>Incidencia</td>
+                            <td>Tipo de incidencia, elegido entre las dadas de alta en -Incidencias-.</td>
+                        </tr>
+                        <tr>
+                            <td>Motivo</td>
+                            <td>Motivo de la incidencia, elegido entre los de -Motivos de incidencias-.</td>
+                        </tr>
+                        <tr>
+                            <td>Afecta a … Trabajador</td>
+                            <td>Trabajador al que afecta la anotación.</td>
+                        </tr>
+                        <tr>
+                            <td>Afecta a … Vehículo</td>
+                            <td>Vehículo al que afecta. Al salir del campo, GAM rellena la Base con la base del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Afecta a … Base</td>
+                            <td>Base a la que afecta.</td>
+                        </tr>
+                        <tr>
+                            <td>Operador alta</td>
+                            <td>Usuario que creó la anotación. Solo lectura, lo pone GAM.</td>
+                        </tr>
+                        <tr>
+                            <td>Servicio</td>
+                            <td>Número del servicio relacionado con la anotación, si lo hay.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Texto libre con el detalle de lo ocurrido. La primera línea es la que se ve en la lista.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Aviso por email al grabar</h3>
+
+                <p>En algunas instalaciones, al grabar una anotación GAM envía automáticamente un email con sus datos: incidencia, fecha del registro, usuario, estado, trabajador, vehículo y descripción. En unas empresas se envía con cualquier incidencia y en otras solo con determinados tipos de incidencia.</p>
+
+                <p>El email se envía a la dirección indicada en la ficha de la incidencia (-Incidencias-). Si la incidencia no tiene email, se usa el E-mail Registro diario de -E-mails Web-.</p>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Si su empresa tiene activado el aviso por email, revise la Incidencia antes de grabar: según el tipo elegido, el aviso se envía o no, y llega a una dirección u otra.</p>
+                </div>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Crea una anotación nueva con la fecha y hora actuales, el estado Registrado y su usuario como operador.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Guarda la anotación y, si su empresa lo tiene configurado, envía el aviso por email.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Borrar</td>
+                            <td>F4. Elimina la anotación seleccionada.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime las anotaciones seleccionadas.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Seleccionar</td>
+                            <td>F7. Aplica los criterios de la zona de selección y carga la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Cerrar</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Anotar una incidencia en el registro diario</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2). GAM rellena la fecha de alta, la fecha de registro, el estado y el operador.</li>
+                    <li>Si el hecho ocurrió en otro momento, corrija la Fecha registro.</li>
+                    <li>Elija la Incidencia y, si procede, el Motivo.</li>
+                    <li>Indique a quién afecta: Trabajador, Vehículo o Base. Al indicar el vehículo, GAM propone su base.</li>
+                    <li>Si la anotación tiene que ver con un servicio, escriba su número en Servicio.</li>
+                    <li>Escriba el detalle en la Descripción. Procure que la primera línea resuma el hecho, porque es la que aparece en la lista.</li>
+                    <li>Marque Informe Calidad si debe incluirse en ese informe.</li>
+                    <li>Pulse Grabar (F5).</li>
+                </ul>
+
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Cerrar una anotación pendiente</p>
+                <ul>
+                    <li>Seleccione las fechas, o la incidencia, y pulse Seleccionar (F7).</li>
+                    <li>Elija la anotación en la lista.</li>
+                    <li>Cambie el Estado a Pendiente o Subsanado, según corresponda, y complete la Descripción si hace falta.</li>
+                    <li>Pulse Grabar (F5).</li>
+                </ul>
+
+                </div>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Para grabar es obligatoria la fecha de la anotación. Según la configuración de su empresa, también pueden ser obligatorias la Incidencia y la Descripción. Si falta alguna, GAM muestra "Faltan datos por rellenar", sitúa el cursor en el campo y no graba.</p>
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se crean tipos de incidencia ni motivos: se dan de alta en -Incidencias- y -Motivos de incidencias-.</li>
+                    <li>No se gestionan las reclamaciones de pacientes ni las sanciones a trabajadores: se hace en -Reclamaciones- e -Incidencias trabajador-, que pueden relacionarse con una anotación de este registro.</li>
+                    <li>No se modifica el servicio relacionado: se hace en -Mantenimiento de Servicios-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>La Fecha alta y el Operador alta los pone GAM y no se pueden cambiar.</li>
+                    <li>La Fecha registro solo la puede modificar el usuario que creó la anotación.</li>
+                    <li>Si su usuario no tiene permiso de modificación, al grabar cambios GAM muestra "No tiene permiso para modificar" y los descarta.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Para dar de alta y modificar anotaciones, su usuario necesita permiso sobre esta ventana. Si al grabar aparece "No tiene permiso para modificar", consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Casos de uso comunes</h2>
+
+                <h3>Avería de un vehículo durante el turno</h3>
+
+                <p>Una dotación avisa de que su vehículo tiene una avería. El coordinador crea una anotación, elige la incidencia correspondiente, indica el vehículo (GAM completa la base) y describe lo ocurrido. Más adelante, cambia el Estado de la anotación según su situación (Pendiente o Subsanado) y graba.</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Por qué no puedo cambiar la Fecha registro?</p>
+
+                <p>Porque solo la puede modificar el usuario que creó la anotación.</p>
+
+                <p>¿Qué texto aparece en la columna Incidencia de la lista?</p>
+
+                <p>La primera línea de la Descripción. Por eso conviene que esa primera línea resuma el hecho.</p>
+
+                <p>He grabado una anotación y alguien ha recibido un email. ¿Es normal?</p>
+
+                <p>Sí, si su empresa tiene activado el aviso por email del registro diario. Se envía a la dirección de la incidencia o, si no tiene, a la de -E-mails Web-.</p>
+
+                <p>Me sale "Faltan datos por rellenar".</p>
+
+                <p>Falta la fecha o, según la configuración de su empresa, la Incidencia o la Descripción. GAM sitúa el cursor en el campo que falta.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Incidencias- · -Motivos de incidencias- · -Trabajadores- · -Vehículos- · -Bases- · -E-mails Web- · -Reclamaciones- · -Incidencias trabajador- · -Mantenimiento de Servicios-</p>
+            <!-- GAM:FIN:coord-422-registro-diario -->
             </section>
 
 <section class="content-section" id="content-coord-423-registro-de-caja">
             <!-- GAM:INICIO:coord-423-registro-de-caja -->
-                <h1>Registro de Caja</h1>
-                <div class="construction">
-                    <h3>🔲 Registro de Caja <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>COORDINACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Registro de Caja</h1>
+
+                <figure>
+                    <img src="assets/capturas/0423 - Registro_de_caja.png" alt="0423 - Registro_de_caja.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Caja</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Registra los movimientos de dinero de una caja: entradas, salidas, regularizaciones y cambios de turno. Cada movimiento queda fechado y asociado al usuario que lo crea, y GAM calcula el saldo. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Anotar un movimiento de caja con su tipo, concepto e importe.</li>
+                    <li>Relacionar el movimiento con un trabajador, un vehículo y una empresa, y añadir una referencia y observaciones.</li>
+                    <li>Consultar los movimientos de un periodo, filtrados por concepto, empresa o referencia.</li>
+                    <li>Ver el saldo de la caja.</li>
+                    <li>Imprimir los movimientos seleccionados.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>Se usa para anotar y consultar los movimientos de dinero de la caja y conocer su saldo en una fecha.</li>
+                    <li>La utilizan los usuarios que su empresa haya autorizado para llevar la caja.</li>
+                </ul>
+
+                <h2>Antes de crear / Relaciones con otras ventanas</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Conceptos de caja-</td>
+                            <td>Conceptos con los que se clasifica cada movimiento. Hay que darlos de alta antes.</td>
+                        </tr>
+                        <tr>
+                            <td>-Trabajadores-</td>
+                            <td>Trabajador relacionado con el movimiento.</td>
+                        </tr>
+                        <tr>
+                            <td>-Vehículos-</td>
+                            <td>Vehículo relacionado con el movimiento.</td>
+                        </tr>
+                        <tr>
+                            <td>-Empresas-</td>
+                            <td>Empresa a la que pertenece el movimiento. El saldo se calcula por empresa.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <h3>Zona de selección</h3>
+
+                <p>En la parte superior derecha se indican los criterios para buscar movimientos. Al abrir la ventana aparecen precargadas las fechas de ayer a mañana.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Intervalo de fechas (desde / hasta) de los movimientos que se quieren ver.</td>
+                        </tr>
+                        <tr>
+                            <td>Concepto caja</td>
+                            <td>Muestra solo los movimientos de ese concepto.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa</td>
+                            <td>Muestra solo los movimientos de esa empresa. También determina de qué empresa se calcula el saldo.</td>
+                        </tr>
+                        <tr>
+                            <td>Referencia</td>
+                            <td>Texto de la referencia del movimiento.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>La lista muestra, por cada movimiento, la Fecha, el Importe, el Tipo y el concepto de caja. Haga clic en el título de una columna para ordenar por ella.</p>
+
+                <h3>Datos del movimiento</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Fecha y hora del movimiento. Al crear un movimiento, GAM pone la fecha y hora actuales.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo registro</td>
+                            <td>Tipo de movimiento: Entra dinero, Sale dinero, Otros, Regulariza o Cambio turno. Al crear un movimiento, GAM propone Sale dinero.</td>
+                        </tr>
+                        <tr>
+                            <td>Concepto caja</td>
+                            <td>Concepto del movimiento, elegido entre los de -Conceptos de caja-.</td>
+                        </tr>
+                        <tr>
+                            <td>Importe</td>
+                            <td>Importe del movimiento. Al salir del campo, GAM recalcula el saldo.</td>
+                        </tr>
+                        <tr>
+                            <td>Observaciones</td>
+                            <td>Texto libre con el detalle del movimiento.</td>
+                        </tr>
+                        <tr>
+                            <td>Referencia</td>
+                            <td>Referencia libre del movimiento.</td>
+                        </tr>
+                        <tr>
+                            <td>Trabajador</td>
+                            <td>Trabajador relacionado con el movimiento.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo relacionado con el movimiento.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa</td>
+                            <td>Empresa a la que pertenece el movimiento.</td>
+                        </tr>
+                        <tr>
+                            <td>Usuario alta</td>
+                            <td>Usuario que creó el movimiento. Lo pone GAM al crearlo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Saldo</h3>
+
+                <p>En la parte inferior derecha aparece el Saldo. Es de solo lectura: lo calcula GAM con los movimientos registrados hasta la fecha final de la zona de selección y para la empresa indicada en el filtro. Se actualiza al cambiar un importe y al refrescar la lista.</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Para conocer el saldo de una empresa, indique esa empresa en la zona de selección y, como fecha final, el día hasta el que quiere el saldo.</p>
                 </div>
-                        <!-- GAM:FIN:coord-423-registro-de-caja -->
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Crea un movimiento nuevo con la fecha y hora actuales, el tipo Sale dinero y su usuario. El cursor se sitúa en Tipo registro.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Guarda el movimiento.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Borrar</td>
+                            <td>F4. Elimina el movimiento seleccionado.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime los movimientos seleccionados.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Seleccionar</td>
+                            <td>F7. Aplica los criterios de la zona de selección, carga la lista y recalcula el saldo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Cerrar</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Registrar un movimiento de caja</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2). GAM rellena la fecha, el tipo Sale dinero y el usuario.</li>
+                    <li>Cambie el Tipo registro si no es una salida (Entra dinero, Otros, Regulariza o Cambio turno).</li>
+                    <li>Elija el Concepto caja.</li>
+                    <li>Escriba el Importe.</li>
+                    <li>Complete, si procede, la Referencia, el Trabajador, el Vehículo y la Empresa.</li>
+                    <li>Añada las Observaciones que necesite.</li>
+                    <li>Pulse Grabar (F5).</li>
+                </ul>
+
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Consultar el saldo de la caja</p>
+                <ul>
+                    <li>En la zona de selección, indique la Empresa y el intervalo de fechas. La fecha final es la fecha hasta la que se calcula el saldo.</li>
+                    <li>Si quiere ver solo un tipo de gasto o ingreso, indique el Concepto caja.</li>
+                    <li>Pulse Seleccionar (F7). La lista muestra los movimientos y el Saldo se actualiza.</li>
+                </ul>
+
+                </div>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Revise el Tipo registro antes de grabar: al crear un movimiento, GAM propone siempre Sale dinero.</p>
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se crean los conceptos de caja: se dan de alta en -Conceptos de caja-.</li>
+                    <li>No se facturan ni se cobran servicios: eso se hace en el módulo de Facturación.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>El Saldo depende de los filtros: se calcula hasta la fecha final y para la empresa de la zona de selección.</li>
+                    <li>La fecha y el usuario de alta los pone GAM al crear el movimiento.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, es posible que su usuario no tenga permiso sobre esta ventana. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Por qué el saldo no coincide con lo que veo en la lista?</p>
+
+                <p>Porque el saldo no se calcula a partir de la lista: GAM lo obtiene con la fecha final y la empresa de la zona de selección. El concepto y la referencia del filtro no intervienen en el saldo.</p>
+
+                <p>¿Por qué todos los movimientos nuevos aparecen como Sale dinero?</p>
+
+                <p>Es el tipo que GAM propone al crear un movimiento. Cámbielo antes de grabar si corresponde a otro tipo.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Conceptos de caja- · -Trabajadores- · -Vehículos- · -Empresas-</p>
+            <!-- GAM:FIN:coord-423-registro-de-caja -->
             </section>
 
 <section class="content-section" id="content-coord-424-inicio-final-de-turno-terminal">
             <!-- GAM:INICIO:coord-424-inicio-final-de-turno-terminal -->
-                <h1>inicio/final de turno TERMINAL</h1>
-                <div class="construction">
-                    <h3>🔲 inicio/final de turno TERMINAL <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>COORDINACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Inicio/final de turno TERMINAL</h1>
+
+                <figure>
+                    <img src="assets/capturas/0424 - Inicio_final_turno_terminal.png" alt="0424 - Inicio_final_turno_terminal.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Adjudicar/Finalizar turno TERMINAL</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Registra desde la oficina el inicio o el final de turno de una dotación como si lo hubiera hecho desde el terminal del vehículo. Se usa cuando la dotación no ha podido fichar desde GamDroid (terminal sin batería, sin cobertura, olvido…). Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Indicar el vehículo y la dotación (TES conductor y/o TES ayudante) que inician o terminan el turno.</li>
+                    <li>Elegir si se registra un inicio o un final de turno.</li>
+                    <li>Ajustar la fecha y la hora del fichaje, que se propone con la fecha y hora actuales.</li>
+                    <li>Al iniciar turno, asignar la dotación al vehículo; al finalizarlo, liberarla.</li>
+                </ul>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>El registro queda guardado igual que si lo hubiera enviado el terminal, pero no cierra la sesión en GamDroid: si la dotación sigue conectada, su sesión en el terminal continúa abierta.</p>
                 </div>
-                        <!-- GAM:FIN:coord-424-inicio-final-de-turno-terminal -->
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan los coordinadores y el personal de sala cuando una dotación llama porque no puede iniciar o cerrar su turno desde el terminal.</li>
+                    <li>Se abre desde el menú Coordinación o desde -Adjudicación de Servicios-, con el clic derecho sobre el icono de fichaje manual (con el clic izquierdo se abre -Inicio Final de Turno Base-).</li>
+                    <li>El fichaje registrado aquí se consulta después en -Histórico Entrada Salida Terminal-.</li>
+                </ul>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Para registrar el turno en el sistema central (control de presencia de la base), sin simular el terminal, utilice -Inicio Final de Turno Base-.</p>
+                </div>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Datos que esta ventana aprovecha (deben existir antes):</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Vehículos-</td>
+                            <td>El vehículo es obligatorio y se elige de la lista de vehículos dados de alta.</td>
+                        </tr>
+                        <tr>
+                            <td>-Personal-</td>
+                            <td>El TES conductor y el TES ayudante se eligen entre el personal dado de alta.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas que usan el fichaje registrado aquí:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Adjudicación de Servicios-</td>
+                            <td>Muestra los vehículos que han iniciado turno, desde la base o desde el terminal.</td>
+                        </tr>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Histórico Entrada Salida Terminal-</td>
+                            <td>Consulta los inicios y finales de turno registrados desde el terminal o desde esta ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La ventana es un formulario sencillo de una sola zona.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo que inicia o termina el turno. Obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>TES Conductor</td>
+                            <td>Conductor de la dotación. Debe indicar al menos el conductor o el ayudante.</td>
+                        </tr>
+                        <tr>
+                            <td>TES Ayudante</td>
+                            <td>Ayudante de la dotación. Debe indicar al menos el conductor o el ayudante.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha/hora</td>
+                            <td>Fecha y hora con las que se registra el fichaje. Al abrir la ventana se propone la fecha y hora actuales; puede cambiarla si el inicio o el final se produjo antes.</td>
+                        </tr>
+                        <tr>
+                            <td>Inicio / Final</td>
+                            <td>Indica qué se registra. Por defecto está marcado Inicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Delegación</td>
+                            <td>Delegación del fichaje, en instalaciones que trabajan con delegaciones. Si su usuario trabaja desde la central, es obligatorio indicarla.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Control del último fichaje del vehículo</h3>
+
+                <p>Antes de registrar, GAM comprueba cuál fue el último fichaje de turno de ese vehículo:</p>
+
+                <ul>
+                    <li>Si marca Inicio y el vehículo ya tiene un turno iniciado sin cerrar, GAM avisa «Este vehículo no ha cerrado turno» y no registra nada.</li>
+                    <li>Si marca Final y el vehículo no tiene ningún turno iniciado, GAM avisa «Este vehículo no ha iniciado turno» y no registra nada.</li>
+                </ul>
+
+                <h3>Asignación de la dotación al vehículo</h3>
+
+                <ul>
+                    <li>Inicio: el conductor y/o el ayudante indicados quedan asignados al vehículo.</li>
+                    <li>Final: el conductor y/o el ayudante dejan de estar asignados al vehículo.</li>
+                </ul>
+
+                <p>Se registra un fichaje por cada persona indicada (uno para el conductor y otro para el ayudante).</p>
+
+                <h3>Final de turno con servicios adjudicados</h3>
+
+                <p>Al registrar un final de turno, si el vehículo todavía tiene servicios adjudicados, GAM pregunta «Vehículo con servicios adjudicados, quiere continuar?». Si responde que no, no se envía el aviso al terminal.</p>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Revise en -Adjudicación de Servicios- los servicios adjudicados del vehículo antes de registrar el final de turno: GAM hace la pregunta cuando el final del conductor ya se ha registrado, y responder que no no lo anula.</p>
+                </div>
+
+                <h3>Aviso al terminal al finalizar</h3>
+
+                <p>Al registrar un final de turno, GAM envía un mensaje al terminal del vehículo para cada persona: «En breve se cerrará el turno de la dotación: \&lt;nombre&gt;».</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_Fichaje.png" alt="icon_Fichaje.png" class="icon-inline"></td>
+                            <td>Fichaje manual (en -Adjudicación de Servicios-)</td>
+                            <td>Clic izquierdo: abre -Inicio Final de Turno Base-. Clic derecho: abre esta ventana.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_ejecutar.png" alt="icon_ejecutar.png" class="icon-inline"></td>
+                            <td>Ejecutar</td>
+                            <td>Registra el inicio o el final de turno con los datos indicados. Si todo es correcto, la ventana se cierra sola.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana sin registrar nada.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Registrar el inicio de turno de una dotación desde la oficina</p>
+                <ul>
+                    <li>Abra la ventana desde el menú Coordinación o con clic derecho sobre el icono de fichaje manual de -Adjudicación de Servicios-.</li>
+                    <li>Indique el Vehículo.</li>
+                    <li>Indique el TES Conductor y/o el TES Ayudante.</li>
+                    <li>Deje marcado Inicio.</li>
+                    <li>Revise la Fecha/hora: si la dotación empezó antes, ajústela a la hora real de inicio.</li>
+                    <li>Pulse Ejecutar.</li>
+                </ul>
+
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Registrar el final de turno de una dotación desde la oficina</p>
+                <ul>
+                    <li>Indique el Vehículo y la dotación que termina.</li>
+                    <li>Marque Final y revise la Fecha/hora.</li>
+                    <li>Pulse Ejecutar.</li>
+                    <li>Si GAM pregunta «Vehículo con servicios adjudicados, quiere continuar?», compruebe primero los servicios pendientes del vehículo.</li>
+                </ul>
+
+                </div>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Para registrar es obligatorio el Vehículo y al menos un miembro de la dotación (conductor o ayudante). Si falta la dotación, GAM muestra «Faltan datos por rellenar». Si falta el vehículo, GAM avisa y sitúa el cursor en ese campo.</p>
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se cierra la sesión de la dotación en GamDroid.</li>
+                    <li>No se registra el turno en el control de presencia de la base: eso se hace en -Inicio Final de Turno Base-.</li>
+                    <li>No se corrigen fichajes ya registrados: se consultan en -Histórico Entrada Salida Terminal-.</li>
+                    <li>No se adjudican ni finalizan servicios: eso se hace en -Adjudicación de Servicios-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>El fichaje se registra con la fecha y hora del campo Fecha/hora, no con la hora a la que se pulsa Ejecutar.</li>
+                    <li>Use esta ventana solo cuando la dotación no haya podido fichar desde el terminal, para no duplicar registros.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir la ventana o el icono aparece desactivado, es posible que su usuario no tenga permiso. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Casos de uso comunes</h2>
+
+                <h3>El terminal de la ambulancia no enciende al empezar el turno</h3>
+
+                <p>La dotación llama a la sala: el terminal no arranca. El coordinador abre la ventana con clic derecho sobre el icono de fichaje manual, indica el vehículo, el conductor y el ayudante, deja marcado Inicio, ajusta la hora a la de inicio real y pulsa Ejecutar. El vehículo queda con turno iniciado y la dotación asignada.</p>
+
+                <h3>La dotación olvidó cerrar el turno</h3>
+
+                <p>Al día siguiente se detecta que un vehículo sigue con el turno abierto. El coordinador indica el vehículo y la dotación, marca Final, pone la hora real de final y pulsa Ejecutar.</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Qué diferencia hay entre esta ventana y -Inicio Final de Turno Base-?</p>
+
+                <p>Esta ventana registra el fichaje como si se hubiera hecho desde el terminal. -Inicio Final de Turno Base- lo registra en el sistema central (control de presencia de la base).</p>
+
+                <p>Me sale «Este vehículo no ha cerrado turno».</p>
+
+                <p>El vehículo ya tiene un turno iniciado. Si lo que quiere es cerrarlo, marque Final.</p>
+
+                <p>Me sale «Este vehículo no ha iniciado turno».</p>
+
+                <p>Ha marcado Final, pero el vehículo no tiene ningún turno iniciado. Compruebe el vehículo o marque Inicio.</p>
+
+                <p>¿Puedo fichar con una hora anterior a la actual?</p>
+
+                <p>Sí. Cambie la Fecha/hora antes de pulsar Ejecutar.</p>
+
+                <p>¿La dotación tiene que volver a entrar en GamDroid?</p>
+
+                <p>No. Esta ventana no cierra la sesión en GamDroid.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Inicio Final de Turno Base- · -Adjudicación de Servicios- · -Histórico Entrada Salida Terminal- · -Vehículos- · -Personal-</p>
+            <!-- GAM:FIN:coord-424-inicio-final-de-turno-terminal -->
             </section>
 
 <section class="content-section" id="content-coord-425-inicio-final-de-turno-base">
             <!-- GAM:INICIO:coord-425-inicio-final-de-turno-base -->
-                <h1>inicio/final de turno BASE</h1>
-                <div class="construction">
-                    <h3>🔲 inicio/final de turno BASE <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>COORDINACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Inicio/final de turno BASE</h1>
+
+                <figure>
+                    <img src="assets/capturas/0425 - Inicio_final_turno_base.png" alt="0425 - Inicio_final_turno_base.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Adjudicar/Finalizar turno BASE</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Registra en el sistema central el inicio o el final de turno de la dotación de un vehículo (fichaje de base). Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Elegir el vehículo y ver la dotación que tiene asignada en ese momento.</li>
+                    <li>Indicar o cambiar los miembros de la dotación: TES conductor, TES ayudante, médico y DUE.</li>
+                    <li>Consultar el último movimiento (entrada o salida) de cada persona antes de registrar.</li>
+                    <li>Registrar la entrada o la salida de cada persona con la fecha y hora indicadas.</li>
+                    <li>Asignar la dotación al vehículo al iniciar el turno y liberarla al finalizarlo.</li>
+                </ul>
+
+                <p>GAM decide por sí mismo si lo que se registra es un inicio o un final: si el último movimiento de la persona fue una entrada, registra una salida, y al revés.</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>A diferencia de -Inicio Final de Turno Terminal-, esta ventana no simula un fichaje del terminal: registra el movimiento en el control de presencia del sistema central.</p>
                 </div>
-                        <!-- GAM:FIN:coord-425-inicio-final-de-turno-base -->
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan los coordinadores y el personal de sala para fichar el inicio o el final de turno de las dotaciones desde la oficina.</li>
+                    <li>Se abre desde el menú Coordinación, desde -Adjudicación de Servicios- con el clic izquierdo sobre el icono de fichaje manual (con el clic derecho se abre -Inicio Final de Turno Terminal-) y, en el módulo RRHH, con clic derecho desde -Histórico entrada/salida base-.</li>
+                    <li>Los movimientos registrados aquí se consultan en -Histórico entrada/salida base- y desde el cuadrante (-Cuadrante Dotación-, opción «ver fichajes de base»).</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Datos que esta ventana aprovecha (deben existir antes):</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Vehículos-</td>
+                            <td>El vehículo es obligatorio. Al elegirlo, GAM carga la dotación que tiene asignada.</td>
+                        </tr>
+                        <tr>
+                            <td>-Personal-</td>
+                            <td>El conductor, el ayudante, el médico y el DUE se eligen entre el personal dado de alta.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas que usan los movimientos registrados aquí:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Adjudicación de Servicios-</td>
+                            <td>Muestra los vehículos que han iniciado turno, desde la base o desde el terminal.</td>
+                        </tr>
+                        <tr>
+                            <td>RRHH</td>
+                            <td>-Histórico entrada/salida base-</td>
+                            <td>Consulta y corrige los movimientos de entrada y salida de base.</td>
+                        </tr>
+                        <tr>
+                            <td>Coordinación / RRHH</td>
+                            <td>-Cuadrante Dotación-</td>
+                            <td>Desde su menú contextual (opción «ver fichajes de base») abre los fichajes de base del trabajador.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo de la dotación. Obligatorio. Al salir del campo, si el vehículo tiene dotación asignada, GAM rellena automáticamente el conductor, el ayudante, el médico y el DUE y sitúa el cursor en la fecha.</td>
+                        </tr>
+                        <tr>
+                            <td>TES Conductor</td>
+                            <td>Conductor de la dotación.</td>
+                        </tr>
+                        <tr>
+                            <td>TES Ayudante</td>
+                            <td>Ayudante de la dotación.</td>
+                        </tr>
+                        <tr>
+                            <td>Médico</td>
+                            <td>Médico de la dotación, si lo lleva.</td>
+                        </tr>
+                        <tr>
+                            <td>DUE</td>
+                            <td>Enfermero/a de la dotación, si lo lleva.</td>
+                        </tr>
+                        <tr>
+                            <td>Último movimiento</td>
+                            <td>Solo lectura. Para cada persona muestra E (entrada) o S (salida), seguido del vehículo entre los signos \&lt; &gt; y la fecha y hora de su último movimiento. Si la persona no tiene ningún movimiento, aparece un guion.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha/hora</td>
+                            <td>Fecha y hora con las que se registra el movimiento. Se propone la fecha y hora actuales y se puede cambiar. Solo aparece cuando hay alguna persona indicada.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Debe indicar al menos una persona de la dotación.</p>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Inicio o final automático</h3>
+
+                <p>No hay que elegir si es un inicio o un final. Para cada persona, GAM mira su último movimiento:</p>
+
+                <ul>
+                    <li>Si fue una entrada (E), registra una salida: final de turno.</li>
+                    <li>Si fue una salida (S) o no tiene movimientos, registra una entrada: inicio de turno.</li>
+                </ul>
+
+                <h3>Asignación de la dotación al vehículo</h3>
+
+                <ul>
+                    <li>Al registrar una entrada, la persona queda asignada al vehículo en su puesto (conductor, ayudante, médico o DUE).</li>
+                    <li>Al registrar una salida, la persona deja de estar asignada al vehículo.</li>
+                </ul>
+
+                <h3>Control de dotación duplicada</h3>
+
+                <p>Al indicar el conductor o el ayudante, GAM comprueba si esa persona ya está asignada a otro vehículo. Si lo está, muestra «Dotación duplicada:» con el código del otro vehículo, borra el campo y no deja continuar con esa persona.</p>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Una persona no puede estar asignada a dos vehículos a la vez. Si tiene que cambiar de vehículo, registre primero su salida en el vehículo anterior.</p>
+                </div>
+
+                <h3>Control de fecha</h3>
+
+                <p>La fecha y hora del movimiento no puede ser anterior al último movimiento de esa persona. Si lo es, GAM avisa «La fecha es inferior al último movimiento de la dotación» y sitúa el cursor en la fecha.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_Fichaje.png" alt="icon_Fichaje.png" class="icon-inline"></td>
+                            <td>Fichaje manual (en -Adjudicación de Servicios-)</td>
+                            <td>Clic izquierdo: abre esta ventana. Clic derecho: abre -Inicio Final de Turno Terminal-.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_ejecutar.png" alt="icon_ejecutar.png" class="icon-inline"></td>
+                            <td>Ejecutar</td>
+                            <td>Registra la entrada o la salida de cada persona indicada. Si todo es correcto, la ventana se cierra sola.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana sin registrar nada.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Iniciar el turno de una dotación desde la base</p>
+                <ul>
+                    <li>Abra la ventana desde el menú Coordinación o con clic izquierdo sobre el icono de fichaje manual de -Adjudicación de Servicios-.</li>
+                    <li>Indique el Vehículo.</li>
+                    <li>Indique el TES Conductor y el TES Ayudante y, si van, el Médico y el DUE.</li>
+                    <li>Revise en Último movimiento que la última acción de cada persona fue una salida (S) o que no tiene movimientos: así GAM registrará una entrada.</li>
+                    <li>Revise la Fecha/hora y ajústela si el turno empezó antes.</li>
+                    <li>Pulse Ejecutar.</li>
+                </ul>
+
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Finalizar el turno de una dotación desde la base</p>
+                <ul>
+                    <li>Indique el Vehículo: GAM carga la dotación que tiene asignada.</li>
+                    <li>Revise en Último movimiento que cada persona tiene una entrada (E): GAM registrará la salida.</li>
+                    <li>Revise la Fecha/hora y pulse Ejecutar.</li>
+                </ul>
+
+                </div>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Para registrar es obligatorio el Vehículo y al menos una persona de la dotación. Si falta el vehículo, GAM avisa y sitúa el cursor en ese campo; si no hay ninguna persona, muestra «Faltan datos por rellenar».</p>
+                </div>
+
+                <h2>Acciones habituales</h2>
+
+                <ul>
+                    <li>Consultar la dotación de un vehículo: indique el vehículo y salga del campo; GAM muestra la dotación asignada y el último movimiento de cada persona. Si no quiere registrar nada, salga con F12.</li>
+                    <li>Corregir un movimiento ya registrado: se hace en -Histórico entrada/salida base-.</li>
+                </ul>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se simula un fichaje del terminal: para eso está -Inicio Final de Turno Terminal-.</li>
+                    <li>No se modifican ni borran movimientos ya registrados.</li>
+                    <li>No se planifica el turno teórico de la dotación: eso se hace en el cuadrante.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Revise siempre la columna Último movimiento antes de pulsar Ejecutar: indica si GAM va a registrar una entrada o una salida.</li>
+                    <li>El movimiento se registra con la fecha y hora del campo Fecha/hora.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir la ventana o el icono aparece desactivado, es posible que su usuario no tenga permiso. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Casos de uso comunes</h2>
+
+                <h3>Cambio de turno en la base</h3>
+
+                <p>Llega el turno de tarde. El coordinador finaliza el turno de la dotación de mañana: indica el vehículo, GAM carga a conductor y ayudante con último movimiento E, y pulsa Ejecutar. Después vuelve a abrir la ventana, indica el mismo vehículo y la dotación de tarde (último movimiento S) y pulsa Ejecutar para iniciar su turno.</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Dónde elijo si es inicio o final?</p>
+
+                <p>No se elige. GAM lo decide para cada persona según su último movimiento: si fue entrada, registra salida, y al revés.</p>
+
+                <p>Me sale «Dotación duplicada».</p>
+
+                <p>La persona está asignada a otro vehículo (aparece su código). Registre primero su salida en ese vehículo.</p>
+
+                <p>Me sale «La fecha es inferior al último movimiento de la dotación».</p>
+
+                <p>La fecha y hora que ha puesto es anterior al último movimiento registrado de esa persona. Revise la fecha o corrija el movimiento anterior en -Histórico entrada/salida base-.</p>
+
+                <p>¿Por qué no veo el campo Fecha/hora?</p>
+
+                <p>Aparece cuando hay al menos una persona de la dotación indicada.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Inicio Final de Turno Terminal- · -Adjudicación de Servicios- · -Histórico entrada/salida base- · -Cuadrante Dotación- · -Vehículos- · -Personal-</p>
+            <!-- GAM:FIN:coord-425-inicio-final-de-turno-base -->
             </section>
 
 <section class="content-section" id="content-coord-426-repaso-situaciones-de-servicios">
             <!-- GAM:INICIO:coord-426-repaso-situaciones-de-servicios -->
-                <h1>Repaso situaciones de Servicios</h1>
-                <div class="construction">
-                    <h3>🔲 Repaso situaciones de Servicios <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>COORDINACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Repaso situaciones de servicios</h1>
+
+                <figure>
+                    <img src="assets/capturas/0426 - Repaso_situaciones_de_servicios (datos).png" alt="0426 - Repaso_situaciones_de_servicios (datos).png" class="screenshot">
+                    <figcaption>Figura 1 - Repaso de situaciones de los servicios</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Permite revisar de forma rápida las situaciones de muchos servicios a la vez. Las situaciones son hasta cinco marcas de revisión que cada empresa define con su propio nombre. Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Seleccionar los servicios de un periodo por estado (pendientes, adjudicados o finalizados), tipo de servicio, lote/mutua, paciente, vehículo y empresa.</li>
+                    <li>Filtrar por si cada situación está marcada o no.</li>
+                    <li>Marcar o desmarcar las situaciones de cada servicio directamente en la lista: el cambio se guarda al momento.</li>
+                    <li>Abrir el servicio o la ficha del paciente con doble clic.</li>
+                    <li>Imprimir la lista.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>Se usa para repasar las situaciones de un conjunto de servicios y marcarlas o desmarcarlas sin abrir cada servicio.</li>
+                    <li>Las mismas situaciones se pueden marcar una a una en -Mantenimiento de Servicios- (pestaña Facturación) y en la -Ficha Programados-; los servicios generados desde una programación heredan sus situaciones.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Datos que hay que tener configurados:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Empresas-</td>
+                            <td>Define el nombre de cada situación. Las situaciones sin nombre no aparecen ni en los filtros ni en la lista.</td>
+                        </tr>
+                        <tr>
+                            <td>-Lotes Mutuas-</td>
+                            <td>Para filtrar por lote/mutua.</td>
+                        </tr>
+                        <tr>
+                            <td>-Vehículos-</td>
+                            <td>Para filtrar por vehículo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas que usan las situaciones:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Mantenimiento de Servicios-</td>
+                            <td>Marca las situaciones de un servicio (pestaña Facturación). Se abre con doble clic.</td>
+                        </tr>
+                        <tr>
+                            <td>Programados</td>
+                            <td>-Ficha Programados-</td>
+                            <td>Marca las situaciones de la programación, que pasan a los servicios generados.</td>
+                        </tr>
+                        <tr>
+                            <td>Programados</td>
+                            <td>-Planificación de Servicios-</td>
+                            <td>Un servicio con la situación 1 marcada aparece bloqueado: "Servicio bloqueado por SITUACIÓN -1-".</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>-Preparar Servicios Facturación Lista Grande- / -Proceso Facturación de Clientes-</td>
+                            <td>Permiten filtrar los servicios por sus situaciones.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <h3>Filtros de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha (desde / hasta)</td>
+                            <td>Periodo por fecha de inicio del servicio. La fecha desde se precarga 31 días antes de hoy.</td>
+                        </tr>
+                        <tr>
+                            <td>Lote/Mútua</td>
+                            <td>Lote/mutua de los servicios.</td>
+                        </tr>
+                        <tr>
+                            <td>Apelli/Nom</td>
+                            <td>Apellidos y nombre del paciente.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehic.Alias</td>
+                            <td>Vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Empreses</td>
+                            <td>Códigos de empresa (3 caracteres). El primero se precarga con la empresa con la que ha entrado en GAM.</td>
+                        </tr>
+                        <tr>
+                            <td>Pendientes / Adjudicados / Finalizados</td>
+                            <td>Estado de los servicios que se quieren repasar (se elige uno).</td>
+                        </tr>
+                        <tr>
+                            <td>Normal / Programado / Colectivo / Urgente / Siniestro</td>
+                            <td>Tipos de servicio que se incluyen. Por defecto, todos.</td>
+                        </tr>
+                        <tr>
+                            <td>Situaciones (1 a 5)</td>
+                            <td>Una casilla por situación, con el nombre que tenga en -Empresas-. Son selectores de tres estados (ver nota).</td>
+                        </tr>
+                        <tr>
+                            <td>Ordre</td>
+                            <td>Orden de la lista: Fecha servicio, Nombre, Dirección origen, Dirección destino, Población origen, Población destino o Vehículo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Las casillas de situación funcionan como selectores de tres estados. En gris (por defecto) no filtran. Con clic derecho sobre el texto pasan a negrita: marcada muestra solo los servicios que tienen esa situación; sin marcar, solo los que no la tienen.</p>
                 </div>
-                        <!-- GAM:FIN:coord-426-repaso-situaciones-de-servicios -->
+
+                <h3>Lista de servicios</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>F.Inicio servicio</td>
+                            <td>Fecha y hora de inicio del servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Paciente</td>
+                            <td>Apellidos y nombre. Doble clic: abre la ficha en -Pacientes-.</td>
+                        </tr>
+                        <tr>
+                            <td>Origen / Población origen</td>
+                            <td>Dirección y población de recogida.</td>
+                        </tr>
+                        <tr>
+                            <td>Destino / Población destino</td>
+                            <td>Dirección y población de destino.</td>
+                        </tr>
+                        <tr>
+                            <td>Situaciones (1 a 5)</td>
+                            <td>Una casilla por situación definida. Marcar o desmarcar guarda el cambio en el servicio al momento.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo asignado.</td>
+                        </tr>
+                        <tr>
+                            <td>Ruta</td>
+                            <td>Ruta del servicio.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Con doble clic sobre la fecha, el origen o el destino se abre el servicio en -Mantenimiento de Servicios-. Al cerrar la ficha (del servicio o del paciente), la lista se vuelve a cargar.</p>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Marcar situaciones desde la lista</h3>
+
+                <p>Cada casilla de situación de la lista se puede marcar o desmarcar directamente. No hace falta grabar: GAM guarda el cambio en el servicio en cuanto sale de la casilla.</p>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Marcar o desmarcar una situación cambia el servicio de forma inmediata. Las situaciones se usan como filtro en las ventanas de facturación y, si la situación 1 está marcada, -Planificación de Servicios- muestra el servicio como bloqueado.</p>
+                </div>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Seleccionar</td>
+                            <td>F7. Carga la lista con los filtros indicados.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Cerrar</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Repasar y marcar como revisados los servicios finalizados</p>
+                <ul>
+                    <li>Indique el periodo en Fecha y elija Finalizados.</li>
+                    <li>Si quiere, filtre por lote/mutua, vehículo o tipo de servicio.</li>
+                    <li>Ponga en negrita y sin marcar la situación que va a repasar para ver solo los servicios que aún no la tienen.</li>
+                    <li>Pulse Seleccionar (F7).</li>
+                    <li>Revise cada servicio (doble clic para abrirlo si necesita comprobar algo) y marque la casilla de la situación en la lista.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se modifican los demás datos del servicio: se hace en -Mantenimiento de Servicios-.</li>
+                    <li>No se cambia el nombre de las situaciones: se define en -Empresas-.</li>
+                    <li>No se factura: las situaciones solo sirven para filtrar en las ventanas de facturación.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Solo se ven las situaciones que tienen nombre en -Empresas-.</li>
+                    <li>Los cambios en las casillas de la lista se guardan al momento, sin pulsar Grabar.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir la ventana o marcar situaciones, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>No veo ninguna casilla de situación.</p>
+
+                <p>Su empresa no tiene nombres de situación definidos en -Empresas-.</p>
+
+                <p>¿Tengo que grabar después de marcar las casillas?</p>
+
+                <p>No. Cada cambio se guarda en el servicio al salir de la casilla.</p>
+
+                <p>¿Por qué solo veo servicios del último mes?</p>
+
+                <p>La fecha desde se precarga 31 días antes de hoy. Cámbiela y vuelva a seleccionar.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Mantenimiento de Servicios- · -Ficha Programados- · -Planificación de Servicios- · -Empresas- · -Preparar Servicios Facturación Lista Grande- · -Proceso Facturación de Clientes-</p>
+            <!-- GAM:FIN:coord-426-repaso-situaciones-de-servicios -->
             </section>
 
 <section class="content-section" id="content-coord-427-viajes-segun-inicio-origen-destino">
             <!-- GAM:INICIO:coord-427-viajes-segun-inicio-origen-destino -->
-                <h1>Viajes según inicio origen/Destino</h1>
-                <div class="construction">
-                    <h3>🔲 Viajes según inicio origen/Destino <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>COORDINACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Viajes según inicio origen destino</h1>
+
+                <figure>
+                    <img src="assets/capturas/0427 - Viajes_segun_origen_destino.png" alt="0427 - Viajes_segun_origen_destino.png" class="screenshot">
+                    <figcaption>Figura 1 - Viajes según origen/destino</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Permite consultar los viajes: grupos de servicios que un mismo vehículo hace seguidos, con un mismo número de viaje. Para cada viaje muestra el vehículo, la dotación, las direcciones de inicio y final, los kilómetros, los minutos y el detalle de cada parada. Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Buscar viajes por número, periodo, vehículo y dirección de origen o de destino.</li>
+                    <li>Ver solo los viajes con más de un servicio.</li>
+                    <li>Consultar el detalle de las paradas de cada viaje (servicio, kilómetros, minutos, horas, usuario que adjudicó, coordenadas).</li>
+                    <li>Abrir un servicio con doble clic sobre su parada.</li>
+                    <li>Generar los viajes de un día.</li>
+                    <li>Imprimir.</li>
+                </ul>
+
+                <p>La ventana es de consulta: los datos de los viajes no se pueden modificar ni borrar desde aquí.</p>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>Se usa para consultar cómo se han agrupado los servicios en viajes y los kilómetros y minutos de cada viaje y de cada parada.</li>
+                    <li>Los servicios se agrupan en viajes con un número de viaje, normalmente de forma automática con GamRuta; sin GamRuta se puede hacer con la acción Viaje de -Adjudicación de Servicios-.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Direcciones Standards-</td>
+                            <td>Las direcciones de inicio y final del viaje, y los filtros Dirección origen / Dirección destino, usan sus códigos.</td>
+                        </tr>
+                        <tr>
+                            <td>-Vehículos-</td>
+                            <td>Vehículo del viaje y filtro por vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>-Personal-</td>
+                            <td>Conductor y ayudante del viaje.</td>
+                        </tr>
+                        <tr>
+                            <td>-Poblaciones- / -Provincias-</td>
+                            <td>Población y provincia de las direcciones de inicio y final.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Adjudicación de Servicios-</td>
+                            <td>Agrupa servicios en un viaje (acción Viaje o GamRuta).</td>
+                        </tr>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Mantenimiento de Servicios-</td>
+                            <td>Doble clic sobre una parada para abrir su servicio.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <h3>Filtros de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>N.Viaje</td>
+                            <td>Número de viaje (hasta 10 caracteres).</td>
+                        </tr>
+                        <tr>
+                            <td>Viajes con mas de un servicio</td>
+                            <td>Si está marcada (por defecto), muestra solo los viajes que agrupan dos o más servicios.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha (desde / hasta)</td>
+                            <td>Periodo. Se precarga desde 31 días antes de hoy hasta mañana.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo del viaje.</td>
+                        </tr>
+                        <tr>
+                            <td>Dirección origen / Dirección destino</td>
+                            <td>Códigos de dirección de inicio y de final del viaje.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Lista de viajes</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>N.Viaje</td>
+                            <td>Número de viaje.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha inicio / Fecha final</td>
+                            <td>Inicio y final del viaje.</td>
+                        </tr>
+                        <tr>
+                            <td>Cód. Dirección inicio / Cód. Dirección final</td>
+                            <td>Códigos de las direcciones de inicio y final.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Al moverse por la lista, la ficha y las paradas de abajo muestran el viaje seleccionado.</p>
+
+                <h3>Ficha del viaje</h3>
+
+                <p>Todos los datos son de solo lectura.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>N.Viaje</td>
+                            <td>Número de viaje.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo que hizo el viaje.</td>
+                        </tr>
+                        <tr>
+                            <td>TES Conductor / TES Ayudante</td>
+                            <td>Dotación del viaje.</td>
+                        </tr>
+                        <tr>
+                            <td>Servicios viaje</td>
+                            <td>Número de servicios del viaje.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha alta</td>
+                            <td>Fecha y hora en que se generó el viaje.</td>
+                        </tr>
+                        <tr>
+                            <td>Km viaje</td>
+                            <td>Kilómetros del viaje.</td>
+                        </tr>
+                        <tr>
+                            <td>Minutos viaje</td>
+                            <td>Duración del viaje en minutos.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha y dirección inicio</td>
+                            <td>Fecha y hora, código de dirección, dirección, población y provincia del inicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha y dirección final</td>
+                            <td>Fecha y hora, código de dirección, dirección, población y provincia del final.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Paradas del viaje</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>N.Parada</td>
+                            <td>Orden de la parada dentro del viaje.</td>
+                        </tr>
+                        <tr>
+                            <td>Nº.Servicio</td>
+                            <td>Servicio de la parada. Doble clic: abre -Mantenimiento de Servicios-.</td>
+                        </tr>
+                        <tr>
+                            <td>Km. / Minutos</td>
+                            <td>Kilómetros y minutos de la parada.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha inicio / Fecha final</td>
+                            <td>Horas de la parada.</td>
+                        </tr>
+                        <tr>
+                            <td>UserAdjudica</td>
+                            <td>Usuario que adjudicó el servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>X Inicio / Y Inicio / X Final / Y Final</td>
+                            <td>Coordenadas de inicio y final de la parada.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Generar los viajes de un día</h3>
+
+                <p>El botón Nuevo (F2) no crea un viaje a mano: abre la ventana "Genera viaje para el día indicado". <img src="assets/iconos/icon_genera_viaje_para_el_dia_indicado.png" alt="icon_genera_viaje_para_el_dia_indicado.png" class="icon-inline"></p>
+
+                <p>Figura 2 - Generar viajes de un día</p>
+
+                <ul>
+                    <li>Fecha a generar: día cuyos viajes se quieren generar. Se precarga con el día anterior.</li>
+                    <li>Al pulsar el botón de ejecutar, GAM muestra «Generando viaje según día indicado», lanza el proceso de generación de viajes para ese día, si su instalación dispone de él, y cierra la ventana.</li>
+                </ul>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Si la fecha a generar es de hace más de 30 días, el proceso no calcula los kilómetros. Así lo indica la propia ventana.</p>
                 </div>
-                        <!-- GAM:FIN:coord-427-viajes-segun-inicio-origen-destino -->
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Generar viajes</td>
+                            <td>F2. Abre "Genera viaje para el día indicado".</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Seleccionar</td>
+                            <td>F7. Carga los viajes con los filtros indicados.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime los viajes.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Cerrar</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_ejecutar.png" alt="icon_ejecutar.png" class="icon-inline"></td>
+                            <td>Ejecutar (en Genera viaje)</td>
+                            <td>Lanza la generación de viajes del día indicado.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Consultar los viajes de un vehículo</p>
+                <ul>
+                    <li>Indique el periodo en Fecha y elija el vehículo.</li>
+                    <li>Deje marcada "Viajes con mas de un servicio" si solo le interesan los servicios agrupados.</li>
+                    <li>Pulse Seleccionar (F7).</li>
+                    <li>Seleccione un viaje en la lista y revise su ficha y sus paradas.</li>
+                    <li>Para ver un servicio, haga doble clic sobre su parada.</li>
+                </ul>
+
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Generar los viajes de un día</p>
+                <ul>
+                    <li>Pulse Nuevo (F2).</li>
+                    <li>Indique la Fecha a generar (por defecto, ayer).</li>
+                    <li>Pulse ejecutar y espere a que termine el proceso.</li>
+                    <li>Vuelva a Seleccionar (F7) para ver los viajes generados.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se modifican ni se borran viajes.</li>
+                    <li>No se agrupan servicios en un viaje: se hace en -Adjudicación de Servicios- (acción Viaje) o con GamRuta.</li>
+                    <li>No se modifican los servicios: se abren con doble clic en -Mantenimiento de Servicios-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>La ventana es solo de consulta: no permite editar ni eliminar.</li>
+                    <li>Para que se calculen los kilómetros, genere los viajes de días de los últimos 30 días.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir la ventana o generar viajes, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>No me salen viajes de un solo servicio.</p>
+
+                <p>Desmarque "Viajes con mas de un servicio" y vuelva a seleccionar.</p>
+
+                <p>He generado los viajes de hace dos meses y no tienen kilómetros.</p>
+
+                <p>El proceso no calcula los kilómetros si la fecha es de hace más de 30 días.</p>
+
+                <p>¿Puedo corregir el número de viaje de un servicio desde aquí?</p>
+
+                <p>No. Esta ventana es de consulta.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Adjudicación de Servicios- · -Mantenimiento de Servicios- · -Direcciones Standards- · -Vehículos- · -Personal-</p>
+            <!-- GAM:FIN:coord-427-viajes-segun-inicio-origen-destino -->
             </section>
 
 <section class="content-section" id="content-coord-428-cuadrante-dotacion">
             <!-- GAM:INICIO:coord-428-cuadrante-dotacion -->
-                <h1>Cuadrante dotación</h1>
-                <div class="construction">
-                    <h3>🔲 Cuadrante dotación <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>COORDINACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Cuadrante dotación</h1>
+
+                <figure>
+                    <img src="assets/capturas/0428 - Cuadrante_dotacion (datos).png" alt="0428 - Cuadrante_dotacion (datos).png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Cuadrante anual por día</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Muestra el cuadrante de turnos del personal día a día y lo compara con lo que realmente ha fichado cada trabajador. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Filtrar el cuadrante por fechas, trabajador, vehículo, turno, ruta, incidencia, empresa, base, zona, sector, sección, agrupación, recurso, jornada y tipo de contrato.</li>
+                    <li>Ver, para cada registro, el horario teórico (inicio y final previstos) junto al real (fichajes) y la diferencia entre ambos.</li>
+                    <li>Ver de un vistazo las incidencias, las jornadas y los turnos por su color, y los registros sin fichar.</li>
+                    <li>Cambiar el turno de un registro: GAM recalcula el horario teórico con las horas de ese turno.</li>
+                    <li>Consultar los fichajes de base de un trabajador, abrir un resumen e imprimir.</li>
+                    <li>Según los permisos, repetir registros en días consecutivos, borrar registros, actualizar vehículo y ruta de forma masiva y exportar a Excel para nóminas.</li>
+                </ul>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Según los permisos de su usuario, la mayoría de las columnas pueden aparecer bloqueadas: en ese caso la ventana se usa sobre todo para consultar.</p>
                 </div>
-                        <!-- GAM:FIN:coord-428-cuadrante-dotacion -->
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan los coordinadores y jefes de tráfico para saber qué personal está planificado cada día, en qué vehículo y turno, y si ya ha fichado.</li>
+                    <li>La usa también el personal de RRHH para revisar y corregir el cuadrante (desde su propia ventana de RRHH).</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Datos que esta ventana aprovecha (deben existir antes):</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Personal-</td>
+                            <td>Trabajadores del cuadrante.</td>
+                        </tr>
+                        <tr>
+                            <td>-Turnos dotación-</td>
+                            <td>Horas de inicio y final de cada turno y su color. Al cambiar el turno de un registro, GAM toma de aquí el nuevo horario.</td>
+                        </tr>
+                        <tr>
+                            <td>-Tipos de jornada laboral-</td>
+                            <td>Tipo de jornada de cada registro y su color.</td>
+                        </tr>
+                        <tr>
+                            <td>-Vehículos- / -Tipos de vehículo-</td>
+                            <td>Vehículo asignado a cada registro y su tipo.</td>
+                        </tr>
+                        <tr>
+                            <td>-Rutas- / -Unidades Productivas-</td>
+                            <td>Ruta asignada y su unidad productiva.</td>
+                        </tr>
+                        <tr>
+                            <td>-Bases- / -Zonas- / -Sectores- / -Agrupaciones- / -Recursos-</td>
+                            <td>Estructura con la que se filtra el cuadrante.</td>
+                        </tr>
+                        <tr>
+                            <td>-Valores Defecto Usuario-</td>
+                            <td>Propone los filtros iniciales de zona, sector, sección, agrupación, base, recurso y jornada.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas relacionadas:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Inicio Final de Turno Base- / -Inicio Final de Turno Terminal-</td>
+                            <td>Registran los fichajes que aparecen como horario real.</td>
+                        </tr>
+                        <tr>
+                            <td>RRHH</td>
+                            <td>-Histórico entrada/salida base-</td>
+                            <td>Se abre desde el menú contextual para ver los fichajes de base del trabajador.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <figure>
+                    <img src="assets/capturas/0428 - Cuadrante_dotacion (1).png" alt="0428 - Cuadrante_dotacion (1).png" class="screenshot">
+                    <figcaption>Figura 2 - Zona de filtros y acciones sobre marcados</figcaption>
+                </figure>
+
+                <h3>Zona de filtros</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Filtro</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha (desde / hasta)</td>
+                            <td>Rango de días que se cargan. Por defecto, el día actual completo (de 00:00 a 23:59).</td>
+                        </tr>
+                        <tr>
+                            <td>Dotación</td>
+                            <td>Trabajador. Con doble clic se alterna entre ver trabajadores activos o inactivos en el desplegable.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo / Turno / Ruta</td>
+                            <td>Limitan el cuadrante a un vehículo, un turno o una ruta.</td>
+                        </tr>
+                        <tr>
+                            <td>Incidencias</td>
+                            <td>Muestra solo los registros con una incidencia concreta.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa</td>
+                            <td>Por defecto, la empresa con la que ha entrado en GAM.</td>
+                        </tr>
+                        <tr>
+                            <td>Base / Zona / Sector / Sección / Agrupación / Recurso</td>
+                            <td>Filtros por estructura. Hay varias casillas de Base, Recurso y Jornada para seleccionar más de un valor a la vez.</td>
+                        </tr>
+                        <tr>
+                            <td>Jornada</td>
+                            <td>Tipo de jornada laboral.</td>
+                        </tr>
+                        <tr>
+                            <td>T.Contrato</td>
+                            <td>Tipo de contrato del trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td>Solo registros sin fichar</td>
+                            <td>Filtro de tres estados: muestra todos, solo los registros sin fichar o solo los fichados.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden (1 a 4)</td>
+                            <td>Hasta cuatro criterios de ordenación: Nombre, Hora inicio, Empresa, Vehículo, Turno o Jornada.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>El literal «Solo registros sin fichar» funciona como los selectores en gris: con clic derecho sobre el texto pasa de gris (no filtra) a negrita; en negrita, marcado muestra solo lo literal y desmarcado solo lo contrario.</p>
+                </div>
+
+                <p>Una vez definidos los filtros, pulse Selección (F7). Si no hay registros, GAM avisa «No existen registros con esta selección».</p>
+
+                <h3>Lista del cuadrante</h3>
+
+                <figure>
+                    <img src="assets/capturas/0428 - Cuadrante_dotacion (2) (datos).png" alt="0428 - Cuadrante_dotacion (2) (datos).png" class="screenshot">
+                    <figcaption>Figura 3 - Lista de registros del cuadrante</figcaption>
+                </figure>
+
+                <p>Cada fila es un registro del cuadrante (un trabajador en un día). Las columnas principales son:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Trabajador / Nombre</td>
+                            <td>Código y nombre del trabajador. En azul si el registro está eliminado.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha inicio teórica / Fecha final teórica</td>
+                            <td>Horario previsto según el cuadrante.</td>
+                        </tr>
+                        <tr>
+                            <td>Tiempo teórico / Horas teóricas</td>
+                            <td>Duración prevista de la jornada.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha inicio real / Fecha final real</td>
+                            <td>Horario fichado. La fecha de inicio real aparece en gris si el trabajador todavía no ha fichado.</td>
+                        </tr>
+                        <tr>
+                            <td>Tiempo real / Horas reales</td>
+                            <td>Duración real de la jornada.</td>
+                        </tr>
+                        <tr>
+                            <td>Diferencia</td>
+                            <td>Diferencia entre lo real y lo teórico.</td>
+                        </tr>
+                        <tr>
+                            <td>Marca</td>
+                            <td>Casilla para seleccionar el registro y aplicarle las acciones sobre marcados.</td>
+                        </tr>
+                        <tr>
+                            <td>Observaciones / Comentario</td>
+                            <td>Notas del registro. Al pasar el ratón por el comentario se muestra completo.</td>
+                        </tr>
+                        <tr>
+                            <td>Incidencias</td>
+                            <td>Incidencia del registro, coloreada según su código.</td>
+                        </tr>
+                        <tr>
+                            <td>Jornada</td>
+                            <td>Tipo de jornada, con el color definido en -Tipos de jornada laboral-.</td>
+                        </tr>
+                        <tr>
+                            <td>Turno</td>
+                            <td>Turno del registro, con el color definido en -Turnos dotación-. Al cambiarlo, GAM recalcula el inicio y el final teóricos.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo / Tipo vehículo / Desc.Vehículo</td>
+                            <td>Vehículo asignado.</td>
+                        </tr>
+                        <tr>
+                            <td>Ruta / UP</td>
+                            <td>Ruta asignada y su unidad productiva.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa / Base / Zona / Sector / Agrupación / Sección / Recurso</td>
+                            <td>Estructura del registro.</td>
+                        </tr>
+                        <tr>
+                            <td>Festivo / Tipo cuadrante / Plantilla / CPR / Manual</td>
+                            <td>Características del registro.</td>
+                        </tr>
+                        <tr>
+                            <td>Trabajador relacionado / Cuadrante relacionado</td>
+                            <td>Registro con el que está vinculado (por ejemplo, en una sustitución).</td>
+                        </tr>
+                        <tr>
+                            <td>Rueda / Bloqueado / Tipo trabajador / Trabajador adjudicado</td>
+                            <td>Datos de planificación. Un registro bloqueado no se puede modificar.</td>
+                        </tr>
+                        <tr>
+                            <td>Minutos prolongación jornada / Minutos resta</td>
+                            <td>Minutos entre el final teórico y el final real, y minutos que GAM descuenta al calcular la duración teórica y la real.</td>
+                        </tr>
+                        <tr>
+                            <td>Dieta / Importe dieta</td>
+                            <td>Dieta asociada al registro.</td>
+                        </tr>
+                        <tr>
+                            <td>Error</td>
+                            <td>Avisos que detecta GAM: «F.Inicio superior a F.Final» o «Mas de 24 horas».</td>
+                        </tr>
+                        <tr>
+                            <td>T.Contrato</td>
+                            <td>Tipo de contrato.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Bajo la lista se muestran los totales del filtro: suma del tiempo teórico, del tiempo real, del tiempo prolongado y de la diferencia entre el final teórico y el real.</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Puede ordenar la lista haciendo clic en la cabecera de una columna (con la tecla Ctrl pulsada, en orden descendente). En las columnas con desplegable (Incidencias, Jornada, Base, Vehículo, Turno, Tipo vehículo, UP…), el clic derecho sobre la cabecera alterna entre ver el código o el desplegable.</p>
+                </div>
+
+                <h3>Acciones sobre marcados</h3>
+
+                <p>Bajo la lista hay una zona para trabajar con los registros marcados:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Repetir</td>
+                            <td>Número de veces que se copia cada registro marcado.</td>
+                        </tr>
+                        <tr>
+                            <td>Saltar días</td>
+                            <td>Días que se dejan en blanco antes de empezar a copiar.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Menú contextual de la lista</h3>
+
+                <p>Con el clic derecho sobre la lista se abre un menú con:</p>
+
+                <ul>
+                    <li>Baja y sustitución: sustituye al trabajador del registro por otro.</li>
+                    <li>Cambio de guardia: intercambia el registro con otro trabajador.</li>
+                    <li>Nuevo registro: da de alta un registro nuevo.</li>
+                    <li>Partir una jornada en tres: divide la jornada del registro.</li>
+                    <li>Modificar: abre el registro para modificarlo.</li>
+                    <li>Ver fichajes de base: abre -Histórico entrada/salida base- con los fichajes del trabajador ese día.</li>
+                    <li>Desplegar/Contraer: alterna todas las columnas con desplegable entre código y desplegable.</li>
+                </ul>
+
+                <h3>Cambio de turno</h3>
+
+                <p>Al cambiar el valor de la columna Turno, GAM pone como inicio y final teóricos las horas de ese turno (si el turno termina al día siguiente, el final pasa al día siguiente). El cambio queda registrado en el histórico de modificaciones del cuadrante.</p>
+
+                <h3>Repetir registros en días consecutivos</h3>
+
+                <p>El botón Días consecutivos copia cada registro marcado en los días siguientes, tantas veces como indique Repetir y dejando antes los días que indique Saltar días. Con el clic derecho, el botón copia los registros marcados en el mismo día. Antes de copiar, GAM pregunta «¿ Actualizar diario ?».</p>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Al copiar en días consecutivos, GAM borra los registros que ese trabajador ya tuviera en cada uno de los días de destino y los sustituye por la copia. Revise los días antes de confirmar.</p>
+                </div>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga el cuadrante con los filtros. Clic derecho: muestra los registros eliminados.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_dias_consecutivos.png" alt="icon_dias_consecutivos.png" class="icon-inline"></td>
+                            <td>Días consecutivos</td>
+                            <td>Copia los registros marcados en días siguientes según Repetir y Saltar días. Clic derecho: repite en el mismo día.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_marcar.png" alt="icon_marcar.png" class="icon-inline"></td>
+                            <td>Marcar o desmarcar todos</td>
+                            <td>Marca o desmarca todos los registros de la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Borrar registro</td>
+                            <td>Elimina registros del cuadrante.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_actualizar_vehiculo_y_ruta.png" alt="icon_actualizar_vehiculo_y_ruta.png" class="icon-inline"></td>
+                            <td>Actualizar vehículo y ruta</td>
+                            <td>Copia el vehículo y la ruta del primer registro marcado al resto de marcados.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>Imprime la lista del cuadrante.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_exportar_excel_nominas.png" alt="icon_exportar_excel_nominas.png" class="icon-inline"></td>
+                            <td>Exportar a Excel</td>
+                            <td>Exporta a Excel los registros seleccionados para la aplicación de nóminas.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_resumen.png" alt="icon_resumen.png" class="icon-inline"></td>
+                            <td>Resumen</td>
+                            <td>Abre una pantalla de resumen de las jornadas según el filtro.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Consultar el cuadrante del día</p>
+                <ul>
+                    <li>Abra la ventana. Por defecto se propone el día actual y los filtros de sus valores por defecto.</li>
+                    <li>Ajuste los filtros que necesite (por ejemplo, Base o Vehículo).</li>
+                    <li>Si solo quiere ver quién no ha fichado todavía, active «Solo registros sin fichar».</li>
+                    <li>Pulse Selección (F7).</li>
+                    <li>Revise los colores de Incidencias, Jornada y Turno y las columnas de horario real.</li>
+                </ul>
+
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Consultar los fichajes de un trabajador</p>
+                <ul>
+                    <li>Localice su registro en la lista.</li>
+                    <li>Clic derecho sobre la fila y elija Ver fichajes de base.</li>
+                </ul>
+
+                </div>
+
+                <h2>Acciones habituales</h2>
+
+                <ul>
+                    <li>Ver quién trabaja hoy en un vehículo: filtre por Vehículo y pulse F7.</li>
+                    <li>Detectar faltas de fichaje: active «Solo registros sin fichar»; la fecha de inicio real en gris indica que no hay fichaje.</li>
+                    <li>Ver registros eliminados: clic derecho sobre Selección.</li>
+                    <li>Imprimir o exportar: use los iconos de impresión y de exportación a Excel.</li>
+                </ul>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se registran fichajes: se hacen desde el terminal o con -Inicio Final de Turno Base- / -Inicio Final de Turno Terminal-.</li>
+                    <li>No se genera el cuadrante mensual: esta ventana trabaja sobre los registros ya existentes.</li>
+                    <li>No se definen turnos, jornadas ni incidencias: tienen sus propias ventanas de mantenimiento.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Los registros bloqueados no se pueden modificar.</li>
+                    <li>Los filtros de zona, sector, sección, agrupación, base, recurso y jornada se proponen desde -Valores Defecto Usuario-.</li>
+                    <li>Los cambios de horario quedan registrados en el histórico de modificaciones del cuadrante.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Según los permisos de su usuario, la mayoría de las columnas pueden aparecer bloqueadas (solo consulta). Si necesita modificar el cuadrante, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Casos de uso comunes</h2>
+
+                <h3>Comprobar al inicio del turno quién falta por fichar</h3>
+
+                <p>A primera hora, el coordinador abre la ventana con el día actual y su base, activa «Solo registros sin fichar» y pulsa F7. La lista muestra los trabajadores planificados que todavía no han fichado (inicio real en gris). Llama a esas dotaciones o, si ya están trabajando y no han podido fichar, registra el inicio con -Inicio Final de Turno Base-.</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Por qué no puedo modificar casi ninguna columna?</p>
+
+                <p>Las columnas se bloquean según los permisos de su usuario o si el registro está bloqueado.</p>
+
+                <p>¿Qué significa la fecha de inicio real en gris?</p>
+
+                <p>Que el trabajador todavía no ha fichado el inicio de ese registro.</p>
+
+                <p>¿Qué indican los colores de la columna Incidencias?</p>
+
+                <p>Algunos códigos de incidencia se muestran con un color de fondo propio; el resto aparecen en blanco.</p>
+
+                <p>¿Qué significa «Mas de 24 horas» en la columna Error?</p>
+
+                <p>Que entre el inicio y el final teóricos hay más de 24 horas. Revise el horario del registro.</p>
+
+                <p>Me sale «No existen registros con esta selección».</p>
+
+                <p>Ningún registro cumple los filtros. Amplíe el rango de fechas o quite filtros.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Inicio Final de Turno Base- · -Inicio Final de Turno Terminal- · -Adjudicación de Servicios- · -Valores Defecto Usuario- · -Histórico entrada/salida base- · -Turnos dotación- · -Tipos de jornada laboral-</p>
+            <!-- GAM:FIN:coord-428-cuadrante-dotacion -->
             </section>
 
 <section class="content-section" id="content-fact-501-lotes-mutuas">
