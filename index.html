@@ -37583,57 +37583,1731 @@ Puede diferir del habitual si, por programación, se ha ajustado la dotación pa
 
 <section class="content-section" id="content-tall-724-control-de-dispositivos">
             <!-- GAM:INICIO:tall-724-control-de-dispositivos -->
-                <h1>Control de dispositivos</h1>
-                <div class="construction">
-                    <h3>🔲 Control de dispositivos <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>TALLER</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Control de dispositivos</h1>
+
+                <figure>
+                    <img src="assets/capturas/0724 - Control de Dispositivos.png" alt="0724 - Control de Dispositivos.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Dispositivos</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es el inventario de los dispositivos de la empresa: equipos, terminales, teléfonos, ordenadores y cualquier otro aparato que se quiera controlar. Para cada dispositivo se registra a qué vehículo o trabajador está asignado, sus datos técnicos, su mantenimiento y su historial. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Dar de alta, modificar, consultar y eliminar dispositivos.</li>
+                    <li>Buscar por código, descripción, número de serie, vehículo, trabajador o fecha de próxima revisión.</li>
+                    <li>Registrar marca, modelo, fabricante, proveedor, garantía, ubicación y estado.</li>
+                    <li>Controlar el mantenimiento: tipo, periodicidad, última y próxima revisión, responsable, rango, criterio de aceptación y resultado.</li>
+                    <li>Guardar datos técnicos de terminales y equipos (IMEI, SIM, PIN, PUK, teléfono, IP, memoria…).</li>
+                    <li>Llevar un histórico de movimientos, adjuntar documentos y consultar los movimientos RFID.</li>
+                    <li>Importar dispositivos desde Excel.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan el responsable de flota, de material o de sistemas para controlar dónde está cada equipo y cuándo le toca revisión.</li>
+                    <li>Se abre desde el menú de Taller.</li>
+                </ul>
+
+                <h2>Antes de crear un dispositivo</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Vehículos-</td>
+                            <td>Vehículo al que está asignado el dispositivo. Al elegirlo, GAM muestra su matrícula.</td>
+                        </tr>
+                        <tr>
+                            <td>-Personal-</td>
+                            <td>Trabajador al que está asignado.</td>
+                        </tr>
+                        <tr>
+                            <td>-Proveedor-</td>
+                            <td>Proveedor del dispositivo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte superior izquierda está la lista de dispositivos (columnas Fecha alta, Descripción, Marca, Modelo, Vehículo y Estado). A la derecha, la zona de selección. Debajo, la ficha del dispositivo en las pestañas General, Histórico, Documentos y RFID.</p>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Código</td>
+                            <td>Busca por código del dispositivo.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Busca por descripción.</td>
+                        </tr>
+                        <tr>
+                            <td>Número serie</td>
+                            <td>Busca por número de serie.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo / Trabajador</td>
+                            <td>Muestra solo los dispositivos asignados a ese vehículo o trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td>F.Próxima revisión (desde / hasta)</td>
+                            <td>Muestra los dispositivos cuya próxima revisión cae en ese periodo. Al abrir la ventana está en blanco.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista. Al hacer clic en un dispositivo se muestra su ficha.</p>
+
+                <h3>Pestaña General</h3>
+
+                <figure>
+                    <img src="assets/capturas/0724 - Control de Dispositivos.png" alt="0724 - Control de Dispositivos.png" class="screenshot">
+                    <figcaption>Figura 2 - Pestaña General</figcaption>
+                </figure>
+
+                <p>En la parte superior están el Código, el Número serie y el Estado del dispositivo. El resto de datos se reparte en subpestañas.</p>
+
+                <p>Datos -1-</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Nombre del dispositivo. Obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Fecha de alta. Al dar de alta, GAM pone la fecha y hora actuales.</td>
+                        </tr>
+                        <tr>
+                            <td>Marca / Modelo / Fabricante</td>
+                            <td>Identificación del equipo.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha garantía</td>
+                            <td>Fecha de fin de garantía.</td>
+                        </tr>
+                        <tr>
+                            <td>Ubicación</td>
+                            <td>Dónde está el dispositivo.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo</td>
+                            <td>Tipo de dispositivo. Al dar de alta, GAM propone un tipo por defecto.</td>
+                        </tr>
+                        <tr>
+                            <td>Proveedor</td>
+                            <td>Proveedor del dispositivo.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo asignado. Se muestra su matrícula.</td>
+                        </tr>
+                        <tr>
+                            <td>Trabajador</td>
+                            <td>Trabajador asignado.</td>
+                        </tr>
+                        <tr>
+                            <td>Código RFID</td>
+                            <td>Código de la etiqueta RFID del dispositivo.</td>
+                        </tr>
+                        <tr>
+                            <td>Observaciones</td>
+                            <td>Texto libre.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo mantenimiento / Periodicidad</td>
+                            <td>Tipo de mantenimiento y cada cuánto se hace.</td>
+                        </tr>
+                        <tr>
+                            <td>F.Última revisión / F.Próxima revisión</td>
+                            <td>Fechas de la última revisión y de la siguiente.</td>
+                        </tr>
+                        <tr>
+                            <td>Estado mantenimiento</td>
+                            <td>Situación del mantenimiento.</td>
+                        </tr>
+                        <tr>
+                            <td>Responsable</td>
+                            <td>Persona o empresa responsable del mantenimiento.</td>
+                        </tr>
+                        <tr>
+                            <td>Rango / Criterio aceptación / Resultado</td>
+                            <td>Datos técnicos de la revisión: rango de medida, criterio para darla por buena y resultado obtenido.</td>
+                        </tr>
+                        <tr>
+                            <td>Delegación</td>
+                            <td>Solo aparece si su empresa trabaja con delegaciones y ha entrado desde la central.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Datos -2-</p>
+
+                <p>Datos técnicos para terminales, teléfonos y equipos informáticos: ISS/SIMM, TEI/IMEI, Teléfono, Extensión, PIN, PUK, Email, IP Fija, Nombre equipo, Procesador, Memoria, Capacidad disco, Id.Interno, Delegación y Contraseña (se muestra oculta con asteriscos).</p>
+
+                <h3>Pestaña Histórico</h3>
+
+                <figure>
+                    <img src="assets/capturas/0724 - Control de Dispositivos (2).png" alt="0724 - Control de Dispositivos (2).png" class="screenshot">
+                    <figcaption>Figura 3 - Pestaña Histórico</figcaption>
+                </figure>
+
+                <p>Lista de movimientos del dispositivo, con las columnas Fecha, Descripción, Estado, Vehículo, Trabajador y Ubicación.</p>
+
+                <ul>
+                    <li>Con Nuevo registro (Ctrl+F2) se añade una línea con la fecha actual y el estado, el vehículo, el trabajador y la ubicación que tiene ahora el dispositivo. Complete la descripción del movimiento.</li>
+                    <li>Con Borrar registro se elimina la línea, previa confirmación.</li>
+                </ul>
+
+                <h3>Pestaña Documentos</h3>
+
+                <figure>
+                    <img src="assets/capturas/0724 - Control de Dispositivos (3).png" alt="0724 - Control de Dispositivos (3).png" class="screenshot">
+                    <figcaption>Figura 4 - Pestaña Documentos</figcaption>
+                </figure>
+
+                <p>Lista de documentos del dispositivo (Fecha, Descripción, Documento): manuales, certificados de revisión, facturas… En la columna Documento, el clic derecho permite elegir el archivo y el doble clic lo abre. Se añaden con Nuevo registro y se borran con Borrar registro.</p>
+
+                <h3>Pestaña RFID</h3>
+
+                <figure>
+                    <img src="assets/capturas/0724 - Control de Dispositivos (4).png" alt="0724 - Control de Dispositivos (4).png" class="screenshot">
+                    <figcaption>Figura 5 - Pestaña RFID</figcaption>
+                </figure>
+
+                <p>Lista de lecturas RFID del dispositivo: Fecha, E/S (entrada o salida), Trabajador, Vehículo, Almacén y Observaciones.</p>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Importar dispositivos desde Excel</h3>
+
+                <p>El botón de importar lee una hoja Excel con las columnas Descripcion, Marca, Modelo, Ubicacion, Fabricante, Numero_serie, Fecha_garantia, Tipo_dispositivo, Codigo_vehiculo, Codigo_proveedor, Codigo_trabajador y Codigo_dispositivo. GAM ignora las dos primeras filas y da de alta cada dispositivo en estado activo. Con el botón derecho se abre el Excel de ejemplo.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Da de alta un dispositivo. GAM lo crea en estado activo, con el tipo por defecto y la fecha actual.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Guarda los cambios.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina el dispositivo, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los criterios de selección.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la lista de dispositivos.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_historial_de_cambios.png" alt="Icon_historial_de_cambios.png" class="icon-inline"></td>
+                            <td>Histórico modificaciones</td>
+                            <td>Muestra los cambios hechos en el dispositivo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_importar_excel.png" alt="Icon_importar_excel.png" class="icon-inline"></td>
+                            <td>Importar</td>
+                            <td>Importa dispositivos desde Excel. Derecho: abre el Excel de ejemplo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Nuevo registro (Histórico / Documentos)</td>
+                            <td>Ctrl+F2. Añade una línea en la pestaña activa.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Borrar registro (Histórico / Documentos)</td>
+                            <td>Elimina la línea seleccionada, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Dar de alta un dispositivo</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2).</li>
+                    <li>Indique el Código y el Número serie, y revise el Estado.</li>
+                    <li>En Datos -1-, escriba la Descripción (obligatoria), la marca, el modelo, el fabricante, el tipo y el proveedor.</li>
+                    <li>Asigne el vehículo o el trabajador y la ubicación.</li>
+                    <li>Si tiene mantenimiento, complete el tipo, la periodicidad y la fecha de próxima revisión.</li>
+                    <li>Si es un terminal o teléfono, complete Datos -2-.</li>
+                    <li>Pulse Grabar (F5).</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:tall-724-control-de-dispositivos -->
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>La descripción es obligatoria. Si falta, GAM muestra «Faltan datos por rellenar» y sitúa el cursor en el campo.</p>
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Registrar un cambio de vehículo de un dispositivo</p>
+                <ul>
+                    <li>Seleccione el dispositivo y cambie el Vehículo en Datos -1-. Pulse Grabar (F5).</li>
+                    <li>En la pestaña Histórico, pulse Nuevo registro (Ctrl+F2): GAM copia el nuevo vehículo, el estado y la ubicación.</li>
+                    <li>Escriba la descripción del movimiento.</li>
+                </ul>
+
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Ver qué dispositivos tienen revisión este mes</p>
+                <ul>
+                    <li>Indique el periodo en F.Próxima revisión.</li>
+                    <li>Pulse Selección (F7).</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se configuran los terminales de los vehículos: se hace desde el módulo de Telecomunicaciones.</li>
+                    <li>No se gestiona el stock de material: se hace en el módulo de Stock.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>El histórico no se rellena solo: añada una línea cada vez que cambie la asignación, el estado o la ubicación del dispositivo.</li>
+                    <li>La contraseña se guarda en la ficha y se muestra oculta. Restrinja el acceso a esta ventana si guarda datos sensibles (PIN, PUK, contraseñas).</li>
+                </ul>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Eliminar un dispositivo es definitivo. GAM pide confirmación antes de hacerlo.</p>
+                </div>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, es posible que su usuario no tenga permiso para modificar dispositivos. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Cómo sé qué dispositivos lleva un vehículo?</p>
+
+                <p>Elija el vehículo en la zona de selección y pulse Selección (F7).</p>
+
+                <p>¿Puedo importar el inventario que tengo en Excel?</p>
+
+                <p>Sí. Abra el Excel de ejemplo con el botón derecho del botón de importar, copie sus datos con esas columnas a partir de la tercera fila e impórtelo.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Vehículos- · -Ficha Vehículo- · -Personal- · -Proveedor- · -Taller-</p>
+            <!-- GAM:FIN:tall-724-control-de-dispositivos -->
             </section>
 
 <section class="content-section" id="content-tall-725-hoja-diaria-de-trabajo">
             <!-- GAM:INICIO:tall-725-hoja-diaria-de-trabajo -->
-                <h1>Hoja diaria de Trabajo</h1>
-                <div class="construction">
-                    <h3>🔲 Hoja diaria de Trabajo <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>TALLER</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Hoja diaria de trabajo</h1>
+
+                <figure>
+                    <img src="assets/capturas/0725 - Hoja Diaria de Trabajo.png" alt="0725 - Hoja Diaria de Trabajo.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Hoja diaria</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es el registro de las tareas que hace cada trabajador del taller a lo largo del día: cuándo empieza y acaba cada tarea, cuánto tiempo le dedica, qué tipo de intervención es y a qué orden de trabajo corresponde. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Dar de alta, modificar, consultar y eliminar tareas.</li>
+                    <li>Indicar el trabajador, la fecha y hora inicial y final de la tarea, la intervención y la OT.</li>
+                    <li>Obtener los minutos de cada tarea, que calcula GAM.</li>
+                    <li>Buscar las tareas de un periodo o de un trabajador.</li>
+                    <li>Imprimir las tareas.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan los mecánicos o el responsable de taller para dejar constancia del tiempo dedicado a cada trabajo.</li>
+                    <li>Se abre desde el menú de Taller.</li>
+                </ul>
+
+                <h2>Antes de crear una tarea</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Personal-</td>
+                            <td>Trabajador que hace la tarea. Obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>-Tipos Intervenciones-</td>
+                            <td>Tipo de intervención de la tarea.</td>
+                        </tr>
+                        <tr>
+                            <td>-Órdenes Trabajo-</td>
+                            <td>OT a la que se imputa la tarea.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte izquierda está la lista de tareas (columnas Fecha inicial y Trabajador). A la derecha, la zona de selección y, debajo, los datos de la tarea.</p>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha (desde / hasta)</td>
+                            <td>Periodo de las tareas. Al abrir la ventana, la fecha inicial se precarga 31 días atrás.</td>
+                        </tr>
+                        <tr>
+                            <td>Trabajador</td>
+                            <td>Muestra solo las tareas de ese trabajador.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista. Haga clic en el título de una columna para ordenarla.</p>
+
+                <h3>Datos de la tarea</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Trabajador</td>
+                            <td>Trabajador que hace la tarea. Obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha inicial</td>
+                            <td>Fecha y hora de inicio. Al dar de alta, GAM pone la fecha y hora actuales.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha final</td>
+                            <td>Fecha y hora de final. Al informarla, GAM calcula los minutos de la tarea.</td>
+                        </tr>
+                        <tr>
+                            <td>Minutos tarea</td>
+                            <td>Duración en minutos. Solo lectura, lo calcula GAM a partir de las fechas.</td>
+                        </tr>
+                        <tr>
+                            <td>Intervención</td>
+                            <td>Tipo de intervención (ver -Tipos Intervenciones-).</td>
+                        </tr>
+                        <tr>
+                            <td>O.T.</td>
+                            <td>Número de la orden de trabajo. Escriba * para abrir la selección de órdenes de trabajo. Si el número no existe, GAM no lo acepta.</td>
+                        </tr>
+                        <tr>
+                            <td>Observaciones</td>
+                            <td>Descripción libre de lo que se ha hecho.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Da de alta una tarea con la fecha y hora actuales.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Guarda la tarea.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina la tarea, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los criterios de selección.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime las tareas.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Registrar una tarea</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2) al empezar la tarea. GAM pone la fecha y hora inicial.</li>
+                    <li>Elija el Trabajador y la Intervención.</li>
+                    <li>En O.T., escriba el número de la orden de trabajo o * para buscarla.</li>
+                    <li>Pulse Grabar (F5).</li>
+                    <li>Al acabar, seleccione la tarea, informe la Fecha final (GAM calcula los minutos), complete las Observaciones y pulse Grabar (F5).</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:tall-725-hoja-diaria-de-trabajo -->
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>El trabajador es obligatorio. Si falta, GAM muestra «Faltan datos por rellenar» y sitúa el cursor en el campo.</p>
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se crean órdenes de trabajo ni se añade material: se hace en -Órdenes Trabajo-.</li>
+                    <li>No se registran los fichajes de entrada y salida del personal.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Los minutos de la tarea solo se calculan cuando se informa la fecha final.</li>
+                    <li>Si el número de OT no existe, GAM avisa de que el código no existe y no lo acepta.</li>
+                </ul>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Eliminar una tarea es definitivo. GAM pide confirmación antes de hacerlo.</p>
+                </div>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, es posible que su usuario no tenga permiso para modificar la hoja diaria. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Cómo busco la OT si no recuerdo el número?</p>
+
+                <p>Escriba * en el campo O.T.: se abre la selección de órdenes de trabajo.</p>
+
+                <p>Los minutos salen a 0.</p>
+
+                <p>Falta la Fecha final. Infórmela y grabe.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Órdenes Trabajo- · -Tipos Intervenciones- · -Personal- · -Histórico OT-</p>
+            <!-- GAM:FIN:tall-725-hoja-diaria-de-trabajo -->
             </section>
 
 <section class="content-section" id="content-info-801-servicios">
             <!-- GAM:INICIO:info-801-servicios -->
-                <h1>Servicios</h1>
-                <div class="construction">
-                    <h3>🔲 Servicios <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>INFORMACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Listados de servicios</h1>
+
+                <figure>
+                    <img src="assets/capturas/0801 - Servicios.png" alt="0801 - Servicios.png" class="screenshot">
+                    <figcaption>Figura 1 - Menú de listados de Servicios</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es el menú de listados e informes de servicios. Reúne los listados que su empresa tiene configurados sobre los servicios de transporte sanitario: relaciones de servicios por periodo, por vehículo, por dotación o por cliente, gráficos y tiempos entre situaciones.</p>
+
+                <p>Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Elegir un listado de servicios en el menú de listados.</li>
+                    <li>Filtrar los servicios por periodo, estado, tipo de servicio, cliente, vehículo, dotación, origen, destino, zona, base o sección.</li>
+                    <li>Calcular el tiempo que pasa entre dos situaciones del servicio (por ejemplo, de la recepción a la llegada) y quedarse con los servicios que están dentro de un margen de minutos.</li>
+                    <li>Obtener gráficos del número de servicios en los listados configurados como gráfico.</li>
+                    <li>Imprimir el listado o exportarlo a otros formatos.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan coordinación, administración y dirección para revisar la actividad de un periodo.</li>
+                    <li>Se abre desde el menú Información → Servicios.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Esta ventana es de consulta: no crea ni modifica datos. Los filtros usan los datos de otros mantenimientos.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Lotes Mutuas-</td>
+                            <td>Filtro por lote/mutua (y por lote/mutua original) y por grupo.</td>
+                        </tr>
+                        <tr>
+                            <td>-Empresas-</td>
+                            <td>Filtro por empresa y por empresa que factura.</td>
+                        </tr>
+                        <tr>
+                            <td>-Vehículos-</td>
+                            <td>Filtro por vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>-Personal-</td>
+                            <td>Filtro por TES conductor, TES ayudante, médico o ATS.</td>
+                        </tr>
+                        <tr>
+                            <td>-Pacientes-</td>
+                            <td>Filtro por paciente. El botón de búsqueda avanzada abre la selección de pacientes.</td>
+                        </tr>
+                        <tr>
+                            <td>-Motivos de Traslado- / -Tipos de Traslado- / -Tipos de Vehículo-</td>
+                            <td>Filtros por motivo, tipo de traslado y tipo de vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>-Zonas- / -Bases- / -Sectores-</td>
+                            <td>Filtros por zona, base y sección del servicio, de la dirección, del destino o del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>-Unidades Productivas- / -Procedencias- / -Rutas-</td>
+                            <td>Filtros por UP, procedencia de llamada, departamento y ruta.</td>
+                        </tr>
+                        <tr>
+                            <td>-Motivos Anulación Incidencias-</td>
+                            <td>Filtro por motivo de anulación.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas cuyos datos se listan desde aquí:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Mantenimiento de Servicios-</td>
+                            <td>Los servicios que se listan son los que se gestionan en coordinación.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La opción tiene dos pasos: primero se abre el menú con la lista de listados disponibles; al elegir uno, se abre su pantalla de selección con los filtros.</p>
+
+                <h3>Menú de listados</h3>
+
+                <p>Lista de los listados de Servicios que tiene configurados su empresa. Las líneas en negrita son títulos de grupo; las demás son listados, numerados dentro de su grupo.</p>
+
+                <ul>
+                    <li>Haga doble clic sobre un listado para abrir su pantalla de selección. El menú se cierra.</li>
+                    <li>El doble clic sobre un título de grupo no hace nada.</li>
+                </ul>
+
+                <p>Como referencia, una instalación estándar incluye estos grupos:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Grupo</th>
+                            <th>Ejemplos de listados</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Listados generales</td>
+                            <td>Hoja completa de servicios; listados de servicios en formato general, técnico, por horas, médico, por kilómetros y por mutuas; tiempo efectivo.</td>
+                        </tr>
+                        <tr>
+                            <td>Listados diarios</td>
+                            <td>Rutas diarias de ambulancia, programación diaria e incidencias de hoy.</td>
+                        </tr>
+                        <tr>
+                            <td>Listados mensuales</td>
+                            <td>Recuentos mensuales de servicios por paciente (también por motivo, día a día y por mutua), datos de pacientes y servicios del mes.</td>
+                        </tr>
+                        <tr>
+                            <td>Listados especiales</td>
+                            <td>Tiempo medio de servicios; servicios agrupados por UP, lote, motivo de traslado, zona (dirección, vehículo, destino o población), día de la semana, vehículo, ruta, TES, dotación, franja horaria o trabajador; viajes manuales.</td>
+                        </tr>
+                        <tr>
+                            <td>Gráficos</td>
+                            <td>Servicios por meses, por tipo, por vehículo y por TES; servicios anulados por motivo.</td>
+                        </tr>
+                        <tr>
+                            <td>Personal</td>
+                            <td>Cuadrante para repaso diario y mensual, y control de presencia.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>La lista exacta depende de la configuración de su empresa.</p>
                 </div>
-                        <!-- GAM:FIN:info-801-servicios -->
+
+                <h3>Pantalla de selección del listado</h3>
+
+                <p>Todas las pantallas de selección tienen la misma estructura:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Título del listado</td>
+                            <td>Nombre del listado elegido en el menú. También aparece como título de la ventana. Es solo informativo.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha y hora</td>
+                            <td>Fecha y hora de emisión. GAM la rellena con el momento en que se abre la pantalla.</td>
+                        </tr>
+                        <tr>
+                            <td>Filtros</td>
+                            <td>Criterios de selección propios de cada listado (ver las tablas siguientes). Los que se dejan en blanco no filtran.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden</td>
+                            <td>Desplegable con el criterio de ordenación del listado. Las opciones dependen de la pantalla.</td>
+                        </tr>
+                        <tr>
+                            <td>Visualizar por pantalla</td>
+                            <td>Viene marcada al abrirla. Con la casilla marcada, al pulsar Imprimir (F11) el listado se abre en una vista previa en pantalla, desde la que se puede pasar de página, cambiar el zoom e imprimirlo.</td>
+                        </tr>
+                        <tr>
+                            <td>Selección impresora / Suprime detalle / Impresión usuario</td>
+                            <td>Opciones de impresión del listado. Vienen desmarcadas al abrir la pantalla.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Selección de servicios</h3>
+
+                <figure>
+                    <img src="assets/capturas/0801 - Servicios (seleccion).png" alt="0801 - Servicios (seleccion).png" class="screenshot">
+                    <figcaption>Figura 2 - Selección de servicios</figcaption>
+                </figure>
+
+                <p>Es la pantalla de selección más completa. La usan la mayoría de listados de servicios.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>F.Desde / F.Hasta</td>
+                            <td>Periodo de los servicios. La fecha inicial viene con el día de hoy.</td>
+                        </tr>
+                        <tr>
+                            <td>Paciente</td>
+                            <td>Código del paciente. El botón de búsqueda avanzada abre la selección de pacientes y devuelve el código elegido.</td>
+                        </tr>
+                        <tr>
+                            <td>Pendiente / Adjudicado / Finalizado / Anulado</td>
+                            <td>Estados del servicio que se incluyen en el listado.</td>
+                        </tr>
+                        <tr>
+                            <td>Normal / Programado / Colectivo / Urgente / Siniest/UVI/VIR / Presupuesto / Solo factura / Preventivo</td>
+                            <td>Tipos de servicio que se incluyen.</td>
+                        </tr>
+                        <tr>
+                            <td>Individual / Colectivo</td>
+                            <td>Filtra los servicios individuales o colectivos.</td>
+                        </tr>
+                        <tr>
+                            <td>Ida y Vuelta / Ida / Vuelta</td>
+                            <td>Incluye las idas y las vueltas, solo las idas o solo las vueltas.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa / Empresa factura</td>
+                            <td>Empresa del servicio y empresa que lo factura.</td>
+                        </tr>
+                        <tr>
+                            <td>Lote/Mutua / Lote/Mutua original / Grupo</td>
+                            <td>Cliente del servicio, cliente original y grupo de lotes/mutuas.</td>
+                        </tr>
+                        <tr>
+                            <td>Referencia / Extra1 / Extra2</td>
+                            <td>Referencia del servicio y códigos de los campos extra.</td>
+                        </tr>
+                        <tr>
+                            <td>Motivo traslado / Tipo traslado / Tipo vehículo</td>
+                            <td>Clasificación del traslado.</td>
+                        </tr>
+                        <tr>
+                            <td>UP / Proc.Llamada / Departamento / Ruta / Recurso</td>
+                            <td>Unidad productiva, procedencia de la llamada, departamento, ruta y recurso.</td>
+                        </tr>
+                        <tr>
+                            <td>Motivo anulación</td>
+                            <td>Motivo con el que se anuló el servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo / Vehículo alias / Vehículo externo</td>
+                            <td>Vehículo que hizo el servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>TES Conductor / TES Ayudante / Médico / ATS / Fisioterapeuta</td>
+                            <td>Personal del servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Va ayudar</td>
+                            <td>Servicios en los que un vehículo va a ayudar a otro.</td>
+                        </tr>
+                        <tr>
+                            <td>Direc.Origen / Pob.Origen / Direc.Destino / Pob.Destino</td>
+                            <td>Texto de la dirección o población de origen y de destino.</td>
+                        </tr>
+                        <tr>
+                            <td>Dirección estándar origen / destino / Código destino</td>
+                            <td>Direcciones estándar y destino del servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Zona servicio / Zona dirección / Zona destino / Zona vehículo / Zona pob. Inicio / Zona pob. Final</td>
+                            <td>Zonas del servicio, de la dirección, del destino, del vehículo y de las poblaciones de inicio y final.</td>
+                        </tr>
+                        <tr>
+                            <td>Base y Sección (vehículo, destino, dirección)</td>
+                            <td>Base y sección del vehículo, del destino o de la dirección.</td>
+                        </tr>
+                        <tr>
+                            <td>Urbano / Administración / Revisado / Pandora fase2</td>
+                            <td>Casillas de tres estados (ver Funcionalidades especiales).</td>
+                        </tr>
+                        <tr>
+                            <td>Hora desde/hasta almuerzo / cena</td>
+                            <td>Franjas horarias que usan algunos listados. Vienen precargadas de 13:00 a 16:00 y de 20:00 a 23:00.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden</td>
+                            <td>Fecha del servicio, nombre, vehículo, chófer, ayudante, lote/mutua, estado, tipo de servicio, dirección o población de inicio y final, y combinaciones de fechas (centro, inicio, activación, llegada).</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Tiempos entre situaciones</h3>
+
+                <p>Pantalla para los listados que calculan cuánto tiempo pasa entre dos situaciones de cada servicio. Tiene los mismos filtros de servicios que la pantalla anterior y, además:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Indique desde/hasta a calcular</td>
+                            <td>Las dos situaciones entre las que se mide el tiempo: 0.Recepción, 1.Activación, 2.Adjudicación, 3.Inicio, 4.En centro, 5.Llegada, 6.Evacuación, 7.Hospital, 8.Admisión, 9.Libre y 10.Final.</td>
+                        </tr>
+                        <tr>
+                            <td>Tiempo inferior / superior</td>
+                            <td>Margen en minutos. Se tienen en cuenta los servicios cuyo tiempo entre las dos situaciones queda entre los dos valores.</td>
+                        </tr>
+                        <tr>
+                            <td>Vuelta / Revisado</td>
+                            <td>Casillas de tres estados.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden</td>
+                            <td>Además de los criterios habituales, permite ordenar por Tiempo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Para cada servicio el listado muestra las horas de cada situación y el tiempo calculado, y prepara además un resumen por motivo de traslado.</p>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Casillas de filtro de tres estados</h3>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Algunas casillas de filtro tienen tres estados. Con el texto en gris (estado inicial) no filtran. Con clic derecho sobre la casilla el texto pasa a negro y la casilla se activa: marcada muestra solo lo que indica el literal; desmarcada, solo lo contrario. Otro clic derecho la devuelve a gris.</p>
+                </div>
+
+                <p>En este menú las tienen: Urbano, Administración, Revisado y Pandora fase2 (y Vuelta en la pantalla de tiempos).</p>
+
+                <h3>Texto de la selección en el listado</h3>
+
+                <p>Al imprimir, GAM recoge los filtros que se han rellenado (fechas, códigos, textos y casillas marcadas) y los incluye como texto de la selección, para que el listado indique con qué criterios se ha obtenido.</p>
+
+                <h3>Gráficos</h3>
+
+                <p>Cuando un listado está configurado como gráfico, la pantalla de selección muestra el botón Gráficos en lugar de Impresión. Con los mismos filtros, GAM agrupa los servicios (por ejemplo, por mes o por tipo de servicio) y dibuja el gráfico.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Impresión</td>
+                            <td>Genera el listado con los filtros indicados. Clic derecho: prepara los mismos datos y abre las opciones de exportación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_graficos.png" alt="icon_graficos.png" class="icon-inline"></td>
+                            <td>Gráficos</td>
+                            <td>Solo en los listados configurados como gráfico. Genera el gráfico con los filtros indicados.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_busqueda_avanzada.png" alt="icon_busqueda_avanzada.png" class="icon-inline"></td>
+                            <td>Búsqueda avanzada</td>
+                            <td>Junto a Paciente. Abre la selección de pacientes.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana. Clic derecho: abre la página de ayuda en línea de GAM correspondiente a la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Obtener un listado de Servicios</p>
+                <ul>
+                    <li>Abra la opción Servicios del menú Información.</li>
+                    <li>Haga doble clic sobre el listado que necesita.</li>
+                    <li>Rellene los filtros (como mínimo, el periodo cuando lo pida) y elija el Orden.</li>
+                    <li>Pulse Impresión para obtener el listado, o haga clic derecho sobre Impresión para exportarlo.</li>
+                    <li>Pulse Salir (F12) para cerrar la pantalla.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se modifican servicios: se corrigen en -Mantenimiento de Servicios-.</li>
+                    <li>No se facturan servicios: los listados de facturación están en Información → -Facturación-.</li>
+                    <li>No se configuran los listados del menú.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Deje en blanco los filtros que no necesite: un filtro vacío no limita el listado.</li>
+                    <li>Si no marca ningún estado o ningún tipo de servicio, revise el resultado: esas casillas indican qué servicios se incluyen.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir el menú o algún listado, o el botón Impresión aparece desactivado, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>No encuentro un listado en el menú.</p>
+
+                <p>El contenido del menú depende de la configuración de su empresa. Consulte con el administrador del sistema.</p>
+
+                <p>¿Por qué veo el botón Gráficos y no Impresión?</p>
+
+                <p>El listado elegido está configurado como gráfico. Pulse Gráficos para obtenerlo.</p>
+
+                <p>¿Cómo sé cuánto tarda una ambulancia en llegar desde que se adjudica?</p>
+
+                <p>Elija un listado de tiempos entre situaciones e indique desde 2.Adjudicación hasta 5.Llegada.</p>
+
+                <p>¿Cómo saco el listado a Excel?</p>
+
+                <p>Haga clic derecho sobre el botón Impresión y elija el formato de exportación.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Mantenimiento de Servicios- · -Adjudicación de Servicios- · -Visualiza Fechas de un Servicio- · -Pacientes- · -Lotes Mutuas- · -Estadísticas-</p>
+            <!-- GAM:FIN:info-801-servicios -->
             </section>
 
 <section class="content-section" id="content-info-802-programados-colectivos">
             <!-- GAM:INICIO:info-802-programados-colectivos -->
-                <h1>Programados/Colectivos</h1>
-                <div class="construction">
-                    <h3>🔲 Programados/Colectivos <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>INFORMACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Listados de programados y colectivos</h1>
+
+                <figure>
+                    <img src="assets/capturas/0802 - Programados Colectivos.png" alt="0802 - Programados Colectivos.png" class="screenshot">
+                    <figcaption>Figura 1 - Menú de listados de Programados Colectivos</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es el menú de listados de las programaciones (fichas de programados) y de los servicios que generan. Reúne los listados que su empresa tiene configurados sobre pacientes programados, colectivos, rutas y servicios previstos para un día.</p>
+
+                <p>Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Elegir un listado de programados en el menú de listados.</li>
+                    <li>Listar programaciones por periodo de vigencia, paciente, cliente, UP, origen, destino, ruta, zona o tipo de traslado.</li>
+                    <li>Obtener los servicios que generarían las programaciones para un día concreto de la semana, por fecha o por vehículo.</li>
+                    <li>Listar las incidencias de los programados de un periodo.</li>
+                    <li>Imprimir el listado o exportarlo a otros formatos.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan los responsables de programados y de rutas para revisar las programaciones y preparar el trabajo de los días siguientes.</li>
+                    <li>Se abre desde el menú Información → Programados Colectivos.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Esta ventana es de consulta: no crea ni modifica datos. Los filtros usan los datos de otros mantenimientos.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Ficha Programados-</td>
+                            <td>Las programaciones que se listan.</td>
+                        </tr>
+                        <tr>
+                            <td>-Pacientes-</td>
+                            <td>Filtro por paciente. El botón de búsqueda avanzada abre la selección de pacientes.</td>
+                        </tr>
+                        <tr>
+                            <td>-Lotes Mutuas- / -Tipos Facturación-</td>
+                            <td>Filtros por lote/mutua y por tipo de facturación.</td>
+                        </tr>
+                        <tr>
+                            <td>-Unidades Productivas- / -Direcciones Standards- / -Rutas- / -Zonas-</td>
+                            <td>Filtros por UP, direcciones estándar de origen y destino, ruta y zonas.</td>
+                        </tr>
+                        <tr>
+                            <td>-Motivos de Traslado- / -Tipos de Traslado- / -Tipos de Vehículo- / -Fisioterapeutas-</td>
+                            <td>Clasificación del traslado y fisioterapeuta.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas cuyos datos se listan desde aquí:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Programados</td>
+                            <td>-Genera Servicios Programados y Colectivos-</td>
+                            <td>El listado de servicios a día usa el mismo proceso de generación para calcular qué servicios saldrían.</td>
+                        </tr>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Incidencias Programados-</td>
+                            <td>Las incidencias que se listan.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La opción tiene dos pasos: primero se abre el menú con la lista de listados disponibles; al elegir uno, se abre su pantalla de selección con los filtros.</p>
+
+                <h3>Menú de listados</h3>
+
+                <p>Lista de los listados de Programados Colectivos que tiene configurados su empresa. Las líneas en negrita son títulos de grupo; las demás son listados, numerados dentro de su grupo.</p>
+
+                <ul>
+                    <li>Haga doble clic sobre un listado para abrir su pantalla de selección. El menú se cierra.</li>
+                    <li>El doble clic sobre un título de grupo no hace nada.</li>
+                </ul>
+
+                <p>Como referencia, una instalación estándar incluye:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Grupo</th>
+                            <th>Listados</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Listados generales</td>
+                            <td>Datos de programados (general, semanal, semanal por centro de tratamiento y datos mínimos semanales); servicios programados a fecha; recuento mensual por paciente; programados agrupados por días de la semana y por franja horaria; programados del mes; programados que empiezan o acaban un día determinado.</td>
+                        </tr>
+                        <tr>
+                            <td>Lista de espera</td>
+                            <td>Próximos pacientes en lista de espera.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>La lista exacta depende de la configuración de su empresa.</p>
                 </div>
-                        <!-- GAM:FIN:info-802-programados-colectivos -->
+
+                <h3>Pantalla de selección del listado</h3>
+
+                <p>Todas las pantallas de selección tienen la misma estructura:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Título del listado</td>
+                            <td>Nombre del listado elegido en el menú. También aparece como título de la ventana. Es solo informativo.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha y hora</td>
+                            <td>Fecha y hora de emisión. GAM la rellena con el momento en que se abre la pantalla.</td>
+                        </tr>
+                        <tr>
+                            <td>Filtros</td>
+                            <td>Criterios de selección propios de cada listado (ver las tablas siguientes). Los que se dejan en blanco no filtran.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden</td>
+                            <td>Desplegable con el criterio de ordenación del listado. Las opciones dependen de la pantalla.</td>
+                        </tr>
+                        <tr>
+                            <td>Visualizar por pantalla</td>
+                            <td>Viene marcada al abrirla. Con la casilla marcada, al pulsar Imprimir (F11) el listado se abre en una vista previa en pantalla, desde la que se puede pasar de página, cambiar el zoom e imprimirlo.</td>
+                        </tr>
+                        <tr>
+                            <td>Selección impresora / Suprime detalle / Impresión usuario</td>
+                            <td>Opciones de impresión del listado. Vienen desmarcadas al abrir la pantalla.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Selección de programaciones</h3>
+
+                <figure>
+                    <img src="assets/capturas/0802 - Programados Colectivos (seleccion).png" alt="0802 - Programados Colectivos (seleccion).png" class="screenshot">
+                    <figcaption>Figura 2 - Selección de programaciones</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>F.Desde / F.Hasta</td>
+                            <td>Periodo. Las casillas «que su inicio sea esta fecha» y «que su final sea esta fecha» indican si la fecha se compara con el inicio o con el final de la programación.</td>
+                        </tr>
+                        <tr>
+                            <td>Búsqueda de programaciones</td>
+                            <td>Texto para localizar programaciones.</td>
+                        </tr>
+                        <tr>
+                            <td>Paciente</td>
+                            <td>Código del paciente, con botón de búsqueda avanzada.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa / Lote/Mutua / Facturación / UP</td>
+                            <td>Empresa, cliente, tipo de facturación y unidad productiva.</td>
+                        </tr>
+                        <tr>
+                            <td>Motivo traslado / Tipo traslado / Tipo vehículo</td>
+                            <td>Clasificación del traslado.</td>
+                        </tr>
+                        <tr>
+                            <td>Dirección estándar origen / destino, Direc.Origen, Pob.Origen, Direc.Destino, Pob.Destino</td>
+                            <td>Origen y destino de la programación.</td>
+                        </tr>
+                        <tr>
+                            <td>Zona servicio ida / Zona serv. vuelta / Ruta</td>
+                            <td>Zonas de la ida y de la vuelta, y ruta.</td>
+                        </tr>
+                        <tr>
+                            <td>Hora de inicio / Hora de llegada</td>
+                            <td>Horas de la programación.</td>
+                        </tr>
+                        <tr>
+                            <td>Fisioterapeuta / Acompañante / Vuelta</td>
+                            <td>Otros datos de la programación.</td>
+                        </tr>
+                        <tr>
+                            <td>Suspendido / Fecha duración válida / Baja / Ignorar</td>
+                            <td>Casillas de tres estados.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden</td>
+                            <td>Código paciente, nombre, lote/mutua, UP, población de origen o de destino, código de dirección de origen o de destino.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Servicios a día</h3>
+
+                <figure>
+                    <img src="assets/capturas/0802 - Programados Colectivos (a dia).png" alt="0802 - Programados Colectivos (a dia).png" class="screenshot">
+                    <figcaption>Figura 3 - Servicios a día</figcaption>
+                </figure>
+
+                <p>Pantalla de los listados que muestran los servicios que corresponden a un día según las programaciones.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Lunes … Domingo</td>
+                            <td>Al elegir un día de la semana, GAM pone en Fecha la próxima fecha que cae en ese día (si es hoy, la de hoy).</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Día para el que se calculan los servicios.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa / Vehículo / Facturación / Zona / Ruta / Lote/Mutua</td>
+                            <td>Filtros de los servicios.</td>
+                        </tr>
+                        <tr>
+                            <td>Direc.Origen / Pob.Origen / Direc.Destino / Pob.Destino</td>
+                            <td>Origen y destino.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo vehículo / Tipo traslado / Motivo traslado / H.Final</td>
+                            <td>Clasificación y hora final.</td>
+                        </tr>
+                        <tr>
+                            <td>Enviar email con listados adjuntos</td>
+                            <td>Casilla de tres estados que se pasa al proceso de generación al calcular los servicios.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden</td>
+                            <td>Fecha servicio o vehículo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Al pulsar Impresión, GAM ejecuta en segundo plano el proceso de -Genera Servicios Programados y Colectivos- para esa fecha y lista los servicios resultantes. Si no sale ningún servicio, no se imprime nada.</p>
+
+                <h3>Incidencias de programados</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>F.Desde / F.Hasta</td>
+                            <td>Periodo de las incidencias.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden</td>
+                            <td>Fecha servicio, nombre, vehículo, chófer, ayudante, lote/mutua, estado o tipo de servicio.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Casillas de filtro de tres estados</h3>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Algunas casillas de filtro tienen tres estados. Con el texto en gris (estado inicial) no filtran. Con clic derecho sobre la casilla el texto pasa a negro y la casilla se activa: marcada muestra solo lo que indica el literal; desmarcada, solo lo contrario. Otro clic derecho la devuelve a gris.</p>
+                </div>
+
+                <p>En este menú las tienen: Suspendido, Fecha duración válida, Baja, Ignorar y Enviar email con listados adjuntos.</p>
+
+                <h3>Texto de la selección en el listado</h3>
+
+                <p>Al imprimir, GAM recoge los filtros que se han rellenado (fechas, códigos, textos y casillas marcadas) y los incluye como texto de la selección, para que el listado indique con qué criterios se ha obtenido.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Impresión</td>
+                            <td>Genera el listado con los filtros indicados. Clic derecho: prepara los mismos datos y abre las opciones de exportación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana. Clic derecho: abre la página de ayuda en línea de GAM correspondiente a la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Obtener un listado de Programados Colectivos</p>
+                <ul>
+                    <li>Abra la opción Programados Colectivos del menú Información.</li>
+                    <li>Haga doble clic sobre el listado que necesita.</li>
+                    <li>Rellene los filtros (como mínimo, el periodo cuando lo pida) y elija el Orden.</li>
+                    <li>Pulse Impresión para obtener el listado, o haga clic derecho sobre Impresión para exportarlo.</li>
+                    <li>Pulse Salir (F12) para cerrar la pantalla.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se crean ni modifican programaciones: se hace en -Ficha Programados-.</li>
+                    <li>No se generan los servicios definitivos del día: se hace en -Genera Servicios Programados y Colectivos-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>El listado de servicios a día usa el proceso de generación de servicios para saber qué saldría ese día.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir el menú o algún listado, o el botón Impresión aparece desactivado, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>No encuentro un listado en el menú.</p>
+
+                <p>El contenido del menú depende de la configuración de su empresa. Consulte con el administrador del sistema.</p>
+
+                <p>Elijo «Miércoles» y la fecha cambia sola.</p>
+
+                <p>Es lo previsto: GAM pone la fecha del próximo miércoles. Puede corregirla a mano.</p>
+
+                <p>¿Cómo saco el listado a Excel?</p>
+
+                <p>Haga clic derecho sobre el botón Impresión y elija el formato de exportación.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Ficha Programados- · -Pacientes- · -Genera Servicios Programados y Colectivos- · -Incidencias Programados- · -Rutas- · -Lista de Espera-</p>
+            <!-- GAM:FIN:info-802-programados-colectivos -->
             </section>
 
 <section class="content-section" id="content-info-803-pacientes">
             <!-- GAM:INICIO:info-803-pacientes -->
-                <h1>Pacientes</h1>
-                <div class="construction">
-                    <h3>🔲 Pacientes <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>INFORMACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Listados de pacientes</h1>
+
+                <figure>
+                    <img src="assets/capturas/0803 - Pacientes.png" alt="0803 - Pacientes.png" class="screenshot">
+                    <figcaption>Figura 1 - Menú de listados de Pacientes</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es el menú de listados de pacientes. Permite obtener relaciones de pacientes con sus datos de contacto, cliente y centro de salud, y detectar fichas duplicadas.</p>
+
+                <p>Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Listar pacientes filtrando por paciente, apellidos, nombre, teléfono, dirección, población, lote/mutua o procedencia de llamada.</li>
+                    <li>Incluir o excluir los pacientes marcados como exitus.</li>
+                    <li>Detectar pacientes duplicados por nombre y apellidos o por CIP.</li>
+                    <li>Imprimir el listado o exportarlo a otros formatos.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan administración y programados para revisar la base de datos de pacientes.</li>
+                    <li>Se abre desde el menú Información → Pacientes.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Esta ventana es de consulta: no crea ni modifica datos. Los filtros usan los datos de otros mantenimientos.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Pacientes-</td>
+                            <td>Las fichas que se listan. El botón de búsqueda avanzada abre la selección de pacientes.</td>
+                        </tr>
+                        <tr>
+                            <td>-Lotes Mutuas-</td>
+                            <td>Filtro por lote/mutua.</td>
+                        </tr>
+                        <tr>
+                            <td>-Procedencias-</td>
+                            <td>Filtro por procedencia de llamada.</td>
+                        </tr>
+                        <tr>
+                            <td>-Poblaciones-</td>
+                            <td>Filtro por población.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La opción tiene dos pasos: primero se abre el menú con la lista de listados disponibles; al elegir uno, se abre su pantalla de selección con los filtros.</p>
+
+                <h3>Menú de listados</h3>
+
+                <p>Lista de los listados de Pacientes que tiene configurados su empresa. Las líneas en negrita son títulos de grupo; las demás son listados, numerados dentro de su grupo.</p>
+
+                <ul>
+                    <li>Haga doble clic sobre un listado para abrir su pantalla de selección. El menú se cierra.</li>
+                    <li>El doble clic sobre un título de grupo no hace nada.</li>
+                </ul>
+
+                <p>Como referencia, una instalación estándar incluye: listado de pacientes (reducido), listado con los datos auxiliares de pacientes y los listados de pacientes duplicados según nombre y apellidos o según CIP.</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>La lista exacta depende de la configuración de su empresa.</p>
                 </div>
-                        <!-- GAM:FIN:info-803-pacientes -->
+
+                <h3>Pantalla de selección del listado</h3>
+
+                <p>Todas las pantallas de selección tienen la misma estructura:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Título del listado</td>
+                            <td>Nombre del listado elegido en el menú. También aparece como título de la ventana. Es solo informativo.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha y hora</td>
+                            <td>Fecha y hora de emisión. GAM la rellena con el momento en que se abre la pantalla.</td>
+                        </tr>
+                        <tr>
+                            <td>Filtros</td>
+                            <td>Criterios de selección propios de cada listado (ver las tablas siguientes). Los que se dejan en blanco no filtran.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden</td>
+                            <td>Desplegable con el criterio de ordenación del listado. Las opciones dependen de la pantalla.</td>
+                        </tr>
+                        <tr>
+                            <td>Visualizar por pantalla</td>
+                            <td>Viene marcada al abrirla. Con la casilla marcada, al pulsar Imprimir (F11) el listado se abre en una vista previa en pantalla, desde la que se puede pasar de página, cambiar el zoom e imprimirlo.</td>
+                        </tr>
+                        <tr>
+                            <td>Selección impresora / Suprime detalle / Impresión usuario</td>
+                            <td>Opciones de impresión del listado. Vienen desmarcadas al abrir la pantalla.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Selección de pacientes</h3>
+
+                <figure>
+                    <img src="assets/capturas/0803 - Pacientes (seleccion).png" alt="0803 - Pacientes (seleccion).png" class="screenshot">
+                    <figcaption>Figura 2 - Selección de pacientes</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Paciente</td>
+                            <td>Código del paciente. Con el botón de búsqueda avanzada se abre la selección de pacientes.</td>
+                        </tr>
+                        <tr>
+                            <td>Apellidos / Nombre</td>
+                            <td>Apellidos y nombre del paciente.</td>
+                        </tr>
+                        <tr>
+                            <td>Teléfono</td>
+                            <td>Teléfono.</td>
+                        </tr>
+                        <tr>
+                            <td>Exitus</td>
+                            <td>Casilla de tres estados: todos, solo exitus o solo los que no lo son.</td>
+                        </tr>
+                        <tr>
+                            <td>Lote/Mutua</td>
+                            <td>Cliente del paciente.</td>
+                        </tr>
+                        <tr>
+                            <td>Proc.Llamada</td>
+                            <td>Procedencia de la llamada.</td>
+                        </tr>
+                        <tr>
+                            <td>Dirección / Población</td>
+                            <td>Domicilio y población.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden</td>
+                            <td>Código paciente, nombre (apellidos y nombre), lote/mutua o población.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Según el listado elegido, el resultado es:</p>
+
+                <ul>
+                    <li>Relación de pacientes: código, NASS, DNI, CIP, apellidos y nombre, lote/mutua, póliza, fecha de nacimiento, centro de atención primaria y hasta tres teléfonos.</li>
+                    <li>Pacientes duplicados por nombre: pacientes que comparten nombre y apellidos.</li>
+                    <li>Pacientes duplicados por CIP: pacientes que comparten el mismo CIP.</li>
+                </ul>
+
+                <p>Durante el cálculo se muestra una barra de progreso.</p>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Casillas de filtro de tres estados</h3>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Algunas casillas de filtro tienen tres estados. Con el texto en gris (estado inicial) no filtran. Con clic derecho sobre la casilla el texto pasa a negro y la casilla se activa: marcada muestra solo lo que indica el literal; desmarcada, solo lo contrario. Otro clic derecho la devuelve a gris.</p>
+                </div>
+
+                <p>En este menú las tienen: Exitus.</p>
+
+                <h3>Texto de la selección en el listado</h3>
+
+                <p>Al imprimir, GAM recoge los filtros que se han rellenado (fechas, códigos, textos y casillas marcadas) y los incluye como texto de la selección, para que el listado indique con qué criterios se ha obtenido.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Impresión</td>
+                            <td>Genera el listado con los filtros indicados. Clic derecho: prepara los mismos datos y abre las opciones de exportación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana. Clic derecho: abre la página de ayuda en línea de GAM correspondiente a la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Obtener un listado de Pacientes</p>
+                <ul>
+                    <li>Abra la opción Pacientes del menú Información.</li>
+                    <li>Haga doble clic sobre el listado que necesita.</li>
+                    <li>Rellene los filtros (como mínimo, el periodo cuando lo pida) y elija el Orden.</li>
+                    <li>Pulse Impresión para obtener el listado, o haga clic derecho sobre Impresión para exportarlo.</li>
+                    <li>Pulse Salir (F12) para cerrar la pantalla.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se modifican ni fusionan pacientes: se corrigen en -Pacientes-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Los listados de duplicados recorren toda la base de pacientes: pueden tardar.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir el menú o algún listado, o el botón Impresión aparece desactivado, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>No encuentro un listado en el menú.</p>
+
+                <p>El contenido del menú depende de la configuración de su empresa. Consulte con el administrador del sistema.</p>
+
+                <p>¿Cómo encuentro pacientes dados de alta dos veces?</p>
+
+                <p>Use el listado de duplicados por CIP o por nombre y corrija las fichas en -Pacientes-.</p>
+
+                <p>¿Cómo saco el listado a Excel?</p>
+
+                <p>Haga clic derecho sobre el botón Impresión y elija el formato de exportación.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Pacientes- · -Lotes Mutuas- · -Procedencias- · -Centro Asistencial CAP-</p>
+            <!-- GAM:FIN:info-803-pacientes -->
             </section>
 
 <section class="content-section" id="content-info-804-facturacion">
