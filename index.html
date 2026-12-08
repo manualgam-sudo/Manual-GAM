@@ -35009,57 +35009,1477 @@ Puede diferir del habitual si, por programación, se ha ajustado la dotación pa
 
 <section class="content-section" id="content-tall-712-historico-siniestros">
             <!-- GAM:INICIO:tall-712-historico-siniestros -->
-                <h1>Histórico siniestros</h1>
-                <div class="construction">
-                    <h3>🔲 Histórico siniestros <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>TALLER</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Histórico de siniestros</h1>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Muestra los siniestros de vehículos registrados en un periodo, con el vehículo, la dotación y la póliza. Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Consultar los siniestros por fecha, vehículo y TES conductor.</li>
+                    <li>Filtrar por trabajadores activos o inactivos.</li>
+                    <li>Abrir con doble clic el siniestro en -Siniestros de Vehículos-.</li>
+                    <li>Imprimir la lista.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan el responsable de flota y el de personal para revisar la siniestralidad por vehículo o por conductor.</li>
+                    <li>Se abre desde el menú de Taller y desde el botón Histórico siniestros de -Ficha Vehículo-, con el vehículo ya indicado en el filtro.</li>
+                    <li>La misma ventana se abre desde Recursos Humanos (-Histórico Siniestros-), con el trabajador indicado.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Esta ventana es de consulta: los siniestros se registran en -Siniestros de Vehículos-.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Ficha Vehículo-</td>
+                            <td>Filtro por vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>-Personal-</td>
+                            <td>Filtro por TES conductor.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas que se abren desde aquí:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Taller</td>
+                            <td>-Siniestros de Vehículos-</td>
+                            <td>Doble clic sobre un siniestro para abrir su ficha.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La parte superior es la lista de siniestros. Debajo están los filtros y los botones.</p>
+
+                <h3>Filtros de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha (desde / hasta)</td>
+                            <td>Periodo. Al abrir la ventana se propone de hoy a mañana.</td>
+                        </tr>
+                        <tr>
+                            <td>TES Conductor</td>
+                            <td>Muestra solo los siniestros de ese conductor.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Muestra solo los siniestros de ese vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Dotación activa</td>
+                            <td>Selector de tres estados. Al abrir la ventana viene en negrita y marcado: solo muestra siniestros de conductores activos.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>La casilla Dotación activa funciona con tres estados. Con el texto en gris no filtra. En negrita y marcada, solo conductores activos; en negrita y desmarcada, solo inactivos. Se cambia de gris a negrita con clic derecho sobre el texto.</p>
                 </div>
-                        <!-- GAM:FIN:tall-712-historico-siniestros -->
+
+                <h3>Lista de siniestros</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Póliza</td>
+                            <td>Póliza del vehículo propio.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha siniestro</td>
+                            <td>Fecha y hora del siniestro.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Descripción del siniestro.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Código del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Chófer / Ayudante</td>
+                            <td>Código y nombre del TES conductor y del TES ayudante.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Haga clic en el título de una columna para ordenar la lista por esa columna; con Ctrl + clic se ordena de forma descendente.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los filtros indicados.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Revisar los siniestros de un vehículo</p>
+                <ul>
+                    <li>Abra la ventana desde el botón Histórico siniestros de -Ficha Vehículo-, o desde el menú e indique el vehículo.</li>
+                    <li>Amplíe el periodo (por defecto, solo hoy).</li>
+                    <li>Pulse Selección (F7).</li>
+                    <li>Haga doble clic en un siniestro para ver todos sus datos en -Siniestros de Vehículos-.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se registran ni se modifican siniestros: se hace en -Siniestros de Vehículos-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Aunque se abra desde -Ficha Vehículo- con el vehículo indicado, la lista no se carga sola: ajuste las fechas y pulse Selección (F7).</li>
+                    <li>El periodo por defecto es solo el día de hoy.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir la ventana, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>La lista sale vacía al abrir la ventana desde la ficha del vehículo.</p>
+
+                <p>La ventana no carga los datos automáticamente y el periodo por defecto es solo hoy. Amplíe las fechas y pulse Selección (F7).</p>
+
+                <p>No aparecen los siniestros de un conductor que ya no trabaja con nosotros.</p>
+
+                <p>Ponga Dotación activa en gris (clic derecho sobre el texto).</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Siniestros de Vehículos- · -Ficha Vehículo- · -Histórico Multas- · -Personal-</p>
+            <!-- GAM:FIN:tall-712-historico-siniestros -->
             </section>
 
 <section class="content-section" id="content-tall-713-historico-multas">
             <!-- GAM:INICIO:tall-713-historico-multas -->
-                <h1>Histórico multas</h1>
-                <div class="construction">
-                    <h3>🔲 Histórico multas <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>TALLER</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Histórico de multas</h1>
+
+                <figure>
+                    <img src="assets/capturas/0713 - Histórico Multas.png" alt="0713 - Histórico Multas.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Histórico multas</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es una ventana de consulta que reúne en una sola lista las multas registradas en -Multas-, para revisarlas por periodo, por vehículo o por trabajador. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Consultar las multas de un periodo, con su fecha, observaciones, vehículo, trabajador, expediente, importe de la multa e importe del recargo.</li>
+                    <li>Filtrar por vehículo, por trabajador y por si el trabajador está activo o no.</li>
+                    <li>Abrir con doble clic la ficha de la multa o el servicio relacionado.</li>
+                    <li>Imprimir la lista.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan el responsable de flota y el personal de administración o de recursos humanos para revisar las multas y a quién corresponden.</li>
+                    <li>Se abre desde el menú de Taller. También se abre desde la ficha del vehículo (-Ficha Vehículo-) y desde la ficha del trabajador (-Personal-): en esos casos llega ya filtrada por ese vehículo o ese trabajador.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Esta ventana es de consulta: no tiene datos propios. Las multas se registran en -Multas-.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Multas-</td>
+                            <td>Origen de los datos. Doble clic sobre una multa la abre en su ficha.</td>
+                        </tr>
+                        <tr>
+                            <td>-Vehículos-</td>
+                            <td>Filtro por vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>-Personal-</td>
+                            <td>Filtro por trabajador.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas que se abren desde aquí:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Taller</td>
+                            <td>-Multas-</td>
+                            <td>Doble clic sobre la multa para consultarla o corregirla.</td>
+                        </tr>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Mantenimiento de Servicios-</td>
+                            <td>Doble clic sobre la columna Servicio para abrir el servicio relacionado.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La parte superior es la lista de multas. Debajo están los filtros y los botones.</p>
+
+                <h3>Filtros de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha (desde / hasta)</td>
+                            <td>Periodo de las multas. Al abrir la ventana se precarga desde hoy hasta mañana.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Muestra solo las multas de ese vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Trabajador</td>
+                            <td>Muestra solo las multas de ese trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td>Dotación activa</td>
+                            <td>Selector de tres estados según si el trabajador está activo (ver nota).</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>La casilla Dotación activa funciona con tres estados. Con el texto en gris no filtra y muestra todas las multas. Con clic derecho sobre el texto pasa a negrita: sin marcar muestra solo las multas de trabajadores inactivos y marcada solo las de trabajadores activos.</p>
                 </div>
-                        <!-- GAM:FIN:tall-713-historico-multas -->
+
+                <h3>Lista de multas</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Fecha de la multa.</td>
+                        </tr>
+                        <tr>
+                            <td>Observaciones</td>
+                            <td>Texto de la multa.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo multado.</td>
+                        </tr>
+                        <tr>
+                            <td>Trabajador</td>
+                            <td>Código y nombre del trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td>Expediente</td>
+                            <td>Número de expediente.</td>
+                        </tr>
+                        <tr>
+                            <td>Importe multa</td>
+                            <td>Importe de la sanción.</td>
+                        </tr>
+                        <tr>
+                            <td>Importe recargo</td>
+                            <td>Importe del recargo.</td>
+                        </tr>
+                        <tr>
+                            <td>Servicio</td>
+                            <td>Servicio relacionado. Doble clic para abrirlo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Haga clic en el título de una columna para ordenar la lista por esa columna (con Ctrl, en orden descendente). GAM recuerda el orden y el ancho de las columnas de cada usuario.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Seleccionar</td>
+                            <td>F7. Carga la lista con los filtros indicados.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la lista que se está viendo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Consultar las multas de un vehículo o de un trabajador</p>
+                <ul>
+                    <li>Indique el periodo en Fecha desde / hasta.</li>
+                    <li>Elija el Vehículo o el Trabajador (o ábrala desde su ficha, que ya viene filtrada).</li>
+                    <li>Pulse Seleccionar (F7).</li>
+                    <li>Haga doble clic sobre una multa para ver su ficha completa en -Multas-.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se dan de alta ni se modifican multas: se hace en -Multas-.</li>
+                    <li>No se corrigen servicios: se abren con doble clic en -Mantenimiento de Servicios-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Al abrir la ventana, el periodo viene preparado para hoy. Amplíe las fechas antes de seleccionar si busca multas antiguas.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir la ventana, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>No me sale ninguna multa.</p>
+
+                <p>Revise el periodo: al abrir la ventana solo incluye hoy. Revise también el estado de Dotación activa.</p>
+
+                <p>¿Cómo corrijo una multa?</p>
+
+                <p>Haga doble clic sobre ella: se abre en -Multas-.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Multas- · -Ficha Vehículo- · -Personal- · -Mantenimiento de Servicios- · -Siniestros de Vehículos-</p>
+            <!-- GAM:FIN:tall-713-historico-multas -->
             </section>
 
 <section class="content-section" id="content-tall-714-historico-km">
             <!-- GAM:INICIO:tall-714-historico-km -->
-                <h1>Histórico Km</h1>
-                <div class="construction">
-                    <h3>🔲 Histórico Km <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>TALLER</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Histórico de kilómetros</h1>
+
+                <figure>
+                    <img src="assets/capturas/0714 - Histórico Km.png" alt="0714 - Histórico Km.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Histórico kilómetros</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es una ventana de consulta de los kilómetros recorridos por los vehículos. Cada registro indica el vehículo, la fecha, la hora de inicio y de final del recorrido y los kilómetros, junto con las posiciones de inicio y final. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Consultar los kilómetros de un periodo, de todos los vehículos o de uno concreto.</li>
+                    <li>Ver el total de kilómetros de la selección.</li>
+                    <li>Incluir o excluir los registros con 0 km.</li>
+                    <li>Situar en el mapa la posición de inicio o de final de un registro.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan el responsable de flota y el taller para controlar el uso de los vehículos (por ejemplo, para planificar revisiones por kilómetros).</li>
+                    <li>Se abre desde el menú de Taller.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Esta ventana es de consulta y no necesita datos propios.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Vehículos-</td>
+                            <td>Filtro por vehículo y descripción del vehículo en la lista.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La parte superior es la lista de registros. Debajo están los filtros, el total de kilómetros y los botones.</p>
+
+                <h3>Filtros de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha (desde / hasta)</td>
+                            <td>Periodo que se quiere consultar.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Muestra solo los registros de ese vehículo. En blanco, todos.</td>
+                        </tr>
+                        <tr>
+                            <td>Añadir vehículos con 0 km</td>
+                            <td>Selector de tres estados para incluir o no los registros con 0 km (ver nota).</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>La casilla Añadir vehículos con 0 km funciona con tres estados. Con el texto en gris no filtra. Con clic derecho sobre el texto pasa a negrita: marcada incluye solo lo que indica el literal y sin marcar, lo contrario.</p>
                 </div>
-                        <!-- GAM:FIN:tall-714-historico-km -->
+
+                <h3>Lista de kilómetros</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Fecha del registro.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Código del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Descripción del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha inicio / Fecha final</td>
+                            <td>Hora de inicio y de final del recorrido.</td>
+                        </tr>
+                        <tr>
+                            <td>Km</td>
+                            <td>Kilómetros del registro.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Debajo de la lista, GAM muestra la suma de los kilómetros de todos los registros seleccionados.</p>
+
+                <p>Haga clic en el título de una columna para ordenar la lista por esa columna (con Ctrl, en orden descendente).</p>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Situar en el mapa</h3>
+
+                <p>Con el botón de mapa se abre en el navegador la posición del vehículo:</p>
+
+                <ul>
+                    <li>Clic izquierdo: posición de inicio, con el texto «Inicio a las» y la hora.</li>
+                    <li>Clic derecho: posición de final, con el texto «Final a las» y la hora.</li>
+                </ul>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Seleccionar</td>
+                            <td>F7. Carga la lista y calcula el total de kilómetros.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_situar_en_mapa.png" alt="icon_situar_en_mapa.png" class="icon-inline"></td>
+                            <td>Situar en mapa</td>
+                            <td>Izquierdo: posición de inicio. Derecho: posición de final.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Consultar los kilómetros de un vehículo en un mes</p>
+                <ul>
+                    <li>Indique la Fecha desde y hasta del mes.</li>
+                    <li>Elija el Vehículo.</li>
+                    <li>Pulse Seleccionar (F7).</li>
+                    <li>Consulte el total de kilómetros debajo de la lista. Si quiere ver dónde empezó o acabó un recorrido, selecciónelo y pulse el botón de mapa.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se modifican kilómetros: es solo consulta.</li>
+                    <li>No se actualizan los kilómetros de la ficha del vehículo: se hace en -Ficha Vehículo- o desde -Órdenes Trabajo-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>El total de kilómetros es la suma de los registros que se están viendo: depende del periodo y de los filtros.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir la ventana, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Cómo veo dónde acabó el recorrido?</p>
+
+                <p>Seleccione el registro y haga clic derecho en el botón de mapa.</p>
+
+                <p>El total no coincide con lo que esperaba.</p>
+
+                <p>Revise el periodo, el vehículo y el estado de la casilla Añadir vehículos con 0 km.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Ficha Vehículo- · -Vehículos- · -Órdenes Trabajo- · -Calendario Avisos- · -Listado Cartografía-</p>
+            <!-- GAM:FIN:tall-714-historico-km -->
             </section>
 
 <section class="content-section" id="content-tall-716-taller">
             <!-- GAM:INICIO:tall-716-taller -->
-                <h1>Taller</h1>
-                <div class="construction">
-                    <h3>🔲 Taller <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>TALLER</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Talleres</h1>
+
+                <figure>
+                    <img src="assets/capturas/0716 - Taller.png" alt="0716 - Taller.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Taller</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es el mantenimiento de los talleres que reparan y revisan los vehículos de la empresa, tanto el taller propio como los talleres externos. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Dar de alta, modificar, consultar y eliminar talleres.</li>
+                    <li>Registrar la dirección, el teléfono, el fax, el e-mail y la persona de contacto de cada taller.</li>
+                    <li>Indicar si el taller es externo y su tipo.</li>
+                    <li>Ver la dirección del taller en el mapa y georreferenciarla.</li>
+                    <li>Imprimir la lista de talleres.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el responsable de flota o de taller al configurar el módulo de taller.</li>
+                    <li>El taller es un dato obligatorio de cada orden de trabajo y se usa como filtro en el histórico de órdenes de trabajo y en la disponibilidad de vehículos según taller.</li>
+                    <li>También se puede asignar un taller por defecto a cada usuario en -Valores Defecto Usuario-; es el que GAM pone en las órdenes de trabajo generadas desde el check-list.</li>
+                </ul>
+
+                <h2>Antes de crear un taller</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Poblaciones- / -Provincias-</td>
+                            <td>Población y provincia de la dirección del taller.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas que usan los talleres:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Taller</td>
+                            <td>-Órdenes Trabajo-</td>
+                            <td>Taller que realiza la orden de trabajo. Obligatorio para grabar la OT.</td>
+                        </tr>
+                        <tr>
+                            <td>Taller</td>
+                            <td>-Histórico OT-</td>
+                            <td>Filtro por taller.</td>
+                        </tr>
+                        <tr>
+                            <td>Taller</td>
+                            <td>-Revisión Diaria Check List-</td>
+                            <td>Las OT generadas desde el check-list toman el taller por defecto del usuario.</td>
+                        </tr>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Valores Defecto Usuario-</td>
+                            <td>Taller por defecto del usuario.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte izquierda está la lista de talleres (columnas Código y Descripción). A la derecha, la zona de selección y, debajo, la ficha del taller.</p>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Taller</td>
+                            <td>Busca por código.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Busca por nombre.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista. Haga clic en el título de una columna para ordenar la lista por esa columna.</p>
+
+                <h3>Ficha del taller</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Taller</td>
+                            <td>Código de 3 caracteres alfanuméricos y nombre del taller. Los dos son obligatorios.</td>
+                        </tr>
+                        <tr>
+                            <td>Dirección</td>
+                            <td>Domicilio del taller.</td>
+                        </tr>
+                        <tr>
+                            <td>C. Postal</td>
+                            <td>Código postal. Junto a él se elige la población.</td>
+                        </tr>
+                        <tr>
+                            <td>Provincia</td>
+                            <td>Provincia del taller.</td>
+                        </tr>
+                        <tr>
+                            <td>Teléfono / Fax / E-mail</td>
+                            <td>Datos de contacto del taller.</td>
+                        </tr>
+                        <tr>
+                            <td>Contacto</td>
+                            <td>Persona de contacto en el taller.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo taller</td>
+                            <td>Código de un carácter para clasificar el taller.</td>
+                        </tr>
+                        <tr>
+                            <td>Externo</td>
+                            <td>Márquelo si el taller no es propio de la empresa.</td>
+                        </tr>
+                        <tr>
+                            <td>Delegación</td>
+                            <td>Solo aparece si su empresa trabaja con delegaciones y ha entrado desde la central. Indica a qué delegación pertenece el taller.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Ver y georreferenciar la dirección</h3>
+
+                <p>Junto a la dirección hay un botón de mapa:</p>
+
+                <ul>
+                    <li>Clic izquierdo: abre en el navegador la posición guardada del taller.</li>
+                    <li>Clic derecho: busca la dirección (domicilio, población y provincia) para georreferenciarla y guardar sus coordenadas en la ficha.</li>
+                </ul>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Las coordenadas del taller no se escriben a mano: son de solo lectura y se guardan al georreferenciar la dirección con el botón derecho.</p>
                 </div>
-                        <!-- GAM:FIN:tall-716-taller -->
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Da de alta un taller nuevo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Guarda los cambios.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina el taller seleccionado, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los criterios de selección.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la lista de talleres.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_mostrar_direccion_en_mapa.png" alt="icon_mostrar_direccion_en_mapa.png" class="icon-inline"></td>
+                            <td>Mapa</td>
+                            <td>Izquierdo: muestra la dirección en el mapa. Derecho: georreferencia la dirección.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Dar de alta un taller</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2).</li>
+                    <li>Introduzca el código (3 caracteres) y el nombre del taller.</li>
+                    <li>Complete la dirección, el código postal con su población y la provincia.</li>
+                    <li>Rellene teléfono, fax, e-mail y contacto.</li>
+                    <li>Si es un taller ajeno a la empresa, marque Externo.</li>
+                    <li>Pulse Grabar (F5).</li>
+                    <li>Si quiere situarlo en el mapa, haga clic derecho en el botón de mapa para georreferenciar la dirección.</li>
+                </ul>
+
+                </div>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>El código y el nombre del taller son obligatorios. Si falta alguno, GAM muestra «Faltan datos por rellenar» y sitúa el cursor en el campo que falta.</p>
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se abren órdenes de trabajo: se hace en -Órdenes Trabajo-.</li>
+                    <li>No se consulta qué vehículos están en el taller: use -Histórico OT-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>El taller es obligatorio en cada orden de trabajo: dé de alta los talleres antes de empezar a registrar órdenes de trabajo.</li>
+                </ul>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Eliminar un taller es definitivo. GAM pide confirmación con «¿Quiere eliminar este registro?».</p>
+                </div>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, es posible que su usuario no tenga permiso para modificar talleres. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Para qué sirve el botón derecho en el mapa?</p>
+
+                <p>Para georreferenciar la dirección del taller: GAM busca la dirección y guarda sus coordenadas.</p>
+
+                <p>¿Qué taller se pone en las OT que se generan desde el check-list?</p>
+
+                <p>El taller por defecto del usuario, definido en -Valores Defecto Usuario-.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Órdenes Trabajo- · -Histórico OT- · -Valores Defecto Usuario- · -Revisión Diaria Check List- · -Poblaciones- · -Provincias-</p>
+            <!-- GAM:FIN:tall-716-taller -->
             </section>
 
 <section class="content-section" id="content-tall-717-ordenes-trabajo">
             <!-- GAM:INICIO:tall-717-ordenes-trabajo -->
-                <h1>Órdenes trabajo</h1>
-                <div class="construction">
-                    <h3>🔲 Órdenes trabajo <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>TALLER</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Órdenes de trabajo</h1>
+
+                <figure>
+                    <img src="assets/capturas/0717 - Órdenes Trabajo.png" alt="0717 - Órdenes Trabajo.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Órdenes de trabajo</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es la ficha de las órdenes de trabajo (OT) del taller: cada reparación, revisión o intervención que se hace a un vehículo, con los materiales y la mano de obra empleados. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Buscar órdenes de trabajo por número, fechas, vehículo, taller, almacén, base, mecánico, empresa, tipo (programada o urgente) y estado.</li>
+                    <li>Dar de alta una OT nueva, con número automático, y modificarla o eliminarla.</li>
+                    <li>Registrar el vehículo, el taller, el tipo de OT, el mecánico, las fechas previstas y reales y el estado.</li>
+                    <li>Añadir líneas de material (a mano, con el selector de materiales o con un lector de código de barras) y ver el total de la orden.</li>
+                    <li>Actualizar desde la OT los kilómetros de la ficha del vehículo y el calendario de avisos (próxima revisión por kilómetros y próxima ITV).</li>
+                    <li>Cerrar la OT al informar la fecha final real.</li>
+                    <li>Consultar el histórico de modificaciones de la OT e imprimir sus líneas.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan el responsable de taller y los mecánicos para abrir, seguir y cerrar las reparaciones de la flota.</li>
+                    <li>Se abre desde el menú de Taller. También se abre con una OT concreta desde otras ventanas: -Histórico OT-, -Revisión Diaria Check List- (doble clic sobre la fecha o el número de OT), -Histórico Entregas Material- y la disponibilidad de vehículos según taller.</li>
+                </ul>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Cuando la ventana se abre desde otra con una OT ya cargada, solo muestra esa orden: no se pueden dar de alta OT nuevas ni eliminarla, y la selección queda desactivada.</p>
                 </div>
-                        <!-- GAM:FIN:tall-717-ordenes-trabajo -->
+
+                <h2>Antes de crear una orden de trabajo</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Taller-</td>
+                            <td>Taller que realiza la OT. Obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>-Vehículos- / -Ficha Vehículo-</td>
+                            <td>Vehículo de la OT y vehículo de sustitución. Al elegir el vehículo, GAM rellena la empresa y la matrícula.</td>
+                        </tr>
+                        <tr>
+                            <td>-Empresas-</td>
+                            <td>Empresa de la OT. Obligatoria.</td>
+                        </tr>
+                        <tr>
+                            <td>-Tipos O Trabajo-</td>
+                            <td>Clasificación de la OT (campo Tipos OT).</td>
+                        </tr>
+                        <tr>
+                            <td>-Almacenes-</td>
+                            <td>Almacén del que sale el material. Obligatorio al dar de alta.</td>
+                        </tr>
+                        <tr>
+                            <td>-Personal-</td>
+                            <td>Mecánico y trabajador de la OT y de cada línea.</td>
+                        </tr>
+                        <tr>
+                            <td>-Bases-</td>
+                            <td>Base asociada a la OT.</td>
+                        </tr>
+                        <tr>
+                            <td>-Material-</td>
+                            <td>Materiales de las líneas, con su precio, descuento e IVA.</td>
+                        </tr>
+                        <tr>
+                            <td>-Calendario Avisos-</td>
+                            <td>Avisos de próxima revisión e ITV que se pueden actualizar desde la OT.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas relacionadas:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Taller</td>
+                            <td>-Histórico OT-</td>
+                            <td>Consulta de las OT; doble clic abre la OT aquí.</td>
+                        </tr>
+                        <tr>
+                            <td>Taller</td>
+                            <td>-Revisión Diaria Check List-</td>
+                            <td>Botón Genera OT: crea OT a partir de las incidencias del check-list. Al cerrar la OT, GAM actualiza esas incidencias.</td>
+                        </tr>
+                        <tr>
+                            <td>Taller</td>
+                            <td>-Hoja Diaria de Trabajo-</td>
+                            <td>Las tareas de los mecánicos se asocian a una OT.</td>
+                        </tr>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Entrada Material-</td>
+                            <td>Doble clic sobre el documento de origen de una línea que viene de un albarán abre ese albarán.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte superior izquierda está la lista de OT encontradas (columnas O.T., Descripción, Fecha inicio y Taller). A la derecha, los filtros de selección. Debajo, la cabecera de la OT y la lista de líneas de material.</p>
+
+                <h3>Filtros de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>O.T.</td>
+                            <td>Número de la orden. Puede escribirlo sin ceros a la izquierda: GAM lo completa.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha (desde / hasta)</td>
+                            <td>Periodo de inicio de las OT. Al abrir la ventana, la fecha inicial se precarga 31 días atrás.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa</td>
+                            <td>Empresa de la OT. Se precarga con la empresa con la que ha entrado.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo / Almacén / Base / Taller / Mecánico</td>
+                            <td>Muestra solo las OT con ese dato.</td>
+                        </tr>
+                        <tr>
+                            <td>Programado / Urgente</td>
+                            <td>Tipo de OT que se quiere ver.</td>
+                        </tr>
+                        <tr>
+                            <td>Pendiente / En curso / A terceros / Finalizada</td>
+                            <td>Estados que se incluyen en la búsqueda.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista. Al hacer clic en una OT, se muestra su cabecera y sus líneas.</p>
+
+                <h3>Cabecera de la OT</h3>
+
+                <figure>
+                    <img src="assets/capturas/0717 - Órdenes Trabajo (cabecera).png" alt="0717 - Órdenes Trabajo (cabecera).png" class="screenshot">
+                    <figcaption>Figura 2 - Cabecera de la orden de trabajo</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>O.T.</td>
+                            <td>Número de la orden. Solo lectura: GAM lo asigna con su contador al dar de alta.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Texto de la reparación o trabajo a realizar. Obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha alta</td>
+                            <td>Fecha y hora de creación. Solo se puede modificar si su empresa lo tiene configurado.</td>
+                        </tr>
+                        <tr>
+                            <td>Taller</td>
+                            <td>Taller que hace el trabajo. Obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo de la OT. Al elegirlo, GAM rellena la empresa y muestra la matrícula. Con el botón derecho sobre el desplegable se cargan todos los vehículos.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo Subs.</td>
+                            <td>Vehículo de sustitución mientras dura la reparación.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa</td>
+                            <td>Empresa de la OT. Obligatoria. Al dar de alta, GAM propone la empresa con la que ha entrado.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipos OT</td>
+                            <td>Tipo de orden de trabajo.</td>
+                        </tr>
+                        <tr>
+                            <td>Programado / Urgente</td>
+                            <td>Indica si la OT es programada o urgente. Al dar de alta, GAM marca Programado.</td>
+                        </tr>
+                        <tr>
+                            <td>Estado</td>
+                            <td>Pendiente, En curso, A terceros o Finalizada. Al dar de alta, GAM pone Pendiente.</td>
+                        </tr>
+                        <tr>
+                            <td>Base / Almacén</td>
+                            <td>Base de la OT y almacén del material. El almacén es obligatorio al dar de alta.</td>
+                        </tr>
+                        <tr>
+                            <td>Mecánico / Trabajador</td>
+                            <td>Mecánico responsable y trabajador asociado.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha inicial prevista / Fecha final prevista</td>
+                            <td>Planificación de la OT. La fecha inicial prevista es obligatoria.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha inicial real / Fecha final real</td>
+                            <td>Inicio y final reales del trabajo (ver Funcionalidades especiales).</td>
+                        </tr>
+                        <tr>
+                            <td>Km. Actuales</td>
+                            <td>Kilómetros del vehículo al entrar en el taller.</td>
+                        </tr>
+                        <tr>
+                            <td>Km. próxima revisión / Fecha próxima ITV</td>
+                            <td>Datos para la siguiente revisión del vehículo (bloque Actualiza ficha de vehículo).</td>
+                        </tr>
+                        <tr>
+                            <td>N. Parte / Fecha parte</td>
+                            <td>Número y fecha del parte relacionado, si la OT viene de un siniestro.</td>
+                        </tr>
+                        <tr>
+                            <td>Referencia</td>
+                            <td>Referencia libre. Las OT generadas desde el check-list llevan la referencia CHECK-LIST.</td>
+                        </tr>
+                        <tr>
+                            <td>Observaciones</td>
+                            <td>Texto libre.</td>
+                        </tr>
+                        <tr>
+                            <td>Usuario alta / Usuario final</td>
+                            <td>Usuario que creó la OT y usuario que la cerró. Solo lectura.</td>
+                        </tr>
+                        <tr>
+                            <td>Total</td>
+                            <td>Suma de las líneas. Solo lectura, lo calcula GAM.</td>
+                        </tr>
+                        <tr>
+                            <td>Delegación</td>
+                            <td>Solo aparece si su empresa trabaja con delegaciones y ha entrado desde la central.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Líneas de material</h3>
+
+                <figure>
+                    <img src="assets/capturas/0717 - Órdenes Trabajo (lineas).png" alt="0717 - Órdenes Trabajo (lineas).png" class="screenshot">
+                    <figcaption>Figura 3 - Líneas de la orden de trabajo</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Material</td>
+                            <td>Código del material. Escriba * para abrir el selector de materiales. Al elegirlo, GAM trae la descripción, el precio (si el material no tiene precio, usa el coste), el descuento y el IVA.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Descripción del material.</td>
+                        </tr>
+                        <tr>
+                            <td>Unidades / Precio</td>
+                            <td>Cantidad y precio. Al cambiarlos, GAM recalcula el total de la línea y de la OT.</td>
+                        </tr>
+                        <tr>
+                            <td>Descuento / IVA</td>
+                            <td>Porcentajes de descuento e IVA de la línea.</td>
+                        </tr>
+                        <tr>
+                            <td>Total</td>
+                            <td>Unidades × precio, menos el descuento y más el IVA.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Fecha de la línea. Al añadirla, GAM pone la fecha y hora actuales.</td>
+                        </tr>
+                        <tr>
+                            <td>Comentario</td>
+                            <td>Texto libre.</td>
+                        </tr>
+                        <tr>
+                            <td>Almacén / Trabajador / Vehículo</td>
+                            <td>Al añadir la línea, GAM copia el almacén y el vehículo de la cabecera.</td>
+                        </tr>
+                        <tr>
+                            <td>Documento</td>
+                            <td>Archivo adjunto. Clic derecho para elegirlo; doble clic para abrirlo.</td>
+                        </tr>
+                        <tr>
+                            <td>Ignorar stock</td>
+                            <td>Marca de la línea para no tenerla en cuenta en el stock.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo origen / Documento origen</td>
+                            <td>De dónde viene la línea (por ejemplo, un albarán o el check-list). Si viene de un albarán, doble clic abre el albarán.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Junto a las líneas está el campo Código barras: al leer o escribir la referencia de un material, GAM añade una línea nueva con ese material.</p>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Actualizar la ficha del vehículo y el calendario de avisos</h3>
+
+                <ul>
+                    <li>Al informar Km. Actuales, GAM pregunta si quiere actualizar los kilómetros actuales en la ficha del vehículo.</li>
+                    <li>Al informar Km. próxima revisión, GAM pregunta si quiere actualizar el calendario de avisos: anula el aviso de revisión anterior del vehículo y crea uno nuevo con esos kilómetros.</li>
+                    <li>Al informar Fecha próxima ITV, GAM pregunta lo mismo y crea el aviso de ITV con esa fecha.</li>
+                </ul>
+
+                <h3>Estado del vehículo según las fechas reales</h3>
+
+                <p>Al grabar la OT, GAM actualiza el estado del vehículo: mientras la OT tiene fecha inicial real y no tiene fecha final real, el vehículo queda marcado como averiado; cuando se informa la fecha final real, GAM le quita esa marca.</p>
+
+                <h3>Cerrar la orden de trabajo</h3>
+
+                <p>Al informar la Fecha final real de una OT en estado Pendiente, GAM pregunta si quiere cerrar la orden. Si acepta, la pasa a Finalizada y actualiza las incidencias de check-list que estaban asociadas a esa OT.</p>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Si modifica el precio en una línea, GAM guarda ese precio como nuevo precio de venta en la ficha del material. Tenga en cuenta que afectará a las siguientes OT y documentos que usen ese material.</p>
+                </div>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Da de alta una OT nueva.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Guarda la OT.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina la OT y todas sus líneas, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los filtros indicados.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la OT.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_historial_de_cambios.png" alt="Icon_historial_de_cambios.png" class="icon-inline"></td>
+                            <td>Histórico modificaciones</td>
+                            <td>Muestra los cambios hechos en la OT.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Nuevo registro (líneas)</td>
+                            <td>Ctrl+F2. Añade una línea de material.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Borrar registro (líneas)</td>
+                            <td>Elimina la línea seleccionada, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Abrir una orden de trabajo</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2). GAM asigna el número, la empresa, el estado Pendiente y el tipo Programado.</li>
+                    <li>Escriba la Descripción del trabajo.</li>
+                    <li>Elija el Vehículo (GAM rellena empresa y matrícula), el Taller, el Tipo OT y el Almacén.</li>
+                    <li>Indique la Fecha inicial prevista y, si la conoce, la final prevista. Elija el Mecánico.</li>
+                    <li>Si el vehículo entra ya en el taller, informe la Fecha inicial real y los Km. Actuales.</li>
+                    <li>Pulse Grabar (F5).</li>
+                </ul>
+
+                </div>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Para grabar una OT son obligatorios la Descripción, el Taller, la Empresa, la Fecha inicial prevista y, al dar de alta, el Almacén. Si falta alguno, GAM muestra «Faltan datos por rellenar» y sitúa el cursor en el campo que falta.</p>
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Añadir el material empleado</p>
+                <ul>
+                    <li>Seleccione la OT en la lista.</li>
+                    <li>Pulse Nuevo registro (Ctrl+F2) junto a las líneas.</li>
+                    <li>Escriba el código del material o * para buscarlo, o lea su código de barras en el campo Código barras.</li>
+                    <li>Indique las unidades y revise el precio. GAM calcula el total de la línea y de la OT.</li>
+                </ul>
+
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Cerrar una orden de trabajo</p>
+                <ul>
+                    <li>Informe la Fecha final real.</li>
+                    <li>Si la OT está Pendiente, GAM pregunta si quiere cerrarla: acepte para pasarla a Finalizada.</li>
+                    <li>Si procede, informe Km. próxima revisión o Fecha próxima ITV y acepte actualizar el calendario de avisos.</li>
+                    <li>Pulse Grabar (F5).</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se dan de alta talleres, tipos de OT ni materiales: se hacen en -Taller-, -Tipos O Trabajo- y -Material-.</li>
+                    <li>No se registran las horas de cada mecánico: se hace en -Hoja Diaria de Trabajo-.</li>
+                    <li>No se gestionan los avisos de forma general: se consultan en -Calendario Avisos-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Para escribir una fecha, entre en el campo con la tecla Tab (o Mayús+Tab) y teclee el día, el mes y el año. Si hace clic con el ratón en un campo de fecha vacío, lo que escriba puede no quedar guardado en ese campo. Compruebe la fecha antes de grabar.</p>
+                </div>
+
+                <ul>
+                    <li>Si la central trabaja con delegaciones, la empresa elegida debe pertenecer a la delegación de la OT; si no, GAM no deja grabar.</li>
+                    <li>Si un código de almacén, trabajador o vehículo no existe, GAM avisa y no lo acepta.</li>
+                    <li>Si escribe una fecha anterior a 1900, GAM avisa de que la fecha es incorrecta y la sustituye por la fecha actual.</li>
+                </ul>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Eliminar una OT borra también todas sus líneas y es definitivo. GAM pide confirmación con «¿Quiere eliminar este registro?».</p>
+                </div>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, es posible que su usuario no tenga permiso para modificar órdenes de trabajo. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>No puedo dar de alta ni eliminar la OT.</p>
+
+                <p>La ventana se ha abierto desde otra (histórico, check-list…) con una OT concreta. Ábrala desde el menú de Taller.</p>
+
+                <p>¿Puedo elegir el número de OT?</p>
+
+                <p>No. GAM lo asigna con su contador al dar de alta (Utilidades → -Contadores de la Aplicación-).</p>
+
+                <p>¿Por qué ha cambiado el precio del material en su ficha?</p>
+
+                <p>Porque al modificar el precio en una línea de OT, GAM lo guarda como precio de venta del material.</p>
+
+                <p>¿Cómo actualizo la próxima revisión del vehículo?</p>
+
+                <p>Informe Km. próxima revisión o Fecha próxima ITV en la OT y acepte la pregunta de actualizar el calendario de avisos.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Histórico OT- · -Taller- · -Tipos O Trabajo- · -Material- · -Almacenes- · -Ficha Vehículo- · -Calendario Avisos- · -Revisión Diaria Check List- · -Hoja Diaria de Trabajo- · -Entrada Material-</p>
+            <!-- GAM:FIN:tall-717-ordenes-trabajo -->
             </section>
 
 <section class="content-section" id="content-tall-718-tipos-o-trabajo">
