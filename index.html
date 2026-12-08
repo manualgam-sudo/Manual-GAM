@@ -7480,11 +7480,282 @@ Puede diferir del habitual si, por programación, se ha ajustado la dotación pa
 
 <section class="content-section" id="content-prog-304-asignacion-vehiculo-a-rutas">
             <!-- GAM:INICIO:prog-304-asignacion-vehiculo-a-rutas -->
-    <div class="construction">
-        <h3>🔄 Sección en construcción</h3>
-        <p>Esta ventana será publicada desde Google Docs próximamente.</p>
-    </div>
-<!-- GAM:FIN:prog-304-asignacion-vehiculo-a-rutas -->
+<h1>Asignación Vehículo a Rutas</h1>
+
+                <figure>
+                    <img src="assets/capturas/0304 -Asignacion_de_vehiculos_a_rutas.png" alt="0304 -Asignacion_de_vehiculos_a_rutas.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana de asignación de vehículos a rutas y zonas</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es una pantalla rápida para repartir los vehículos entre las rutas y las zonas sin tener que abrir cada ficha. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Ver todas las rutas con su vehículo asignado en una sola tabla.</li>
+                    <li>Cambiar el vehículo de cada ruta directamente en la tabla.</li>
+                    <li>Detectar de un vistazo los vehículos que están asignados a más de una ruta (aparecen en rojo).</li>
+                    <li>Ver y cambiar la zona de cada vehículo.</li>
+                    <li>Filtrar por ruta y por zona.</li>
+                </ul>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>En pantalla aparece con el título "Asignar vehículos a rutas/zonas".</p>
+                </div>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan los responsables de programados y los coordinadores antes de generar los servicios, por ejemplo al empezar el día o la semana, para confirmar qué vehículo hace cada ruta.</li>
+                    <li>Es especialmente útil cuando hay cambios de vehículos (averías, revisiones en taller, cambios de turno) que afectan a varias rutas a la vez.</li>
+                </ul>
+
+                <h2>Antes de crear / Relaciones con otras ventanas</h2>
+
+                <p>Datos que hay que tener creados antes:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Rutas-</td>
+                            <td>Las rutas que aparecen en la tabla. Aquí no se crean rutas nuevas.</td>
+                        </tr>
+                        <tr>
+                            <td>-Vehículos-</td>
+                            <td>Los vehículos que se asignan a las rutas y a las zonas.</td>
+                        </tr>
+                        <tr>
+                            <td>-Zonas-</td>
+                            <td>Las zonas que se asignan a los vehículos.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas relacionadas:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Programados</td>
+                            <td>-Rutas-</td>
+                            <td>Contiene la ficha completa de cada ruta. El vehículo que se cambia aquí es el mismo que el de la ficha.</td>
+                        </tr>
+                        <tr>
+                            <td>Programados</td>
+                            <td>-Genera Servicios Programados y Colectivos-</td>
+                            <td>Al generar, cada servicio con ruta recibe el vehículo que la ruta tiene en ese momento.</td>
+                        </tr>
+                        <tr>
+                            <td>Programados</td>
+                            <td>-Ficha Programados-</td>
+                            <td>En la pestaña Horarios se indica la ruta de cada día.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La ventana tiene dos tablas: a la izquierda las rutas y a la derecha los vehículos con su zona. Debajo de cada tabla hay un filtro y su botón de refrescar.</p>
+
+                <h3>Tabla de rutas (izquierda)</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Cód. ruta</td>
+                            <td>Código de la ruta. Solo lectura.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Descripción de la ruta. Solo lectura.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo asignado a la ruta. Es la única columna que se puede modificar.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Debajo de la tabla está el filtro Ruta.</p>
+
+                <p>Por defecto, en la columna Vehículo se escoge el vehículo en un desplegable. Si prefiere escribir el código directamente, haga clic derecho sobre el título de la columna Vehículo: cambia a modo texto. Otro clic derecho vuelve al desplegable.</p>
+
+                <h3>Colores de la columna Vehículo</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Color</th>
+                            <th>Significado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Rojo</td>
+                            <td>El vehículo está asignado a más de una ruta.</td>
+                        </tr>
+                        <tr>
+                            <td>Blanco</td>
+                            <td>El vehículo solo está en esta ruta, o la ruta no tiene vehículo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Si asigna a una ruta un vehículo que ya está en otra, GAM avisa con el mensaje "Este vehículo está asignado a otra ruta" y la celda se pone en rojo. Revise la otra ruta para que cada vehículo quede en una sola.</p>
+                </div>
+
+                <h3>Tabla de vehículos y zonas (derecha)</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Código del vehículo. Solo lectura.</td>
+                        </tr>
+                        <tr>
+                            <td>Zona</td>
+                            <td>Zona asignada al vehículo. Se puede modificar escribiendo el código de la zona (se pasa a mayúsculas automáticamente).</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Debajo de la tabla está el filtro Zona servicio, para mostrar solo los vehículos de una zona.</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Haga clic en el título de cualquier columna para ordenar la tabla por ella. El orden y el ancho de las columnas se guardan para su usuario.</p>
+                </div>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Refrescar rutas</td>
+                            <td>Botón bajo la tabla de rutas. Vuelve a cargar las rutas según el filtro Ruta.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Refrescar vehículos/zonas</td>
+                            <td>Botón bajo la tabla de vehículos. Vuelve a cargar los vehículos según el filtro Zona servicio.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Cerrar</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Al abrir la ventana, las dos tablas se cargan automáticamente.</p>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Revisar y cambiar los vehículos de las rutas</p>
+                <ul>
+                    <li>Abra la ventana: se cargan todas las rutas y los vehículos.</li>
+                    <li>Revise la columna Vehículo de la tabla de rutas. Las celdas en rojo indican vehículos repetidos en varias rutas.</li>
+                    <li>Para cambiar el vehículo de una ruta, escójalo en el desplegable de la columna Vehículo (o escriba el código tras hacer clic derecho en el título de la columna).</li>
+                    <li>Si GAM avisa de que el vehículo está asignado a otra ruta, corrija la otra ruta.</li>
+                    <li>Si hace falta, cambie la zona de los vehículos en la tabla de la derecha.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se crean, borran ni desactivan rutas: eso se hace en -Rutas-.</li>
+                    <li>No se cambian los servicios ya generados: el vehículo nuevo de la ruta se aplica a los servicios que se generen después. Para los pendientes, use el botón Asigna el vehículo a todos los servicios pendientes con esa ruta de -Rutas-.</li>
+                    <li>No se asignan rutas a los pacientes: eso se hace en la pestaña Horarios de -Ficha Programados-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Los cambios de esta ventana son los mismos que se harían en la ficha de cada ruta en -Rutas-.</li>
+                    <li>Haga los cambios antes de generar los servicios: así los servicios nuevos ya salen con el vehículo correcto.</li>
+                    <li>La ventana no tiene botón Grabar.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir la ventana o no puede modificar los vehículos, es posible que su usuario no tenga permiso. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Casos de uso comunes</h2>
+
+                <h3>Un vehículo entra en taller</h3>
+
+                <p>La ambulancia que hace dos rutas por la mañana entra en el taller.</p>
+
+                <ul>
+                    <li>Abra la ventana y localice las rutas que tienen ese vehículo (ordene por la columna Vehículo).</li>
+                    <li>Asigne a cada ruta un vehículo de sustitución.</li>
+                    <li>Genere los servicios. Si ya estaban generados, use en -Rutas- el botón para asignar el vehículo a los servicios pendientes.</li>
+                </ul>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Por qué hay vehículos en rojo?</p>
+
+                <p>Porque están asignados a más de una ruta. No es un error que bloquee, pero conviene que cada vehículo esté en una sola ruta.</p>
+
+                <p>He cambiado el vehículo aquí y los servicios de mañana no han cambiado.</p>
+
+                <p>Los servicios ya generados no se modifican desde esta ventana. Use el botón Asigna el vehículo a todos los servicios pendientes con esa ruta en -Rutas-.</p>
+
+                <p>¿Cómo escribo el código del vehículo en lugar de buscarlo en el desplegable?</p>
+
+                <p>Haga clic derecho sobre el título de la columna Vehículo. Otro clic derecho vuelve al desplegable.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Rutas- · -Ficha Programados- · -Genera Servicios Programados y Colectivos- · -Vehículos- · -Zonas-</p>
+            <!-- GAM:FIN:prog-304-asignacion-vehiculo-a-rutas -->
             </section>
 
 <section class="content-section" id="content-prog-305-lista-de-espera">
