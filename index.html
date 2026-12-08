@@ -43649,57 +43649,1727 @@ Puede diferir del habitual si, por programación, se ha ajustado la dotación pa
 
 <section class="content-section" id="content-rrhh-1101-personal">
             <!-- GAM:INICIO:rrhh-1101-personal -->
-                <h1>Personal</h1>
-                <div class="construction">
-                    <h3>🔲 Personal <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>RRHH</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Personal</h1>
+
+                <figure>
+                    <img src="assets/capturas/1101 - Personal.png" alt="1101 - Personal.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Trabajadores</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es la ficha de cada trabajador de la empresa: chóferes, ayudantes, técnicos, personal sanitario, administración, taller, etc. En pantalla la ventana se titula "Trabajadores". Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Dar de alta, modificar, consultar y eliminar trabajadores.</li>
+                    <li>Registrar sus datos personales, de contacto y sus categorías (chófer, ayudante, médico, DUE, TES…).</li>
+                    <li>Registrar sus datos laborales: empresa, contrato, categoría, turno, fechas, forma de fichar, base, zona, sector, ruta…</li>
+                    <li>Configurar sus accesos a GamDroid y GamIntra.</li>
+                    <li>Mantener su currículum y formación, contratos, documentos, avisos y entregas de vestuario.</li>
+                    <li>Definir su plantilla de cuadrante de cuatro semanas, a partir de la cual se genera el cuadrante mensual.</li>
+                    <li>Consultar sus históricos (fichajes de terminal, OT, multas, siniestros, material, combustible) y enviarle SMS.</li>
+                    <li>Importar trabajadores desde Excel.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el personal de RRHH para mantener la plantilla de trabajadores.</li>
+                    <li>Los trabajadores se eligen después en coordinación (dotaciones de los vehículos), en GamDroid, en los cuadrantes y en todos los procesos de RRHH.</li>
+                    <li>Se abre también con doble clic desde -Calendario Avisos-.</li>
+                </ul>
+
+                <h2>Antes de crear un trabajador</h2>
+
+                <p>Muchos campos se rellenan con desplegables que tienen su propio mantenimiento. Conviene tenerlos creados antes:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Empresas-</td>
+                            <td>Empresa a la que pertenece el trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td>-Turnos Dotación-</td>
+                            <td>Turno habitual y turnos de la plantilla de cuadrante.</td>
+                        </tr>
+                        <tr>
+                            <td>-Tipos de Jornada Laboral-</td>
+                            <td>Jornada de cada día de la plantilla de cuadrante.</td>
+                        </tr>
+                        <tr>
+                            <td>-Categorías Laborales-</td>
+                            <td>Categoría del trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td>-Vehículos-</td>
+                            <td>Vehículo habitual y vehículos de la plantilla de cuadrante.</td>
+                        </tr>
+                        <tr>
+                            <td>-Bases- / -Zonas- / -Sectores- / -Rutas- / -Agrupaciones-</td>
+                            <td>Ubicación y organización del trabajador (pestaña Extras).</td>
+                        </tr>
+                        <tr>
+                            <td>-Tarifas-</td>
+                            <td>Precio hora y precio extra (pestaña Factura).</td>
+                        </tr>
+                        <tr>
+                            <td>-Poblaciones- / -Provincias-</td>
+                            <td>Dirección del trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td>-Avisos Trabajadores-</td>
+                            <td>Tipos de aviso de la pestaña Avisos.</td>
+                        </tr>
+                        <tr>
+                            <td>-Material-</td>
+                            <td>Prendas de la pestaña Vestuario.</td>
+                        </tr>
+                        <tr>
+                            <td>Contratos, tipos de contrato, centros de coste y delegaciones</td>
+                            <td>Valores de los desplegables Contrato, T. Contr., C.Coste y Delegación.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas que usan los trabajadores:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Adjudicación de Servicios- / -Mantenimiento de Servicios-</td>
+                            <td>Chófer y ayudante de los servicios. Un trabajador asignado a servicios no se puede eliminar.</td>
+                        </tr>
+                        <tr>
+                            <td>RRHH</td>
+                            <td>-Crear Cuadrante Mensual-</td>
+                            <td>Genera el cuadrante a partir de la plantilla de la pestaña Cuadrante.</td>
+                        </tr>
+                        <tr>
+                            <td>RRHH</td>
+                            <td>-Incorporación Horarios Reales-</td>
+                            <td>Usa la forma de fichar del trabajador (pestaña Empresa) para saber de dónde tomar sus horas reales.</td>
+                        </tr>
+                        <tr>
+                            <td>RRHH</td>
+                            <td>-Asignar Formación a Trabajadores-</td>
+                            <td>Añade cursos a la pestaña Curriculum.</td>
+                        </tr>
+                        <tr>
+                            <td>RRHH</td>
+                            <td>-Incidencias al Personal- / -Anotaciones al Personal- / -Reclamaciones-</td>
+                            <td>Registros asociados al trabajador.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte superior está la lista de trabajadores y la zona de selección. Debajo, los datos generales del trabajador y dos grupos de pestañas: Empresa, Extras, Factura, Datos e Imagen; y Curriculum, Contratos, Documentos, Avisos, Cuadrante y Vestuario.</p>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Código</td>
+                            <td>Busca por código de trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td>Nombre</td>
+                            <td>Busca por nombre.</td>
+                        </tr>
+                        <tr>
+                            <td>Teléfono / Móvil</td>
+                            <td>Busca por teléfono.</td>
+                        </tr>
+                        <tr>
+                            <td>Activos</td>
+                            <td>Marcado (por defecto), muestra solo los trabajadores activos.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa</td>
+                            <td>Trabajadores de esa empresa.</td>
+                        </tr>
+                        <tr>
+                            <td>Delegación</td>
+                            <td>Solo en la central, si se trabaja con delegaciones.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo de trabajador</td>
+                            <td>Chófer, Ayudante, Habilitado, Médico, DUE, Administración, TES, Taller u Otros.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista (Código, Nombre, Teléfono y Empresa). Al hacer clic en un trabajador se cargan su ficha y todas sus pestañas.</p>
+
+                <h3>Datos generales</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Código</td>
+                            <td>Código del trabajador (5 dígitos). Obligatorio. Al dar de alta, GAM lo asigna con su contador, salvo que su empresa tenga desactivado el contador de trabajadores; en ese caso se escribe a mano.</td>
+                        </tr>
+                        <tr>
+                            <td>ACTIVO</td>
+                            <td>Indica si el trabajador está activo. Los inactivos no salen en la selección por defecto ni se incluyen al crear el cuadrante.</td>
+                        </tr>
+                        <tr>
+                            <td>Nombre</td>
+                            <td>Nombre y apellidos.</td>
+                        </tr>
+                        <tr>
+                            <td>DNI / NASS</td>
+                            <td>DNI y número de afiliación a la Seguridad Social (formato 00/00000000/00).</td>
+                        </tr>
+                        <tr>
+                            <td>Dirección / C. Postal / Población / Provincia</td>
+                            <td>Domicilio del trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td>Tel.1 / Tel.2 / Móvil</td>
+                            <td>Teléfonos. Con clic derecho sobre un teléfono se le envía un SMS.</td>
+                        </tr>
+                        <tr>
+                            <td>Email personal / Email laboral</td>
+                            <td>Correos electrónicos.</td>
+                        </tr>
+                        <tr>
+                            <td>F.Nacimiento / Sexo</td>
+                            <td>Fecha de nacimiento y sexo.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo habitual del trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td>Chófer, Ayudante, Médico, DUE, TES, Habilitado, Administración, Taller, Otros</td>
+                            <td>Casillas de categoría. Un trabajador puede tener varias. Se usan para filtrar y para saber qué papel ocupa en la dotación y en el cuadrante.</td>
+                        </tr>
+                        <tr>
+                            <td>Trabajador especial</td>
+                            <td>Marca al trabajador como especial.</td>
+                        </tr>
+                        <tr>
+                            <td>Pwd GamDroid</td>
+                            <td>Contraseña del trabajador en la aplicación GamDroid.</td>
+                        </tr>
+                        <tr>
+                            <td>Pwd GamIntra / LOPD GamIntra</td>
+                            <td>Contraseña de acceso a GamIntra y situación de la aceptación de la protección de datos.</td>
+                        </tr>
+                        <tr>
+                            <td>Operador/Fecha alta</td>
+                            <td>Usuario que dio de alta al trabajador y fecha. Solo lectura.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Pestaña Empresa</h3>
+
+                <figure>
+                    <img src="assets/capturas/1101 - Personal (Empresa).png" alt="1101 - Personal (Empresa).png" class="screenshot">
+                    <figcaption>Figura 2 - Pestaña Empresa</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Empresa</td>
+                            <td>Empresa del trabajador. Al dar de alta se propone la empresa con la que ha entrado.</td>
+                        </tr>
+                        <tr>
+                            <td>Contrato / Contrato libre</td>
+                            <td>Contrato elegido en el desplegable y, si hace falta, un texto libre.</td>
+                        </tr>
+                        <tr>
+                            <td>T. Contr.</td>
+                            <td>Tipo de contrato.</td>
+                        </tr>
+                        <tr>
+                            <td>Categoría / Puesto trabajo</td>
+                            <td>Categoría laboral y descripción del puesto.</td>
+                        </tr>
+                        <tr>
+                            <td>F. Inicio / F. Final / F.Antigüedad</td>
+                            <td>Fechas de inicio y final de la relación laboral y fecha de antigüedad.</td>
+                        </tr>
+                        <tr>
+                            <td>Turno</td>
+                            <td>Turno habitual.</td>
+                        </tr>
+                        <tr>
+                            <td>Idioma</td>
+                            <td>1 o 2. Obligatorio: si está vacío o es mayor que 2, GAM avisa de que el idioma es erróneo.</td>
+                        </tr>
+                        <tr>
+                            <td>Minutos: Desayuno / Comida / Cena</td>
+                            <td>Minutos de cada pausa.</td>
+                        </tr>
+                        <tr>
+                            <td>Externo</td>
+                            <td>Código externo del trabajador (para enlaces con otros programas).</td>
+                        </tr>
+                        <tr>
+                            <td>Delegación</td>
+                            <td>Solo en la central, si se trabaja con delegaciones.</td>
+                        </tr>
+                        <tr>
+                            <td>Forma de fichar</td>
+                            <td>Entrada/Salida base, Entrada/Salida terminal, Entrada/Salida según servicios o Selección manual. Al dar de alta, GAM propone Entrada/Salida terminal. Indica de dónde toma GAM las horas reales del trabajador en -Incorporación Horarios Reales-.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Pestaña Extras</h3>
+
+                <figure>
+                    <img src="assets/capturas/1101 - Personal (Extras).png" alt="1101 - Personal (Extras).png" class="screenshot">
+                    <figcaption>Figura 3 - Pestaña Extras</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Carnets / Renovación</td>
+                            <td>Carnés del trabajador y fecha de renovación.</td>
+                        </tr>
+                        <tr>
+                            <td>Aviso CPR</td>
+                            <td>Aviso relacionado con el certificado.</td>
+                        </tr>
+                        <tr>
+                            <td>Horas anuales convenio / Horas a realizar</td>
+                            <td>Horas del convenio y horas que debe realizar.</td>
+                        </tr>
+                        <tr>
+                            <td>Horas formación año actual / año anterior</td>
+                            <td>Horas de formación.</td>
+                        </tr>
+                        <tr>
+                            <td>Horas antigüedad / Horas mayor 60 / Horas vacaciones</td>
+                            <td>Otras bolsas de horas del trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td>Talla vestuario / TTS / Tarjeta Gasoil</td>
+                            <td>Talla, número de TTS y número de tarjeta de gasóleo.</td>
+                        </tr>
+                        <tr>
+                            <td>Zona / Sector / Base / Ruta / Agrupación</td>
+                            <td>Ubicación y organización del trabajador. La base se usa también para los festivos locales al crear el cuadrante.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Pestaña Factura</h3>
+
+                <figure>
+                    <img src="assets/capturas/1101 - Personal (Factura).png" alt="1101 - Personal (Factura).png" class="screenshot">
+                    <figcaption>Figura 4 - Pestaña Factura</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>C.Coste</td>
+                            <td>Centro de coste.</td>
+                        </tr>
+                        <tr>
+                            <td>Precio hora / Precio extra</td>
+                            <td>Tarifas que se aplican a sus horas normales y extra.</td>
+                        </tr>
+                        <tr>
+                            <td>%IVA / %IRPF</td>
+                            <td>Porcentajes para trabajadores que facturan.</td>
+                        </tr>
+                        <tr>
+                            <td>N.Factura</td>
+                            <td>Número de factura.</td>
+                        </tr>
+                        <tr>
+                            <td>IBAN+CC</td>
+                            <td>Cuenta bancaria.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Pestaña Datos</h3>
+
+                <figure>
+                    <img src="assets/capturas/1101 - Personal (Datos).png" alt="1101 - Personal (Datos).png" class="screenshot">
+                    <figcaption>Figura 5 - Pestaña Datos</figcaption>
+                </figure>
+
+                <p>Estado civil, nombre y DNI de la pareja, número de hijos y fechas de nacimiento (hasta cinco), trabajos y cargos anteriores (hasta tres), y Conciliación vida familiar con su porcentaje.</p>
+
+                <h3>Pestaña Imagen</h3>
+
+                <figure>
+                    <img src="assets/capturas/1101 - Personal (Imagen).png" alt="1101 - Personal (Imagen).png" class="screenshot">
+                    <figcaption>Figura 6 - Pestaña Imagen</figcaption>
+                </figure>
+
+                <p>Muestra la fotografía del trabajador, si existe un archivo de imagen con su código en la carpeta de imágenes de GAM.</p>
+
+                <h3>Pestaña Curriculum</h3>
+
+                <figure>
+                    <img src="assets/capturas/1101 - Personal (Curriculum).png" alt="1101 - Personal (Curriculum).png" class="screenshot">
+                    <figcaption>Figura 7 - Pestaña Curriculum</figcaption>
+                </figure>
+
+                <p>Formación del trabajador: Título, Horas, Fecha inicio, Fecha final, Lugar, Observaciones, Documento, Título académico (0/1), Tipo formación (Interna/Externa), Formador, Entidad que organiza, Curso y Orden apuntado. Las líneas se añaden con Nuevo registro (Ctrl+F2) o automáticamente desde -Asignar Formación a Trabajadores-. En Documento, clic derecho para elegir el archivo y doble clic para abrirlo. Al borrar una inscripción a un curso que todavía no ha terminado, GAM reordena a los demás apuntados.</p>
+
+                <h3>Pestaña Contratos</h3>
+
+                <figure>
+                    <img src="assets/capturas/1101 - Personal (Contratos).png" alt="1101 - Personal (Contratos).png" class="screenshot">
+                    <figcaption>Figura 8 - Pestaña Contratos</figcaption>
+                </figure>
+
+                <p>Historial de contratos: Descripción, Motivo, Fecha alta, Fecha baja y Documento. Con doble clic en una fecha se pone la fecha actual.</p>
+
+                <h3>Pestaña Documentos</h3>
+
+                <figure>
+                    <img src="assets/capturas/1101 - Personal (Documentos).png" alt="1101 - Personal (Documentos).png" class="screenshot">
+                    <figcaption>Figura 9 - Pestaña Documentos</figcaption>
+                </figure>
+
+                <p>Documentos del trabajador: Fecha, Descripción y Documento (clic derecho para elegir, doble clic para abrir). Si en su instalación está el programa de escáner de GAM, permite escanear el documento.</p>
+
+                <h3>Pestaña Avisos</h3>
+
+                <figure>
+                    <img src="assets/capturas/1101 - Personal (Avisos).png" alt="1101 - Personal (Avisos).png" class="screenshot">
+                    <figcaption>Figura 10 - Pestaña Avisos</figcaption>
+                </figure>
+
+                <p>Avisos programados para el trabajador: Aviso (código de -Avisos Trabajadores-, también se puede elegir en el desplegable), Descripción, Fecha, Fecha aviso e Importe. Si el código no existe, GAM avisa. Estos avisos se consultan en -Calendario Avisos-.</p>
+
+                <h3>Pestaña Cuadrante</h3>
+
+                <figure>
+                    <img src="assets/capturas/1101 - Personal (Cuadrante).png" alt="1101 - Personal (Cuadrante).png" class="screenshot">
+                    <figcaption>Figura 11 - Pestaña Cuadrante (plantilla)</figcaption>
+                </figure>
+
+                <p>Es la plantilla de cuadrante del trabajador: un ciclo de hasta cuatro semanas (Semana 1 a Semana 4). Para cada día de la semana (L, M, X, J, V, S, D) se indica el turno de mañana y el de tarde, el tipo de jornada y el vehículo. -Crear Cuadrante Mensual- usa esta plantilla para generar las jornadas de cada mes.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Turno (Mañ./Tarde)</td>
+                            <td>Turno de mañana y turno de tarde de ese día. Solo admite turnos existentes en -Turnos Dotación-.</td>
+                        </tr>
+                        <tr>
+                            <td>Jornada</td>
+                            <td>Tipo de jornada de ese día. Solo admite códigos existentes en -Tipos de Jornada Laboral-.</td>
+                        </tr>
+                        <tr>
+                            <td>Veh.</td>
+                            <td>Vehículo de ese día. Solo admite vehículos existentes.</td>
+                        </tr>
+                        <tr>
+                            <td>Inicio semana</td>
+                            <td>Semana del ciclo por la que empieza el trabajador (de 0 a 4). Los valores 8 y 9 activan el campo Fila (de 1 a 28).</td>
+                        </tr>
+                        <tr>
+                            <td>Trabajador guía</td>
+                            <td>Escriba el código de otro trabajador para copiar su plantilla. GAM pide confirmación antes de copiar.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Si solo rellena la Semana 1, todas las semanas serán iguales; si rellena dos o tres semanas, GAM las alterna en ciclo.</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Los cambios de la plantilla se guardan al salir de cada casilla, sin necesidad de pulsar Grabar.</p>
                 </div>
-                        <!-- GAM:FIN:rrhh-1101-personal -->
+
+                <h3>Pestaña Vestuario</h3>
+
+                <figure>
+                    <img src="assets/capturas/1101 - Personal (Vestuario).png" alt="1101 - Personal (Vestuario).png" class="screenshot">
+                    <figcaption>Figura 12 - Pestaña Vestuario</figcaption>
+                </figure>
+
+                <p>Prendas entregadas: Material (de -Material-), Descripción, Fecha última entrega (doble clic pone la fecha actual) y Observaciones. Con el botón de histórico de material se abre el detalle de entregas.</p>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Importar trabajadores desde Excel</h3>
+
+                <p>Con el botón de importar se elige un Excel y GAM procesa una fila por trabajador (las dos primeras filas se ignoran):</p>
+
+                <ul>
+                    <li>Si el DNI ya existe, actualiza el nombre, la dirección y, si vienen informados, los e-mails, el NASS y los teléfonos.</li>
+                    <li>Si el DNI no existe, da de alta al trabajador como activo, con los datos del Excel (empresa, turno, contrato, puesto, categoría, tipo de contrato, delegación, vehículo, contraseña de GamDroid, categorías SI/NO…). Si la fila no trae código, GAM lo asigna con su contador. Las pausas se ponen a 30 minutos de desayuno, 60 de comida y 60 de cena.</li>
+                </ul>
+
+                <p>Al terminar, GAM avisa de que el proceso ha terminado correctamente. Con el botón derecho sobre el botón de importar se abre el Excel de ejemplo, si está instalado.</p>
+
+                <h3>Históricos del trabajador</h3>
+
+                <p>Desde los botones de la ventana se abren, filtrados por el trabajador seleccionado: -Histórico Entrada Salida Terminal-, -Histórico OT-, -Histórico Multas-, -Histórico Siniestros-, -Histórico Entrega Material-, -Histórico Combustible- y el histórico de modificaciones de la ficha.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Da de alta un trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Guarda los cambios.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina el trabajador, si no está asignado a servicios.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_historial_de_cambios.png" alt="Icon_historial_de_cambios.png" class="icon-inline"></td>
+                            <td>Histórico de modificaciones</td>
+                            <td>Cambios realizados en la ficha del trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_trb_historico_terminal.png" alt="icon_trb_historico_terminal.png" class="icon-inline"></td>
+                            <td>Histórico entradas/salidas terminal</td>
+                            <td>Abre -Histórico Entrada Salida Terminal- del trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_trb_historico_ot.png" alt="icon_trb_historico_ot.png" class="icon-inline"></td>
+                            <td>Histórico OT</td>
+                            <td>Abre -Histórico OT- del trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_trb_historico_multas.png" alt="icon_trb_historico_multas.png" class="icon-inline"></td>
+                            <td>Histórico multas</td>
+                            <td>Abre -Histórico Multas- del trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_trb_historico_siniestros.png" alt="icon_trb_historico_siniestros.png" class="icon-inline"></td>
+                            <td>Histórico siniestros</td>
+                            <td>Abre -Histórico Siniestros- del trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_trb_historico_material.png" alt="icon_trb_historico_material.png" class="icon-inline"></td>
+                            <td>Histórico material</td>
+                            <td>Abre -Histórico Entrega Material- del trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_trb_historico_combustible.png" alt="icon_trb_historico_combustible.png" class="icon-inline"></td>
+                            <td>Histórico combustible</td>
+                            <td>Abre -Histórico Combustible- del trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_importar_excel.png" alt="Icon_importar_excel.png" class="icon-inline"></td>
+                            <td>Importar trabajadores desde Excel</td>
+                            <td>Izquierdo: importa. Derecho: abre el Excel de ejemplo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_sms.png" alt="icon_sms.png" class="icon-inline"></td>
+                            <td>SMS</td>
+                            <td>Envío de SMS a los registros seleccionados.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Nuevo registro (pestañas)</td>
+                            <td>Ctrl+F2. Añade una línea en Curriculum, Contratos, Documentos, Avisos o Vestuario.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Borrar registro (pestañas)</td>
+                            <td>Elimina la línea, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Dar de alta un trabajador</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2). GAM asigna el código, lo marca como activo y propone la empresa y la forma de fichar Entrada/Salida terminal.</li>
+                    <li>Escriba el nombre, el DNI, el NASS, la dirección y los teléfonos.</li>
+                    <li>Marque sus categorías (Chófer, Ayudante, TES…).</li>
+                    <li>En la pestaña Empresa, indique contrato, categoría, fechas, turno, idioma y la forma de fichar.</li>
+                    <li>En Extras, indique base, zona, sector y, si procede, ruta y agrupación.</li>
+                    <li>Indique las contraseñas de GamDroid y GamIntra si las va a usar.</li>
+                    <li>Pulse Grabar (F5).</li>
+                </ul>
+
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Preparar la plantilla de cuadrante</p>
+                <ul>
+                    <li>Seleccione el trabajador y vaya a la pestaña Cuadrante.</li>
+                    <li>Para cada día de la Semana 1, indique el turno de mañana y/o tarde, la jornada y el vehículo.</li>
+                    <li>Si el ciclo es de varias semanas, rellene también las semanas 2, 3 y 4.</li>
+                    <li>Indique en Inicio semana por qué semana del ciclo empieza.</li>
+                    <li>Si otro trabajador tiene la misma plantilla, escriba su código en Trabajador guía y confirme la copia.</li>
+                    <li>Genere el cuadrante en -Crear Cuadrante Mensual-.</li>
+                </ul>
+
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Dar de baja a un trabajador que ya no trabaja</p>
+                <ul>
+                    <li>Seleccione el trabajador.</li>
+                    <li>Desmarque ACTIVO e indique la F. Final en la pestaña Empresa.</li>
+                    <li>Pulse Grabar (F5).</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se genera el cuadrante mensual: se hace en -Crear Cuadrante Mensual-.</li>
+                    <li>No se registran incidencias disciplinarias: se hace en -Incidencias al Personal-.</li>
+                    <li>No se crean cursos: se hace en -Formación Cursos-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Para grabar es obligatorio el código del trabajador. Si falta, GAM avisa de que faltan datos.</li>
+                    <li>Un trabajador que figura como chófer o ayudante en algún servicio no se puede eliminar: GAM avisa de que está asignado a servicios. Desmárquelo como ACTIVO.</li>
+                    <li>Los trabajadores inactivos no se incluyen al crear el cuadrante mensual.</li>
+                </ul>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Eliminar un trabajador es definitivo. Si ya no trabaja en la empresa, es preferible desmarcar ACTIVO.</p>
+                </div>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos o las pestañas aparecen desactivados, es posible que su usuario no tenga permiso para modificar trabajadores. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>No encuentro a un trabajador.</p>
+
+                <p>Puede estar inactivo: desmarque Activos en la zona de selección y pulse F7.</p>
+
+                <p>No me deja eliminar un trabajador.</p>
+
+                <p>Está asignado a servicios. Desmarque ACTIVO para darlo de baja.</p>
+
+                <p>Me sale que el idioma es erróneo.</p>
+
+                <p>El campo Idioma de la pestaña Empresa es obligatorio y solo admite 1 o 2.</p>
+
+                <p>¿Cómo copio la plantilla de cuadrante de un compañero?</p>
+
+                <p>En la pestaña Cuadrante, escriba su código en Trabajador guía y confirme.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Crear Cuadrante Mensual- · -Turnos Dotación- · -Tipos de Jornada Laboral- · -Incorporación Horarios Reales- · -Avisos Trabajadores- · -Calendario Avisos- · -Formación Cursos- · -Asignar Formación a Trabajadores- · -Incidencias al Personal- · -Categorías Laborales-</p>
+            <!-- GAM:FIN:rrhh-1101-personal -->
             </section>
 
 <section class="content-section" id="content-rrhh-1102-incidencias-al-personal">
             <!-- GAM:INICIO:rrhh-1102-incidencias-al-personal -->
-                <h1>Incidencias al personal</h1>
-                <div class="construction">
-                    <h3>🔲 Incidencias al personal <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>RRHH</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Incidencias al personal</h1>
+
+                <figure>
+                    <img src="assets/capturas/1102 - Incidencias al Personal.png" alt="1102 - Incidencias al Personal.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Incidencias trabajador</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Permite registrar las incidencias laborales de los trabajadores (retrasos, absentismo, siniestros, falta de cuidado del vehículo, problemas de calidad…) y la amonestación o sanción que se aplica. Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Dar de alta, modificar, consultar y eliminar incidencias de un trabajador.</li>
+                    <li>Clasificar la incidencia por tipo y por grado de amonestación.</li>
+                    <li>Anotar el vehículo, el lugar, los minutos, el importe y los días de sanción.</li>
+                    <li>Vincular la incidencia a un apunte del registro diario.</li>
+                    <li>Adjuntar hasta tres documentos.</li>
+                    <li>Imprimir las incidencias seleccionadas.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el personal de RRHH y los responsables de personal para llevar el historial disciplinario y de incidencias de cada trabajador.</li>
+                </ul>
+
+                <h2>Antes de crear una incidencia</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Personal-</td>
+                            <td>Trabajador de la incidencia (obligatorio).</td>
+                        </tr>
+                        <tr>
+                            <td>-Vehículos-</td>
+                            <td>Vehículo relacionado, si lo hay.</td>
+                        </tr>
+                        <tr>
+                            <td>-Registro Diario-</td>
+                            <td>Apunte del registro diario al que se vincula la incidencia (opcional).</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>Arriba a la izquierda está la lista de incidencias (Trabajador y F.Incidencia). A la derecha, la zona de selección y los botones. Debajo, la ficha de la incidencia.</p>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Periodo. Se propone desde hace 31 días hasta mañana.</td>
+                        </tr>
+                        <tr>
+                            <td>Trabajador</td>
+                            <td>Incidencias de ese trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td>Incidencia</td>
+                            <td>Tipo de incidencia.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista.</p>
+
+                <h3>Ficha de la incidencia</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Trabajador</td>
+                            <td>Trabajador al que se refiere la incidencia. Obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>F.Incidencia</td>
+                            <td>Fecha y hora en que ocurrió. Al dar de alta se propone la actual.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha alta</td>
+                            <td>Fecha y hora en que se registra. Al dar de alta se propone la actual.</td>
+                        </tr>
+                        <tr>
+                            <td>Incidencia</td>
+                            <td>Tipo de incidencia (ver tabla). Al dar de alta viene marcada la primera.</td>
+                        </tr>
+                        <tr>
+                            <td>Amonestación</td>
+                            <td>Grado (ver tabla). Al dar de alta viene marcado el primero.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo relacionado.</td>
+                        </tr>
+                        <tr>
+                            <td>Lugar incidencia</td>
+                            <td>Dónde ocurrió.</td>
+                        </tr>
+                        <tr>
+                            <td>Minutos</td>
+                            <td>Minutos de la incidencia (por ejemplo, minutos de retraso).</td>
+                        </tr>
+                        <tr>
+                            <td>Importe</td>
+                            <td>Importe asociado.</td>
+                        </tr>
+                        <tr>
+                            <td>Dias sanción</td>
+                            <td>Días de sanción.</td>
+                        </tr>
+                        <tr>
+                            <td>N.Registro diario</td>
+                            <td>Apunte de -Registro Diario- relacionado. Con doble clic se abre -Registro Diario-. Si el número no existe, GAM avisa de que el código no existe.</td>
+                        </tr>
+                        <tr>
+                            <td>Observaciones</td>
+                            <td>Texto libre.</td>
+                        </tr>
+                        <tr>
+                            <td>Documento 1 / 2 / 3</td>
+                            <td>Rutas de documentos adjuntos. Con el botón «…» se busca el archivo y con doble clic se abre.</td>
+                        </tr>
+                        <tr>
+                            <td>Delegación</td>
+                            <td>Delegación de la incidencia. Solo se ve en la central cuando se trabaja con delegaciones.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Tipos de incidencia</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Retardo entrada turno · Avance salida turno · Absentismo justificado · Absentismo injustificado · Siniestros en vhi · Cuidado del vehículo · Cuidado del equipamiento del vehículo · Baja productividad · Fraude · Calidad · Incidentes internos</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Grados de amonestación</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Amonestación verbal o carta de aviso · Amonestación escrita o falta leve · Sanción o falta grave · Falta muy grave</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Da de alta una incidencia.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Guarda los cambios.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina la incidencia seleccionada.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime las incidencias de la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_buscar_documento.png" alt="icon_buscar_documento.png" class="icon-inline"></td>
+                            <td>Buscar documento</td>
+                            <td>Junto a cada documento, abre el explorador para elegir el archivo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Registrar una incidencia</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2).</li>
+                    <li>Elija el trabajador y ajuste la fecha y hora de la incidencia.</li>
+                    <li>Marque el tipo de incidencia y el grado de amonestación.</li>
+                    <li>Complete vehículo, lugar, minutos, importe o días de sanción según el caso.</li>
+                    <li>Si la incidencia viene de un apunte del registro diario, indique su número.</li>
+                    <li>Adjunte los documentos (carta, parte…) y escriba las observaciones.</li>
+                    <li>Pulse Grabar (F5).</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:rrhh-1102-incidencias-al-personal -->
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se modifica el cuadrante del trabajador: las ausencias o cambios de jornada se registran en -Incidencias Sobre Cuadrante Mensual- o en -Cuadrante Teórico Real-.</li>
+                    <li>No se registran siniestros del vehículo: se hace en -Siniestros de Vehículos-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Para grabar es obligatorio el trabajador. Si falta, GAM avisa de que faltan datos.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Cómo veo todas las incidencias de un trabajador?</p>
+
+                <p>Escriba el trabajador en la zona de selección, amplíe el periodo y pulse F7.</p>
+
+                <p>Al escribir el número de registro diario me dice que no existe.</p>
+
+                <p>Compruebe el número en -Registro Diario- (doble clic en el campo para abrirlo).</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Personal- · -Registro Diario- · -Vehículos- · -Siniestros de Vehículos- · -Reclamaciones-</p>
+            <!-- GAM:FIN:rrhh-1102-incidencias-al-personal -->
             </section>
 
 <section class="content-section" id="content-rrhh-1103-avisos-trabajadores">
             <!-- GAM:INICIO:rrhh-1103-avisos-trabajadores -->
-                <h1>Avisos trabajadores</h1>
-                <div class="construction">
-                    <h3>🔲 Avisos trabajadores <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>RRHH</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Avisos de trabajadores</h1>
+
+                <figure>
+                    <img src="assets/capturas/1103 - Avisos Trabajadores.png" alt="1103 - Avisos Trabajadores.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Avisos de trabajador</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es el mantenimiento de los tipos de aviso que se pueden programar para un trabajador: renovaciones de carné, reconocimientos médicos, caducidad de documentos, revisiones, etc. Cada tipo de aviso tiene un código y una descripción. Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Dar de alta, modificar, consultar y eliminar tipos de aviso.</li>
+                    <li>Preparar la lista de avisos que después se asignan a cada trabajador con su fecha.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el personal de RRHH para definir qué tipos de aviso se controlan.</li>
+                    <li>Los avisos se asignan a cada trabajador en -Personal- (pestaña Avisos) y se consultan por fechas en -Calendario Avisos-.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Esta ventana no necesita datos previos.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>RRHH</td>
+                            <td>-Personal-</td>
+                            <td>En la pestaña Avisos se añade a cada trabajador un aviso de esta lista, con su fecha, fecha de aviso e importe.</td>
+                        </tr>
+                        <tr>
+                            <td>RRHH</td>
+                            <td>-Calendario Avisos-</td>
+                            <td>Lista los avisos de los trabajadores por fechas y permite filtrar por tipo de aviso.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>Arriba a la izquierda está la lista de avisos (Código y Descripción). A la derecha, la zona de selección y los botones. Abajo, la ficha del aviso.</p>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Aviso</td>
+                            <td>Busca por código (3 caracteres).</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Busca por descripción.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista.</p>
+
+                <h3>Ficha del aviso</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Aviso</td>
+                            <td>Código del aviso: 3 caracteres alfanuméricos. Obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Texto que describe el aviso. Obligatorio.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Da de alta un aviso.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Guarda los cambios.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina el aviso seleccionado.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Crear un tipo de aviso y asignarlo a un trabajador</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2), introduzca el código y la descripción y pulse Grabar (F5).</li>
+                    <li>Abra -Personal-, seleccione el trabajador y vaya a la pestaña Avisos.</li>
+                    <li>Pulse Nuevo registro, elija el aviso en la columna Aviso e indique la fecha y la fecha de aviso.</li>
+                    <li>Consulte los avisos próximos en -Calendario Avisos-.</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:rrhh-1103-avisos-trabajadores -->
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se asignan avisos a los trabajadores: se hace en -Personal-, pestaña Avisos.</li>
+                    <li>No se consultan los vencimientos: se hace en -Calendario Avisos-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Para grabar son obligatorios el código y la descripción. Si falta alguno, GAM avisa de que faltan datos.</li>
+                    <li>En -Personal-, si se escribe un código de aviso que no existe en esta tabla, GAM avisa de que el código no existe.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>Al añadir un aviso a un trabajador me dice que el código no existe.</p>
+
+                <p>Dé de alta primero ese tipo de aviso en esta ventana.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Personal- · -Calendario Avisos-</p>
+            <!-- GAM:FIN:rrhh-1103-avisos-trabajadores -->
             </section>
 
 <section class="content-section" id="content-rrhh-1104-calendario-avisos">
             <!-- GAM:INICIO:rrhh-1104-calendario-avisos -->
-                <h1>Calendario avisos</h1>
-                <div class="construction">
-                    <h3>🔲 Calendario avisos <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>RRHH</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Calendario de avisos de trabajadores</h1>
+
+                <figure>
+                    <img src="assets/capturas/1104 - Calendario Avisos.png" alt="1104 - Calendario Avisos.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Calendario avisos</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es una ventana de consulta que lista los avisos asignados a los trabajadores en un periodo de fechas. Sirve para ver qué vencimientos o avisos se acercan. Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Consultar los avisos de un periodo, de un tipo de aviso concreto o de un trabajador.</li>
+                    <li>Filtrar por trabajadores activos o inactivos.</li>
+                    <li>Abrir la ficha del trabajador con doble clic.</li>
+                    <li>Imprimir la lista.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el personal de RRHH para revisar periódicamente los avisos próximos de la plantilla.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Avisos Trabajadores-</td>
+                            <td>Tipos de aviso por los que se puede filtrar.</td>
+                        </tr>
+                        <tr>
+                            <td>-Personal-</td>
+                            <td>Los avisos se asignan a cada trabajador en la pestaña Avisos. Con doble clic sobre una línea se abre la ficha del trabajador.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte superior está la lista de avisos. Debajo, los filtros y los botones.</p>
+
+                <h3>Filtros de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha (desde / hasta)</td>
+                            <td>Periodo de los avisos. La fecha hasta se propone 31 días después de hoy.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo aviso</td>
+                            <td>Muestra solo los avisos de ese tipo.</td>
+                        </tr>
+                        <tr>
+                            <td>Trabajador</td>
+                            <td>Muestra solo los avisos de ese trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td>Dotación activa</td>
+                            <td>Filtro de tres estados por trabajador activo (ver nota). Al abrir la ventana viene marcado.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>La casilla Dotación activa funciona en tres estados. Con el texto en gris no filtra; con el texto en negrita y marcada muestra solo trabajadores activos; en negrita y sin marcar, solo los inactivos. El color del texto se cambia con clic derecho sobre el literal.</p>
                 </div>
-                        <!-- GAM:FIN:rrhh-1104-calendario-avisos -->
+
+                <h3>Lista de avisos</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Trabajador</td>
+                            <td>Código del trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td>Nombre</td>
+                            <td>Nombre del trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Descripción del aviso.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Fecha del aviso.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha aviso</td>
+                            <td>Fecha en la que hay que avisar.</td>
+                        </tr>
+                        <tr>
+                            <td>Importe</td>
+                            <td>Importe asociado al aviso.</td>
+                        </tr>
+                        <tr>
+                            <td>Teléfono</td>
+                            <td>Teléfono del trabajador.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Haga clic en el título de una columna para ordenar. Con doble clic sobre una línea se abre la ficha del trabajador en -Personal-.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los filtros.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Revisar los avisos del próximo mes</p>
+                <ul>
+                    <li>Deje el periodo propuesto o ajústelo.</li>
+                    <li>Si quiere, filtre por tipo de aviso o por trabajador.</li>
+                    <li>Pulse Selección (F7).</li>
+                    <li>Haga doble clic en un aviso para abrir la ficha del trabajador y actualizar el aviso.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se crean ni modifican avisos: se hace en -Personal-, pestaña Avisos.</li>
+                    <li>No se crean tipos de aviso: se hace en -Avisos Trabajadores-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Si la fecha hasta es posterior al año que viene, GAM avisa de que el periodo es incorrecto y no hace la selección.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir la ventana, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>No me salen los avisos de un trabajador dado de baja.</p>
+
+                <p>Haga clic derecho sobre Dotación activa hasta dejar el texto en gris (no filtra), o en negrita y sin marcar (solo inactivos), y vuelva a pulsar F7.</p>
+
+                <p>¿Cómo corrijo un aviso?</p>
+
+                <p>Haga doble clic sobre él para abrir la ficha del trabajador y modifíquelo en la pestaña Avisos.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Personal- · -Avisos Trabajadores-</p>
+            <!-- GAM:FIN:rrhh-1104-calendario-avisos -->
             </section>
 
 <section class="content-section" id="content-rrhh-1105-reclamaciones">
             <!-- GAM:INICIO:rrhh-1105-reclamaciones -->
-                <h1>Reclamaciones</h1>
-                <div class="construction">
-                    <h3>🔲 Reclamaciones <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>RRHH</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Reclamaciones</h1>
+
+                <figure>
+                    <img src="assets/capturas/1105 - Reclamaciones.png" alt="1105 - Reclamaciones.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Reclamaciones</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Permite registrar y seguir las reclamaciones que llegan a la empresa (de pacientes, familiares, centros o clientes) hasta su resolución. Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Dar de alta una reclamación, que GAM numera automáticamente.</li>
+                    <li>Registrar quién reclama, por qué medio, el servicio, el vehículo y los trabajadores implicados.</li>
+                    <li>Clasificarla por procedencia, tipo, motivo, área productiva y estado.</li>
+                    <li>Anotar las fechas de reclamación, notificación y resolución, y la acción correctora.</li>
+                    <li>Llevar un histórico de actuaciones y adjuntar documentos.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan los responsables de calidad, de RRHH o de atención al usuario para gestionar las reclamaciones.</li>
+                </ul>
+
+                <h2>Antes de crear una reclamación</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Pacientes-</td>
+                            <td>Paciente que reclama (opcional). Al indicarlo, GAM rellena su nombre, apellidos, teléfono y e-mail si están vacíos.</td>
+                        </tr>
+                        <tr>
+                            <td>-Personal-</td>
+                            <td>Trabajadores implicados.</td>
+                        </tr>
+                        <tr>
+                            <td>-Vehículos-</td>
+                            <td>Vehículo implicado.</td>
+                        </tr>
+                        <tr>
+                            <td>-Procedencias-</td>
+                            <td>Procedencia de la llamada (campo Proc.Llamada).</td>
+                        </tr>
+                        <tr>
+                            <td>-Mantenimiento de Servicios-</td>
+                            <td>Servicio al que se refiere la reclamación.</td>
+                        </tr>
+                        <tr>
+                            <td>-Registro Diario-</td>
+                            <td>Apunte del registro diario relacionado.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>Arriba a la izquierda está la lista de reclamaciones (fecha de reclamación y descripción). A la derecha, la zona de selección y los botones. Debajo, la ficha de la reclamación con tres pestañas: General, Histórico y Documentos.</p>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Busca por el texto de la descripción.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Periodo. Se propone desde hace 30 días hasta mañana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista.</p>
+
+                <h3>Pestaña General</h3>
+
+                <figure>
+                    <img src="assets/capturas/1105 - Reclamaciones.png" alt="1105 - Reclamaciones.png" class="screenshot">
+                    <figcaption>Figura 2 - Pestaña General</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Número</td>
+                            <td>Número de la reclamación. Lo asigna GAM al dar de alta, con el formato número/año (por ejemplo 0000012/26). Solo lectura.</td>
+                        </tr>
+                        <tr>
+                            <td>F.Reclamación</td>
+                            <td>Fecha y hora de la reclamación. Se propone la actual.</td>
+                        </tr>
+                        <tr>
+                            <td>F.Alta</td>
+                            <td>Fecha de alta en GAM. Se propone la actual.</td>
+                        </tr>
+                        <tr>
+                            <td>F.Notificación / F.Resolución</td>
+                            <td>Fecha en que se notifica y fecha en que se resuelve.</td>
+                        </tr>
+                        <tr>
+                            <td>Usuario alta</td>
+                            <td>Usuario que ha dado de alta la reclamación. Solo lectura.</td>
+                        </tr>
+                        <tr>
+                            <td>Paciente</td>
+                            <td>Código del paciente. Con el botón de búsqueda avanzada se abre la selección de pacientes.</td>
+                        </tr>
+                        <tr>
+                            <td>Nombre / Apellidos / Teléfono / Email</td>
+                            <td>Datos de quien reclama. Con clic derecho sobre el teléfono se envía un SMS.</td>
+                        </tr>
+                        <tr>
+                            <td>Contacto</td>
+                            <td>Otra persona o forma de contacto.</td>
+                        </tr>
+                        <tr>
+                            <td>Servicio</td>
+                            <td>Número de servicio (hasta 9 dígitos). Si no existe, GAM avisa de que el código no existe. Con doble clic se abre el servicio en -Mantenimiento de Servicios-.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo relacionado.</td>
+                        </tr>
+                        <tr>
+                            <td>Trabajador</td>
+                            <td>Trabajadores implicados (dos campos).</td>
+                        </tr>
+                        <tr>
+                            <td>Procedencia / Proc.Llamada</td>
+                            <td>Procedencia de la reclamación (Usuario o Administración) y procedencia de la llamada.</td>
+                        </tr>
+                        <tr>
+                            <td>Recepción</td>
+                            <td>Medio por el que se ha recibido: por ejemplo, libro del vehículo, web, entrevista, parte de reclamaciones, hoja oficial de reclamaciones u otros.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo</td>
+                            <td>Objetos perdidos, Reclamaciones/quejas, Agradecimientos, Incidencia usuario/servicio, Acciones correctivas/preventivas o No conformidades.</td>
+                        </tr>
+                        <tr>
+                            <td>Motivo</td>
+                            <td>Motivo de la reclamación: por ejemplo, error de coordinación, daños y desperfectos, higiene, servicio no realizado, estado del vehículo u otros.</td>
+                        </tr>
+                        <tr>
+                            <td>Área productiva</td>
+                            <td>TSNU, SSPP, TSU, Mutua Fremap, Mutua Fraternitat, Mutua Egarsat u Otros.</td>
+                        </tr>
+                        <tr>
+                            <td>Estado</td>
+                            <td>Pendiente, En curso o Cerrada. Al dar de alta se pone en Pendiente.</td>
+                        </tr>
+                        <tr>
+                            <td>N.Registro diario</td>
+                            <td>Apunte de -Registro Diario- relacionado. Con doble clic se abre -Registro Diario-. Si no existe, GAM avisa.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Qué se reclama.</td>
+                        </tr>
+                        <tr>
+                            <td>Observaciones</td>
+                            <td>Texto libre.</td>
+                        </tr>
+                        <tr>
+                            <td>Acción correctora</td>
+                            <td>Medida tomada para resolverla.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Pestaña Histórico</h3>
+
+                <figure>
+                    <img src="assets/capturas/1105 - Reclamaciones (2).png" alt="1105 - Reclamaciones (2).png" class="screenshot">
+                    <figcaption>Figura 3 - Pestaña Histórico</figcaption>
+                </figure>
+
+                <p>Lista de actuaciones sobre la reclamación (Fecha y Descripción). Con Nuevo registro (Ctrl+F2) se añade una línea con la fecha actual y el usuario; con Borrar registro se elimina, previa confirmación.</p>
+
+                <h3>Pestaña Documentos</h3>
+
+                <figure>
+                    <img src="assets/capturas/1105 - Reclamaciones (3).png" alt="1105 - Reclamaciones (3).png" class="screenshot">
+                    <figcaption>Figura 4 - Pestaña Documentos</figcaption>
+                </figure>
+
+                <p>Lista de documentos (Fecha, Descripción y Documento). Con Nuevo registro se añade una línea; en Documento, el clic derecho permite elegir el archivo y el doble clic lo abre. Si en su instalación está el programa de escáner de GAM, el doble clic sobre la línea permite escanear el documento.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Da de alta una reclamación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Guarda los cambios.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina la reclamación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime las reclamaciones de la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_busqueda_avanzada.png" alt="icon_busqueda_avanzada.png" class="icon-inline"></td>
+                            <td>Búsqueda avanzada</td>
+                            <td>Abre la selección de pacientes.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Nuevo registro (Histórico / Documentos)</td>
+                            <td>Ctrl+F2. Añade una línea.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Borrar registro (Histórico / Documentos)</td>
+                            <td>Elimina la línea, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Registrar y resolver una reclamación</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2). GAM asigna el número, pone la fecha actual y el estado pendiente.</li>
+                    <li>Indique el paciente (o escriba los datos de quien reclama) y el medio de recepción.</li>
+                    <li>Indique el servicio, el vehículo y los trabajadores implicados.</li>
+                    <li>Clasifique la reclamación (procedencia, tipo, motivo, área productiva) y escriba la descripción. Pulse Grabar (F5).</li>
+                    <li>Anote cada actuación en la pestaña Histórico y adjunte los documentos en Documentos.</li>
+                    <li>Al resolverla, rellene la acción correctora y la fecha de resolución, cambie el estado y grabe.</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:rrhh-1105-reclamaciones -->
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se modifica el servicio: se abre con doble clic en -Mantenimiento de Servicios-.</li>
+                    <li>No se sanciona al trabajador: las incidencias laborales se registran en -Incidencias al Personal-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>El número de reclamación se reinicia cada año y es independiente para cada empresa.</li>
+                    <li>Al indicar el paciente, GAM solo rellena los datos de contacto que estén vacíos: no sobrescribe lo que ya haya escrito.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Puedo cambiar el número de la reclamación?</p>
+
+                <p>No: lo asigna GAM y es de solo lectura.</p>
+
+                <p>¿Cómo abro el servicio reclamado?</p>
+
+                <p>Haga doble clic en el campo Servicio.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Mantenimiento de Servicios- · -Pacientes- · -Personal- · -Registro Diario- · -Incidencias al Personal- · -Procedencias-</p>
+            <!-- GAM:FIN:rrhh-1105-reclamaciones -->
             </section>
 
 <section class="content-section" id="content-rrhh-1107-asignar-formacion-a-trabajadores">
