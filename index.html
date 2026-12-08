@@ -36484,57 +36484,1101 @@ Puede diferir del habitual si, por programación, se ha ajustado la dotación pa
 
 <section class="content-section" id="content-tall-718-tipos-o-trabajo">
             <!-- GAM:INICIO:tall-718-tipos-o-trabajo -->
-                <h1>Tipos O.Trabajo</h1>
-                <div class="construction">
-                    <h3>🔲 Tipos O.Trabajo <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>TALLER</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Tipos de orden de trabajo</h1>
+
+                <figure>
+                    <img src="assets/capturas/0718 - Tipos O Trabajo.png" alt="0718 - Tipos O Trabajo.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Tipo orden de trabajo</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es el mantenimiento de los tipos con los que se clasifican las órdenes de trabajo (OT) del taller: por ejemplo, revisiones, reparaciones o averías, según la organización de cada empresa. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Dar de alta, modificar, consultar y eliminar tipos de orden de trabajo.</li>
+                    <li>Buscar los tipos por código o por descripción.</li>
+                    <li>Imprimir la lista de tipos.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el responsable de taller o de flota al preparar la configuración del módulo de taller.</li>
+                    <li>El tipo se elige después en el campo Tipos OT de cada orden de trabajo y sirve para clasificarlas y filtrarlas.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Esta ventana no necesita datos previos de otras ventanas.</p>
+
+                <p>Ventanas que usan los tipos de orden de trabajo:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Taller</td>
+                            <td>-Órdenes Trabajo-</td>
+                            <td>Campo Tipos OT de la orden de trabajo.</td>
+                        </tr>
+                        <tr>
+                            <td>Taller</td>
+                            <td>-Revisión Diaria Check List-</td>
+                            <td>Las OT que se generan desde el check-list se crean con el tipo de código CHK.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte izquierda está la lista de tipos (columnas Código y Descripción). A la derecha, la zona de selección y, debajo, los datos del tipo seleccionado.</p>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Tipo O.T.</td>
+                            <td>Busca por código.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Busca por descripción.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista. Haga clic en el título de una columna para ordenar la lista por esa columna.</p>
+
+                <h3>Datos del tipo</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Tipo orden de trabajo</td>
+                            <td>Código de 3 caracteres alfanuméricos. Obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Nombre del tipo. Obligatorio.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Da de alta un tipo nuevo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Guarda los cambios.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina el tipo seleccionado, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los criterios de selección.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la lista de tipos.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Dar de alta un tipo de orden de trabajo</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2).</li>
+                    <li>Introduzca el código (3 caracteres) y la descripción.</li>
+                    <li>Pulse Grabar (F5).</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:tall-718-tipos-o-trabajo -->
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>El código y la descripción son obligatorios. Si falta alguno, GAM muestra «Faltan datos por rellenar» y sitúa el cursor en el campo que falta.</p>
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se crean ni se consultan órdenes de trabajo: se hace en -Órdenes Trabajo- y -Histórico OT-.</li>
+                    <li>No se definen los tipos de intervención del taller: se hace en -Tipos Intervenciones-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Si usa la generación de OT desde -Revisión Diaria Check List-, GAM asigna a esas órdenes el tipo con código CHK. Conviene tener dado de alta un tipo con ese código.</li>
+                </ul>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Eliminar un tipo es definitivo. GAM pide confirmación con «¿Quiere eliminar este registro?».</p>
+                </div>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, es posible que su usuario no tenga permiso para modificar esta ventana. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Puedo dejar el código en blanco para que GAM lo numere?</p>
+
+                <p>No. En esta ventana el código es obligatorio y se introduce a mano.</p>
+
+                <p>¿Para qué sirve el tipo en una orden de trabajo?</p>
+
+                <p>Para clasificar las órdenes de trabajo y poder filtrarlas o agruparlas después.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Órdenes Trabajo- · -Histórico OT- · -Revisión Diaria Check List- · -Tipos Intervenciones- · -Taller-</p>
+            <!-- GAM:FIN:tall-718-tipos-o-trabajo -->
             </section>
 
 <section class="content-section" id="content-tall-719-tipos-intervenciones">
             <!-- GAM:INICIO:tall-719-tipos-intervenciones -->
-                <h1>Tipos intervenciones</h1>
-                <div class="construction">
-                    <h3>🔲 Tipos intervenciones <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>TALLER</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Tipos de intervenciones</h1>
+
+                <figure>
+                    <img src="assets/capturas/0719 - Tipos Intervenciones.png" alt="0719 - Tipos Intervenciones.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Tipo de intervenciones</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es el mantenimiento de los tipos de intervención del taller. Cada intervención se identifica con un código y una descripción, y se usa para clasificar los materiales y las tareas que registran los mecánicos. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Dar de alta, modificar, consultar y eliminar tipos de intervención.</li>
+                    <li>Buscar los tipos por código o por descripción.</li>
+                    <li>Imprimir la lista de tipos.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el responsable de taller al configurar el módulo de taller y de stock.</li>
+                    <li>La intervención se elige después en la ficha de cada material y en las tareas de la -Hoja Diaria de Trabajo-.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Esta ventana no necesita datos previos de otras ventanas.</p>
+
+                <p>Ventanas que usan los tipos de intervención:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Material-</td>
+                            <td>Campo Intervención de la ficha del material.</td>
+                        </tr>
+                        <tr>
+                            <td>Taller</td>
+                            <td>-Hoja Diaria de Trabajo-</td>
+                            <td>Campo Intervención de cada tarea del trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td>Información</td>
+                            <td>Listados de material</td>
+                            <td>Filtro por intervención.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte izquierda está la lista de tipos (columnas Código y Descripción). A la derecha, la zona de selección y, debajo, los datos del tipo seleccionado.</p>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Intervención</td>
+                            <td>Busca por código.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Busca por descripción.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista. Haga clic en el título de una columna para ordenar la lista por esa columna.</p>
+
+                <h3>Datos de la intervención</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Tipo intervención</td>
+                            <td>Código de 3 caracteres alfanuméricos. Obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Nombre de la intervención. Obligatorio.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Da de alta una intervención nueva.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Guarda los cambios.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina la intervención seleccionada, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los criterios de selección.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Dar de alta un tipo de intervención</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2).</li>
+                    <li>Introduzca el código (3 caracteres) y la descripción.</li>
+                    <li>Pulse Grabar (F5).</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:tall-719-tipos-intervenciones -->
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>El código y la descripción son obligatorios. Si falta alguno, GAM muestra «Faltan datos por rellenar» y sitúa el cursor en el campo que falta.</p>
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se registran las tareas de los mecánicos: se hace en -Hoja Diaria de Trabajo-.</li>
+                    <li>No se clasifican las órdenes de trabajo: para eso están los -Tipos O Trabajo-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Eliminar una intervención es definitivo. GAM pide confirmación con «¿Quiere eliminar este registro?».</p>
+                </div>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, es posible que su usuario no tenga permiso para modificar esta ventana. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Qué diferencia hay entre un tipo de intervención y un tipo de orden de trabajo?</p>
+
+                <p>El tipo de orden de trabajo clasifica la OT completa. La intervención clasifica materiales y tareas del taller (ficha de material y hoja diaria de trabajo).</p>
+
+                <p>¿Puedo dejar el código en blanco?</p>
+
+                <p>No. El código es obligatorio y se introduce a mano.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Material- · -Hoja Diaria de Trabajo- · -Tipos O Trabajo- · -Órdenes Trabajo-</p>
+            <!-- GAM:FIN:tall-719-tipos-intervenciones -->
             </section>
 
 <section class="content-section" id="content-tall-721-revision-diaria-check-list">
             <!-- GAM:INICIO:tall-721-revision-diaria-check-list -->
-                <h1>Revisión diaria Check-List</h1>
-                <div class="construction">
-                    <h3>🔲 Revisión diaria Check-List <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>TALLER</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>- Revisión Diaria Check List</h1>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Esta opción del menú Taller abre la misma ventana que -Revisión Diaria Check List- del módulo Stock. Los campos, filtros, botones y el modo de uso son los mismos y se explican en esa página.</p>
+
+                <p>Desde Taller se usa en modo TALLER para revisar las incidencias del check-list y generar órdenes de trabajo.</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>La ventana es única: se abra desde Stock o desde Taller, funciona igual y muestra los mismos datos.</p>
                 </div>
-                        <!-- GAM:FIN:tall-721-revision-diaria-check-list -->
+
+                <h2>Enlaces recomendados</h2>
+
+                <ul>
+                    <li>-Revisión Diaria Check List-</li>
+                </ul>
+            <!-- GAM:FIN:tall-721-revision-diaria-check-list -->
             </section>
 
 <section class="content-section" id="content-tall-722-historico-check-list">
             <!-- GAM:INICIO:tall-722-historico-check-list -->
-                <h1>Histórico Check-List</h1>
-                <div class="construction">
-                    <h3>🔲 Histórico Check-List <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>TALLER</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Histórico del check-list</h1>
+
+                <figure>
+                    <img src="assets/capturas/0722 - Histórico Check List.png" alt="0722 - Histórico Check List.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Histórico check-list</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es la ventana de consulta de las respuestas del check-list que han enviado las dotaciones, con el estado en que se encuentra cada una (pendiente, revisada, enviada a taller, en OT o finalizada). A diferencia de -Revisión Diaria Check List-, aquí no se cambia nada. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Consultar las respuestas de un periodo por vehículo, TES conductor, check-list, zona, agrupación o texto de la pregunta.</li>
+                    <li>Filtrar por estado: Pendiente revisar, Pendiente taller, Revisado OK, En OT y Finalizado OT.</li>
+                    <li>Leer las observaciones de la dotación, de flota (Observaciones) y de taller.</li>
+                    <li>Situar en el mapa dónde estaba el vehículo cuando se registró la respuesta.</li>
+                    <li>Imprimir la lista.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan el responsable de flota y el taller para consultar respuestas pasadas y comprobar cómo se resolvieron.</li>
+                    <li>Se abre desde el menú de Taller.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Esta ventana es de consulta: los datos vienen de las respuestas de la dotación y de lo hecho en -Revisión Diaria Check List-.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Tipos de Check List-</td>
+                            <td>Filtro por check-list.</td>
+                        </tr>
+                        <tr>
+                            <td>-Vehículos- / -Personal- / -Zonas- / -Agrupaciones-</td>
+                            <td>Filtros de selección.</td>
+                        </tr>
+                        <tr>
+                            <td>-Revisión Diaria Check List-</td>
+                            <td>Ventana donde se cambian los estados y se generan OT y pedidos.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La parte superior es la lista de respuestas. Debajo, los cuadros de observaciones, los filtros y los botones.</p>
+
+                <h3>Filtros de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha (desde / hasta)</td>
+                            <td>Periodo de las respuestas. Al abrir la ventana se precarga de hoy a mañana.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo / TES Conductor</td>
+                            <td>Muestra solo las respuestas de ese vehículo o conductor.</td>
+                        </tr>
+                        <tr>
+                            <td>Check-List</td>
+                            <td>Muestra solo las respuestas de ese check-list.</td>
+                        </tr>
+                        <tr>
+                            <td>Zona / Agrupación</td>
+                            <td>Muestra solo las respuestas de esa zona o agrupación.</td>
+                        </tr>
+                        <tr>
+                            <td>Pregunta</td>
+                            <td>Busca por el texto de la pregunta.</td>
+                        </tr>
+                        <tr>
+                            <td>Solo inventario</td>
+                            <td>Muestra solo las respuestas de inventario.</td>
+                        </tr>
+                        <tr>
+                            <td>Cabeceras?</td>
+                            <td>Si se marca, incluye también las líneas de cabecera de grupo.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden</td>
+                            <td>Orden de la lista: Fecha, Chofer o Vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Estados</td>
+                            <td>Pendiente revisar, Pendiente taller, Revisado OK, En OT, Finalizado OT.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Lista de respuestas</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Fecha de la respuesta.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Chófer</td>
+                            <td>Código y nombre del TES conductor.</td>
+                        </tr>
+                        <tr>
+                            <td>Kilómetros</td>
+                            <td>Kilómetros informados.</td>
+                        </tr>
+                        <tr>
+                            <td>Pregunta</td>
+                            <td>Texto de la pregunta.</td>
+                        </tr>
+                        <tr>
+                            <td>Si / No</td>
+                            <td>Respuesta de la dotación.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha revisión</td>
+                            <td>Fecha en que se marcó como revisada.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha OT / Número OT</td>
+                            <td>Orden de trabajo generada, si la hay.</td>
+                        </tr>
+                        <tr>
+                            <td>Estado</td>
+                            <td>Estado de la respuesta.</td>
+                        </tr>
+                        <tr>
+                            <td>Material / Unidades</td>
+                            <td>Material y unidades pedidas.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Haga clic en el título de una columna para ordenar la lista (con Ctrl, en orden descendente). GAM recuerda el orden y el ancho de las columnas de cada usuario.</p>
+
+                <h3>Observaciones</h3>
+
+                <p>Para la respuesta seleccionada se muestran Obs.Dotación, Observaciones y Obs.Taller, en modo de solo lectura.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Seleccionar</td>
+                            <td>F7. Carga la lista con los filtros indicados.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_situar_en_mapa.png" alt="icon_situar_en_mapa.png" class="icon-inline"></td>
+                            <td>Situar en mapa</td>
+                            <td>Muestra en el mapa dónde estaba el vehículo cuando registró la respuesta.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Consultar el historial de check-list de un vehículo</p>
+                <ul>
+                    <li>Indique el periodo en Fecha desde / hasta.</li>
+                    <li>Elija el Vehículo y, si quiere, el Check-List.</li>
+                    <li>Marque los estados que le interesan y pulse Seleccionar (F7).</li>
+                    <li>Seleccione una respuesta para leer sus observaciones.</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:tall-722-historico-check-list -->
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se cambian estados ni se generan OT o pedidos: se hace en -Revisión Diaria Check List-.</li>
+                    <li>No se modifican las preguntas: se hace en -Tipos de Check List-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Al abrir la ventana el periodo es solo el día de hoy. Amplíe las fechas para consultar respuestas anteriores.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir la ventana, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Puedo marcar aquí una respuesta como revisada?</p>
+
+                <p>No. Es solo consulta. Use -Revisión Diaria Check List-.</p>
+
+                <p>No veo las respuestas de material.</p>
+
+                <p>Revise los estados marcados y la casilla Solo inventario.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Revisión Diaria Check List- · -Tipos de Check List- · -Órdenes Trabajo-</p>
+            <!-- GAM:FIN:tall-722-historico-check-list -->
             </section>
 
 <section class="content-section" id="content-tall-723-tipos-de-check-list">
             <!-- GAM:INICIO:tall-723-tipos-de-check-list -->
-                <h1>Tipos de Check-List</h1>
-                <div class="construction">
-                    <h3>🔲 Tipos de Check-List <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>TALLER</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Tipos de check-list</h1>
+
+                <figure>
+                    <img src="assets/capturas/0723 - Tipos de Check List.png" alt="0723 - Tipos de Check List.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Check-List</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es el mantenimiento de los check-list de los vehículos: las listas de preguntas que la dotación revisa (estado del vehículo, material sanitario, niveles…) y cuyas respuestas llegan después a -Revisión Diaria Check List-. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Dar de alta, modificar, consultar, desactivar y eliminar check-list.</li>
+                    <li>Definir las preguntas de cada check-list en modo básico: orden, texto, material asociado, unidades mínimas, grupo y cabeceras de grupo.</li>
+                    <li>Definir check-list avanzados, organizados en árbol por niveles, con periodicidad, control de caducidad y tipo de respuesta.</li>
+                    <li>Importar las preguntas desde Excel (o desde un archivo de texto en el modo avanzado).</li>
+                    <li>Asociar un almacén al check-list.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el responsable de flota o de taller para preparar las revisiones que hace la dotación.</li>
+                    <li>Las respuestas que envía la dotación se revisan en -Revisión Diaria Check List- y -Histórico Check List-.</li>
+                </ul>
+
+                <h2>Antes de crear un check-list</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Material-</td>
+                            <td>Material asociado a una pregunta (por ejemplo, un material sanitario que debe haber en el vehículo con unas unidades mínimas).</td>
+                        </tr>
+                        <tr>
+                            <td>-Almacenes-</td>
+                            <td>Almacén asociado al check-list.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas que usan los check-list:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Taller</td>
+                            <td>-Revisión Diaria Check List-</td>
+                            <td>Revisión de las respuestas de la dotación, generación de OT y de pedidos. Filtro por check-list.</td>
+                        </tr>
+                        <tr>
+                            <td>Taller</td>
+                            <td>-Histórico Check List-</td>
+                            <td>Consulta de las respuestas. Filtro por check-list.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte superior izquierda está la lista de check-list (columnas Código y Descripción). A la derecha, la zona de selección y los datos del check-list. Debajo, las pestañas Básico y Avanzado con las preguntas.</p>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Código</td>
+                            <td>Busca por código.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Busca por descripción.</td>
+                        </tr>
+                        <tr>
+                            <td>Inactivos</td>
+                            <td>Marcado, incluye los check-list inactivos.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista. Al hacer clic en un check-list se muestran sus preguntas.</p>
+
+                <h3>Datos del check-list</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Código</td>
+                            <td>Código de 3 caracteres alfanuméricos. Obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Nombre del check-list. Obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo</td>
+                            <td>Tipo de check-list. Al dar de alta, GAM propone el tipo básico.</td>
+                        </tr>
+                        <tr>
+                            <td>Almacén</td>
+                            <td>Almacén asociado al check-list.</td>
+                        </tr>
+                        <tr>
+                            <td>Inactivo</td>
+                            <td>Marca el check-list como inactivo.</td>
+                        </tr>
+                        <tr>
+                            <td>Observaciones</td>
+                            <td>Texto libre.</td>
+                        </tr>
+                        <tr>
+                            <td>Delegación</td>
+                            <td>Solo aparece si su empresa trabaja con delegaciones y ha entrado desde la central.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Pestaña Básico</h3>
+
+                <figure>
+                    <img src="assets/capturas/0723 - Tipos de Check List.png" alt="0723 - Tipos de Check List.png" class="screenshot">
+                    <figcaption>Figura 2 - Pestaña Básico</figcaption>
+                </figure>
+
+                <p>Lista de preguntas del check-list:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Orden</td>
+                            <td>Posición de la pregunta. Al añadir una pregunta, GAM propone el siguiente número.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Texto de la pregunta.</td>
+                        </tr>
+                        <tr>
+                            <td>Material</td>
+                            <td>Material asociado. Al elegirlo, GAM pone su descripción como texto de la pregunta.</td>
+                        </tr>
+                        <tr>
+                            <td>Unidades</td>
+                            <td>Unidades mínimas de ese material que debe haber.</td>
+                        </tr>
+                        <tr>
+                            <td>Grupo</td>
+                            <td>Grupo al que pertenece la pregunta.</td>
+                        </tr>
+                        <tr>
+                            <td>Cabecera</td>
+                            <td>Indica que la línea es la cabecera de un grupo (no es una pregunta).</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo de respuesta</td>
+                            <td>Indica si en la respuesta se ven las unidades.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Con Nuevo registro (Ctrl+F2) se añade una pregunta y con Borrar registro se elimina la seleccionada, previa confirmación.</p>
+
+                <h3>Pestaña Avanzado</h3>
+
+                <figure>
+                    <img src="assets/capturas/0723 - Tipos de Check List (2).png" alt="0723 - Tipos de Check List (2).png" class="screenshot">
+                    <figcaption>Figura 3 - Pestaña Avanzado</figcaption>
+                </figure>
+
+                <p>A la izquierda se muestra un árbol con las cabeceras del check-list por niveles. Al seleccionar un nivel, la lista muestra sus preguntas:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Orden</td>
+                            <td>Posición de la pregunta.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Texto de la pregunta.</td>
+                        </tr>
+                        <tr>
+                            <td>Material / Unidades</td>
+                            <td>Material asociado y unidades mínimas.</td>
+                        </tr>
+                        <tr>
+                            <td>Periodicidad</td>
+                            <td>Cada cuánto se pregunta: diaria, semanal o mensual. Al añadir una pregunta, GAM propone diaria.</td>
+                        </tr>
+                        <tr>
+                            <td>Datos periodicidad</td>
+                            <td>Días en que se pregunta (ver nota).</td>
+                        </tr>
+                        <tr>
+                            <td>Caducidad</td>
+                            <td>Indica si hay que informar la fecha de caducidad.</td>
+                        </tr>
+                        <tr>
+                            <td>Se puede dejar abierto</td>
+                            <td>Indica si la pregunta se puede dejar abierta.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo de respuesta</td>
+                            <td>Tipo de respuesta que se pide.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Datos periodicidad: si es diaria no hace falta indicar nada. Si es semanal, indique las iniciales de los días (L = lunes … D = domingo). Si es mensual, indique los días del mes (01 … 31). En semanal y mensual, separe los valores con comas.</p>
                 </div>
-                        <!-- GAM:FIN:tall-723-tipos-de-check-list -->
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Importar preguntas desde Excel</h3>
+
+                <ul>
+                    <li>Pestaña Básico: el botón de importar lee una hoja Excel con las columnas CodigoCheckList, Pregunta, Orden, Grupo, Cabecera_si_no, CodigoMaterial y UnidadesMinimas. Con el botón derecho se abre el Excel de ejemplo.</li>
+                    <li>Pestaña Avanzado: el botón de importar lee una hoja Excel con las columnas CodigoCheckList, Pregunta, Orden, EsCabecera, CodigoMaterial, UnidadesMinimas, TipoPeriodicidad, Periodicidad, FechaCaducidad, SePuedeDejarAbierto y TipoRespuesta. Con el clic central importa desde un archivo de texto separado por tabuladores. Con el botón derecho se abre el Excel de ejemplo.</li>
+                </ul>
+
+                <p>GAM ignora las dos primeras filas del archivo y las filas cuyo código de check-list no existe. Al terminar, avisa de que el proceso ha finalizado.</p>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Antes de importar, dé de alta el check-list (código y descripción): las filas con un código de check-list que no existe no se importan.</p>
+                </div>
+
+                <h3>Actualizar el texto de las preguntas con el material</h3>
+
+                <p>Con el botón derecho sobre Grabar, GAM sustituye el texto de las preguntas que tienen material por la descripción actual de ese material.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Da de alta un check-list.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Guarda los cambios. Derecho: actualiza el texto de las preguntas con la descripción del material.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina el check-list y sus preguntas, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime las preguntas.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Nuevo registro (preguntas)</td>
+                            <td>Ctrl+F2. Añade una pregunta en la pestaña activa.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Borrar registro (preguntas)</td>
+                            <td>Elimina la pregunta seleccionada, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_importar_checklist_excel.png" alt="icon_importar_checklist_excel.png" class="icon-inline"></td>
+                            <td>Importar checklist desde Excel</td>
+                            <td>Importa las preguntas del check-list desde Excel. Botón derecho: abre el Excel de ejemplo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_importar_checklist_avanzada.png" alt="icon_importar_checklist_avanzada.png" class="icon-inline"></td>
+                            <td>Importar checklist avanzada</td>
+                            <td>Importa las preguntas de la pestaña Avanzado. Botón derecho: abre el ejemplo a importar.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Crear un check-list básico</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2).</li>
+                    <li>Introduzca el código y la descripción. Si procede, elija el almacén.</li>
+                    <li>Pulse Grabar (F5).</li>
+                    <li>En la pestaña Básico, pulse Nuevo registro (Ctrl+F2) para cada pregunta: indique orden, texto o material, unidades mínimas y grupo. Marque Cabecera en las líneas que encabezan un grupo.</li>
+                </ul>
+
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Importar un check-list desde Excel</p>
+                <ul>
+                    <li>Dé de alta el check-list con su código y descripción y grábelo.</li>
+                    <li>Haga clic derecho en el botón de importar para abrir el Excel de ejemplo y prepare su archivo con las mismas columnas.</li>
+                    <li>Pulse el botón de importar, elija el archivo y espere al aviso de fin de proceso.</li>
+                    <li>Revise las preguntas importadas.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se revisan las respuestas de la dotación: se hace en -Revisión Diaria Check List-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Un check-list que ya tiene respuestas registradas no se puede eliminar: GAM lo avisa y cancela el borrado. Si ya no se usa, márquelo como Inactivo.</li>
+                    <li>El código y la descripción son obligatorios. Si falta alguno, GAM muestra «Faltan datos por rellenar».</li>
+                </ul>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Eliminar un check-list borra también todas sus preguntas. GAM pide confirmación antes de hacerlo.</p>
+                </div>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, es posible que su usuario no tenga permiso para modificar check-list. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>No me deja eliminar un check-list.</p>
+
+                <p>Ya tiene respuestas registradas. Márquelo como Inactivo.</p>
+
+                <p>He importado el Excel y no aparece nada.</p>
+
+                <p>Compruebe que el código de check-list de las filas existe y que los datos empiezan en la tercera fila: GAM ignora las dos primeras.</p>
+
+                <p>¿Cómo pongo una pregunta solo los lunes y jueves?</p>
+
+                <p>En la pestaña Avanzado, elija periodicidad semanal y escriba L,J en Datos periodicidad.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Revisión Diaria Check List- · -Histórico Check List- · -Material- · -Almacenes-</p>
+            <!-- GAM:FIN:tall-723-tipos-de-check-list -->
             </section>
 
 <section class="content-section" id="content-tall-724-control-de-dispositivos">
