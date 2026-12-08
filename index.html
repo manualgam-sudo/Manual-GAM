@@ -41263,79 +41263,1646 @@ Puede diferir del habitual si, por programación, se ha ajustado la dotación pa
 
 <section class="content-section" id="content-util-901-contadores-de-la-aplicacion">
             <!-- GAM:INICIO:util-901-contadores-de-la-aplicacion -->
-                <h1>Contadores de la aplicación</h1>
-                <div class="construction">
-                    <h3>🔲 Contadores de la aplicación <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>UTILIDADES</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Contadores de la aplicación</h1>
+
+                <figure>
+                    <img src="assets/capturas/0901 - Contadores de la Aplicación.png" alt="0901 - Contadores de la Aplicación.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Contadores</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es el mantenimiento de los contadores de GAM: los números correlativos que el programa usa para numerar automáticamente distintos elementos. Cada contador tiene un nombre (Elemento) y el último número utilizado (Número actual). Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Consultar todos los contadores y su número actual.</li>
+                    <li>Buscar un contador por su nombre.</li>
+                    <li>Corregir el número actual de un contador.</li>
+                    <li>Dar de alta un contador nuevo o eliminar uno existente.</li>
+                    <li>Imprimir la lista de contadores.</li>
+                </ul>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Cambiar el número actual de un contador afecta a la numeración de los registros que GAM cree a partir de ese momento. No lo baje por debajo de un número ya usado.</p>
                 </div>
-                        <!-- GAM:FIN:util-901-contadores-de-la-aplicacion -->
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el administrador del sistema o el personal de Original Soft, normalmente para revisar o ajustar una numeración.</li>
+                    <li>Otras ventanas remiten aquí cuando el código de un registro lo asigna GAM con su contador.</li>
+                    <li>Se abre desde el menú Utilidades → Contadores de la Aplicación.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Esta ventana no necesita datos de otros mantenimientos. Son las demás ventanas las que leen y actualizan los contadores al dar de alta registros con numeración automática.</p>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>A la izquierda está la lista de contadores (columnas Elemento y Número actual). A la derecha, la zona de selección. Debajo, la ficha del contador seleccionado.</p>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Elemento</td>
+                            <td>Escriba el nombre del contador, o parte de él, y pulse Selección (F7) para cargar la lista.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Haga clic en el título de una columna para ordenar la lista por esa columna.</p>
+
+                <h3>Ficha del contador</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Elemento</td>
+                            <td>Nombre del contador. Es obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>Número actual</td>
+                            <td>Último número asignado por ese contador.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Da de alta un contador.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Guarda los cambios.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina el contador, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con el criterio de selección.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Impresión</td>
+                            <td>F11. Imprime la lista de contadores.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Consultar o corregir un contador</p>
+                <ul>
+                    <li>Escriba el nombre del contador en Elemento (zona de selección) y pulse Selección (F7).</li>
+                    <li>Haga clic sobre el contador en la lista.</li>
+                    <li>Revise el Número actual. Si debe corregirlo, escriba el nuevo valor.</li>
+                    <li>Pulse Grabar (F5).</li>
+                </ul>
+
+                </div>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Para grabar es obligatorio el campo Elemento. Si está vacío, GAM muestra «Faltan datos por rellenar» y sitúa el cursor en ese campo.</p>
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se cambian los códigos de registros ya creados: el contador solo afecta a los registros nuevos.</li>
+                    <li>No se decide qué ventanas usan contador: eso depende de cada ventana y de la configuración de su empresa.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>No todas las ventanas numeran sus códigos con un contador: consulte la ficha de cada ventana.</li>
+                    <li>No modifique ni elimine contadores si no está seguro de su uso: consulte antes con el administrador del sistema o con Original Soft.</li>
+                </ul>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Eliminar un contador es definitivo. GAM pide confirmación con «¿Quiere eliminar este registro?».</p>
+                </div>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, es posible que su usuario no tenga permiso para modificar contadores. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>He dado de alta un registro y el código no es el que esperaba.</p>
+
+                <p>GAM ha usado el siguiente número de su contador. Consulte aquí el Número actual de ese contador.</p>
+
+                <p>¿Puedo reiniciar la numeración?</p>
+
+                <p>Técnicamente se puede cambiar el Número actual, pero hacerlo puede provocar códigos repetidos. Consulte antes con Original Soft.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Permiso de Usuarios- · -Procesos Datos-</p>
+            <!-- GAM:FIN:util-901-contadores-de-la-aplicacion -->
             </section>
 
 <section class="content-section" id="content-util-902-permiso-de-usuarios">
             <!-- GAM:INICIO:util-902-permiso-de-usuarios -->
-                <h1>Permiso de usuarios</h1>
-                <div class="construction">
-                    <h3>🔲 Permiso de usuarios <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>UTILIDADES</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Permiso de usuarios</h1>
+
+                <figure>
+                    <img src="assets/capturas/0902 - Permiso de Usuarios.png" alt="0902 - Permiso de Usuarios.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Mantenimiento de usuarios</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es el mantenimiento de los usuarios que entran en GAM y de lo que cada uno puede hacer. En pantalla la ventana aparece con el título "Mantenimiento de usuarios". Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Dar de alta, modificar, consultar y eliminar usuarios: código, nombre, contraseña, idioma, empresa y correo.</li>
+                    <li>Decidir a qué módulos de GAM tiene acceso cada usuario (Coordinación, Programados, Facturación, Flota/Taller, Stock, Personal, Telecomunicación, Web, PowerBI…).</li>
+                    <li>Afinar los permisos ventana a ventana: alta, modificar, eliminar, imprimir, sin acceso u ocultar.</li>
+                    <li>Asignar un rol, para que el usuario herede los permisos de otro usuario que hace de plantilla.</li>
+                    <li>Configurar los botones rápidos del usuario.</li>
+                    <li>Indicar las empresas y las zonas a las que el usuario no tiene acceso.</li>
+                    <li>Controlar la caducidad de la contraseña y obligar a cambiarla en la próxima entrada.</li>
+                    <li>Copiar un usuario a otro nuevo e importar usuarios desde Excel.</li>
+                </ul>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Los permisos de esta ventana deciden qué puede ver y hacer cada persona en GAM. Revíselos siempre al dar de alta un usuario nuevo.</p>
                 </div>
-                        <!-- GAM:FIN:util-902-permiso-de-usuarios -->
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el administrador del sistema de la empresa.</li>
+                    <li>Todas las ventanas de GAM remiten aquí cuando un usuario no puede abrir una ventana o tiene iconos desactivados.</li>
+                    <li>Se abre desde el menú Utilidades → Permiso de Usuarios.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Empresas-</td>
+                            <td>Empresa del usuario y empresas a las que no tiene acceso (pestaña Empresas).</td>
+                        </tr>
+                        <tr>
+                            <td>-Zonas-</td>
+                            <td>Zonas a las que no tiene acceso (pestaña Zonas).</td>
+                        </tr>
+                        <tr>
+                            <td>-Áreas de Trabajo-</td>
+                            <td>Área del usuario.</td>
+                        </tr>
+                        <tr>
+                            <td>-Cambiar Password-</td>
+                            <td>GAM la abre al entrar si el usuario tiene marcada Cambiar password o si su contraseña ha caducado.</td>
+                        </tr>
+                        <tr>
+                            <td>-Consulta Datos de la LPD-</td>
+                            <td>Registro de entradas de cada usuario.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte superior está la lista de usuarios (Código y Nombre) y la zona de selección. Debajo, la ficha del usuario, organizada en pestañas.</p>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Código</td>
+                            <td>Busca por código de usuario.</td>
+                        </tr>
+                        <tr>
+                            <td>Nombre</td>
+                            <td>Busca por nombre.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa</td>
+                            <td>Muestra los usuarios de esa empresa.</td>
+                        </tr>
+                        <tr>
+                            <td>Inactivos</td>
+                            <td>Marcado, muestra los usuarios inactivos.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista. Haga clic en un usuario para ver su ficha.</p>
+
+                <h3>Pestaña General</h3>
+
+                <figure>
+                    <img src="assets/capturas/0902 - Permiso de Usuarios.png" alt="0902 - Permiso de Usuarios.png" class="screenshot">
+                    <figcaption>Figura 2 - Pestaña General</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Código</td>
+                            <td>Código con el que el usuario entra en GAM. Es obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>Nombre</td>
+                            <td>Nombre del usuario. Es obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>Contraseña</td>
+                            <td>Contraseña de entrada. Con clic derecho se muestra u oculta. Si su empresa trabaja con contraseñas cifradas, GAM la guarda cifrada.</td>
+                        </tr>
+                        <tr>
+                            <td>Idioma Gam</td>
+                            <td>Idioma de la aplicación: Castellano o Català. Al dar de alta, GAM pone castellano.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa</td>
+                            <td>Empresa del usuario.</td>
+                        </tr>
+                        <tr>
+                            <td>Área</td>
+                            <td>Área de trabajo del usuario.</td>
+                        </tr>
+                        <tr>
+                            <td>E-mail</td>
+                            <td>Correo electrónico del usuario.</td>
+                        </tr>
+                        <tr>
+                            <td>Rol</td>
+                            <td>Usuario que hace de plantilla. Si se informa, el usuario toma los permisos de ese rol: las pestañas Permisos y Botones rápidos se desactivan y se ocultan las casillas de módulos.</td>
+                        </tr>
+                        <tr>
+                            <td>Periodo días para que caduque contraseña</td>
+                            <td>Número de días de validez de la contraseña. Cero: no caduca. Cuando pasa el plazo desde el último cambio, GAM obliga a cambiarla al entrar.</td>
+                        </tr>
+                        <tr>
+                            <td>Path documentos</td>
+                            <td>Carpeta de documentos del usuario. El botón «…» abre el explorador para elegirla.</td>
+                        </tr>
+                        <tr>
+                            <td>Módulos: Coordinación, Programados, Facturación, Flota / Taller, Stock, Personal, Telecomunicación, Web, Base del GamXXI, PowerBI</td>
+                            <td>Módulos de GAM a los que tiene acceso. Si una ventana pertenece a un módulo que el usuario no tiene marcado, no puede abrirla. Algunas casillas solo se pueden marcar si su empresa tiene contratado el módulo. Al dar de alta, GAM marca los módulos que tiene la empresa.</td>
+                        </tr>
+                        <tr>
+                            <td>Supervisor</td>
+                            <td>Marca el usuario como supervisor.</td>
+                        </tr>
+                        <tr>
+                            <td>Capacidad para manipular servicios</td>
+                            <td>Permite al usuario manipular servicios.</td>
+                        </tr>
+                        <tr>
+                            <td>Capacidad para manipular cuadrante</td>
+                            <td>Permite al usuario modificar el cuadrante.</td>
+                        </tr>
+                        <tr>
+                            <td>¿Posibilidad recibir avisos de GamIntra?</td>
+                            <td>Permite que el usuario reciba avisos de GamIntra.</td>
+                        </tr>
+                        <tr>
+                            <td>Sanidad responde / No mostrar en el Gam</td>
+                            <td>Opciones de avisos y mensajería del usuario.</td>
+                        </tr>
+                        <tr>
+                            <td>Acceso agenda / Acceso documentos</td>
+                            <td>Nivel de acceso de un dígito. En Acceso documentos: 0 permiso total, 1 solo ver, 2 acceso denegado.</td>
+                        </tr>
+                        <tr>
+                            <td>Nivel categoría</td>
+                            <td>Nivel de categoría del usuario.</td>
+                        </tr>
+                        <tr>
+                            <td>Cambiar password</td>
+                            <td>Si se marca, al entrar en GAM se abre -Cambiar Password- para que el usuario cambie su contraseña.</td>
+                        </tr>
+                        <tr>
+                            <td>Inactivo</td>
+                            <td>Usuario de baja. Un usuario inactivo no puede entrar en GAM.</td>
+                        </tr>
+                        <tr>
+                            <td>GamWeb / Usuario GamWeb / Nivel GamWeb</td>
+                            <td>Acceso a GamWeb, usuario y nivel en GamWeb.</td>
+                        </tr>
+                        <tr>
+                            <td>Nivel GamAPI</td>
+                            <td>Nivel del usuario en GamAPI.</td>
+                        </tr>
+                        <tr>
+                            <td>Activar Google</td>
+                            <td>Activa las funciones de Google para el usuario.</td>
+                        </tr>
+                        <tr>
+                            <td>Qué mutua</td>
+                            <td>Mutua asociada al usuario.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Pestaña Permisos</h3>
+
+                <figure>
+                    <img src="assets/capturas/0902 - Permiso de Usuarios (2).png" alt="0902 - Permiso de Usuarios (2).png" class="screenshot">
+                    <figcaption>Figura 3 - Pestaña Permisos</figcaption>
+                </figure>
+
+                <p>A la izquierda, la lista de ventanas que tienen permisos específicos para este usuario. A la derecha, la lista de opciones de menú de GAM.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Elemento</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Lista de ventanas del usuario</td>
+                            <td>Ventanas con permisos propios. Al seleccionar una, se muestran sus casillas.</td>
+                        </tr>
+                        <tr>
+                            <td>Lista de opciones de menú</td>
+                            <td>Arrastre una opción a la lista de la izquierda para añadirla.</td>
+                        </tr>
+                        <tr>
+                            <td>Alta / Modificar / Eliminar / Imprimir</td>
+                            <td>Acciones que el usuario puede hacer en esa ventana. Cada casilla se guarda en el momento de marcarla.</td>
+                        </tr>
+                        <tr>
+                            <td>No acceso</td>
+                            <td>El usuario no puede abrir la ventana.</td>
+                        </tr>
+                        <tr>
+                            <td>Ocultar</td>
+                            <td>Marca la ventana como oculta para el usuario.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Si una ventana no está en la lista, el usuario tiene todos los permisos en ella (siempre que tenga marcado su módulo). Al añadir una ventana, GAM la crea con No acceso marcado y el resto desmarcado: marque después lo que pueda hacer.</p>
+                </div>
+
+                <h3>Pestaña Botones rápidos</h3>
+
+                <figure>
+                    <img src="assets/capturas/0902 - Permiso de Usuarios (3).png" alt="0902 - Permiso de Usuarios (3).png" class="screenshot">
+                    <figcaption>Figura 4 - Pestaña Botones rápidos</figcaption>
+                </figure>
+
+                <p>Lista de botones rápidos del usuario. Se añaden arrastrando una opción desde la lista de la derecha (solo aparecen las opciones que tienen botón) y se quitan con el botón de borrar, previa confirmación.</p>
+
+                <h3>Pestaña Empresas</h3>
+
+                <figure>
+                    <img src="assets/capturas/0902 - Permiso de Usuarios (4).png" alt="0902 - Permiso de Usuarios (4).png" class="screenshot">
+                    <figcaption>Figura 5 - Pestaña Empresas</figcaption>
+                </figure>
+
+                <p>Lista de empresas a las que el usuario no tiene acceso. Añada una línea, escriba el código de la empresa y grabe. Para quitarla, use el botón de borrar (pide confirmación).</p>
+
+                <h3>Pestaña Zonas</h3>
+
+                <figure>
+                    <img src="assets/capturas/0902 - Permiso de Usuarios (5).png" alt="0902 - Permiso de Usuarios (5).png" class="screenshot">
+                    <figcaption>Figura 6 - Pestaña Zonas</figcaption>
+                </figure>
+
+                <p>Lista de zonas a las que el usuario no tiene acceso. Funciona igual que la pestaña Empresas.</p>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Roles</h3>
+
+                <p>Un rol es un usuario que sirve de plantilla. Si en la ficha de un usuario se informa el Rol, GAM aplica al entrar los permisos de ventana del rol, no los del usuario. Así, cambiando los permisos del rol se cambian los de todos los usuarios que lo tienen.</p>
+
+                <h3>Copiar usuario</h3>
+
+                <p>El botón Copiar usuario abre la ventana Copiar datos de usuario: se indica el código y el nombre del usuario nuevo y GAM lo crea copiando del usuario seleccionado los módulos, lotes, la marca de supervisor, los permisos por ventana, los botones rápidos y las empresas. Si el código nuevo ya existe, GAM avisa y no lo acepta. Antes de copiar pide confirmación.</p>
+
+                <h3>Importar usuarios desde Excel</h3>
+
+                <p>El botón Importar usuarios desde Excel pide una hoja de cálculo y da de alta los usuarios que contiene (a partir de la tercera fila), con sus valores por defecto. Al terminar, GAM avisa de que el proceso ha terminado correctamente. Con clic derecho sobre el botón se abre el Excel de ejemplo, si está en la carpeta de GAM.</p>
+
+                <h3>Cambio de contraseña</h3>
+
+                <p>Al grabar, GAM comprueba la contraseña. Si ha cambiado, registra la fecha del cambio (para calcular la caducidad) y guarda un histórico de contraseñas del usuario.</p>
+
+                <h3>Bloqueo por intentos fallidos</h3>
+
+                <p>Si un usuario se equivoca de contraseña más de tres veces al entrar, GAM lo inhabilita. Al dar de alta o copiar un usuario, el contador de intentos empieza en cero.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Da de alta un usuario.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Guarda los cambios.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina el usuario, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los criterios de selección.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Impresión</td>
+                            <td>F11. Imprime la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_copiar_usuario.png" alt="icon_copiar_usuario.png" class="icon-inline"></td>
+                            <td>Copiar usuario</td>
+                            <td>Abre la ventana Copiar datos de usuario.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_importar_excel.png" alt="Icon_importar_excel.png" class="icon-inline"></td>
+                            <td>Importar usuarios desde Excel</td>
+                            <td>Importa usuarios. Clic derecho: abre el Excel de ejemplo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_buscar_carpeta.png" alt="icon_buscar_carpeta.png" class="icon-inline"></td>
+                            <td>«…»</td>
+                            <td>Junto a Path documentos. Elige la carpeta.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"> / <img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Alta / Borrar (pestañas)</td>
+                            <td>Añaden o quitan líneas en Permisos, Botones rápidos, Empresas y Zonas.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Dar de alta un usuario</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2). GAM marca los módulos de su empresa e idioma castellano.</li>
+                    <li>Introduzca Código, Nombre y Contraseña. Indique Empresa, Área y E-mail.</li>
+                    <li>Desmarque los módulos a los que no deba acceder.</li>
+                    <li>Si el usuario debe tener los permisos de un perfil existente, indique el Rol.</li>
+                    <li>Si quiere que cambie la contraseña al entrar, marque Cambiar password. Indique, si procede, los días de caducidad.</li>
+                    <li>Pulse Grabar (F5).</li>
+                    <li>Si no usa rol, vaya a Permisos y añada las ventanas en las que quiera limitar acciones.</li>
+                </ul>
+
+                </div>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Para grabar son obligatorios el código y el nombre. Si falta alguno, GAM muestra «Faltan datos por rellenar» y sitúa el cursor en el campo que falta.</p>
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Quitar el acceso a una ventana</p>
+                <ul>
+                    <li>Seleccione el usuario y vaya a la pestaña Permisos.</li>
+                    <li>Arrastre la ventana desde la lista de opciones de menú a la lista de la izquierda.</li>
+                    <li>Compruebe que queda marcado No acceso (o marque solo las acciones permitidas).</li>
+                </ul>
+
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Dar de baja a un usuario</p>
+                <ul>
+                    <li>Seleccione el usuario.</li>
+                    <li>Marque Inactivo y pulse Grabar (F5).</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>El usuario no cambia aquí su propia contraseña: lo hace en -Cambiar Password-.</li>
+                    <li>No se configuran los valores por defecto de trabajo del usuario: se hace en -Valores Defecto Usuario-.</li>
+                    <li>No se crean nuevas opciones de menú.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>No se puede eliminar un usuario que tiene servicios asignados: GAM avisa y no lo borra. Márquelo como Inactivo.</li>
+                    <li>Al eliminar un usuario, GAM borra también sus permisos por ventana, sus botones rápidos y sus empresas sin acceso.</li>
+                    <li>Si el usuario tiene Rol, sus propios permisos por ventana no se aplican.</li>
+                </ul>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Eliminar un usuario es definitivo. GAM pide confirmación con «¿Quiere eliminar este registro?».</p>
+                </div>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Esta ventana debería estar reservada al administrador del sistema de su empresa. Si no puede abrirla, consulte con él.</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>Un usuario no puede abrir una ventana.</p>
+
+                <p>Compruebe que tiene marcado el módulo de esa ventana y que en Permisos no tiene No acceso. Si tiene Rol, revise los permisos del rol.</p>
+
+                <p>Los iconos de grabar o eliminar salen desactivados a un usuario.</p>
+
+                <p>En Permisos, esa ventana no tiene marcadas Modificar, Alta o Eliminar.</p>
+
+                <p>No puedo marcar la pestaña Permisos de un usuario.</p>
+
+                <p>El usuario tiene Rol: los permisos se gestionan en el usuario del rol.</p>
+
+                <p>Un usuario dice que GAM le pide cambiar la contraseña cada vez.</p>
+
+                <p>Revise que no tenga marcado Cambiar password y el periodo de caducidad.</p>
+
+                <p>Un usuario ha quedado bloqueado tras varios intentos.</p>
+
+                <p>GAM inhabilita al usuario tras más de tres intentos fallidos. Consulte con el administrador del sistema.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Cambiar Password- · -Valores Defecto Usuario- · -Consulta Datos de la LPD- · -Empresas- · -Zonas- · -Contadores de la Aplicación-</p>
+            <!-- GAM:FIN:util-902-permiso-de-usuarios -->
             </section>
 
 <section class="content-section" id="content-util-904-procesos-datos">
             <!-- GAM:INICIO:util-904-procesos-datos -->
-                <h1>Procesos datos</h1>
-                <div class="construction">
-                    <h3>🔲 Procesos datos <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>UTILIDADES</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Procesos de datos</h1>
+
+                <figure>
+                    <img src="assets/capturas/0904 - Procesos Datos.png" alt="0904 - Procesos Datos.png" class="screenshot">
+                    <figcaption>Figura 1 - Pantalla de utilidades</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Reúne procesos especiales que corrigen o recalculan datos de forma masiva: importes y kilómetros de los servicios de una factura, tipo de servicio (colectivo o individual), contabilización de facturas y cobros, traspaso de servicios al histórico y actualización de rutas. También da acceso a otras pantallas de utilidades (indicadores, sustituciones, actualizaciones, GamRUTA y GamDELEGACION). En pantalla la ventana aparece con el título "Pantalla de utilidades". Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Recalcular los importes, o los kilómetros e importes, de los servicios de una factura.</li>
+                    <li>Cambiar el tipo de los servicios de una factura entre colectivo, normal e individual.</li>
+                    <li>Revisar los servicios de una factura.</li>
+                    <li>Quitar la contabilización de facturas (de cliente o de proveedor) y de cobros de un periodo.</li>
+                    <li>Copiar los servicios de un periodo al histórico.</li>
+                    <li>Recalcular destino, kilómetros e importe de los servicios de un periodo.</li>
+                    <li>Actualizar la ruta de los servicios pendientes con la ruta de la ficha del paciente.</li>
+                    <li>Instalar el controlador de SQL Server en el equipo.</li>
+                </ul>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Son procesos masivos y la mayoría no se pueden deshacer desde GAM. Úselos solo si sabe exactamente qué datos va a cambiar y, si tiene dudas, consulte antes con Original Soft.</p>
                 </div>
-                        <!-- GAM:FIN:util-904-procesos-datos -->
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el administrador del sistema o el personal de Original Soft para corregir datos.</li>
+                    <li>Se abre desde el menú Utilidades → Procesos Datos.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Generación Facturas de Clientes-</td>
+                            <td>Las facturas de cliente cuyos servicios se recalculan o cuya contabilización se borra.</td>
+                        </tr>
+                        <tr>
+                            <td>-Factura Proveedor-</td>
+                            <td>Las facturas de proveedor cuya contabilización se borra.</td>
+                        </tr>
+                        <tr>
+                            <td>-Destinos- / -Tarifas-</td>
+                            <td>Los recálculos de kilómetros e importes usan los destinos y las tarifas vigentes.</td>
+                        </tr>
+                        <tr>
+                            <td>-Pacientes-</td>
+                            <td>La ruta de la ficha del paciente se copia a sus servicios pendientes.</td>
+                        </tr>
+                        <tr>
+                            <td>-Empresas- / -Unidades Productivas- / -Tipos de Vehículo-</td>
+                            <td>Datos que se indican en algunos procesos.</td>
+                        </tr>
+                        <tr>
+                            <td>-Mantenimiento de Servicios-</td>
+                            <td>Los servicios que se modifican.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La pantalla está dividida en bloques. Cada bloque es un proceso, con su título, los datos que pide y un botón Ejecutar. Abajo están los accesos a otras pantallas de utilidades.</p>
+
+                <h3>Procesos sobre una factura de cliente</h3>
+
+                <figure>
+                    <img src="assets/capturas/0904 - Procesos Datos (factura).png" alt="0904 - Procesos Datos (factura).png" class="screenshot">
+                    <figcaption>Figura 2 - Procesos sobre una factura de cliente</figcaption>
+                </figure>
+
+                <p>Todos piden la serie y el número de la factura. El número se completa con ceros a la izquierda hasta 10 dígitos.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Proceso</th>
+                            <th>Datos que pide</th>
+                            <th>Qué hace</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Recalcula importes servicios de la factura</td>
+                            <td>Empresa, Serie, Número</td>
+                            <td>Recalcula el importe de cada servicio de la factura.</td>
+                        </tr>
+                        <tr>
+                            <td>Recalcula kilómetros/importes servicios de la factura</td>
+                            <td>Serie, Número, Empresa</td>
+                            <td>Vuelve a calcular el destino y los kilómetros de cada servicio según sus poblaciones (y si es urbano) y después recalcula su importe.</td>
+                        </tr>
+                        <tr>
+                            <td>Corrige estado servicios colectivos (Según tipo vehículo)</td>
+                            <td>Serie, Número, Empresa, Tipo de vehículo</td>
+                            <td>Los servicios de la factura con ese tipo de vehículo pasan a colectivos; el resto, a normales. No recalcula importes.</td>
+                        </tr>
+                        <tr>
+                            <td>De colectivo a individual de esta factura y UP</td>
+                            <td>Serie, Número, UP (opcional)</td>
+                            <td>Los servicios colectivos de la factura (solo los de esa UP, si se indica) pasan a individuales (tipo programado), se les quita el tipo de vehículo y se recalcula su importe. Usa la empresa con la que ha entrado.</td>
+                        </tr>
+                        <tr>
+                            <td>Repasa servicios de una factura</td>
+                            <td>Serie, Número</td>
+                            <td>Revisa las fechas de los servicios de la factura. Usa la empresa con la que ha entrado.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Procesos de contabilización</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Proceso</th>
+                            <th>Datos que pide</th>
+                            <th>Qué hace</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Borrar fecha contabilización facturas</td>
+                            <td>Cliente o Proveedor, Empresa, F.Desde / F.Hasta</td>
+                            <td>Cliente: quita la fecha de contabilización de las facturas emitidas, las deja en estado pendiente y desmarca Contabilizada. Proveedor: quita la fecha de contabilización de las facturas recibidas y las deja en estado pendiente. Sin empresa no hace nada.</td>
+                        </tr>
+                        <tr>
+                            <td>Descontabilización cobros</td>
+                            <td>Empresa, F.Desde / F.Hasta</td>
+                            <td>Desmarca como contabilizados los cobros de las facturas de esa empresa. Sin empresa no hace nada.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Procesos sobre servicios</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Proceso</th>
+                            <th>Datos que pide</th>
+                            <th>Qué hace</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Traspasa servicios al histórico</td>
+                            <td>F.Desde / F.Hasta (obligatorias)</td>
+                            <td>Copia al histórico los servicios cuya fecha de inicio está en el periodo.</td>
+                        </tr>
+                        <tr>
+                            <td>Recalcula DST/Km/Importe de servicios entre fechas</td>
+                            <td>F.Desde / F.Hasta</td>
+                            <td>Para los servicios del periodo, recalcula el destino, los kilómetros y la marca de urbano, y después el importe.</td>
+                        </tr>
+                        <tr>
+                            <td>Actualiza la ruta de los servicios pendientes según ficha de paciente</td>
+                            <td>Ninguno</td>
+                            <td>Para cada paciente con servicios pendientes, copia a esos servicios la ruta que tiene en su ficha (si la tiene).</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Otras pantallas de utilidades</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Botón</th>
+                            <th>Qué abre</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>INDICADORES</td>
+                            <td>Pantalla de indicadores: cálculo de indicadores de servicios por periodo, con exportación e importación en Excel.</td>
+                        </tr>
+                        <tr>
+                            <td>SUSTITUCIONES</td>
+                            <td>Pantalla Cambios: sustituye de forma masiva un código por otro (vehículo, trabajador, lote, empresa, usuario, tipo de traslado, motivo, dirección estándar, etc.).</td>
+                        </tr>
+                        <tr>
+                            <td>ACTUALIZACIONES</td>
+                            <td>Pantalla Actualizaciones: actualiza en servicios y programados datos tomados de otras fichas (paciente, poblaciones, destinos…).</td>
+                        </tr>
+                        <tr>
+                            <td>GamRUTA</td>
+                            <td>Pantalla del módulo GamRUTA: parámetros de rutas (márgenes, horarios, costes, vehículos y combinaciones).</td>
+                        </tr>
+                        <tr>
+                            <td>GamDELEGACION</td>
+                            <td>Pantalla del módulo GamDELEGACION: traspaso de registros entre la central y las delegaciones.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Mensajes de control</h3>
+
+                <ul>
+                    <li>Si falta la serie o el número de la factura, GAM muestra «Faltan datos por rellenar» y sitúa el cursor en el campo.</li>
+                    <li>Si la factura no existe, GAM avisa y no hace nada.</li>
+                    <li>Si la factura no tiene servicios, GAM avisa y no hace nada.</li>
+                </ul>
+
+                <h3>Barra de progreso y cierre</h3>
+
+                <p>Mientras se ejecuta un proceso, GAM muestra una barra de progreso. Al terminar, la ventana se cierra.</p>
+
+                <h3>Instalar el controlador de SQL Server</h3>
+
+                <p>El botón Instalar última versión del "driver" SQL Server lanza el instalador de 64 bits que hay en la carpeta de GAM; con clic derecho, el de 32 bits. Si el instalador no está en la carpeta, GAM avisa.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_ejecutar.png" alt="icon_ejecutar.png" class="icon-inline"></td>
+                            <td>Ejecutar</td>
+                            <td>Uno por bloque. Lanza el proceso de ese bloque.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_driver_sql_server.png" alt="icon_driver_sql_server.png" class="icon-inline"></td>
+                            <td>Instalar driver SQL Server</td>
+                            <td>Clic izquierdo: versión de 64 bits. Clic derecho: versión de 32 bits.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_abrir_pantalla_de_utilidades.png" alt="icon_abrir_pantalla_de_utilidades.png" class="icon-inline"></td>
+                            <td>Indicadores / Sustituciones / Actualizaciones / GamRUTA / GamDELEGACION</td>
+                            <td>Abren la pantalla correspondiente.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Recalcular los importes de los servicios de una factura</p>
+                <ul>
+                    <li>Compruebe antes que las tarifas y los destinos son correctos.</li>
+                    <li>En el bloque Recalcula importes servicios de la factura, indique la empresa, la serie y el número de la factura.</li>
+                    <li>Pulse Ejecutar y espere a que termine la barra de progreso.</li>
+                    <li>Revise los importes en los servicios o en la factura.</li>
+                </ul>
+
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Copiar los servicios de un periodo al histórico</p>
+                <ul>
+                    <li>Indique F.Desde y F.Hasta en el bloque Traspasa servicios al histórico.</li>
+                    <li>Pulse Ejecutar. GAM muestra «Traspasando servicios...» mientras trabaja.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se emiten ni se anulan facturas: se hace en -Generación Facturas de Clientes-.</li>
+                    <li>No se modifican servicios uno a uno: se hace en -Mantenimiento de Servicios-.</li>
+                    <li>No se cambian tarifas ni destinos: se hace en -Tarifas- y -Destinos-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Los recálculos de importes usan las tarifas actuales: si una tarifa ha cambiado desde que se facturó, el importe cambiará.</li>
+                    <li>El traspaso al histórico copia los servicios; no los borra de la tabla de servicios.</li>
+                    <li>Varios procesos usan la empresa con la que ha entrado en GAM: compruébela antes de ejecutar.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Esta ventana debería estar reservada al administrador del sistema. Si no puede abrirla o los botones están desactivados, consulte con él (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>He pulsado Ejecutar y la ventana se ha cerrado.</p>
+
+                <p>Es normal: al terminar el proceso, GAM cierra la ventana.</p>
+
+                <p>GAM dice que la factura no existe.</p>
+
+                <p>Revise la serie, el número y la empresa. El número se completa con ceros hasta 10 dígitos.</p>
+
+                <p>¿Puedo deshacer un recálculo?</p>
+
+                <p>No desde esta ventana. Por eso conviene revisar antes tarifas y destinos.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Generación Facturas de Clientes- · -Factura Proveedor- · -Mantenimiento de Servicios- · -Tarifas- · -Destinos- · -Pacientes- · -Contadores de la Aplicación-</p>
+            <!-- GAM:FIN:util-904-procesos-datos -->
             </section>
 
 <section class="content-section" id="content-util-905-ejecuta-instruccion-sql">
             <!-- GAM:INICIO:util-905-ejecuta-instruccion-sql -->
-                <h1>Ejecuta instrucción SQL</h1>
-                <div class="construction">
-                    <h3>🔲 Ejecuta instrucción SQL <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>UTILIDADES</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Ejecuta instrucción SQL</h1>
+
+                <figure>
+                    <img src="assets/capturas/0905 - Ejecuta Instrucción SQL.png" alt="0905 - Ejecuta Instrucción SQL.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Instrucción SQL</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Permite guardar consultas a la base de datos de GAM con una descripción y ejecutarlas cuando se necesitan, sacando el resultado por pantalla, por impresora o a un fichero. Es una herramienta para obtener información que no da ningún listado estándar. Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Dar de alta, modificar y eliminar consultas guardadas, cada una con su descripción.</li>
+                    <li>Ejecutar una consulta guardada sobre la base de datos de GAM o, con clic derecho, sobre la base de datos de registro (LOG).</li>
+                    <li>Indicar el valor de los parámetros de la consulta en el momento de ejecutarla.</li>
+                    <li>Elegir la salida: Pantalla, Impresora, Excel, Text (TAB) o ACCESS.</li>
+                </ul>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>La ventana solo admite consultas de lectura. Si la instrucción intenta modificar o borrar datos, GAM avisa y no la ejecuta.</p>
                 </div>
-                        <!-- GAM:FIN:util-905-ejecuta-instruccion-sql -->
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el administrador del sistema o personal con conocimientos de bases de datos, normalmente con consultas preparadas por Original Soft.</li>
+                    <li>Se abre desde el menú Utilidades → Ejecuta Instrucción SQL.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Esta ventana no depende de otros mantenimientos. Puede consultar los datos de cualquier ventana de GAM, salvo las restricciones que indique la configuración de su empresa.</p>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte superior izquierda está la lista de consultas guardadas. A la derecha, la zona de selección. Debajo, la descripción, el tipo de salida y el texto de la consulta.</p>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Busca las consultas cuya descripción contenga el texto. Pulse Selección (F7) para cargar la lista.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Ficha de la consulta</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Nombre de la consulta. Es obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>Salida</td>
+                            <td>Pantalla, Impresora, Excel, Text (TAB) o ACCESS.</td>
+                        </tr>
+                        <tr>
+                            <td>Texto de la consulta</td>
+                            <td>Instrucción que se ejecuta. Al dar de alta, GAM propone una consulta de ejemplo para que sirva de modelo. Si su usuario no tiene permiso de modificación en esta ventana, el texto no se muestra.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Salidas</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Salida</th>
+                            <th>Resultado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Pantalla</td>
+                            <td>Muestra el resultado en una tabla en pantalla.</td>
+                        </tr>
+                        <tr>
+                            <td>Impresora</td>
+                            <td>Envía el resultado a la impresora (GAM pide la impresora).</td>
+                        </tr>
+                        <tr>
+                            <td>Excel</td>
+                            <td>Genera un fichero Excel con el resultado.</td>
+                        </tr>
+                        <tr>
+                            <td>Text (TAB)</td>
+                            <td>Genera un fichero de texto con los campos separados por tabuladores.</td>
+                        </tr>
+                        <tr>
+                            <td>ACCESS</td>
+                            <td>Genera una base de datos Access con el resultado.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Los ficheros se guardan en la carpeta de GAM con el nombre «Instruccion_sql_» seguido de la fecha y la hora.</p>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Consultas con parámetros</h3>
+
+                <p>Si la consulta tiene parámetros, al ejecutarla GAM abre una ventana con una línea por parámetro (Variable, Tipo y Valor). Escriba los valores y pulse Ejecuta proceso GAM (F8). Si sale con Salir, la consulta no se ejecuta.</p>
+
+                <h3>Restricciones de seguridad</h3>
+
+                <ul>
+                    <li>Solo se ejecutan consultas de lectura. Si el texto contiene instrucciones de modificación o borrado, GAM avisa de que solo puede realizar consultas.</li>
+                    <li>Si la configuración de su empresa lo prohíbe, no se pueden consultar los datos de usuarios: GAM avisa y no ejecuta la consulta.</li>
+                </ul>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Da de alta una consulta con un texto de ejemplo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Guarda la consulta.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina la consulta, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista de consultas.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_ejecutar.png" alt="icon_ejecutar.png" class="icon-inline"></td>
+                            <td>Ejecuta proceso GAM</td>
+                            <td>F8. Ejecuta la consulta seleccionada sobre la base de datos de GAM. Clic derecho: la ejecuta sobre la base de datos de registro (LOG).</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Ejecutar una consulta guardada</p>
+                <ul>
+                    <li>Busque la consulta por su descripción y pulse Selección (F7).</li>
+                    <li>Seleccione la consulta en la lista.</li>
+                    <li>Elija la salida (Pantalla, Impresora, Excel, Text (TAB) o ACCESS).</li>
+                    <li>Pulse Ejecuta proceso GAM (F8).</li>
+                    <li>Si la consulta tiene parámetros, rellene sus valores y pulse F8 en la ventana de parámetros.</li>
+                </ul>
+
+                </div>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Para grabar una consulta es obligatoria la descripción. Si falta, GAM muestra «Faltan datos por rellenar».</p>
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se modifican ni borran datos de GAM: solo se consultan.</li>
+                    <li>No se crean listados permanentes del menú Información.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Al terminar la ejecución, GAM cierra la ventana.</li>
+                    <li>Una consulta mal planteada sobre periodos muy largos puede tardar y cargar la base de datos. Pruébela con un periodo corto.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir la ventana o no ve el texto de las consultas, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>No veo el texto de la consulta.</p>
+
+                <p>Su usuario no tiene permiso de modificación en esta ventana: puede ejecutar las consultas guardadas, pero no verlas ni cambiarlas.</p>
+
+                <p>GAM dice que solo puedo realizar consultas.</p>
+
+                <p>La instrucción contiene órdenes de modificación o borrado. Esta ventana solo ejecuta consultas de lectura.</p>
+
+                <p>¿Dónde está el Excel que he generado?</p>
+
+                <p>En la carpeta de GAM, con un nombre que empieza por «Instruccion_sql_» y termina con la fecha y la hora.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Procesos Datos- · -Permiso de Usuarios- · -Consulta Datos de la LPD-</p>
+            <!-- GAM:FIN:util-905-ejecuta-instruccion-sql -->
             </section>
 
 <section class="content-section" id="content-util-906-consulta-datos-de-la-lpd">
             <!-- GAM:INICIO:util-906-consulta-datos-de-la-lpd -->
-                <h1>Consulta datos de la LPD</h1>
-                <div class="construction">
-                    <h3>🔲 Consulta datos de la LPD <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>UTILIDADES</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Consulta datos de la LPD</h1>
+
+                <figure>
+                    <img src="assets/capturas/0906 - Consulta Datos de la LPD.png" alt="0906 - Consulta Datos de la LPD.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana LPD</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Muestra el registro de accesos que GAM guarda para cumplir la normativa de protección de datos (LPD): qué usuario ha entrado, cuándo y cuándo ha salido. Si su empresa tiene activada la auditoría detallada, también registra cada ventana que abre y cierra cada usuario. Es una ventana de solo consulta. Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Consultar los accesos de un usuario.</li>
+                    <li>Consultar los accesos de un periodo.</li>
+                    <li>Ver la fecha y hora de inicio y de final de cada acceso y la ventana a la que corresponde.</li>
+                    <li>Imprimir la lista.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el administrador del sistema o el responsable de protección de datos para revisar quién ha accedido a GAM.</li>
+                    <li>Se abre desde el menú Utilidades → Consulta Datos de la LPD.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Permiso de Usuarios-</td>
+                            <td>Los usuarios cuyos accesos se registran.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte superior está la lista de accesos, con las columnas Código (usuario), Fecha inicio, Fecha final y Formulario. A la derecha, la zona de selección. Debajo, el detalle del registro seleccionado.</p>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Usuario</td>
+                            <td>Código del usuario.</td>
+                        </tr>
+                        <tr>
+                            <td>Fechas</td>
+                            <td>Periodo de los accesos. La fecha final viene con el día de mañana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista. Haga clic en el título de una columna para ordenarla.</p>
+
+                <h3>Detalle del acceso</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Usuario</td>
+                            <td>Usuario que ha accedido. Solo lectura.</td>
+                        </tr>
+                        <tr>
+                            <td>F.Inicial</td>
+                            <td>Fecha y hora de entrada. Solo lectura.</td>
+                        </tr>
+                        <tr>
+                            <td>F.Final</td>
+                            <td>Fecha y hora de salida. Solo lectura.</td>
+                        </tr>
+                        <tr>
+                            <td>Formulario</td>
+                            <td>Ventana a la que corresponde el registro (nombre interno). Solo lectura.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Qué se registra</h3>
+
+                <ul>
+                    <li>Cada vez que un usuario entra en GAM se crea un registro con la fecha de entrada; al salir de GAM, se completa la fecha final.</li>
+                    <li>Si la empresa tiene activada la auditoría detallada, se crea además un registro por cada ventana que el usuario abre, con la hora de apertura y la de cierre.</li>
+                </ul>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los criterios indicados.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Impresión</td>
+                            <td>F11. Imprime la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>La ventana no tiene botones de alta, grabar ni eliminar: los registros los crea GAM automáticamente.</p>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Revisar los accesos de un usuario</p>
+                <ul>
+                    <li>Escriba el código del usuario en Usuario.</li>
+                    <li>Indique el periodo en Fechas.</li>
+                    <li>Pulse Selección (F7).</li>
+                    <li>Revise en la lista las horas de entrada y salida. Si lo necesita, pulse Impresión (F11).</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:util-906-consulta-datos-de-la-lpd -->
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se modifican ni se borran registros de acceso.</li>
+                    <li>No se activa la auditoría detallada: depende de la configuración de la empresa.</li>
+                    <li>No se gestionan usuarios: se hace en -Permiso de Usuarios-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Un acceso sin fecha final puede indicar que la sesión sigue abierta o que GAM no se cerró correctamente.</li>
+                    <li>La columna Formulario muestra el nombre interno de la ventana, no el nombre del menú.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir la ventana, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>Solo veo las entradas a GAM, no las ventanas que se han abierto.</p>
+
+                <p>Su empresa no tiene activada la auditoría detallada. Consulte con el administrador del sistema o con Original Soft.</p>
+
+                <p>¿Puedo borrar registros antiguos?</p>
+
+                <p>No desde esta ventana.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Permiso de Usuarios- · -Ejecuta Instrucción SQL-</p>
+            <!-- GAM:FIN:util-906-consulta-datos-de-la-lpd -->
             </section>
 
 <section class="content-section" id="content-util-907-web-de-original-soft">
             <!-- GAM:INICIO:util-907-web-de-original-soft -->
-                <h1>Web de Original Soft</h1>
-                <div class="construction">
-                    <h3>🔲 Web de Original Soft <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>UTILIDADES</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Web de Original Soft</h1>
+
+                <figure>
+                    <img src="assets/capturas/0907 - Menu Utilidades.png" alt="0907 - Menu Utilidades.png" class="screenshot">
+                    <figcaption>Figura 1 - Opción Web de Original Soft del menú Utilidades</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>No es una ventana de GAM: es un acceso directo. Al pulsar la opción, GAM abre en el navegador predeterminado del equipo la página web de Original Soft, la empresa que desarrolla GAM. Desde allí se puede consultar información sobre la empresa y sus productos.</p>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La puede usar cualquier usuario que tenga acceso al menú Utilidades.</li>
+                    <li>Se abre desde el menú Utilidades → Web de Original Soft.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Manual GAM-</td>
+                            <td>Acceso al manual de GAM, también desde el menú Utilidades.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La opción no abre ninguna pantalla de GAM. Se abre una pestaña o ventana del navegador con la web de Original Soft.</p>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Abrir la web de Original Soft</p>
+                <ul>
+                    <li>Acceda al menú Utilidades.</li>
+                    <li>Pulse Web de Original Soft.</li>
+                    <li>Espere a que se abra el navegador.</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:util-907-web-de-original-soft -->
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se modifica ningún dato de GAM.</li>
+                    <li>No se abre el manual de usuario: para eso use -Manual GAM-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>El equipo necesita conexión a Internet y un navegador instalado.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si la opción no aparece en su menú, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>Pulso la opción y no pasa nada.</p>
+
+                <p>Compruebe que el equipo tiene conexión a Internet y un navegador predeterminado configurado.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Manual GAM- · -Permiso de Usuarios-</p>
+            <!-- GAM:FIN:util-907-web-de-original-soft -->
             </section>
 
 <section class="content-section" id="content-util-908-manual-gam">
             <!-- GAM:INICIO:util-908-manual-gam -->
-                <h1>Manual Gam</h1>
-                <div class="construction">
-                    <h3>🔲 Manual Gam <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>UTILIDADES</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Manual GAM</h1>
+
+                <figure>
+                    <img src="assets/capturas/0907 - Menu Utilidades.png" alt="0907 - Menu Utilidades.png" class="screenshot">
+                    <figcaption>Figura 1 - Opción Manual GAM del menú Utilidades</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>No es una ventana de GAM: es un acceso directo al manual de usuario. Al pulsar la opción, GAM abre en el navegador el manual en línea, donde se explica cada ventana del programa.</p>
+
+                <p>Además de esta opción, GAM ofrece ayuda contextual desde cualquier ventana: con clic derecho sobre el botón Salir (F12), se abre en el navegador la página de ayuda correspondiente a esa ventana.</p>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La puede usar cualquier usuario para consultar cómo funciona una ventana o un proceso.</li>
+                    <li>Se abre desde el menú Utilidades → Manual GAM.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Todas las ventanas</td>
+                            <td>Desde el botón Salir de cada ventana (clic derecho) se abre la ayuda de esa ventana.</td>
+                        </tr>
+                        <tr>
+                            <td>-Web de Original Soft-</td>
+                            <td>Acceso a la web de la empresa que desarrolla GAM.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La opción no abre ninguna pantalla de GAM. Se abre el navegador con el manual.</p>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Ayuda contextual desde el botón Salir</h3>
+
+                <p>En las ventanas de GAM, el botón Salir (F12) responde a los tres botones del ratón:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Clic</th>
+                            <th>Qué hace</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Izquierdo</td>
+                            <td>Cierra la ventana.</td>
+                        </tr>
+                        <tr>
+                            <td>Derecho</td>
+                            <td>Abre en el navegador la página de ayuda de la ventana, dentro del apartado del menú al que pertenece (Empresa, Mantenimientos, Programados, Coordinación, Facturación, Stock, Taller, Información, Utilidades, Telecomunicaciones, RRHH o Web).</td>
+                        </tr>
+                        <tr>
+                            <td>Central (rueda)</td>
+                            <td>Abre el programa de asistencia remota TeamViewer QuickSupport, si está en la carpeta de GAM, para que el soporte de Original Soft pueda conectarse al equipo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Consultar la ayuda de la ventana en la que está trabajando</p>
+                <ul>
+                    <li>Sitúe el ratón sobre el botón Salir de la ventana.</li>
+                    <li>Haga clic con el botón derecho.</li>
+                    <li>Consulte en el navegador la página de ayuda de esa ventana.</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:util-908-manual-gam -->
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Abrir el manual completo</p>
+                <ul>
+                    <li>Acceda al menú Utilidades.</li>
+                    <li>Pulse Manual GAM.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se modifica ningún dato de GAM.</li>
+                    <li>No se abre una incidencia con soporte.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>El equipo necesita conexión a Internet y un navegador instalado.</li>
+                    <li>Si una ventana no está en el menú de GAM, el clic derecho sobre Salir no abre ninguna página.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si la opción no aparece en su menú, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Cómo veo la ayuda de la ventana que tengo abierta?</p>
+
+                <p>Haga clic derecho sobre el botón Salir de esa ventana.</p>
+
+                <p>Soporte me pide que abra TeamViewer.</p>
+
+                <p>Haga clic con el botón central (rueda) del ratón sobre el botón Salir de cualquier ventana. Si no se abre, el programa no está en la carpeta de GAM: consulte con su administrador.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Web de Original Soft- · -Permiso de Usuarios-</p>
+            <!-- GAM:FIN:util-908-manual-gam -->
             </section>
 
 <section class="content-section" id="content-telco-1001-listado-cartografia">
