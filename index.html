@@ -29218,90 +29218,2775 @@ Puede diferir del habitual si, por programación, se ha ajustado la dotación pa
 
 <section class="content-section" id="content-stock-612-entrada-material">
             <!-- GAM:INICIO:stock-612-entrada-material -->
-                <h1>Entrada material</h1>
-                <div class="construction">
-                    <h3>🔲 Entrada material <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>STOCK</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Entrada de material</h1>
+
+                <figure>
+                    <img src="assets/capturas/0612 - Entrada Material.png" alt="0612 - Entrada Material.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Entrada material</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Registra los albaranes de entrada de material en los almacenes: lo que llega de los proveedores (con o sin pedido previo) y lo que entra desde otro almacén. Cada línea de entrada suma stock al almacén indicado y actualiza el coste del material. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Crear, consultar, modificar, imprimir y eliminar albaranes de entrada.</li>
+                    <li>Añadir líneas de material con unidades, precio, descuento, IVA, almacén, vehículo, orden de trabajo, fecha de caducidad y número de lote.</li>
+                    <li>Importar las líneas desde una hoja Excel.</li>
+                    <li>Pasar el albarán a factura de proveedor o a una orden de trabajo.</li>
+                    <li>Enviar el albarán en PDF por correo electrónico.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el personal de almacén al recibir el material.</li>
+                    <li>Se abre desde el menú STOCK → Entrada material.</li>
+                    <li>También se abre automáticamente al pasar un pedido a albarán de entrada en -Pedidos Proveedor- o un albarán de salida a albarán de entrada en -Salida de Material-, y con doble clic sobre el documento de origen en -Factura Proveedor-.</li>
+                </ul>
+
+                <h2>Antes de crear un albarán de entrada</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Proveedor-</td>
+                            <td>Proveedor del albarán. Obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>-Almacenes-</td>
+                            <td>Almacén en el que entra el material. Obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>-Material-</td>
+                            <td>Material de cada línea. GAM trae su descripción, coste, descuento e IVA.</td>
+                        </tr>
+                        <tr>
+                            <td>-Vehículos- / -Órdenes Trabajo-</td>
+                            <td>Vehículo y orden de trabajo relacionados (opcionales).</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas relacionadas:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Pedidos Proveedor-</td>
+                            <td>Pedido de origen. Doble clic sobre Nuestro pedido para abrirlo.</td>
+                        </tr>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Salida de Material-</td>
+                            <td>Albarán de salida de origen (traspasos entre almacenes).</td>
+                        </tr>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Factura Proveedor-</td>
+                            <td>Factura generada desde el albarán.</td>
+                        </tr>
+                        <tr>
+                            <td>Taller</td>
+                            <td>-Órdenes Trabajo-</td>
+                            <td>Orden de trabajo generada o ampliada desde el albarán.</td>
+                        </tr>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Stock Material-</td>
+                            <td>Consulta del stock resultante.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte superior está la lista de albaranes con su zona de selección. Debajo, la cabecera del albarán seleccionado y, en la parte inferior, sus líneas.</p>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Serie / N.Albarán</td>
+                            <td>Busca un albarán concreto.</td>
+                        </tr>
+                        <tr>
+                            <td>Su albarán</td>
+                            <td>Busca por el número de albarán del proveedor.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha desde / hasta</td>
+                            <td>Periodo. Al abrir, GAM propone los últimos 31 días hasta mañana.</td>
+                        </tr>
+                        <tr>
+                            <td>Proveedor / Empresa</td>
+                            <td>Filtra por proveedor y por empresa.</td>
+                        </tr>
+                        <tr>
+                            <td>Pendiente / Facturado</td>
+                            <td>Estados de albarán que se muestran. Al abrir vienen marcados los dos.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista (columnas Serie, N.Albarán, Fecha alta, Proveedor y nombre).</p>
+
+                <h3>Cabecera del albarán</h3>
+
+                <figure>
+                    <img src="assets/capturas/0612 - Entrada Material (cabecera).png" alt="0612 - Entrada Material (cabecera).png" class="screenshot">
+                    <figcaption>Figura 2 - Cabecera del albarán de entrada</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Serie</td>
+                            <td>Serie del albarán (2 caracteres). Al dar de alta, GAM propone las dos últimas cifras del año. Obligatoria.</td>
+                        </tr>
+                        <tr>
+                            <td>N.Albarán</td>
+                            <td>Número del albarán. GAM lo asigna al grabar, con un contador por empresa y serie.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Fecha del albarán. Al dar de alta, GAM propone la actual. Obligatoria.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa</td>
+                            <td>Empresa del albarán.</td>
+                        </tr>
+                        <tr>
+                            <td>Proveedor</td>
+                            <td>Proveedor. Obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>Alm.Entra</td>
+                            <td>Almacén en el que entra el material. Obligatorio. Se propone en cada línea nueva.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo / Nuestra O.T.</td>
+                            <td>Vehículo y orden de trabajo. Se proponen en las líneas. En la O.T., escriba «*» para buscarla.</td>
+                        </tr>
+                        <tr>
+                            <td>Su albarán</td>
+                            <td>Número de albarán del proveedor.</td>
+                        </tr>
+                        <tr>
+                            <td>Referencia</td>
+                            <td>Referencia libre (hasta 20 caracteres).</td>
+                        </tr>
+                        <tr>
+                            <td>Nuestro pedido</td>
+                            <td>Pedido del que procede el albarán (solo lectura). Doble clic para abrirlo.</td>
+                        </tr>
+                        <tr>
+                            <td>Nuestra factura</td>
+                            <td>Factura de proveedor en la que se ha incluido el albarán (solo lectura).</td>
+                        </tr>
+                        <tr>
+                            <td>Estado</td>
+                            <td>Estado del albarán: pendiente o facturado.</td>
+                        </tr>
+                        <tr>
+                            <td>Observaciones / Total</td>
+                            <td>Texto libre e importe total (solo lectura).</td>
+                        </tr>
+                        <tr>
+                            <td>Código barras</td>
+                            <td>Lea o escriba la referencia de un material para añadir una línea con él.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Líneas del albarán</h3>
+
+                <figure>
+                    <img src="assets/capturas/0612 - Entrada Material (lineas).png" alt="0612 - Entrada Material (lineas).png" class="screenshot">
+                    <figcaption>Figura 3 - Líneas del albarán de entrada</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Material</td>
+                            <td>Código o referencia del material. Escriba «*» para abrir la selección de material. GAM trae la descripción, el precio (coste manual o último coste), el descuento y el IVA.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Descripción del material.</td>
+                        </tr>
+                        <tr>
+                            <td>Unidades / Precio / % Dto. / IVA</td>
+                            <td>Datos de la línea.</td>
+                        </tr>
+                        <tr>
+                            <td>Total</td>
+                            <td>Unidades × precio, menos el descuento y más el IVA. Lo calcula GAM.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden de trabajo / Comentario / Vehículo</td>
+                            <td>Datos opcionales. Si deja vacíos la O.T. o el vehículo, GAM pone los de la cabecera.</td>
+                        </tr>
+                        <tr>
+                            <td>Almacén</td>
+                            <td>Almacén de entrada. Si lo deja vacío, GAM pone el de la cabecera; las líneas siguientes proponen el último usado.</td>
+                        </tr>
+                        <tr>
+                            <td>Ignorar stock</td>
+                            <td>Marca de la línea para no tenerla en cuenta en el stock.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo origen / Documento</td>
+                            <td>Tipo y número del documento de origen (pedido o albarán de salida). Doble clic en Documento para abrirlo.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha caducidad</td>
+                            <td>Caducidad del material. Al crear la línea, GAM pone el 31/12/2100. Con doble clic se pone la fecha de hoy.</td>
+                        </tr>
+                        <tr>
+                            <td>Nº lote</td>
+                            <td>Número de lote. Escriba «*» para elegir entre los lotes con stock de ese material y almacén; GAM rellena la caducidad.</td>
+                        </tr>
+                        <tr>
+                            <td>Ubicación</td>
+                            <td>Ubicación del material (de su ficha).</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Actualización del coste del material</h3>
+
+                <p>Al cambiar las unidades o el precio de una línea, GAM actualiza el coste del material: según la configuración de su instalación, pone el último precio de compra o recalcula un coste medio con el stock existente. También guarda en la ficha el descuento de la línea.</p>
+
+                <h3>Importar líneas desde Excel</h3>
+
+                <p>Con el albarán seleccionado, el botón de importación añade líneas desde una hoja Excel. Con el clic derecho se abre una hoja de ejemplo.</p>
+
+                <ul>
+                    <li>GAM ignora las dos primeras filas.</li>
+                    <li>Columnas: material, almacén, unidades, fecha de caducidad, número de lote y comentario.</li>
+                    <li>Las filas cuyo material no existe se saltan. Al terminar, GAM avisa de que el proceso ha finalizado.</li>
+                </ul>
+
+                <h3>Pasar el albarán a factura de proveedor</h3>
+
+                <figure>
+                    <img src="assets/capturas/0612 - Entrada Material (pasa a factura).png" alt="0612 - Entrada Material (pasa a factura).png" class="screenshot">
+                    <figcaption>Figura 4 - Ventana Pasa este albarán a factura de proveedor</figcaption>
+                </figure>
+
+                <p>El botón Pasa de albarán a factura proveedor abre una ventana con la serie y el número del albarán. Indique Su factura (número de la factura del proveedor, obligatorio) y la F.Emisión, y pulse Ejecutar (F8). GAM:</p>
+
+                <ul>
+                    <li>Crea la factura en -Factura Proveedor- con todas las líneas y los importes del albarán, en estado pendiente.</li>
+                    <li>Crea un recibo por el total con vencimiento en la fecha de emisión.</li>
+                    <li>Marca el albarán como facturado.</li>
+                    <li>Pregunta si quiere ver la factura generada.</li>
+                </ul>
+
+                <p>Si el albarán ya está facturado, el botón no hace nada.</p>
+
+                <h3>Pasar el albarán a una orden de trabajo</h3>
+
+                <p>El botón Pasa de albarán a Orden de Trabajo permite llevar las líneas del albarán a una orden de trabajo: elija Nueva OT o Añadir a OT. Nº (indicando el número) y pulse Ejecutar (F8). GAM pregunta si la orden debe ser valorada y, al terminar, si quiere ver el documento.</p>
+
+                <h3>Envío por correo</h3>
+
+                <p>Con el clic central sobre Imprimir, GAM genera el albarán en PDF y lo envía a la dirección de correo de stock configurada.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Crea un albarán nuevo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Graba el albarán; en uno nuevo, GAM le asigna el número.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina el albarán y sus líneas, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los criterios de selección.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime el albarán. Clic central: lo envía en PDF por correo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Nuevo registro (líneas)</td>
+                            <td>Ctrl+F2. Añade una línea.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Borrar registro (líneas)</td>
+                            <td>Elimina la línea seleccionada, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_importar_excel.png" alt="Icon_importar_excel.png" class="icon-inline"></td>
+                            <td>Importar líneas desde Excel</td>
+                            <td>Izquierdo: importa la hoja. Derecho: abre la hoja de ejemplo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_pasa_a_factura_proveedor.png" alt="icon_pasa_a_factura_proveedor.png" class="icon-inline"></td>
+                            <td>Pasa de albarán a factura proveedor</td>
+                            <td>Genera la factura del proveedor.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_pasa_a_orden_de_trabajo.png" alt="icon_pasa_a_orden_de_trabajo.png" class="icon-inline"></td>
+                            <td>Pasa de albarán a Orden de Trabajo</td>
+                            <td>Lleva las líneas a una orden de trabajo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Registrar una entrada sin pedido</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2). GAM propone la serie y la fecha.</li>
+                    <li>Elija el Proveedor y el Alm.Entra, e indique Su albarán.</li>
+                    <li>Pulse Grabar (F5). GAM asigna el número de albarán.</li>
+                    <li>Pulse Nuevo registro (Ctrl+F2) y escriba o lea el material.</li>
+                    <li>Indique las unidades, revise el precio y, si procede, la caducidad y el lote.</li>
+                    <li>Repita para cada material.</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:stock-612-entrada-material -->
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Para grabar un albarán nuevo son obligatorios Serie, Fecha, Proveedor y Almacén. Si falta alguno, GAM muestra «Faltan datos por rellenar».</p>
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Facturar el albarán cuando llega la factura del proveedor</p>
+                <ul>
+                    <li>Seleccione el albarán.</li>
+                    <li>Pulse Pasa de albarán a factura proveedor.</li>
+                    <li>Indique Su factura y la F.Emisión y pulse Ejecutar (F8).</li>
+                    <li>Acepte ver la factura y revísela en -Factura Proveedor-.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se hacen pedidos: se hacen en -Pedidos Proveedor-.</li>
+                    <li>No se registran salidas ni traspasos de salida: se hacen en -Salida de Material-.</li>
+                    <li>No se ajusta el stock por inventario: se hace en -Regularización Stock-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Si la entrada viene de un pedido, genérela desde -Pedidos Proveedor- para que el pedido quede servido.</li>
+                    <li>Revise el precio de cada línea: modifica el coste del material.</li>
+                </ul>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Eliminar un albarán borra también todas sus líneas y el material deja de constar como entrado. GAM pide confirmación.</p>
+                </div>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, es posible que su usuario no tenga permiso para modificar albaranes. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Por qué todas las líneas tienen caducidad 31/12/2100?</p>
+
+                <p>Es la fecha que pone GAM por defecto en las líneas nuevas. Cámbiela si el material tiene caducidad real.</p>
+
+                <p>He pulsado Pasa a factura y no hace nada.</p>
+
+                <p>El albarán ya está facturado. Consulte el número en Nuestra factura.</p>
+
+                <p>¿Cómo veo el pedido del que viene este albarán?</p>
+
+                <p>Haga doble clic en Nuestro pedido, o en la columna Documento de la línea.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Pedidos Proveedor- · -Factura Proveedor- · -Salida de Material- · -Material- · -Almacenes- · -Stock Material- · -Órdenes Trabajo-</p>
+            <!-- GAM:FIN:stock-612-entrada-material -->
             </section>
 
 <section class="content-section" id="content-stock-613-factura-proveedor">
             <!-- GAM:INICIO:stock-613-factura-proveedor -->
-                <h1>Factura proveedor</h1>
-                <div class="construction">
-                    <h3>🔲 Factura proveedor <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>STOCK</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Facturas de proveedor</h1>
+
+                <figure>
+                    <img src="assets/capturas/0613 - Factura Proveedor.png" alt="0613 - Factura Proveedor.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Factura proveedor</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Registra las facturas que los proveedores emiten a la empresa por el material comprado, con sus líneas, sus importes (base, IVA, descuento, IRPF y total) y sus recibos de pago. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Crear, consultar, modificar, imprimir y eliminar facturas de proveedor.</li>
+                    <li>Añadir líneas de material, o generarlas desde un albarán de entrada.</li>
+                    <li>Controlar las fechas de vencimiento, de pago y de contabilización, y el estado de la factura.</li>
+                    <li>Gestionar los recibos de pago de cada factura.</li>
+                    <li>Contabilizar la factura en el programa de contabilidad que tenga configurado su empresa.</li>
+                    <li>Consultar el histórico de modificaciones de la factura.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el personal de administración al recibir las facturas de los proveedores.</li>
+                    <li>Se abre desde el menú STOCK → Factura proveedor.</li>
+                    <li>También se abre automáticamente al pasar un albarán a factura desde -Entrada Material-.</li>
+                </ul>
+
+                <h2>Antes de crear una factura</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Proveedor-</td>
+                            <td>Proveedor de la factura. Obligatorio. Su cuenta contable se usa al contabilizar.</td>
+                        </tr>
+                        <tr>
+                            <td>-Almacenes-</td>
+                            <td>Almacén de la factura. Obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>-Material-</td>
+                            <td>Material de cada línea.</td>
+                        </tr>
+                        <tr>
+                            <td>-Vehículos- / -Órdenes Trabajo-</td>
+                            <td>Vehículo y orden de trabajo relacionados (opcionales).</td>
+                        </tr>
+                        <tr>
+                            <td>-Empresas-</td>
+                            <td>Empresa de la factura y ruta de contabilidad.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas relacionadas:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Entrada Material-</td>
+                            <td>Albarán de origen de las líneas. Doble clic sobre el documento de la línea para abrirlo.</td>
+                        </tr>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Pedidos Proveedor-</td>
+                            <td>Pedido de origen, si la línea procede de un pedido.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte superior está la lista de facturas con su zona de selección. Debajo, la cabecera de la factura y, en la parte inferior, sus líneas.</p>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Serie / N.Factura</td>
+                            <td>Busca una factura concreta.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha desde / hasta</td>
+                            <td>Periodo de las facturas.</td>
+                        </tr>
+                        <tr>
+                            <td>Proveedor / Empresa</td>
+                            <td>Filtra por proveedor y por empresa.</td>
+                        </tr>
+                        <tr>
+                            <td>Pendiente / Cobrada / Contabilizada</td>
+                            <td>Estados de factura que se muestran. Al abrir vienen marcados los tres.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista (columnas Serie, N.Factura, F.Emisión y Proveedor).</p>
+
+                <h3>Cabecera de la factura</h3>
+
+                <figure>
+                    <img src="assets/capturas/0613 - Factura Proveedor (cabecera).png" alt="0613 - Factura Proveedor (cabecera).png" class="screenshot">
+                    <figcaption>Figura 2 - Cabecera de la factura de proveedor</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Serie</td>
+                            <td>Serie de la factura (2 caracteres). Al dar de alta, GAM propone las dos últimas cifras del año. Obligatoria.</td>
+                        </tr>
+                        <tr>
+                            <td>N.Factura</td>
+                            <td>Número interno. GAM lo asigna al grabar, con un contador por empresa y serie.</td>
+                        </tr>
+                        <tr>
+                            <td>Su factura</td>
+                            <td>Número de la factura del proveedor.</td>
+                        </tr>
+                        <tr>
+                            <td>F.Emisión</td>
+                            <td>Fecha de la factura. Al dar de alta, GAM propone la de hoy.</td>
+                        </tr>
+                        <tr>
+                            <td>F.Alta</td>
+                            <td>Fecha de registro en GAM. Obligatoria.</td>
+                        </tr>
+                        <tr>
+                            <td>F.Vto</td>
+                            <td>Fecha de vencimiento.</td>
+                        </tr>
+                        <tr>
+                            <td>F.Pago</td>
+                            <td>Fecha de pago. Si la cambia, GAM pone la factura en estado pagada (Cobrada).</td>
+                        </tr>
+                        <tr>
+                            <td>F.Contable</td>
+                            <td>Fecha de contabilización. GAM la rellena al contabilizar.</td>
+                        </tr>
+                        <tr>
+                            <td>Estado</td>
+                            <td>Pendiente, Cobrada o Contabilizada.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa / Proveedor / Mag.Entra / Vehículo</td>
+                            <td>Datos de la factura. Proveedor y almacén son obligatorios.</td>
+                        </tr>
+                        <tr>
+                            <td>Referencia / Observaciones</td>
+                            <td>Texto libre.</td>
+                        </tr>
+                        <tr>
+                            <td>% Dto / % IRPF</td>
+                            <td>Descuento e IRPF que se aplican sobre la base.</td>
+                        </tr>
+                        <tr>
+                            <td>Base / IVA / Descuento / IRPF / Total</td>
+                            <td>Importes de la factura. Los calcula GAM a partir de las líneas (solo lectura).</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Líneas de la factura</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Material</td>
+                            <td>Código o referencia del material. Escriba «*» para abrir la selección de material. GAM trae la descripción, el precio, el descuento y el IVA.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción / Unidades / Precio / % Dto. / IVA / Total</td>
+                            <td>Datos de la línea. El total incluye descuento e IVA.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden de trabajo / Comentario / Vehículo / Almacén</td>
+                            <td>Datos opcionales. Si los deja vacíos, GAM pone los de la cabecera.</td>
+                        </tr>
+                        <tr>
+                            <td>Ignorar stock</td>
+                            <td>Marca de la línea para no tenerla en cuenta en el stock.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo origen / Documento</td>
+                            <td>Documento de origen (albarán de entrada o pedido). Doble clic en Documento para abrirlo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Cálculo de los importes</h3>
+
+                <p>GAM calcula la base y el IVA a partir del total de cada línea (que ya incluye el IVA). Sobre la base aplica el % Dto y el % IRPF de la cabecera. El total de la factura es base + IVA − descuento − IRPF. Al cambiar el precio o las unidades de una línea, GAM también actualiza el coste y el descuento del material, igual que en -Entrada Material-.</p>
+
+                <h3>Recibos de la factura</h3>
+
+                <p>Al grabar, GAM comprueba los recibos: si la factura no tiene ninguno, o si el total es mayor que la suma de los recibos, crea un recibo por el total con vencimiento en la fecha de emisión.</p>
+
+                <p>El botón Recibos de esta factura abre la ventana Pago facturas, con el total de la factura, el importe pendiente y la lista de recibos (Fecha contabilización, Fecha pago, Importe y Contabilizado). Desde ahí se pueden añadir y borrar recibos.</p>
+
+                <h3>Contabilización</h3>
+
+                <p>Si su empresa tiene configurado un programa de contabilidad compatible, aparece el botón Contabiliza factura. Tras confirmar, GAM escribe los apuntes de la factura (proveedor, gasto e IVA) en el diario del programa de contabilidad, rellena la F.Contable y pone la factura en estado Contabilizada. Si no encuentra el fichero de diario configurado en la empresa, avisa y no contabiliza.</p>
+
+                <p>El botón Contabiliza masivamente abre la ventana Contabilizar recibos proveedor.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Crea una factura nueva.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Graba la factura, recalcula los totales y revisa los recibos.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina la factura con sus líneas y sus recibos.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los criterios de selección.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la lista de facturas seleccionadas, ordenada por proveedor.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Nuevo registro (líneas)</td>
+                            <td>Ctrl+F2. Añade una línea.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Borrar registro (líneas)</td>
+                            <td>Elimina la línea seleccionada, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_recibos.png" alt="icon_recibos.png" class="icon-inline"></td>
+                            <td>Recibos de esta factura</td>
+                            <td>Abre la ventana de recibos y pagos.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_contabilizar.png" alt="icon_contabilizar.png" class="icon-inline"></td>
+                            <td>Contabiliza factura</td>
+                            <td>Contabiliza la factura (solo si la contabilidad está configurada).</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_contabiliza_masivamente.png" alt="icon_contabiliza_masivamente.png" class="icon-inline"></td>
+                            <td>Contabiliza masivamente</td>
+                            <td>Abre la contabilización de recibos de proveedor.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_historial_de_cambios.png" alt="Icon_historial_de_cambios.png" class="icon-inline"></td>
+                            <td>Histórico</td>
+                            <td>Muestra el histórico de modificaciones de la factura.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Registrar la factura de un albarán</p>
+                <ul>
+                    <li>Abra el albarán en -Entrada Material- y pulse Pasa de albarán a factura proveedor.</li>
+                    <li>Indique Su factura y la F.Emisión y pulse Ejecutar (F8).</li>
+                    <li>En esta ventana, revise las líneas y los importes, y complete F.Vto, % Dto o % IRPF si procede.</li>
+                    <li>Pulse Grabar (F5).</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:stock-613-factura-proveedor -->
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Registrar una factura sin albarán</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2).</li>
+                    <li>Indique Serie, Su factura, F.Emisión, Proveedor y almacén.</li>
+                    <li>Pulse Grabar (F5). GAM asigna el número.</li>
+                    <li>Añada las líneas con Nuevo registro (Ctrl+F2) y grabe.</li>
+                </ul>
+
+                </div>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Para grabar una factura nueva son obligatorios Serie, F.Alta, Proveedor y almacén. Si falta alguno, GAM muestra «Faltan datos por rellenar».</p>
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Marcar una factura como pagada</p>
+                <ul>
+                    <li>Seleccione la factura.</li>
+                    <li>Indique la F.Pago. GAM cambia el estado a pagada.</li>
+                    <li>Pulse Grabar (F5).</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se registra la entrada del material: se hace en -Entrada Material-.</li>
+                    <li>No se mantienen los datos contables del proveedor: se hacen en -Proveedor-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Para facturar un albarán, use el botón de -Entrada Material-: así el albarán queda marcado como facturado.</li>
+                    <li>Contabilizar escribe directamente en el diario del programa de contabilidad. Hágalo cuando la factura esté revisada.</li>
+                </ul>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Eliminar una factura borra también sus líneas y sus recibos.</p>
+                </div>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, es posible que su usuario no tenga permiso para modificar facturas de proveedor. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>No veo el botón de contabilizar.</p>
+
+                <p>Solo aparece si su empresa tiene configurado un programa de contabilidad compatible.</p>
+
+                <p>Al contabilizar, GAM avisa de que falta el fichero de diario.</p>
+
+                <p>La ruta de contabilidad de la empresa no está informada o el fichero no existe. Consulte con el administrador.</p>
+
+                <p>¿Por qué cambió el estado al poner la fecha de pago?</p>
+
+                <p>Al modificar F.Pago, GAM pone automáticamente la factura en estado pagada (Cobrada).</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Entrada Material- · -Proveedor- · -Pedidos Proveedor- · -Material- · -Empresas-</p>
+            <!-- GAM:FIN:stock-613-factura-proveedor -->
             </section>
 
 <section class="content-section" id="content-stock-615-revision-diaria-check-list">
             <!-- GAM:INICIO:stock-615-revision-diaria-check-list -->
-                <h1>Revisión diaria Check-List</h1>
-                <div class="construction">
-                    <h3>🔲 Revisión diaria Check-List <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>STOCK</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Revisión diaria del check-list</h1>
+
+                <figure>
+                    <img src="assets/capturas/0721 - Revisión Diaria Check List.png" alt="0721 - Revisión Diaria Check List.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Revisión diaria del check-list</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Muestra las respuestas de los check-list que las dotaciones rellenan en los vehículos (preguntas de revisión, material que falta, caducidades, observaciones) para que el almacén o el taller las revisen y actúen. Desde la vista de Stock se repone el material que falta generando pedidos internos. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Consultar las respuestas de un periodo filtrando por vehículo, conductor, check-list, agrupación, zona, pregunta y estado.</li>
+                    <li>Ver de un vistazo, por colores, el material por debajo del mínimo, las caducidades próximas o vencidas y las respuestas negativas.</li>
+                    <li>Cambiar el estado de las respuestas (revisado OK, pendiente de stock, pendiente de taller).</li>
+                    <li>Generar pedidos internos con el material que falta en los vehículos.</li>
+                    <li>Generar órdenes de trabajo para el taller.</li>
+                    <li>Anotar observaciones de flota y de taller.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el responsable de almacén para reponer el material de los vehículos, y el taller para atender las incidencias mecánicas detectadas en el check-list.</li>
+                    <li>Se abre desde el menú STOCK → Revisión diaria check-list. La misma ventana está también en el módulo Taller (-Revisión Diaria Check List-).</li>
+                    <li>La ventana tiene dos vistas, STOCK y TALLER. El botón de vista (que muestra el nombre de la vista actual) permite cambiar de una a otra.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Tipos de Check List-</td>
+                            <td>Check-lists, preguntas, material asociado y unidades mínimas.</td>
+                        </tr>
+                        <tr>
+                            <td>-Vehículos- / -Personal-</td>
+                            <td>Vehículo y conductor que rellenaron el check-list.</td>
+                        </tr>
+                        <tr>
+                            <td>-Zonas- / -Agrupaciones-</td>
+                            <td>Filtros de selección.</td>
+                        </tr>
+                        <tr>
+                            <td>-Material-</td>
+                            <td>Material que falta. Su almacén por defecto se usa en el pedido interno.</td>
+                        </tr>
+                        <tr>
+                            <td>-Valores Defecto Usuario-</td>
+                            <td>Almacén (y taller) por defecto del usuario, que se usan al generar pedidos internos y órdenes de trabajo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas que se abren o reciben datos desde aquí:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Pedido Interno-</td>
+                            <td>Pedidos generados con Genera pedido. Doble clic sobre el número de pedido para abrirlo.</td>
+                        </tr>
+                        <tr>
+                            <td>Taller</td>
+                            <td>-Órdenes Trabajo-</td>
+                            <td>Órdenes generadas con Genera OT. Doble clic sobre el número de OT para abrirla.</td>
+                        </tr>
+                        <tr>
+                            <td>Taller</td>
+                            <td>-Histórico Check List-</td>
+                            <td>Consulta histórica de los check-list.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte superior está la lista de respuestas. Debajo, los filtros de selección, los recuadros de observaciones y los botones de acción.</p>
+
+                <h3>Filtros de selección</h3>
+
+                <figure>
+                    <img src="assets/capturas/0615 - Revisión Diaria Check List (filtros).png" alt="0615 - Revisión Diaria Check List (filtros).png" class="screenshot">
+                    <figcaption>Figura 2 - Filtros de la revisión del check-list</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha (desde / hasta)</td>
+                            <td>Periodo. Al abrir, GAM propone desde hoy hasta mañana.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo / TES Conductor</td>
+                            <td>Vehículo y conductor que rellenaron el check-list.</td>
+                        </tr>
+                        <tr>
+                            <td>Check-List</td>
+                            <td>Check-list concreto.</td>
+                        </tr>
+                        <tr>
+                            <td>Agrupación / Zona</td>
+                            <td>Filtros por agrupación y por zona.</td>
+                        </tr>
+                        <tr>
+                            <td>UP</td>
+                            <td>Unidades productivas, escritas separadas por comas.</td>
+                        </tr>
+                        <tr>
+                            <td>Pregunta</td>
+                            <td>Texto de la pregunta que se busca.</td>
+                        </tr>
+                        <tr>
+                            <td>Si / No</td>
+                            <td>Muestra las respuestas Sí y/o No. Al abrir vienen marcadas las dos.</td>
+                        </tr>
+                        <tr>
+                            <td>Solo inventario</td>
+                            <td>Muestra solo los check-list de inventario.</td>
+                        </tr>
+                        <tr>
+                            <td>Cabeceras?</td>
+                            <td>Muestra también las filas de cabecera de grupo del check-list.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden</td>
+                            <td>Orden de la lista: Vehículo+Fecha, Chofer+Fecha o Fecha+Vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Estados</td>
+                            <td>Casillas de los estados que se quieren ver (ver tabla de estados). Al abrir viene marcado Pendiente revisar.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista.</p>
+
+                <h3>Estados de las respuestas</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Estado</th>
+                            <th>Vista</th>
+                            <th>Significado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Pendiente revisar</td>
+                            <td>Las dos</td>
+                            <td>Respuesta nueva, sin revisar.</td>
+                        </tr>
+                        <tr>
+                            <td>Revisado OK</td>
+                            <td>Las dos</td>
+                            <td>Respuesta revisada y cerrada.</td>
+                        </tr>
+                        <tr>
+                            <td>Pendiente Stock</td>
+                            <td>STOCK</td>
+                            <td>Pasada al almacén para reponer material.</td>
+                        </tr>
+                        <tr>
+                            <td>En Pedido</td>
+                            <td>STOCK</td>
+                            <td>Se ha generado el pedido interno.</td>
+                        </tr>
+                        <tr>
+                            <td>Entregado</td>
+                            <td>STOCK</td>
+                            <td>Material entregado.</td>
+                        </tr>
+                        <tr>
+                            <td>Pendiente taller</td>
+                            <td>TALLER</td>
+                            <td>Pasada al taller.</td>
+                        </tr>
+                        <tr>
+                            <td>En OT</td>
+                            <td>TALLER</td>
+                            <td>Se ha generado la orden de trabajo.</td>
+                        </tr>
+                        <tr>
+                            <td>Finalizado OT</td>
+                            <td>TALLER</td>
+                            <td>Orden de trabajo finalizada.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Lista de respuestas</h3>
+
+                <figure>
+                    <img src="assets/capturas/0615 - Revisión Diaria Check List (lista).png" alt="0615 - Revisión Diaria Check List (lista).png" class="screenshot">
+                    <figcaption>Figura 3 - Lista de respuestas del check-list</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha / Vehículo / Chofer / Km</td>
+                            <td>Cuándo, en qué vehículo, quién y con qué kilometraje se rellenó.</td>
+                        </tr>
+                        <tr>
+                            <td>Pregunta / Si / No</td>
+                            <td>Pregunta y respuesta.</td>
+                        </tr>
+                        <tr>
+                            <td>F.revisión</td>
+                            <td>Fecha en que se marcó como revisada.</td>
+                        </tr>
+                        <tr>
+                            <td>F.OT / N.OT</td>
+                            <td>Fecha y número de la orden de trabajo generada. Doble clic para abrirla.</td>
+                        </tr>
+                        <tr>
+                            <td>Estado</td>
+                            <td>Estado de la respuesta. Se puede cambiar en el desplegable; al poner Revisado OK, GAM guarda la fecha de revisión.</td>
+                        </tr>
+                        <tr>
+                            <td>Marca</td>
+                            <td>Casilla para seleccionar la línea antes de usar los botones de acción.</td>
+                        </tr>
+                        <tr>
+                            <td>Unidades que faltan / Material</td>
+                            <td>Material y unidades que hay que reponer.</td>
+                        </tr>
+                        <tr>
+                            <td>F.Pedido / Pedido</td>
+                            <td>Fecha y número del pedido interno generado. Doble clic para abrirlo.</td>
+                        </tr>
+                        <tr>
+                            <td>Texto / Fecha</td>
+                            <td>Respuesta de texto o de fecha, si la pregunta lo pide.</td>
+                        </tr>
+                        <tr>
+                            <td>Unidades vehículo / Unidades mínimas</td>
+                            <td>Unidades que hay en el vehículo y mínimo definido en el check-list.</td>
+                        </tr>
+                        <tr>
+                            <td>F.Caducidad / Abierto?</td>
+                            <td>Caducidad del material y si se ha dejado abierto.</td>
+                        </tr>
+                        <tr>
+                            <td>Caducidad y lote material gastado</td>
+                            <td>Datos del material consumido.</td>
+                        </tr>
+                        <tr>
+                            <td>Observaciones</td>
+                            <td>Observaciones de la línea.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Colores de la lista</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Color</th>
+                            <th>Significado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Rojo en la respuesta No</td>
+                            <td>La respuesta ha sido No.</td>
+                        </tr>
+                        <tr>
+                            <td>Rojo en unidades del vehículo</td>
+                            <td>Hay menos unidades que el mínimo; en verde, si se cumple el mínimo.</td>
+                        </tr>
+                        <tr>
+                            <td>Amarillo en caducidad</td>
+                            <td>Caduca en los próximos 30 días.</td>
+                        </tr>
+                        <tr>
+                            <td>Rojo en caducidad</td>
+                            <td>Caducado o caduca hoy.</td>
+                        </tr>
+                        <tr>
+                            <td>Azul</td>
+                            <td>Incidencia repetida.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Observaciones</h3>
+
+                <p>Tres recuadros muestran las observaciones de la línea seleccionada: registradas por la dotación, registradas por flota y registradas por taller. Las de flota y taller se pueden escribir; GAM las guarda en mayúsculas al salir del recuadro.</p>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Genera pedido (vista STOCK)</h3>
+
+                <p>Marque las líneas con material que falta y pulse Genera pedido. GAM crea un pedido interno por cada vehículo en -Pedido Interno-:</p>
+
+                <ul>
+                    <li>Cabecera: vehículo, conductor como trabajador, almacén por defecto del usuario, referencia "CHECK-LIST", serie del año y estado pendiente.</li>
+                    <li>Una línea por material marcado, con las unidades que faltan, el precio de venta del material y la observación de la dotación entre paréntesis. El almacén de la línea es el almacén por defecto del material o, si no tiene, el del pedido.</li>
+                    <li>Las líneas pasan a estado En Pedido con la fecha y el número del pedido.</li>
+                </ul>
+
+                <p>Las filas de cabecera de grupo y los materiales que no existen en -Material- no se incluyen.</p>
+
+                <h3>Genera OT (vista TALLER)</h3>
+
+                <p>Marque las líneas y pulse Genera OT. GAM crea una orden de trabajo por cada línea marcada, con la pregunta como descripción, el vehículo, el kilometraje y las observaciones, y el almacén y el taller por defecto del usuario. Las líneas pasan a estado En OT.</p>
+
+                <h3>Cambiar el estado de varias líneas</h3>
+
+                <p>Marque las líneas y use Cambia a estado OK, Cambia a estado Stock o Cambia a estado Taller. El botón Marcar o desmarcar todos selecciona o quita todas las líneas.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los filtros.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_vista_stock_taller.png" alt="icon_vista_stock_taller.png" class="icon-inline"></td>
+                            <td>Vista STOCK / TALLER</td>
+                            <td>Cambia entre la vista de almacén y la de taller.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_marcar_o_desmarcar_todos.png" alt="icon_marcar_o_desmarcar_todos.png" class="icon-inline"></td>
+                            <td>Marcar o desmarcar todos</td>
+                            <td>Marca o desmarca todas las líneas.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cambia_a_estado_ok.png" alt="icon_cambia_a_estado_ok.png" class="icon-inline"></td>
+                            <td>Cambia a estado OK</td>
+                            <td>Pasa las líneas marcadas a Revisado OK.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cambia_a_estado_stock.png" alt="icon_cambia_a_estado_stock.png" class="icon-inline"></td>
+                            <td>Cambia a estado Stock</td>
+                            <td>Vista STOCK. Pasa las líneas marcadas a Pendiente Stock.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_genera_pedido.png" alt="icon_genera_pedido.png" class="icon-inline"></td>
+                            <td>Genera pedido</td>
+                            <td>Vista STOCK. Crea los pedidos internos.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cambia_a_estado_taller.png" alt="icon_cambia_a_estado_taller.png" class="icon-inline"></td>
+                            <td>Cambia a estado Taller</td>
+                            <td>Vista TALLER. Pasa las líneas marcadas a Pendiente taller.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_genera_ot.png" alt="icon_genera_ot.png" class="icon-inline"></td>
+                            <td>Genera OT</td>
+                            <td>Vista TALLER. Crea las órdenes de trabajo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Reponer el material que falta en los vehículos</p>
+                <ul>
+                    <li>Cambie a la vista STOCK si hace falta.</li>
+                    <li>Indique el periodo y marque los estados Pendiente revisar y Pendiente Stock. Pulse Selección (F7).</li>
+                    <li>Revise las líneas en rojo de unidades y las caducidades.</li>
+                    <li>Marque las líneas que hay que reponer y pulse Genera pedido.</li>
+                    <li>Abra el pedido (doble clic sobre Pedido) y páselo a albarán de salida en -Pedido Interno- cuando entregue el material.</li>
+                    <li>Marque las líneas que no requieren acción y pulse Cambia a estado OK.</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:stock-615-revision-diaria-check-list -->
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Enviar una incidencia al taller</p>
+                <ul>
+                    <li>Cambie a la vista TALLER.</li>
+                    <li>Seleccione las respuestas pendientes, marque las que requieren reparación y pulse Genera OT.</li>
+                    <li>Si solo quiere avisar al taller sin crear la orden, use Cambia a estado Taller.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se definen las preguntas ni el material del check-list: se hace en -Tipos de Check List-.</li>
+                    <li>No se entrega el material: se hace pasando el pedido a albarán de salida en -Pedido Interno-.</li>
+                    <li>No se trabaja la orden de trabajo: se hace en -Órdenes Trabajo-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Los botones de acción solo actúan sobre las líneas marcadas.</li>
+                    <li>El pedido interno usa el almacén por defecto del usuario: compruébelo en -Valores Defecto Usuario- antes de generar.</li>
+                </ul>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Genera pedido y Genera OT crean documentos nuevos cada vez que se pulsan. No los pulse dos veces sobre las mismas líneas.</p>
+                </div>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir la ventana o los botones no responden, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>No veo los botones Genera pedido o Genera OT.</p>
+
+                <p>Cada uno aparece en su vista: Genera pedido en STOCK y Genera OT en TALLER. Cambie de vista con el botón correspondiente.</p>
+
+                <p>¿Por qué una línea sale en azul?</p>
+
+                <p>Indica una incidencia repetida.</p>
+
+                <p>He generado el pedido, ¿qué hago después?</p>
+
+                <p>Prepare el material y, al entregarlo, pase el pedido a albarán de salida en -Pedido Interno-.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Pedido Interno- · -Salida de Material- · -Tipos de Check List- · -Histórico Check List- · -Órdenes Trabajo- · -Valores Defecto Usuario- · -Material-</p>
+            <!-- GAM:FIN:stock-615-revision-diaria-check-list -->
             </section>
 
 <section class="content-section" id="content-stock-616-pedido-interno">
             <!-- GAM:INICIO:stock-616-pedido-interno -->
-                <h1>Pedido Interno</h1>
-                <div class="construction">
-                    <h3>🔲 Pedido Interno <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>STOCK</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Pedido interno</h1>
+
+                <figure>
+                    <img src="assets/capturas/0616 - Pedido Interno.png" alt="0616 - Pedido Interno.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Pedido interno</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Registra las peticiones internas de material: lo que un vehículo, un trabajador o una base pide al almacén. Cuando el almacén entrega el material, el pedido se pasa a albarán de salida. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Crear, consultar, modificar, imprimir y eliminar pedidos internos.</li>
+                    <li>Indicar el almacén que entrega, el almacén que recibe, el vehículo y el trabajador.</li>
+                    <li>Añadir líneas de material con unidades, precio, descuento, IVA y orden de trabajo.</li>
+                    <li>Pasar el pedido a albarán de salida.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el personal de almacén para preparar el material que piden las dotaciones o las bases.</li>
+                    <li>Se abre desde el menú STOCK → Pedido interno.</li>
+                    <li>Los pedidos también se generan automáticamente desde -Revisión Diaria Check List- (botón Genera pedido), con la referencia "CHECK-LIST". Desde allí, el doble clic sobre el número de pedido abre esta ventana con el pedido cargado.</li>
+                </ul>
+
+                <h2>Antes de crear un pedido interno</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Almacenes-</td>
+                            <td>Almacén que entrega (Alm.Salida) y almacén que recibe (Entregar a…).</td>
+                        </tr>
+                        <tr>
+                            <td>-Material-</td>
+                            <td>Material de cada línea.</td>
+                        </tr>
+                        <tr>
+                            <td>-Vehículos- / -Personal-</td>
+                            <td>Vehículo y trabajador destinatarios.</td>
+                        </tr>
+                        <tr>
+                            <td>-Órdenes Trabajo-</td>
+                            <td>Orden de trabajo relacionada (opcional).</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas relacionadas:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Salida de Material-</td>
+                            <td>Albarán generado al servir el pedido.</td>
+                        </tr>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Revisión Diaria Check List-</td>
+                            <td>Origen de los pedidos generados desde el check-list.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte superior está la lista de pedidos con su zona de selección. Debajo, la cabecera del pedido y, en la parte inferior, sus líneas.</p>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Serie / N.Pedido</td>
+                            <td>Busca un pedido concreto.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha desde / hasta</td>
+                            <td>Periodo. Al abrir, GAM propone los últimos 31 días hasta mañana.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa</td>
+                            <td>Empresa de los pedidos.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista (columnas Serie, N.Pedido y Fecha alta).</p>
+
+                <h3>Cabecera del pedido</h3>
+
+                <figure>
+                    <img src="assets/capturas/0616 - Pedido Interno (cabecera).png" alt="0616 - Pedido Interno (cabecera).png" class="screenshot">
+                    <figcaption>Figura 2 - Cabecera del pedido interno</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Comanda</td>
+                            <td>Serie y número del pedido. La serie (2 caracteres) la propone GAM al dar de alta con las dos últimas cifras del año; el número lo asigna al grabar.</td>
+                        </tr>
+                        <tr>
+                            <td>Serie</td>
+                            <td>Serie del pedido (2 caracteres). Al dar de alta, GAM propone las dos últimas cifras del año. Obligatoria.</td>
+                        </tr>
+                        <tr>
+                            <td>N.Pedido</td>
+                            <td>Número del pedido. GAM lo asigna al grabar, con un contador por empresa y serie.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Fecha del pedido. Al dar de alta, GAM propone la actual. Obligatoria.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa</td>
+                            <td>Empresa del pedido.</td>
+                        </tr>
+                        <tr>
+                            <td>Referencia</td>
+                            <td>Referencia libre (hasta 20 caracteres). Los pedidos del check-list llevan "CHECK-LIST".</td>
+                        </tr>
+                        <tr>
+                            <td>Alm.Salida</td>
+                            <td>Almacén que entrega el material. Se propone en las líneas.</td>
+                        </tr>
+                        <tr>
+                            <td>Entregar a…</td>
+                            <td>Almacén que recibe el material. Se propone en las líneas.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo / Trabajador</td>
+                            <td>Destinatarios del material. Se proponen en las líneas.</td>
+                        </tr>
+                        <tr>
+                            <td>Estado</td>
+                            <td>Estado del pedido. Pasa a servido al generar el albarán de salida.</td>
+                        </tr>
+                        <tr>
+                            <td>Observaciones / Total</td>
+                            <td>Texto libre e importe total (solo lectura).</td>
+                        </tr>
+                        <tr>
+                            <td>Código barras</td>
+                            <td>Lea o escriba la referencia de un material para añadir una línea con él.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Líneas del pedido</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Material</td>
+                            <td>Código o referencia del material. Escriba «*» para abrir la selección de material. GAM trae la descripción, el precio (coste manual o último coste), el descuento y el IVA.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción / Unidades / Precio / % Dto. / IVA / Total</td>
+                            <td>Datos de la línea. El total incluye descuento e IVA.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden de trabajo / Comentario</td>
+                            <td>Datos opcionales. En la O.T., escriba «*» para buscarla.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo / Trabajador</td>
+                            <td>Si los deja vacíos, GAM pone los de la cabecera.</td>
+                        </tr>
+                        <tr>
+                            <td>Almacén salida</td>
+                            <td>Si lo deja vacío, GAM pone el de la cabecera; las líneas siguientes proponen el último usado.</td>
+                        </tr>
+                        <tr>
+                            <td>Almacén</td>
+                            <td>Almacén que recibe.</td>
+                        </tr>
+                        <tr>
+                            <td>Ubicación</td>
+                            <td>Ubicación del material en el almacén (de su ficha).</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Pasar el pedido a albarán de salida</h3>
+
+                <p>Cuando el material se entrega, pulse Pasa el pedido a albarán de salida. GAM pide confirmación y:</p>
+
+                <ul>
+                    <li>Crea un albarán en -Salida de Material- con la cabecera y todas las líneas del pedido (almacenes, vehículo, trabajador, unidades, precios y orden de trabajo).</li>
+                    <li>Pone el pedido en estado servido.</li>
+                    <li>Pregunta si quiere ver el albarán generado.</li>
+                </ul>
+
+                <p>Si el pedido ya está servido, GAM avisa y no genera otro albarán.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Crea un pedido nuevo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Graba el pedido; en uno nuevo, GAM le asigna el número.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina el pedido y sus líneas, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los criterios de selección.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime el pedido.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Nuevo registro (líneas)</td>
+                            <td>Ctrl+F2. Añade una línea.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Borrar registro (líneas)</td>
+                            <td>Elimina la línea seleccionada, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_pasa_a_albaran_de_salida.png" alt="icon_pasa_a_albaran_de_salida.png" class="icon-inline"></td>
+                            <td>Pasa el pedido a albarán de salida</td>
+                            <td>Genera el albarán de salida y marca el pedido como servido.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Atender un pedido interno</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2), o seleccione un pedido generado desde el check-list.</li>
+                    <li>Indique Alm.Salida, Entregar a…, Vehículo y Trabajador.</li>
+                    <li>Pulse Grabar (F5) y añada las líneas con Nuevo registro (Ctrl+F2).</li>
+                    <li>Prepare el material e imprima el pedido si lo necesita (F11).</li>
+                    <li>Al entregar, pulse Pasa el pedido a albarán de salida, confirme y revise el albarán.</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:stock-616-pedido-interno -->
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Para grabar un pedido nuevo son obligatorios Serie y Fecha. Si falta alguno, GAM muestra «Faltan datos por rellenar».</p>
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se registra la entrega: se hace con el albarán de salida en -Salida de Material-.</li>
+                    <li>No se pide material a los proveedores: se hace en -Pedidos Proveedor-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Un pedido servido no se puede volver a pasar a albarán.</li>
+                    <li>Antes de pasar a albarán, revise las unidades: el albarán se genera con todas las líneas tal como están en el pedido.</li>
+                </ul>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Eliminar un pedido borra también todas sus líneas. GAM pide confirmación.</p>
+                </div>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, es posible que su usuario no tenga permiso para modificar pedidos internos. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Qué es el campo Comanda?</p>
+
+                <p>Es el número del pedido interno (serie y número) tal como aparece en la cabecera. En la lista de pedidos la columna se titula Nº. Albarán.</p>
+
+                <p>Al pasar a albarán, GAM avisa y no hace nada.</p>
+
+                <p>El pedido ya está servido. Busque el albarán en -Salida de Material-.</p>
+
+                <p>¿Puedo entregar solo una parte del pedido?</p>
+
+                <p>El albarán se genera con todas las líneas. Ajuste antes las unidades del pedido, o corrija después las líneas del albarán en -Salida de Material-.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Salida de Material- · -Revisión Diaria Check List- · -Material- · -Almacenes- · -Pedidos Proveedor-</p>
+            <!-- GAM:FIN:stock-616-pedido-interno -->
             </section>
 
 <section class="content-section" id="content-stock-617-salida-de-material">
             <!-- GAM:INICIO:stock-617-salida-de-material -->
-                <h1>Salida de Material</h1>
-                <div class="construction">
-                    <h3>🔲 Salida de Material <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>STOCK</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Salida de material</h1>
+
+                <figure>
+                    <img src="assets/capturas/0617 - Salida de Material.png" alt="0617 - Salida de Material.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Salida material</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Registra los albaranes de salida de material del almacén: entregas a vehículos y trabajadores (material sanitario, fungible, vestuario…) y traspasos a otro almacén. Cada línea de salida descuenta stock del almacén de salida. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Crear, consultar, modificar, imprimir y eliminar albaranes de salida.</li>
+                    <li>Indicar el almacén de salida, el almacén que recibe, el vehículo, el trabajador y el cuadrante.</li>
+                    <li>Añadir líneas de material con unidades, precio, lote y caducidad, a mano o con el lector de código de barras o QR.</li>
+                    <li>Rellenar automáticamente el vestuario adjudicado a un trabajador.</li>
+                    <li>Pasar el albarán de salida a albarán de entrada (traspaso entre almacenes).</li>
+                    <li>Enviar el albarán en PDF por correo electrónico.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el personal de almacén al entregar material.</li>
+                    <li>Se abre desde el menú STOCK → Salida de material.</li>
+                    <li>También se abre automáticamente al pasar un pedido a albarán de salida en -Pedido Interno- o en -Pedidos Proveedor-, y con doble clic desde -Histórico Entregas Material- o desde el documento de origen en -Entrada Material-.</li>
+                </ul>
+
+                <h2>Antes de crear un albarán de salida</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Almacenes-</td>
+                            <td>Almacén de salida y almacén que recibe.</td>
+                        </tr>
+                        <tr>
+                            <td>-Material-</td>
+                            <td>Material de cada línea.</td>
+                        </tr>
+                        <tr>
+                            <td>-Vehículos- / -Personal-</td>
+                            <td>Vehículo y trabajador a los que se entrega.</td>
+                        </tr>
+                        <tr>
+                            <td>-Órdenes Trabajo-</td>
+                            <td>Orden de trabajo relacionada (opcional).</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas relacionadas:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Pedido Interno-</td>
+                            <td>Pedido de origen.</td>
+                        </tr>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Entrada Material-</td>
+                            <td>Albarán de entrada generado a partir de la salida.</td>
+                        </tr>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Histórico Entregas Material-</td>
+                            <td>Consulta de las entregas por trabajador, vehículo o material.</td>
+                        </tr>
+                        <tr>
+                            <td>RRHH</td>
+                            <td>-Personal-</td>
+                            <td>Vestuario adjudicado al trabajador y fecha de su última entrega.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte superior está la lista de albaranes con su zona de selección. Debajo, la cabecera del albarán y, en la parte inferior, sus líneas.</p>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Serie / N.Albarán</td>
+                            <td>Busca un albarán concreto.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha desde / hasta</td>
+                            <td>Periodo. Al abrir, GAM propone los últimos 31 días hasta mañana.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa</td>
+                            <td>Empresa de los albaranes.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista (columnas Serie, N.Albarán y Fecha alta).</p>
+
+                <h3>Cabecera del albarán</h3>
+
+                <figure>
+                    <img src="assets/capturas/0617 - Salida de Material (cabecera).png" alt="0617 - Salida de Material (cabecera).png" class="screenshot">
+                    <figcaption>Figura 2 - Cabecera del albarán de salida</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Serie</td>
+                            <td>Serie del albarán (2 caracteres). Al dar de alta, GAM propone las dos últimas cifras del año. Obligatoria.</td>
+                        </tr>
+                        <tr>
+                            <td>N.Albarán</td>
+                            <td>Número del albarán. GAM lo asigna al grabar, con un contador por empresa y serie.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Fecha del albarán. Al dar de alta, GAM propone la actual. Obligatoria.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa</td>
+                            <td>Empresa del albarán.</td>
+                        </tr>
+                        <tr>
+                            <td>Referencia</td>
+                            <td>Referencia libre (hasta 20 caracteres). Los albaranes generados desde un pedido llevan su número.</td>
+                        </tr>
+                        <tr>
+                            <td>Cuadrante</td>
+                            <td>Cuadrante de la dotación. Al elegirlo, GAM rellena el vehículo y el trabajador; si no lo encuentra, avisa de que no hay registros.</td>
+                        </tr>
+                        <tr>
+                            <td>Alm.Salida</td>
+                            <td>Almacén del que sale el material. Se propone en las líneas.</td>
+                        </tr>
+                        <tr>
+                            <td>Entregado a…</td>
+                            <td>Almacén que recibe el material (en traspasos). Se propone en las líneas.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo / Trabajador</td>
+                            <td>Destinatarios. Se proponen en las líneas.</td>
+                        </tr>
+                        <tr>
+                            <td>Observaciones / Total</td>
+                            <td>Texto libre e importe total (solo lectura).</td>
+                        </tr>
+                        <tr>
+                            <td>Código barras</td>
+                            <td>Lea o escriba la referencia de un material para añadir una línea con él.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Líneas del albarán</h3>
+
+                <figure>
+                    <img src="assets/capturas/0617 - Salida de Material (lineas).png" alt="0617 - Salida de Material (lineas).png" class="screenshot">
+                    <figcaption>Figura 3 - Líneas del albarán de salida</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Material</td>
+                            <td>Código o referencia del material. Escriba «*» para abrir la selección de material. GAM trae la descripción, el precio (coste manual o último coste), el descuento y el IVA.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción / Unidades / Precio / % Dto. / IVA / Total</td>
+                            <td>Datos de la línea. El total incluye descuento e IVA.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden de trabajo / Comentario</td>
+                            <td>Datos opcionales. En la O.T., escriba «*» para buscarla.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo / Trabajador</td>
+                            <td>Si los deja vacíos, GAM pone los de la cabecera.</td>
+                        </tr>
+                        <tr>
+                            <td>Almacén salida</td>
+                            <td>Si lo deja vacío, GAM pone el de la cabecera; las líneas siguientes proponen el último usado.</td>
+                        </tr>
+                        <tr>
+                            <td>Almacén entrada</td>
+                            <td>Almacén que recibe.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha caducidad</td>
+                            <td>Caducidad. Al crear la línea, GAM pone el 31/12/2100. Con doble clic se pone la fecha de hoy.</td>
+                        </tr>
+                        <tr>
+                            <td>Número lote</td>
+                            <td>Lote. Escriba «*» para elegir entre los lotes con stock de ese material y almacén; GAM rellena la caducidad. Si escribe el lote, GAM busca su caducidad.</td>
+                        </tr>
+                        <tr>
+                            <td>Ubicación</td>
+                            <td>Ubicación del material (de su ficha).</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Aviso de stock negativo</h3>
+
+                <p>Al introducir una línea, GAM calcula el stock real del material en el almacén de salida. Si queda en negativo, avisa mostrando el stock resultante. El aviso no impide grabar.</p>
+
+                <h3>Lectura con pistola de código de barras o QR</h3>
+
+                <p>El botón Lectura pistola código barras o QR abre una ventana para leer varios códigos seguidos. Por cada lectura, GAM añade una línea de 1 unidad con el material, el lote y la caducidad leídos, y los datos de la cabecera. Los códigos de material que no encuentra se ignoran.</p>
+
+                <h3>Vestuario del trabajador</h3>
+
+                <p>Con un trabajador en la cabecera, el botón Rellena automáticamente el vestuario adjudicado en ficha de personal añade una línea por cada prenda adjudicada al trabajador en -Personal-, con el precio de venta del material. Al grabar o borrar líneas con trabajador, GAM actualiza la fecha de última entrega del vestuario del trabajador.</p>
+
+                <h3>Pasar el albarán de salida a albarán de entrada</h3>
+
+                <p>Para traspasos entre almacenes, el botón Pasa el albarán de salida a albarán de entrada genera, tras confirmar, un albarán en -Entrada Material- con las líneas de la salida, y pregunta si quiere verlo.</p>
+
+                <h3>Envío por correo</h3>
+
+                <p>Con el clic central sobre Imprimir, GAM genera el albarán de entrega en PDF y lo envía a la dirección de correo de stock configurada.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Crea un albarán nuevo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Graba el albarán; en uno nuevo, GAM le asigna el número.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina el albarán y sus líneas, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los criterios de selección.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime el albarán. Clic central: lo envía en PDF por correo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Nuevo registro (líneas)</td>
+                            <td>Ctrl+F2. Añade una línea.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Borrar registro (líneas)</td>
+                            <td>Elimina la línea seleccionada, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_lectura_pistola.png" alt="icon_lectura_pistola.png" class="icon-inline"></td>
+                            <td>Lectura pistola código barras o QR</td>
+                            <td>Añade líneas leyendo códigos.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_vestuario.png" alt="icon_vestuario.png" class="icon-inline"></td>
+                            <td>Vestuario adjudicado</td>
+                            <td>Añade el vestuario adjudicado al trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_pasa_a_albaran_de_entrada.png" alt="icon_pasa_a_albaran_de_entrada.png" class="icon-inline"></td>
+                            <td>Pasa el albarán de salida a albarán de entrada</td>
+                            <td>Genera la entrada en el almacén que recibe.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Entregar material a una dotación</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2).</li>
+                    <li>Revise la Serie propuesta, indique el Alm.Salida y elija el Cuadrante (o el Vehículo y el Trabajador).</li>
+                    <li>Pulse Grabar (F5). GAM asigna el número de albarán.</li>
+                    <li>Añada las líneas con Nuevo registro (Ctrl+F2), con Código barras o con la lectura de pistola.</li>
+                    <li>Revise lotes y caducidades.</li>
+                    <li>Imprima el albarán (F11) para que lo firme quien recibe.</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:stock-617-salida-de-material -->
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Para grabar un albarán nuevo son obligatorios Serie y Fecha. Si falta alguno, GAM muestra «Faltan datos por rellenar».</p>
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Traspasar material a otro almacén</p>
+                <ul>
+                    <li>Cree el albarán indicando Alm.Salida y Entregado a….</li>
+                    <li>Añada las líneas y grabe.</li>
+                    <li>Pulse Pasa el albarán de salida a albarán de entrada y confirme.</li>
+                    <li>Revise el albarán generado en -Entrada Material-.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se recibe material de proveedores: se hace en -Entrada Material-.</li>
+                    <li>No se ajusta el stock por inventario: se hace en -Regularización Stock-.</li>
+                    <li>No se adjudica el vestuario a los trabajadores: se hace en -Personal-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Si la salida responde a un pedido interno, genérela desde -Pedido Interno- para que el pedido quede servido.</li>
+                    <li>El aviso de stock negativo indica que la salida deja el almacén por debajo de cero: revise el almacén y las entradas pendientes.</li>
+                </ul>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Eliminar un albarán borra también todas sus líneas. GAM pide confirmación.</p>
+                </div>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, es posible que su usuario no tenga permiso para modificar albaranes de salida. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>GAM me avisa de stock negativo.</p>
+
+                <p>El almacén de salida no tiene suficiente stock registrado. Compruebe que el almacén es el correcto y que las entradas están registradas; si el stock está mal, corríjalo en -Regularización Stock-.</p>
+
+                <p>El botón de vestuario no hace nada.</p>
+
+                <p>Indique antes el Trabajador en la cabecera y compruebe que tiene vestuario adjudicado en -Personal-.</p>
+
+                <p>¿Cómo veo todo lo entregado a un trabajador?</p>
+
+                <p>En -Histórico Entregas Material-, filtrando por el trabajador.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Pedido Interno- · -Entrada Material- · -Histórico Entregas Material- · -Material- · -Almacenes- · -Personal- · -Regularización Stock-</p>
+            <!-- GAM:FIN:stock-617-salida-de-material -->
             </section>
 
 <section class="content-section" id="content-stock-618-stock-material">
             <!-- GAM:INICIO:stock-618-stock-material -->
-                <h1>Stock material</h1>
-                <div class="construction">
-                    <h3>🔲 Stock material <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>STOCK</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Stock de material</h1>
+
+                <figure>
+                    <img src="assets/capturas/0618 - Stock Material.png" alt="0618 - Stock Material.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Stock material</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es una consulta rápida del stock de un material en un almacén. En pantalla la ventana aparece con el título "Estoc material". Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Localizar un material por su código, por su referencia o leyendo su código de barras.</li>
+                    <li>Ver, para el almacén elegido, el stock real, el stock disponible y el stock pendiente del material.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el personal de almacén, de compras o de taller para saber al momento cuántas unidades hay de un material.</li>
+                    <li>Se abre desde el menú STOCK → Stock material.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Esta ventana es de consulta: no tiene datos propios.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Material-</td>
+                            <td>Material que se consulta. La pestaña Stock de la ficha muestra la misma información.</td>
+                        </tr>
+                        <tr>
+                            <td>-Almacenes-</td>
+                            <td>Almacén que se consulta.</td>
+                        </tr>
+                        <tr>
+                            <td>-Entrada Material- / -Salida de Material- / -Regularización Stock-</td>
+                            <td>Movimientos que forman el stock.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Material</td>
+                            <td>Código o referencia del material. Escriba «*» para abrir la selección de material. Si el código no existe, GAM avisa y no lo acepta.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Nombre del material (solo lectura).</td>
+                        </tr>
+                        <tr>
+                            <td>Código barras</td>
+                            <td>Lea con el lector (o escriba) la referencia del material. GAM lo busca, rellena Material y muestra el stock.</td>
+                        </tr>
+                        <tr>
+                            <td>Almacén</td>
+                            <td>Almacén que se consulta. Al cambiarlo, GAM recalcula el stock.</td>
+                        </tr>
+                        <tr>
+                            <td>Stock real</td>
+                            <td>Unidades del material en el almacén (solo lectura).</td>
+                        </tr>
+                        <tr>
+                            <td>Stock disponible</td>
+                            <td>Stock disponible del material en el almacén (solo lectura). Es el que usa -Pedidos Proveedor Automáticos- para calcular las necesidades.</td>
+                        </tr>
+                        <tr>
+                            <td>Stock pendiente</td>
+                            <td>Stock pendiente del material en el almacén (solo lectura).</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Si falta el material o el almacén, los tres valores se muestran a 0.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Consultar el stock de un material</p>
+                <ul>
+                    <li>Elija el Almacén.</li>
+                    <li>Escriba el código del material (o «*» para buscarlo), o lea su código de barras en Código barras.</li>
+                    <li>Consulte Stock real, Stock disponible y Stock pendiente.</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:stock-618-stock-material -->
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se modifica el stock: se ajusta en -Regularización Stock- o con entradas y salidas.</li>
+                    <li>No se ven los movimientos que forman el stock: consulte los listados de Stock del menú Información o -Histórico Entregas Material-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>El stock se calcula por almacén: si no indica almacén, no se muestra ningún valor.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir la ventana, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>Leo el código de barras y GAM avisa de que no existe.</p>
+
+                <p>La referencia leída no está en la ficha de ningún material, o está en más de uno. Revise el campo Referencia en -Material-.</p>
+
+                <p>Los tres valores salen a 0.</p>
+
+                <p>Compruebe que ha elegido el almacén y que el material es correcto.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Material- · -Almacenes- · -Regularización Stock- · -Entrada Material- · -Salida de Material- · -Pedidos Proveedor Automáticos-</p>
+            <!-- GAM:FIN:stock-618-stock-material -->
             </section>
 
 <section class="content-section" id="content-stock-620-regularizacion-stock">
             <!-- GAM:INICIO:stock-620-regularizacion-stock -->
-                <h1>Regularización stock</h1>
-                <div class="construction">
-                    <h3>🔲 Regularización stock <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>STOCK</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Regularización de stock</h1>
+
+                <figure>
+                    <img src="assets/capturas/0620 - Regularización Stock.png" alt="0620 - Regularización Stock.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Regularización de stock</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Ajusta el stock que tiene GAM al stock contado físicamente en el almacén (inventario). Para cada material y almacén se indica el stock real contado y GAM registra la diferencia como regularización. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Introducir, línea a línea, el material, el almacén y el stock real contado, con lote y caducidad si procede.</li>
+                    <li>Ver el stock que tiene GAM en ese momento para comparar.</li>
+                    <li>Importar el inventario desde una hoja Excel.</li>
+                    <li>Grabar las regularizaciones de todas las líneas de una vez.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el responsable de almacén después de un recuento o inventario, o para corregir errores de stock.</li>
+                    <li>Se abre desde el menú STOCK → Regularización stock.</li>
+                </ul>
+
+                <h2>Antes de regularizar</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Material-</td>
+                            <td>Material que se regulariza.</td>
+                        </tr>
+                        <tr>
+                            <td>-Almacenes-</td>
+                            <td>Almacén del recuento.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas relacionadas:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Stock Material-</td>
+                            <td>Consulta del stock resultante.</td>
+                        </tr>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Almacenes-</td>
+                            <td>La opción Actualizar stock real de los procesos de almacén es otra forma de cargar stock desde Excel.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La ventana es una lista preparada con 300 líneas en blanco para introducir el recuento, y los botones.</p>
+
+                <h3>Líneas de regularización</h3>
+
+                <figure>
+                    <img src="assets/capturas/0620 - Regularización Stock (lineas).png" alt="0620 - Regularización Stock (lineas).png" class="screenshot">
+                    <figcaption>Figura 2 - Líneas de regularización</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Material</td>
+                            <td>Código o referencia del material. Escriba «*» para abrir la selección de material. GAM rellena la descripción.</td>
+                        </tr>
+                        <tr>
+                            <td>Almacén</td>
+                            <td>Almacén del recuento. Si el código no existe, GAM avisa.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Nombre del material.</td>
+                        </tr>
+                        <tr>
+                            <td>Stock almacén</td>
+                            <td>Stock que tiene GAM para ese material y almacén (o para ese lote). Lo calcula GAM al indicar el material y el almacén.</td>
+                        </tr>
+                        <tr>
+                            <td>Stock real</td>
+                            <td>Unidades contadas físicamente.</td>
+                        </tr>
+                        <tr>
+                            <td>Comentario</td>
+                            <td>Texto libre (motivo de la regularización).</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha caducidad</td>
+                            <td>Caducidad del lote. Con doble clic se pone la fecha de hoy.</td>
+                        </tr>
+                        <tr>
+                            <td>Número lote</td>
+                            <td>Lote. Escriba «*» para elegir entre los lotes con stock de ese material y almacén; GAM rellena la caducidad y el stock del lote.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Cómo se calcula la regularización</h3>
+
+                <p>Al pulsar Ejecutar (F8), GAM recorre las líneas que tienen material y almacén y graba una regularización por cada una:</p>
+
+                <ul>
+                    <li>Si el stock real es menor que el de GAM, graba la diferencia en negativo.</li>
+                    <li>Si el stock real es mayor, graba la diferencia en positivo.</li>
+                </ul>
+
+                <p>Las líneas sin material o sin almacén se ignoran. Al terminar, la ventana se cierra.</p>
+
+                <h3>Importar inventario desde Excel</h3>
+
+                <p>El botón de importación lee una hoja Excel y graba directamente las regularizaciones. Con el clic derecho se abre una hoja de ejemplo.</p>
+
+                <ul>
+                    <li>GAM ignora las dos primeras filas.</li>
+                    <li>Columnas: material, almacén, stock real, fecha de caducidad, número de lote y comentario.</li>
+                    <li>Para cada fila calcula la diferencia con el stock actual (del lote, si se indica) y la graba.</li>
+                    <li>Las filas cuyo material no existe se saltan. Al terminar, GAM avisa de que el proceso ha finalizado y cierra la ventana.</li>
+                </ul>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>La importación graba las regularizaciones al momento, sin pasar por la lista. Revise la hoja antes de importarla.</p>
                 </div>
-                        <!-- GAM:FIN:stock-620-regularizacion-stock -->
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_ejecutar.png" alt="icon_ejecutar.png" class="icon-inline"></td>
+                            <td>Ejecutar</td>
+                            <td>F8. Graba las regularizaciones de las líneas y cierra la ventana.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_importar_excel.png" alt="Icon_importar_excel.png" class="icon-inline"></td>
+                            <td>Importar inventario desde Excel</td>
+                            <td>Izquierdo: importa la hoja. Derecho: abre la hoja de ejemplo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana sin grabar las líneas.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Regularizar después de un recuento</p>
+                <ul>
+                    <li>Para cada material contado, escriba el Material y el Almacén.</li>
+                    <li>Compruebe el Stock almacén que muestra GAM.</li>
+                    <li>Escriba el Stock real contado y, si lo desea, un Comentario.</li>
+                    <li>Si el material se controla por lotes, indique el lote (o «*» para elegirlo).</li>
+                    <li>Cuando termine, pulse Ejecutar (F8).</li>
+                    <li>Consulte el resultado en -Stock Material-.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se registran compras ni entregas: se hacen en -Entrada Material- y -Salida de Material-.</li>
+                    <li>No se consultan las regularizaciones grabadas: consulte los listados de Stock del menú Información.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Introduzca solo los materiales cuyo stock real difiera del que tiene GAM.</li>
+                    <li>Si cierra la ventana con Salir, las líneas introducidas se pierden.</li>
+                </ul>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Las regularizaciones cambian el stock de forma inmediata al pulsar Ejecutar.</p>
+                </div>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir la ventana, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Tengo que calcular yo la diferencia?</p>
+
+                <p>No. Indique el stock contado y GAM calcula la diferencia con el stock que tiene.</p>
+
+                <p>¿Puedo regularizar un lote concreto?</p>
+
+                <p>Sí. Indique el número de lote: GAM compara con el stock de ese lote.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Stock Material- · -Material- · -Almacenes- · -Entrada Material- · -Salida de Material-</p>
+            <!-- GAM:FIN:stock-620-regularizacion-stock -->
             </section>
 
 <section class="content-section" id="content-stock-621-historico-entregas-material">
             <!-- GAM:INICIO:stock-621-historico-entregas-material -->
-                <h1>Histórico entregas material</h1>
-                <div class="construction">
-                    <h3>🔲 Histórico entregas material <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>STOCK</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Histórico de entregas de material</h1>
+
+                <figure>
+                    <img src="assets/capturas/0621 - Histórico Entregas Material.png" alt="0621 - Histórico Entregas Material.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Histórico entrega material</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Consulta todo el material entregado en un periodo: el de los albaranes de salida y el consumido en las órdenes de trabajo. Permite saber qué se ha entregado a un trabajador o a un vehículo, o dónde ha ido un material. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Filtrar las entregas por fechas, vehículo, conductor, material, área y ubicación.</li>
+                    <li>Mostrar solo las entregas al personal activo, solo al inactivo o a todos.</li>
+                    <li>Ver el total de unidades y de importe de lo seleccionado.</li>
+                    <li>Abrir con doble clic el albarán de salida o la orden de trabajo de cada línea.</li>
+                    <li>Imprimir la lista.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan el responsable de almacén, RRHH (entregas de vestuario y material al personal) y flota (material consumido por cada vehículo).</li>
+                    <li>Se abre desde el menú STOCK → Histórico entregas material. La misma consulta está en los menús de Taller y de RRHH.</li>
+                    <li>Cuando se abre desde la ficha de un trabajador o de un vehículo, viene ya filtrada por ese trabajador o vehículo.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Esta ventana es de consulta: muestra los datos grabados en otras ventanas.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Salida de Material-</td>
+                            <td>Líneas de los albaranes de salida. Doble clic para abrir el albarán.</td>
+                        </tr>
+                        <tr>
+                            <td>-Órdenes Trabajo-</td>
+                            <td>Material de las órdenes de trabajo (serie "OT"). Doble clic para abrir la orden.</td>
+                        </tr>
+                        <tr>
+                            <td>-Material-</td>
+                            <td>Área y ubicación del material, usadas en los filtros.</td>
+                        </tr>
+                        <tr>
+                            <td>-Vehículos- / -Personal-</td>
+                            <td>Filtros por vehículo y conductor.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte superior está la lista de entregas. Debajo, los filtros, los totales y los botones.</p>
+
+                <h3>Filtros de selección</h3>
+
+                <figure>
+                    <img src="assets/capturas/0621 - Histórico Entregas Material (filtros).png" alt="0621 - Histórico Entregas Material (filtros).png" class="screenshot">
+                    <figcaption>Figura 2 - Filtros del histórico de entregas</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha (desde / hasta)</td>
+                            <td>Periodo. Al abrir, GAM propone desde hoy hasta mañana.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Entregas a ese vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>TES Conductor</td>
+                            <td>Entregas a ese trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td>Material</td>
+                            <td>Entregas de ese material.</td>
+                        </tr>
+                        <tr>
+                            <td>Área</td>
+                            <td>Solo material de esa área. Los materiales sin área no se muestran cuando se filtra por área.</td>
+                        </tr>
+                        <tr>
+                            <td>Ubicación</td>
+                            <td>Solo material cuya ubicación empieza por el texto indicado.</td>
+                        </tr>
+                        <tr>
+                            <td>Dotación activa</td>
+                            <td>Filtra según el trabajador esté activo o no. Ver la nota.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Dotación activa es un selector de tres estados: con el texto en gris no filtra; en negrita y marcada muestra solo las entregas a personal activo; en negrita y sin marcar, solo a personal inactivo. El color se cambia con clic derecho sobre el texto. Al abrir viene en negrita y marcada.</p>
                 </div>
-                        <!-- GAM:FIN:stock-621-historico-entregas-material -->
+
+                <p>Pulse Selección (F7) para cargar la lista.</p>
+
+                <h3>Lista de entregas</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Serie / Nº albarán</td>
+                            <td>Serie y número del albarán de salida. En las órdenes de trabajo, la serie es "OT" y el número es el de la orden.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Fecha de la entrega.</td>
+                        </tr>
+                        <tr>
+                            <td>Material / Descripción</td>
+                            <td>Material entregado.</td>
+                        </tr>
+                        <tr>
+                            <td>Unidades / Total</td>
+                            <td>Cantidad e importe.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo de la entrega.</td>
+                        </tr>
+                        <tr>
+                            <td>Ubicación</td>
+                            <td>Ubicación del material en el almacén.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Debajo de la lista, GAM muestra el total de unidades y el importe total de las líneas seleccionadas. Haga clic en el título de una columna para ordenar la lista por ella.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los filtros.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Consultar el material entregado a un trabajador</p>
+                <ul>
+                    <li>Indique el periodo.</li>
+                    <li>Elija el trabajador en TES Conductor.</li>
+                    <li>Si el trabajador ya no está en activo, cambie Dotación activa para que no filtre.</li>
+                    <li>Pulse Selección (F7).</li>
+                    <li>Haga doble clic sobre una línea para ver el albarán u orden de trabajo.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se registran entregas: se hacen en -Salida de Material-.</li>
+                    <li>No se modifica el material de las órdenes de trabajo: se hace en -Órdenes Trabajo-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>La lista incluye tanto las salidas de almacén como el material de las órdenes de trabajo.</li>
+                    <li>Por defecto solo se ven las entregas al personal activo.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir la ventana, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>No me salen las entregas de un trabajador que ya no está en la empresa.</p>
+
+                <p>El filtro Dotación activa está mostrando solo personal activo. Cámbielo para ver los inactivos o todos.</p>
+
+                <p>¿Qué son las líneas con serie "OT"?</p>
+
+                <p>Material consumido en una orden de trabajo. Con doble clic se abre la orden.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Salida de Material- · -Órdenes Trabajo- · -Material- · -Personal- · -Vehículos-</p>
+            <!-- GAM:FIN:stock-621-historico-entregas-material -->
             </section>
 
 <section class="content-section" id="content-tall-701-ficha-vehiculo">
