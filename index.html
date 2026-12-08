@@ -7760,64 +7760,2723 @@ Puede diferir del habitual si, por programación, se ha ajustado la dotación pa
 
 <section class="content-section" id="content-prog-305-lista-de-espera">
             <!-- GAM:INICIO:prog-305-lista-de-espera -->
-    <div class="construction">
-        <h3>🔄 Sección en construcción</h3>
-        <p>Esta ventana será publicada desde Google Docs próximamente.</p>
-    </div>
-<!-- GAM:FIN:prog-305-lista-de-espera -->
+<h1>Lista de Espera</h1>
+
+                <figure>
+                    <img src="assets/capturas/0305 - Lista_de_espera.png" alt="0305 - Lista_de_espera.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana de lista de espera de programaciones</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Gestiona las programaciones que todavía no se pueden empezar a realizar porque falta algún paso: la hora o la conformidad del paciente, la confirmación del centro o de coordinación, o que haya una unidad disponible. Cada programación pasa por una serie de estados hasta quedar lista. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Ver las programaciones que están en un estado concreto de la lista de espera.</li>
+                    <li>Filtrar por fecha, paciente, descripción, lote/mutua, zona de servicio, dirección estándar de destino y prioridad.</li>
+                    <li>Consultar de un vistazo el origen, el destino, las fechas del tratamiento y las observaciones de cada programación.</li>
+                    <li>Pasar las programaciones marcadas al estado siguiente, de una en una o en bloque, con una nueva descripción.</li>
+                    <li>Abrir la ficha de la programación para completar los horarios.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan los responsables de programados y el personal de coordinación que da de alta los tratamientos periódicos y organiza su inicio.</li>
+                    <li>Se consulta habitualmente para saber qué programaciones están pendientes de cada paso y para avanzarlas cuando se resuelve lo que faltaba.</li>
+                </ul>
+
+                <h2>Antes de crear / Relaciones con otras ventanas</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Ficha Programados-</td>
+                            <td>Las programaciones de la lista se crean allí. La pestaña Histórico de la ficha guarda cada paso de la lista de espera y la casilla En espera de la pestaña Datos indica que la programación está en espera.</td>
+                        </tr>
+                        <tr>
+                            <td>-Lotes/Mutuas-</td>
+                            <td>Filtro por lote/mutua.</td>
+                        </tr>
+                        <tr>
+                            <td>-Zonas-</td>
+                            <td>Filtro por zona de servicio de ida.</td>
+                        </tr>
+                        <tr>
+                            <td>-Direcciones Standards-</td>
+                            <td>Filtro por dirección estándar de destino.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas relacionadas:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Programados</td>
+                            <td>-Ficha Programados-</td>
+                            <td>Con doble clic sobre una línea se abre la programación en la pestaña Horarios. En la pestaña Histórico se ve todo el recorrido de la programación por la lista de espera.</td>
+                        </tr>
+                        <tr>
+                            <td>Programados</td>
+                            <td>-Genera Servicios Programados y Colectivos-</td>
+                            <td>Genera los servicios de las programaciones una vez están listas y activas.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La ventana tiene dos zonas: la tabla de programaciones (arriba) y la zona de selección con los filtros, el estado y los botones (abajo).</p>
+
+                <h3>Estados de la lista de espera</h3>
+
+                <p>Cada programación de la lista tiene uno de estos estados:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Estado</th>
+                            <th>Significado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Pendiente hora / paciente</td>
+                            <td>Primer estado de la lista de espera.</td>
+                        </tr>
+                        <tr>
+                            <td>Pendiente centro / Coordinación</td>
+                            <td>Segundo estado: se llega desde Pendiente hora / paciente al ejecutar el proceso.</td>
+                        </tr>
+                        <tr>
+                            <td>Pendiente unidad</td>
+                            <td>Tercer estado: se llega desde Pendiente centro / Coordinación y es el paso previo a Listo.</td>
+                        </tr>
+                        <tr>
+                            <td>Listo</td>
+                            <td>La programación ya puede empezar.</td>
+                        </tr>
+                        <tr>
+                            <td>Rechazado por el centro</td>
+                            <td>El centro ha rechazado la petición.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Zona de selección</h3>
+
+                <figure>
+                    <img src="assets/capturas/0305 - Lista_de_espera (1).png" alt="0305 - Lista_de_espera (1).png" class="screenshot">
+                    <figcaption>Figura 2 - Zona de selección de la lista de espera</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Rango de fechas (desde/hasta). Por defecto, del 1 de enero del año en curso hasta mañana.</td>
+                        </tr>
+                        <tr>
+                            <td>Apellidos / Nombre</td>
+                            <td>Busca por apellidos y nombre del paciente.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Busca por el texto de la descripción de la anotación de la lista de espera.</td>
+                        </tr>
+                        <tr>
+                            <td>Lote/Mutua</td>
+                            <td>Muestra solo las programaciones de este lote/mutua.</td>
+                        </tr>
+                        <tr>
+                            <td>Dirección standard destino</td>
+                            <td>Muestra solo las programaciones con esta dirección estándar de destino.</td>
+                        </tr>
+                        <tr>
+                            <td>Zona servicio</td>
+                            <td>Muestra solo las programaciones con esta zona de servicio de ida.</td>
+                        </tr>
+                        <tr>
+                            <td>Prioridad</td>
+                            <td>Muestra solo las programaciones con esta prioridad (1 carácter, la misma que se indica en la pestaña Datos de la ficha).</td>
+                        </tr>
+                        <tr>
+                            <td>Estado (Pendiente hora / paciente … Rechazado por el centro)</td>
+                            <td>Escoja el estado que quiere consultar. Se muestran solo las programaciones cuyo último estado es el escogido.</td>
+                        </tr>
+                        <tr>
+                            <td>Nueva descripción</td>
+                            <td>Texto que se guardará como descripción al pasar las programaciones marcadas al estado siguiente. Si lo deja en blanco, se mantiene la descripción anterior.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Tabla de programaciones</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Estado</td>
+                            <td>Estado actual en la lista de espera.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Descripción de la última anotación. Doble clic: abre la programación.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Fecha de la última anotación. Doble clic: abre la programación.</td>
+                        </tr>
+                        <tr>
+                            <td>Marca</td>
+                            <td>Casilla para marcar las programaciones sobre las que se ejecutará el proceso. Es la única columna que se puede modificar.</td>
+                        </tr>
+                        <tr>
+                            <td>Nombre</td>
+                            <td>Apellidos y nombre del paciente.</td>
+                        </tr>
+                        <tr>
+                            <td>Dirección inicio / Población inicial</td>
+                            <td>Origen del traslado.</td>
+                        </tr>
+                        <tr>
+                            <td>Dirección final / Población final</td>
+                            <td>Destino del traslado.</td>
+                        </tr>
+                        <tr>
+                            <td>Duración inicial / Duración final</td>
+                            <td>Fechas de inicio y final del tratamiento (pestaña Datos de la ficha).</td>
+                        </tr>
+                        <tr>
+                            <td>Duración tratamiento</td>
+                            <td>Duración del tratamiento indicada en la anotación de la lista de espera.</td>
+                        </tr>
+                        <tr>
+                            <td>Observaciones</td>
+                            <td>Observaciones de la programación.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Haga clic en el título de una columna para ordenar la tabla. La columna Duración inicial se ordena de la fecha más reciente a la más antigua. El orden y el ancho de las columnas se guardan para su usuario.</p>
+                </div>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>En la lista solo aparecen programaciones vigentes: GAM no muestra las que están pendientes de validar, las que están de baja ni las que tienen la fecha final ya superada.</p>
+                </div>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Avanzar de estado (Ejecutar)</h3>
+
+                <p>El botón Ejecuta proceso (F8) pasa cada programación marcada al estado siguiente:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Estado actual</th>
+                            <th>Pasa a</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Pendiente hora / paciente</td>
+                            <td>Pendiente centro / Coordinación</td>
+                        </tr>
+                        <tr>
+                            <td>Pendiente centro / Coordinación</td>
+                            <td>Pendiente unidad</td>
+                        </tr>
+                        <tr>
+                            <td>Pendiente unidad</td>
+                            <td>Listo</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Por cada programación procesada, GAM añade una línea nueva en la pestaña Histórico de la ficha con la fecha y hora, el estado nuevo y la descripción (la Nueva descripción si la ha escrito, o la anterior). Al terminar, la tabla se vacía: pulse Refrescar para volver a consultar.</p>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Al pasar una programación a Listo, GAM desmarca automáticamente la casilla Ignorar/Suspender de la programación, de modo que queda preparada para que se generen sus servicios.</p>
+                </div>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Las programaciones en Listo o Rechazado por el centro no cambian de estado al ejecutar el proceso: GAM solo añade una anotación nueva con la descripción.</p>
+                </div>
+
+                <h3>Abrir la programación</h3>
+
+                <p>Haga doble clic sobre la Descripción o la Fecha de una línea: se abre -Ficha Programados- con esa programación, directamente en la pestaña Horarios, para completar los días y las horas.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Refrescar</td>
+                            <td>F7. Consulta las programaciones según los filtros y el estado escogido.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_marcar.png" alt="icon_marcar.png" class="icon-inline"></td>
+                            <td>Marcar o desmarcar todos</td>
+                            <td>Marca o desmarca todas las líneas de la tabla.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_ejecutar.png" alt="icon_ejecutar.png" class="icon-inline"></td>
+                            <td>Ejecuta proceso</td>
+                            <td>F8. Pasa las programaciones marcadas al estado siguiente.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime o exporta la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Cerrar</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Avanzar programaciones en la lista de espera</p>
+                <ul>
+                    <li>Escoja el estado que quiere revisar (por ejemplo, Pendiente hora / paciente) y, si hace falta, los filtros.</li>
+                    <li>Pulse Refrescar (F7).</li>
+                    <li>Revise cada programación. Si necesita completar datos, haga doble clic sobre la Descripción para abrir la ficha.</li>
+                    <li>Marque en la columna Marca las programaciones que ya han superado ese paso (o use Marcar o desmarcar todos).</li>
+                    <li>Si quiere dejar constancia de lo hecho, escriba una Nueva descripción (por ejemplo, "Hora confirmada con el paciente").</li>
+                    <li>Pulse Ejecuta proceso (F8). Las programaciones marcadas pasan al estado siguiente y queda la anotación en su Histórico.</li>
+                </ul>
+
+                </div>
+
+                <h2>Acciones habituales</h2>
+
+                <ul>
+                    <li>Ver qué programaciones esperan unidad: escoja Pendiente unidad y pulse F7.</li>
+                    <li>Ver las listas de un centro o de un lote: use los filtros Dirección standard destino o Lote/Mutua.</li>
+                    <li>Consultar todo el recorrido de una programación: ábrala y vaya a la pestaña Histórico de -Ficha Programados-.</li>
+                </ul>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se crean programaciones: se crean en -Ficha Programados-.</li>
+                    <li>No se generan servicios: eso se hace en -Genera Servicios Programados y Colectivos- o con el botón de generar de la ficha.</li>
+                    <li>No se retrocede de estado: el proceso siempre avanza al estado siguiente.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Solo se procesan las líneas marcadas en la columna Marca.</li>
+                    <li>El estado que se muestra es siempre el de la última anotación de la programación.</li>
+                    <li>La ventana se abre sin barra de título y no deja trabajar en otras ventanas hasta que se cierra.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir la ventana o ejecutar el proceso, es posible que su usuario no tenga permiso. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Casos de uso comunes</h2>
+
+                <h3>Nueva rehabilitación pendiente de hora</h3>
+
+                <p>Una programación de rehabilitación figura en la lista de espera con el estado Pendiente hora / paciente.</p>
+
+                <ul>
+                    <li>Búsquela en la lista con el estado Pendiente hora / paciente.</li>
+                    <li>Haga doble clic para abrir la ficha en la pestaña Horarios y complete los horarios.</li>
+                    <li>Vuelva a la lista, márquela, escriba como Nueva descripción "Hora confirmada" y pulse Ejecuta proceso (F8).</li>
+                    <li>Repita el proceso en cada estado hasta que quede en Listo.</li>
+                </ul>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>No veo una programación que sé que está en lista de espera.</p>
+
+                <p>Revise que el estado escogido es el de su última anotación y que la fecha de la anotación entra en el rango de fechas. Recuerde también que no aparecen las programaciones pendientes de validar, de baja o con la fecha final ya superada.</p>
+
+                <p>He ejecutado el proceso y la tabla se ha quedado vacía.</p>
+
+                <p>Es el comportamiento normal: al terminar, GAM vacía la tabla. Pulse Refrescar (F7) para volver a consultar.</p>
+
+                <p>¿Qué pasa con la programación cuando llega a Listo?</p>
+
+                <p>GAM desmarca la casilla Ignorar/Suspender de la programación para que sus servicios se puedan generar.</p>
+
+                <p>¿Dónde veo cuándo se movió una programación de estado?</p>
+
+                <p>En la pestaña Histórico de -Ficha Programados- aparecen todas las anotaciones con su fecha, descripción y estado.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Ficha Programados- · -Genera Servicios Programados y Colectivos- · -Lotes/Mutuas- · -Direcciones Standards-</p>
+            <!-- GAM:FIN:prog-305-lista-de-espera -->
             </section>
 
 <section class="content-section" id="content-prog-307-genera-servicios-programados-y-colectivos">
             <!-- GAM:INICIO:prog-307-genera-servicios-programados-y-colectivos -->
-    <div class="construction">
-        <h3>🔄 Sección en construcción</h3>
-        <p>Esta ventana será publicada desde Google Docs próximamente.</p>
-    </div>
-<!-- GAM:FIN:prog-307-genera-servicios-programados-y-colectivos -->
+<h1>Genera servicios programados y colectivos</h1>
+
+                <figure>
+                    <img src="assets/capturas/0307 - Generacion_de_servicios.png" alt="0307 - Generacion_de_servicios.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana de generación de servicios programados</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Convierte las programaciones de -Ficha Programados- en los servicios concretos de un día. Es el proceso que pasa la planificación periódica (diálisis, rehabilitaciones, tratamientos…) a la operativa diaria. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Generar todos los servicios programados de una fecha con un solo proceso.</li>
+                    <li>Limitar la generación a una zona de servicio.</li>
+                    <li>Indicar que la fecha es festiva, para que solo se generen las programaciones que trabajan en festivos.</li>
+                    <li>Volver a generar un día que ya se había generado, sin perder lo que ya se ha adjudicado, finalizado o anulado.</li>
+                    <li>Obtener al terminar los listados de control del día: incidencias de la generación, sesiones por finalizar, programaciones que vencen en la semana y pacientes con posibles servicios duplicados.</li>
+                </ul>
+
+                <p>La misma ventana se abre desde -Ficha Programados- con el icono Generar un día, para generar solo los servicios de esa programación en un rango de fechas (ver "Generar una sola programación").</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Los servicios se generan como Programados o como Colectivos. Un servicio sale como Colectivo cuando su programación tiene una ruta asignada; si no, sale como Programado.</p>
+                </div>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el personal de programación o de coordinación, normalmente una vez al día para generar el día siguiente. Cada empresa decide si genera a diario o con más antelación.</li>
+                    <li>Los servicios generados quedan pendientes en -Planificación de Servicios- y en -Adjudicación de servicios-, desde donde se revisan, se asignan a vehículos y se siguen.</li>
+                </ul>
+
+                <h2>Antes de generar / Relaciones con otras ventanas</h2>
+
+                <p>Datos que esta ventana utiliza (deben existir antes):</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Ficha Programados-</td>
+                            <td>Es el origen de los servicios: días de la semana, horarios, semanas pares/impares, fechas de inicio y fin, suspensiones, marcas Baja, Ignorar y Día festivo, ruta o vehículo de cada día y sesiones autorizadas.</td>
+                        </tr>
+                        <tr>
+                            <td>-Rutas- / -Asignación Vehículo a Rutas-</td>
+                            <td>Si la programación tiene ruta, el servicio se genera como colectivo y con el vehículo de esa ruta.</td>
+                        </tr>
+                        <tr>
+                            <td>-Lotes Mutuas-</td>
+                            <td>La generación tiene en cuenta el tipo de lote de cada programación (ver "Tipo de lote").</td>
+                        </tr>
+                        <tr>
+                            <td>Calendario de festivos</td>
+                            <td>Si la fecha está en el calendario, GAM marca automáticamente Día festivo.</td>
+                        </tr>
+                        <tr>
+                            <td>-Direcciones Standards-</td>
+                            <td>Si el centro de origen o de destino tiene ese día marcado como festivo, la programación no se genera ese día salvo que trabaje en festivos.</td>
+                        </tr>
+                        <tr>
+                            <td>Zonas</td>
+                            <td>Para generar solo una zona de servicio.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas que usan los servicios generados:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Programados</td>
+                            <td>-Planificación de Servicios-</td>
+                            <td>Revisión, asignación de vehículo y dotación y adjudicación de los servicios del día.</td>
+                        </tr>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Adjudicación de servicios-</td>
+                            <td>Adjudicación y seguimiento en tiempo real.</td>
+                        </tr>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Mantenimiento de Servicios-</td>
+                            <td>Corrección de un servicio concreto ya generado.</td>
+                        </tr>
+                        <tr>
+                            <td>Programados</td>
+                            <td>-Ficha Programados-</td>
+                            <td>Pestañas Incidencias (incidencias que deja la generación) y Servicios (servicios generados de la programación).</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Revise las programaciones y sus incidencias antes de generar. Una vez generado el día, los cambios ya no se hacen en la programación sino en cada servicio, desde -Planificación de Servicios- o -Mantenimiento de Servicios-.</p>
+                </div>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La ventana es pequeña: se elige la fecha, se aplican los filtros si hace falta y se ejecuta.</p>
+
+                <h3>Fecha y día festivo</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha generación</td>
+                            <td>Día para el que se generan los servicios. Por defecto propone mañana. Con doble clic sobre la fecha vuelve a poner mañana.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo de lote</td>
+                            <td>Desplegable con los tipos de lote: Cliente, Particular, Posible cliente, Administración y Privado. Por defecto aparece Cliente.</td>
+                        </tr>
+                        <tr>
+                            <td>Día festivo</td>
+                            <td>Indica que la fecha es festiva. Al salir del campo de fecha, GAM consulta el calendario y marca la casilla si el día es festivo. También se puede marcar a mano.</td>
+                        </tr>
+                        <tr>
+                            <td>Festivo en…</td>
+                            <td>Lista que aparece cuando la fecha es festiva en algún sitio. Muestra, por bloques, si es festivo en el CALENDARIO, en qué HOSPITALES y en qué POBLACIONES. Es informativa.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Con Día festivo marcado, solo se generan las programaciones que tienen marcado Día festivo en su ficha. Al resto GAM les deja una incidencia "DIA FESTIVO" para ese día.</p>
+
+                <h3>Filtros de la generación</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Zona servicio</td>
+                            <td>Marque la casilla y escriba la zona para generar solo las programaciones de esa zona de servicio (la zona de la ida). Sin marcar, se generan todas las zonas.</td>
+                        </tr>
+                        <tr>
+                            <td>Lote servicio</td>
+                            <td>Solo aparece en algunas configuraciones. Permite generar un único lote/mutua.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>En algunas configuraciones la zona es obligatoria: si ejecuta sin indicarla, GAM avisa "Zona incorrecta" y no genera.</p>
+                </div>
+
+                <h3>Contadores</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Servicios generados</td>
+                            <td>Número de servicios que va creando el proceso (idas y vueltas). Solo lectura.</td>
+                        </tr>
+                        <tr>
+                            <td>Servicios enrutados</td>
+                            <td>Cuántos de esos servicios han salido ya con vehículo asignado, y qué porcentaje representan. Solo lectura.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Mientras se ejecuta, el título de la ventana muestra el avance del proceso por fases (01/16, 02/16…). Al terminar, la ventana se cierra sola.</p>
+
+                <h3>Generar una sola programación (desde -Ficha Programados-)</h3>
+
+                <figure>
+                    <img src="assets/capturas/0307 - Generacion_de_servicios (7).png" alt="0307 - Generacion_de_servicios (7).png" class="screenshot">
+                    <figcaption>Figura 2 - Generación lanzada desde la ficha de programación</figcaption>
+                </figure>
+
+                <p>Cuando la ventana se abre con el icono Generar un día de -Ficha Programados-, aparecen además:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Ficha programación</td>
+                            <td>Código de la programación que se va a generar. Solo lectura.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha hasta</td>
+                            <td>Último día que se generará. Por defecto, mañana; con doble clic vuelve a mañana.</td>
+                        </tr>
+                        <tr>
+                            <td>Botón junto a Fecha hasta</td>
+                            <td>Su ayuda emergente indica «Actualiza a la fecha final de la ficha de programación».</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>En este modo GAM genera día a día desde la Fecha generación hasta la Fecha hasta, solo para esa programación. No pregunta si ya hay servicios generados (sustituye directamente los pendientes de esa programación) y no imprime los listados de control.</p>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Qué programaciones genera y cuáles no</h3>
+
+                <p>Para cada programación, GAM comprueba la fecha y solo genera el servicio si se cumplen todas las condiciones. Si no, la salta y, en algunos casos, deja una incidencia en la programación para ese día (pestaña Incidencias de -Ficha Programados-) que aparece en el listado de incidencias:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Situación de la programación</th>
+                            <th>Resultado</th>
+                            <th>Incidencia que deja</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>La fecha está fuera de su fecha de inicio y fin</td>
+                            <td>No genera</td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <td>Ese día de la semana no está programado, o no tiene horarios</td>
+                            <td>No genera</td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <td>Marcada como Baja</td>
+                            <td>No genera</td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <td>La fecha está dentro de su suspensión</td>
+                            <td>No genera</td>
+                            <td>DIA SUSPENDIDO</td>
+                        </tr>
+                        <tr>
+                            <td>Marcada como Ignorar</td>
+                            <td>No genera</td>
+                            <td>DIA IGNORADO</td>
+                        </tr>
+                        <tr>
+                            <td>El día no coincide con la semana par/impar programada</td>
+                            <td>No genera</td>
+                            <td>NO COINCIDE SEMANA PAR/IMPAR</td>
+                        </tr>
+                        <tr>
+                            <td>Día festivo marcado y la programación no trabaja en festivos</td>
+                            <td>No genera</td>
+                            <td>DIA FESTIVO</td>
+                        </tr>
+                        <tr>
+                            <td>Festivo del centro de origen o de destino y la programación no trabaja en festivos</td>
+                            <td>No genera</td>
+                            <td>DIA FESTIVO.1, .2, .11…</td>
+                        </tr>
+                        <tr>
+                            <td>Ha agotado las sesiones autorizadas (si la empresa tiene activado este control)</td>
+                            <td>No genera</td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <td>El lote/mutua no es del tipo de lote elegido</td>
+                            <td>No genera</td>
+                            <td>—</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Las incidencias que el usuario haya creado en la programación para ese día (cambio de hora, anulación, aviso…) se aplican al generar. Ver la pestaña Incidencias en -Ficha Programados-.</p>
+                </div>
+
+                <h3>Programados o colectivos, vehículo y dotación</h3>
+
+                <ul>
+                    <li>Si la programación tiene ruta para ese día, el servicio se genera como Colectivo con esa ruta; si no, como Programado. Según la configuración de la empresa, las rutas pueden ignorarse (todo sale como Programado) o los servicios de tipo de vehículo colectivo pueden salir siempre como Colectivos.</li>
+                    <li>El vehículo es el que indica la programación (o su ruta) para ese día, con el conductor y el ayudante habituales del vehículo. Los servicios que salen con vehículo son los que cuentan como "enrutados".</li>
+                </ul>
+
+                <h3>Volver a generar un día ya generado</h3>
+
+                <p>Si la fecha ya tiene servicios generados pendientes, GAM pregunta "Ya existen servicios generados para esta fecha. ¿ Continuar ?". Si además hay rutas automáticas de GamRuta para ese día, pregunta "Hay rutas automáticas generadas para ese día. ¿Quiere continuar?".</p>
+
+                <p>Si continúa:</p>
+
+                <ul>
+                    <li>GAM borra los servicios pendientes generados para esa fecha (respetando el filtro de zona) y los vuelve a crear con los datos actuales de las programaciones.</li>
+                    <li>No borra los servicios que tienen marcada la primera casilla de situación (su nombre lo define cada empresa).</li>
+                    <li>No toca los servicios ya adjudicados, finalizados o anulados: de esas programaciones solo genera la parte que falte (la ida o la vuelta).</li>
+                    <li>No borra los servicios de lotes integrados con Pandora.</li>
+                </ul>
+
+                <p>Si pulsa Cancelar, la generación se detiene. Según la configuración de la empresa, GAM muestra entonces la lista "Servicios generados ya en esta fecha".</p>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Regenerar un día borra y vuelve a crear los servicios pendientes de esa fecha: se pierden los cambios hechos a mano sobre esos servicios pendientes (horas, vehículos, observaciones…) salvo en los que estén marcados como revisados. Hágalo antes de empezar a planificar el día, no después.</p>
+                </div>
+
+                <h3>Listados de control al terminar</h3>
+
+                <p>Al acabar la generación masiva, GAM saca los listados del día que tengan contenido:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Listado</th>
+                            <th>Qué muestra</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Incidencias en la generación diaria de servicios</td>
+                            <td>Programaciones que no se han generado ese día y el motivo (suspendido, ignorado, festivo, semana par/impar…).</td>
+                        </tr>
+                        <tr>
+                            <td>Sesiones por finalizar</td>
+                            <td>Programaciones a las que les quedan pocas sesiones autorizadas (si la empresa controla las sesiones).</td>
+                        </tr>
+                        <tr>
+                            <td>Vencimiento servicios programados a una semana vista</td>
+                            <td>Programaciones cuya fecha final cae en los próximos 7 días.</td>
+                        </tr>
+                        <tr>
+                            <td>Pacientes con más de dos servicios para el día programado</td>
+                            <td>Posibles servicios duplicados.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Además, según lo que tenga activado la empresa, pueden salir avisos de vencimientos de vehículos (fechas y kilómetros), caducidad de material y de dispositivos, avisos de trabajadores y contratos, turnos de terminal, copia de servicios e incidencias con la administración.</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Según la configuración de la empresa, cada listado se muestra en pantalla para imprimir o se envía en PDF por correo electrónico a la dirección de programación de la empresa.</p>
+                </div>
+
+                <h3>Quitar las incidencias de día festivo</h3>
+
+                <p>Con clic derecho sobre el icono Ejecutar, GAM pregunta "Va a eliminar las incidencias relacionadas con DIA FESTIVO de la fecha indicada. Correcto?". Si acepta, borra las incidencias de festivo de esa fecha y cierra la ventana. Sirve para deshacer una generación hecha con Día festivo marcado por error, antes de volver a generar.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_ejecutar.png" alt="icon_ejecutar.png" class="icon-inline"></td>
+                            <td>Ejecutar proceso</td>
+                            <td>F8. Clic izquierdo: genera los servicios. Clic derecho: elimina las incidencias de día festivo de la fecha.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12 / Esc. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Generar los servicios del día siguiente</p>
+                <ul>
+                    <li>Revise en -Ficha Programados- las altas, bajas, suspensiones e incidencias pendientes del día.</li>
+                    <li>Abra la ventana. La fecha propuesta es mañana; cámbiela si genera otro día.</li>
+                    <li>Compruebe la casilla Día festivo y la lista Festivo en…. Si el día es festivo y la casilla no está marcada, márquela.</li>
+                    <li>Si solo quiere generar una zona, marque Zona servicio e indique la zona.</li>
+                    <li>Pulse Ejecutar (F8). Si marcó Día festivo, GAM pregunta "Ha marcado día festivo, es correcto?".</li>
+                    <li>Si GAM avisa de que ya hay servicios generados, decida si continuar (ver "Volver a generar un día ya generado").</li>
+                    <li>Espere a que termine: el título muestra el avance y, al final, salen los listados de control.</li>
+                    <li>Revise el listado de incidencias y el de posibles duplicados.</li>
+                    <li>Continúe en -Planificación de Servicios- para revisar los servicios y asignar vehículos.</li>
+                </ul>
+
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Generar una programación nueva sin regenerar todo el día</p>
+                <ul>
+                    <li>Abra la programación en -Ficha Programados- y pulse Generar un día.</li>
+                    <li>Indique la Fecha generación (primer día) y la Fecha hasta (último día).</li>
+                    <li>Pulse Ejecutar (F8). GAM genera solo esa programación, día a día.</li>
+                    <li>Compruebe los servicios en la pestaña Servicios de la ficha o en -Planificación de Servicios-.</li>
+                </ul>
+
+                </div>
+
+                <h2>Acciones habituales</h2>
+
+                <ul>
+                    <li>Generar un festivo: marque Día festivo (o compruebe que GAM la ha marcado) antes de ejecutar.</li>
+                    <li>Corregir un festivo marcado por error: clic derecho en Ejecutar para quitar las incidencias de festivo y vuelva a generar el día sin la marca.</li>
+                    <li>Generar una zona: marque Zona servicio, indique la zona y ejecute.</li>
+                    <li>Recuperar una programación nueva o reactivada: use Generar un día desde su ficha.</li>
+                </ul>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se crean ni modifican programaciones: se hace en -Ficha Programados-.</li>
+                    <li>No se asignan vehículos ni se adjudican servicios: se hace en -Planificación de Servicios- o en -Adjudicación de servicios-.</li>
+                    <li>No se modifica un servicio concreto ya generado: se hace en -Mantenimiento de Servicios-.</li>
+                    <li>No se definen los festivos: se hace en el calendario de festivos y en las direcciones de los centros.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Genere con antelación suficiente y antes de empezar a planificar el día.</li>
+                    <li>Si genera de nuevo un día, revise antes qué servicios pendientes se han modificado a mano.</li>
+                    <li>El listado de incidencias explica por qué un paciente no tiene servicio: consúltelo antes de dar de alta servicios sueltos.</li>
+                    <li>Una programación solo genera los días de la semana y las semanas (par/impar) que tiene marcados.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Para ejecutar la generación su usuario necesita permiso sobre esta opción del menú. Si no puede acceder o el icono está desactivado, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Casos de uso comunes</h2>
+
+                <h3>Generación diaria</h3>
+
+                <p>Cada tarde, el responsable de programación abre la ventana, deja la fecha de mañana y ejecuta. Al terminar revisa el listado de incidencias (pacientes suspendidos o ingresados) y el de posibles duplicados, y pasa a -Planificación de Servicios- para asignar los vehículos.</p>
+
+                <h3>Víspera de festivo</h3>
+
+                <p>Al poner la fecha, GAM marca Día festivo porque el día está en el calendario. El usuario ejecuta y confirma el aviso. Solo salen las programaciones que trabajan en festivos (por ejemplo, diálisis); el resto queda con la incidencia DIA FESTIVO.</p>
+
+                <h3>Tratamiento que empieza mañana</h3>
+
+                <p>Se ha dado de alta una rehabilitación que empieza mañana y el día ya estaba generado. Desde su ficha se pulsa Generar un día, con fecha hasta el viernes, y GAM genera solo esos servicios.</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>Un paciente no tiene servicio mañana. ¿Por qué?</p>
+
+                <p>Revise el listado de incidencias de la generación y su ficha de programación: puede estar suspendido, de baja, marcado como Ignorar, el día puede no estar programado, no coincidir la semana par/impar o ser festivo.</p>
+
+                <p>¿Qué pasa si genero dos veces el mismo día?</p>
+
+                <p>GAM avisa "Ya existen servicios generados para esta fecha. ¿ Continuar ?". Si continúa, borra y vuelve a crear los servicios pendientes; los adjudicados, finalizados o anulados se mantienen.</p>
+
+                <p>¿Por qué unos servicios salen como colectivos y otros como programados?</p>
+
+                <p>Sale como colectivo el servicio cuya programación tiene una ruta asignada ese día.</p>
+
+                <p>Me sale "Zona incorrecta".</p>
+
+                <p>En su configuración es obligatorio indicar la zona de servicio. Marque Zona servicio y escriba la zona.</p>
+
+                <p>¿Qué significa Servicios enrutados?</p>
+
+                <p>Los servicios generados que ya tienen vehículo asignado desde la programación o su ruta, con su porcentaje sobre el total.</p>
+
+                <p>He generado un festivo por error.</p>
+
+                <p>Haga clic derecho en Ejecutar para eliminar las incidencias de festivo de esa fecha y vuelva a generar el día sin marcar Día festivo.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Ficha Programados- · -Planificación de Servicios- · -Rutas- · -Asignación Vehículo a Rutas- · -Adjudicación de servicios- · -Mantenimiento de Servicios- · -Lotes Mutuas-</p>
+            <!-- GAM:FIN:prog-307-genera-servicios-programados-y-colectivos -->
             </section>
 
 <section class="content-section" id="content-prog-308-planificacion-de-servicios">
             <!-- GAM:INICIO:prog-308-planificacion-de-servicios -->
-                <h1>Planificación de Servicios</h1>
-                <div class="construction">
-                    <h3>🔲 Planificación de Servicios <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>PROGRAMADOS</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Planificación de servicios</h1>
+
+                <figure>
+                    <img src="assets/capturas/0308 - Planificacion_de_servicios (datos).png" alt="0308 - Planificacion_de_servicios (datos).png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana de planificación de servicios</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Planificación de servicios es la mesa de trabajo para preparar los servicios de uno o varios días antes de su ejecución: normalmente los que se acaban de generar desde las programaciones, aunque también muestra servicios normales, urgentes y preventivos. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Seleccionar los servicios con muchos filtros (fechas, lote, zona, ruta, vehículo, conductor, tipo de servicio, días de la semana, estado…) y guardar esas selecciones.</li>
+                    <li>Asignar vehículo, conductor y ayudante directamente en la lista, servicio a servicio o de forma masiva.</li>
+                    <li>Asignar el vehículo según la ficha de programación o según el que hizo el servicio los días anteriores.</li>
+                    <li>Agrupar servicios en viajes y enviar la ruta automática (GamRuta).</li>
+                    <li>Adjudicar, finalizar o anular en bloque los servicios de la lista, y deshacer finalizaciones o anulaciones.</li>
+                    <li>Avisar por SMS a pacientes y dotaciones y enviar la ruta del día por correo a cada conductor.</li>
+                    <li>Ver los servicios en el mapa y en mapas de calor.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan los responsables de programación y los coordinadores, normalmente después de -Genera Servicios Programados y Colectivos- y antes de que empiece el turno.</li>
+                    <li>También sirve para cerrar en bloque los servicios de días pasados (finalizarlos) o para corregir masivamente vehículos y dotaciones.</li>
+                    <li>Lo que se hace aquí se ve después en -Adjudicación de servicios-, donde se sigue el servicio en tiempo real.</li>
+                </ul>
+
+                <h2>Antes de crear / Relaciones con otras ventanas</h2>
+
+                <p>Datos que esta ventana utiliza (deben existir antes):</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Genera Servicios Programados y Colectivos-</td>
+                            <td>Crea los servicios programados y colectivos que se planifican aquí.</td>
+                        </tr>
+                        <tr>
+                            <td>-Ficha Programados-</td>
+                            <td>Aporta el vehículo de cada día (Asigna vhi según PRG) y se puede abrir desde la lista.</td>
+                        </tr>
+                        <tr>
+                            <td>-Rutas- / -Asignación Vehículo a Rutas-</td>
+                            <td>Al escribir una ruta en un servicio, GAM pone el vehículo de esa ruta.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículos</td>
+                            <td>Al escribir un vehículo, GAM pone su conductor y su ayudante habituales.</td>
+                        </tr>
+                        <tr>
+                            <td>Personal</td>
+                            <td>Conductores y ayudantes de la dotación.</td>
+                        </tr>
+                        <tr>
+                            <td>-Lotes Mutuas-</td>
+                            <td>Filtro por lote y por lotes de la Administración.</td>
+                        </tr>
+                        <tr>
+                            <td>Zonas, Turnos, Motivos de traslado, Extra1/Extra2</td>
+                            <td>Filtros de selección.</td>
+                        </tr>
+                        <tr>
+                            <td>-Valores Defecto Usuario-</td>
+                            <td>Propone la zona de servicio del usuario al abrir la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas que se abren desde aquí:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Mantenimiento de Servicios-</td>
+                            <td>Doble clic sobre el origen o el destino del servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Programados</td>
+                            <td>-Pacientes-</td>
+                            <td>Doble clic sobre el paciente.</td>
+                        </tr>
+                        <tr>
+                            <td>Programados</td>
+                            <td>-Ficha Programados-</td>
+                            <td>Menú contextual → Ficha programación.</td>
+                        </tr>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Adjudicación de servicios-</td>
+                            <td>Sigue los servicios adjudicados desde aquí.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La ventana tiene tres partes: la lista de servicios (arriba), la zona de selección (abajo a la izquierda) y los botones de acción (abajo a la derecha).</p>
+
+                <h3>Zona de selección</h3>
+
+                <figure>
+                    <img src="assets/capturas/0308 - Planificacion_de_servicios (1).png" alt="0308 - Planificacion_de_servicios (1).png" class="screenshot">
+                    <figcaption>Figura 2 - Filtros de la planificación</figcaption>
+                </figure>
+
+                <p>Datos del servicio</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Filtro</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Desde y hasta. Por defecto, de hoy a mañana.</td>
+                        </tr>
+                        <tr>
+                            <td>Lote/Mútua</td>
+                            <td>Lote/mutua del servicio. A su lado, un desplegable para el tipo de trayecto (Domicilio-Hospital, Hospital-Domicilio, Hospital-Hospital, Domicilio-Domicilio) y otro para Facturado / No facturado.</td>
+                        </tr>
+                        <tr>
+                            <td>Dirección origen / Dirección destino</td>
+                            <td>Código de 3 caracteres de la dirección estándar (hospital o centro).</td>
+                        </tr>
+                        <tr>
+                            <td>C.P. Origen/Destino</td>
+                            <td>Código postal de 5 caracteres del origen y del destino.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo asignado.</td>
+                        </tr>
+                        <tr>
+                            <td>Ape/Nom</td>
+                            <td>Apellidos y nombre del paciente.</td>
+                        </tr>
+                        <tr>
+                            <td>Conduc</td>
+                            <td>Conductor asignado.</td>
+                        </tr>
+                        <tr>
+                            <td>Zona serv.</td>
+                            <td>Zona de servicio. Se propone la de sus valores por defecto.</td>
+                        </tr>
+                        <tr>
+                            <td>Zona pob. origen</td>
+                            <td>Zona de la población de origen.</td>
+                        </tr>
+                        <tr>
+                            <td>Zon GamRuta</td>
+                            <td>Zona de GamRuta.</td>
+                        </tr>
+                        <tr>
+                            <td>R.Sanitaria / UPs</td>
+                            <td>Región sanitaria y unidades productivas. Puede escribir varias separadas por comas.</td>
+                        </tr>
+                        <tr>
+                            <td>Programación</td>
+                            <td>Código de la ficha de programación.</td>
+                        </tr>
+                        <tr>
+                            <td>M.Traslado</td>
+                            <td>Motivo de traslado.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa</td>
+                            <td>Empresa desde y hasta. Se propone la suya.</td>
+                        </tr>
+                        <tr>
+                            <td>Extra1 / Extra2</td>
+                            <td>Campos personalizables de la empresa.</td>
+                        </tr>
+                        <tr>
+                            <td>Ruta / Turno</td>
+                            <td>Ruta y turno del servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Viatges</td>
+                            <td>Número de viaje.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Tipo, días y estado</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Filtro</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Normal / Programado / Colectivo / Urgente / Preventivo</td>
+                            <td>Tipos de servicio que se muestran. Por defecto: Normal, Programado y Colectivo.</td>
+                        </tr>
+                        <tr>
+                            <td>Lunes … Domingo</td>
+                            <td>Casillas de los días de la semana. Por defecto, todas marcadas.</td>
+                        </tr>
+                        <tr>
+                            <td>Pen / Adj / Fin / Anu</td>
+                            <td>Estado de los servicios: pendientes, adjudicados, finalizados o anulados. El estado elegido también decide qué acciones se pueden ejecutar (ver "Ejecutar acciones en bloque").</td>
+                        </tr>
+                        <tr>
+                            <td>Anades / Tornades</td>
+                            <td>Idas y vueltas. Por defecto, ambas.</td>
+                        </tr>
+                        <tr>
+                            <td>Solo pendiente</td>
+                            <td>Marcada por defecto. Solo muestra los servicios pendientes que aún no se han enviado a la tablet.</td>
+                        </tr>
+                        <tr>
+                            <td>Pendientes de cerrar</td>
+                            <td>Solo muestra los servicios pendientes de cerrar.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Selectores de tres estados</p>
+
+                <p>Administración (lotes de la Administración), Vehículo informado, Generados automáticamente, Georeferencia Errónea/Poco exacta, Paciente avisado, Revisado, Origen DOMICILIO y Destino DOMICILIO.</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Estas casillas tienen tres estados. Con el texto en gris (por defecto) no filtran. Con clic derecho sobre el texto pasa a negrita: sin marcar muestra solo lo contrario al literal y marcada muestra solo lo literal. Por ejemplo, Vehículo informado en negrita y marcada muestra solo los servicios con vehículo.</p>
                 </div>
-                        <!-- GAM:FIN:prog-308-planificacion-de-servicios -->
+
+                <p>La casilla Revisado toma el nombre que su empresa haya dado a la primera situación de los servicios. Si su empresa no la ha definido, no aparece.</p>
+
+                <p>Búsqueda rápida: encima de la lista hay campos de búsqueda (#Apellidos, #Nombre, #Dirección_ORIGEN, #Población_ORIGEN, #Dirección_DESTINO, #Población_DESTINO, #Referencia y zona). Haga clic en uno, escriba el texto y pulse Selección (F7).</p>
+
+                <h3>Lista de servicios</h3>
+
+                <figure>
+                    <img src="assets/capturas/0308 - Planificacion_de_servicios (2) (datos).png" alt="0308 - Planificacion_de_servicios (2) (datos).png" class="screenshot">
+                    <figcaption>Figura 3 - Lista de servicios planificados</figcaption>
+                </figure>
+
+                <p>Cada línea es un servicio (ida o vuelta). Entre otras columnas muestra: paciente, fecha y hora de inicio, origen, destino, vehículo, conductor, ayudante, empresa, referencia, bloque, motivo, auxiliares, tipo de traslado, hora en el centro, prioridad, UP, ruta, revisado, observaciones, médico, DUE, fecha final, marca, viaje, zona, hora de preparado, teléfono, lote, tipo de vehículo, hora de cita y Extra1.</p>
+
+                <p>Se pueden modificar directamente en la lista:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Comportamiento</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha de inicio del servicio</td>
+                            <td>Se puede cambiar la hora. Si queda posterior a la hora en el centro, GAM avisa "Fecha inicio mayor a la de la centre" y deja el valor anterior.</td>
+                        </tr>
+                        <tr>
+                            <td>Hora en el centro</td>
+                            <td>Misma validación que la fecha de inicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Al escribir el vehículo, GAM pone su conductor y su ayudante habituales (o los actuales, según la configuración). Si lo borra, también se borran el conductor y el ayudante. Solo se aplica a servicios pendientes.</td>
+                        </tr>
+                        <tr>
+                            <td>Conductor / Ayudante</td>
+                            <td>Dotación del servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Ruta</td>
+                            <td>Al escribir la ruta, GAM pone el vehículo de esa ruta. Si la ruta no existe avisa "Esta ruta no existe"; si no tiene vehículo, "Ruta sin vehículo".</td>
+                        </tr>
+                        <tr>
+                            <td>Marca</td>
+                            <td>Casilla para marcar servicios y aplicarles las acciones masivas (vehículo desde el primero marcado, viajes).</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Los cambios se graban en el servicio al salir de la celda y quedan registrados en el historial de modificaciones.</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Los servicios preventivos se ven en cursiva y subrayados. Los colores e iconos de la lista son los mismos que en -Adjudicación de servicios-; para ver la leyenda, use el menú contextual → Ayuda sobre colores de la pantalla y pulse Selección (F7) para volver a la lista.</p>
+                </div>
+
+                <p>Con clic sobre el título de una columna se ordena la lista por esa columna.</p>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Ejecutar acciones en bloque</h3>
+
+                <p>A la derecha, en Opción, se eligen las acciones que hará el botón Ejecutar (F8) sobre los servicios de la lista:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Opción</th>
+                            <th>Qué hace</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Activar Pandora</td>
+                            <td>Activa los servicios de lotes integrados con Pandora.</td>
+                        </tr>
+                        <tr>
+                            <td>Adjudicar</td>
+                            <td>Adjudica cada servicio a su vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Finalitzar servei</td>
+                            <td>Finaliza los servicios.</td>
+                        </tr>
+                        <tr>
+                            <td>Anular servicios</td>
+                            <td>Anula los servicios. GAM pide el motivo de anulación. Al marcarla se desmarcan las otras opciones.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Las opciones disponibles dependen del estado seleccionado: con Pen se puede adjudicar, activar Pandora y finalizar; con Adj solo finalizar; con Fin no hay acciones.</p>
+
+                <p>Al pulsar Ejecutar, GAM pregunta "Va a actualizar estos servicios. ¿Seguro?". Para adjudicar o finalizar, el servicio necesita vehículo y conductor; los que no los tienen se saltan. Si algún servicio no se puede procesar, GAM avisa con el número de servicio o el vehículo:</p>
+
+                <ul>
+                    <li>"Vehículo erróneo".</li>
+                    <li>"No hay dotación en el vehículo".</li>
+                    <li>"El estado del servicio ha de ser pendiente" / "El subestado del servicio ha de ser pendiente".</li>
+                    <li>"El estado del servicio ha de ser diferente anulado" (al finalizar).</li>
+                </ul>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Ejecutar actúa sobre TODOS los servicios que hay en la lista, no solo sobre los marcados. Antes de ejecutar, filtre bien la selección y revise la lista.</p>
+                </div>
+
+                <h3>Deshacer finalizaciones o anulaciones</h3>
+
+                <p>Con el estado Fin o Anu seleccionado, clic derecho sobre Ejecutar: GAM pregunta y, si acepta, devuelve todos los servicios de la lista a pendientes (Des-Finalizar o Des-Anular), quitando la adjudicación, la anulación y la finalización.</p>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Esta acción también se aplica a todos los servicios de la lista. Compruebe la selección antes de aceptar.</p>
+                </div>
+
+                <h3>Asignar vehículos</h3>
+
+                <ul>
+                    <li>Escribiendo en la lista: vehículo o ruta, servicio a servicio.</li>
+                    <li>Desde el primero marcado (F3): marque varios servicios; el vehículo, el conductor y el ayudante del primero marcado se copian a los demás.</li>
+                    <li>Asigna vhi según PRG: a los servicios sin vehículo les pone el vehículo que indica su ficha de programación para ese día de la semana (ida o vuelta), con su dotación habitual. Al acabar avisa "El proceso ha terminado".</li>
+                    <li>Vhi según ayer: a los servicios de programación sin vehículo les pone el vehículo del último servicio anterior de la misma programación (ida o vuelta). Con clic derecho lo hace por el código externo del servicio (servicios de la Administración). Al terminar, la ventana se cierra.</li>
+                    <li>Asigna dotación: abre una ventana para asignar la dotación a los servicios de la lista.</li>
+                </ul>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Si un servicio está marcado como revisado (primera situación), GAM no deja cambiarle el vehículo y avisa "Servicio bloqueado por SITUACIÓN -1-".</p>
+                </div>
+
+                <h3>Marcar como revisados</h3>
+
+                <p>El botón junto a la casilla Revisado marca todos los servicios de la lista como revisados y, al pulsarlo otra vez, los desmarca. Solo aparece si su empresa ha definido esa situación.</p>
+
+                <h3>Viajes</h3>
+
+                <ul>
+                    <li>Clic en el botón Viajes: da un mismo número de viaje a los servicios marcados, para que vayan juntos.</li>
+                    <li>Clic derecho: GAM agrupa automáticamente en viajes los servicios con el mismo vehículo, el mismo destino y la misma hora de llegada (idas) o el mismo origen y la misma hora de inicio (vueltas).</li>
+                    <li>Adjudicar primer viaje: adjudica, en cada vehículo, su primer servicio y los servicios que empiezan antes de la hora prevista de final del anterior servicio adjudicado.</li>
+                </ul>
+
+                <h3>Ruta automática (GamRuta)</h3>
+
+                <p>El botón Ruta automática abre el envío de la ruta automática de estos servicios. Con clic derecho abre el resultado del envío.</p>
+
+                <h3>Avisos a pacientes y dotaciones</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Botón</th>
+                            <th>Qué envía</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Envío SMS paciente</td>
+                            <td>Un SMS a cada paciente de la lista con el día, la hora y la dirección para la que debe estar preparado. No incluye los servicios con hora 23:59.</td>
+                        </tr>
+                        <tr>
+                            <td>Envío SMS dotación</td>
+                            <td>Un SMS al conductor y al ayudante de cada vehículo con su primer servicio (hora y dirección).</td>
+                        </tr>
+                        <tr>
+                            <td>Envío email dotación</td>
+                            <td>Un correo a cada conductor con la ruta que hará ese día.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Antes del envío se abre la ventana de SMS para revisarlo.</p>
+
+                <h3>Filtros guardados</h3>
+
+                <ul>
+                    <li>Filtro 1 a Filtro 4: selecciones predefinidas para su usuario. Al pasar el ratón se ve su descripción. Un clic aplica el filtro (el botón queda en gris) y otro clic lo quita.</li>
+                    <li>Filtro1 a Filtro6: guardan su propia selección. Clic derecho: guarda en ese botón los filtros actuales ("Filtro guardado!"). Clic: los recupera y ejecuta la selección.</li>
+                    <li>… (arriba de los botones): limpia los filtros.</li>
+                </ul>
+
+                <h3>Mapas</h3>
+
+                <ul>
+                    <li>Mapa (GamFleet): clic, muestra en el mapa las rutas de los servicios con vehículo (si no hay ninguno, avisa "Solo muestra servcios con vehículo"); clic derecho, muestra las direcciones de todos los servicios; clic central, marca los servicios para recalcular su posicionamiento y kilómetros, tras preguntar "Va a recalcular el posicionamiento de estos servicios. ¿Seguro?".</li>
+                    <li>Zonas de calor: clic, origen; clic derecho, destino; clic central, origen y destino.</li>
+                </ul>
+
+                <h3>Menú contextual de un servicio</h3>
+
+                <p>Clic derecho sobre una línea de la lista:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Opción</th>
+                            <th>Para qué sirve</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Ficha programación</td>
+                            <td>Abre la programación del servicio en -Ficha Programados-.</td>
+                        </tr>
+                        <tr>
+                            <td>Anular el servicio</td>
+                            <td>Anula el servicio y, si GAM lo pregunta, también su vuelta.</td>
+                        </tr>
+                        <tr>
+                            <td>Abrir vuelta / ida</td>
+                            <td>Abre en -Mantenimiento de Servicios- el servicio relacionado.</td>
+                        </tr>
+                        <tr>
+                            <td>Enviar SMS/Whatsapp</td>
+                            <td>Envía un mensaje al teléfono del servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Paciente avisado / Volver avisar al paciente / No avisar al paciente</td>
+                            <td>Marca el estado del aviso al paciente en la ida y, si la tiene, en la vuelta. Queda registrado en el historial del servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Genera servicio 'Va ayudar'</td>
+                            <td>Crea un servicio de apoyo a partir de este.</td>
+                        </tr>
+                        <tr>
+                            <td>Marcar el servicio para re-calcular posiciones</td>
+                            <td>Marca la ida y la vuelta para que se recalcule su posición.</td>
+                        </tr>
+                        <tr>
+                            <td>Marcar servicio que sea obligado este vehículo</td>
+                            <td>Activa o desactiva que el servicio deba hacerlo obligatoriamente su vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Ayuda sobre colores de la pantalla</td>
+                            <td>Oculta la lista para ver la leyenda de colores.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los filtros. Clic derecho: abre de nuevo la ventana con los filtros limpios.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_resumen_programacion.png" alt="icon_resumen_programacion.png" class="icon-inline"></td>
+                            <td>Resumen programación</td>
+                            <td>Muestra el resumen de la programación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_viajes.png" alt="icon_viajes.png" class="icon-inline"></td>
+                            <td>Viajes</td>
+                            <td>Clic: viaje común para los marcados. Clic derecho: viajes automáticos.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_asignar_vehiculo_masivo.png" alt="icon_asignar_vehiculo_masivo.png" class="icon-inline"></td>
+                            <td>Asignar vehículo y dotación</td>
+                            <td>F3. Copia vehículo y dotación del primer servicio marcado a los demás marcados.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_Gam_fleet.png" alt="icon_Gam_fleet.png" class="icon-inline"></td>
+                            <td>Mapa</td>
+                            <td>Clic: rutas. Clic derecho: direcciones. Clic central: recalcula posicionamiento y km.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_mapa_calor.png" alt="icon_mapa_calor.png" class="icon-inline"></td>
+                            <td>Zonas de calor</td>
+                            <td>Clic: origen. Clic derecho: destino. Clic central: origen-destino.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_ejecutar.png" alt="icon_ejecutar.png" class="icon-inline"></td>
+                            <td>Ejecutar proceso</td>
+                            <td>F8. Aplica las opciones marcadas. Clic derecho: Des-Finaliza o Des-Anula.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_marcar.png" alt="icon_marcar.png" class="icon-inline"></td>
+                            <td>Revisado</td>
+                            <td>Marca o desmarca como revisados todos los servicios de la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_importar_excel.png" alt="Icon_importar_excel.png" class="icon-inline"></td>
+                            <td>Importación Excel</td>
+                            <td>Solo disponible en algunas empresas.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Planificar el día siguiente</p>
+                <ul>
+                    <li>Genere los servicios en -Genera Servicios Programados y Colectivos-.</li>
+                    <li>Abra Planificación de servicios, ponga la fecha de mañana, estado Pen y los filtros que necesite (zona, lote, ruta…). Pulse Selección (F7).</li>
+                    <li>Pulse Asigna vhi según PRG para completar los vehículos que faltan según las programaciones.</li>
+                    <li>Revise la lista y corrija vehículos, conductores, ayudantes u horas directamente en las celdas.</li>
+                    <li>Si trabaja con viajes, agrúpelos (botón Viajes) o envíe la ruta automática.</li>
+                    <li>Si lo desea, marque los servicios como revisados para protegerlos.</li>
+                    <li>Avise a pacientes y dotaciones con los botones de SMS o correo.</li>
+                    <li>Para adjudicar en bloque, deje marcada Adjudicar en Opción, compruebe la lista y pulse Ejecutar (F8).</li>
+                </ul>
+
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Finalizar en bloque los servicios de un día pasado</p>
+                <ul>
+                    <li>Ponga las fechas del día, estado Adj y pulse Selección (F7).</li>
+                    <li>Revise que en la lista solo están los servicios que quiere finalizar.</li>
+                    <li>Marque Finalitzar servei en Opción y pulse Ejecutar (F8). Confirme el aviso.</li>
+                </ul>
+
+                </div>
+
+                <h2>Acciones habituales</h2>
+
+                <ul>
+                    <li>Buscar un paciente: escriba en #Apellidos o en Ape/Nom y pulse F7.</li>
+                    <li>Abrir un servicio: doble clic sobre el origen o el destino.</li>
+                    <li>Abrir la ficha del paciente: doble clic sobre el paciente.</li>
+                    <li>Cambiar el vehículo de varios servicios: márquelos, ponga el vehículo en el primero y pulse F3.</li>
+                    <li>Guardar una selección habitual: clic derecho sobre uno de los botones Filtro1 a Filtro6.</li>
+                </ul>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se generan servicios desde las programaciones: se hace en -Genera Servicios Programados y Colectivos-.</li>
+                    <li>No se modifican a fondo los datos de un servicio: se hace en -Mantenimiento de Servicios-.</li>
+                    <li>No se sigue el servicio en tiempo real: se hace en -Adjudicación de servicios-.</li>
+                    <li>No se cambia la programación del paciente: se hace en -Ficha Programados-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Ejecutar (F8) y su clic derecho actúan sobre toda la lista, no sobre los servicios marcados.</li>
+                    <li>Los cambios hechos en las celdas se graban al momento.</li>
+                    <li>Si vuelve a generar un día, los servicios pendientes se recrean: planifique después de generar.</li>
+                    <li>Para adjudicar o finalizar, el servicio debe tener vehículo y conductor.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Para adjudicar, finalizar, anular o deshacer finalizaciones y anulaciones, su usuario necesita los permisos correspondientes. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Casos de uso comunes</h2>
+
+                <h3>Preparar las rutas de diálisis de mañana</h3>
+
+                <p>Tras generar el día, el coordinador filtra por fecha de mañana, estado Pen y motivo de traslado de diálisis. Pulsa Asigna vhi según PRG, corrige dos vehículos a mano, agrupa los viajes con clic derecho en Viajes y envía el SMS a las dotaciones con su primer servicio.</p>
+
+                <h3>Cerrar los servicios de ayer</h3>
+
+                <p>El responsable selecciona la fecha de ayer y el estado Adj, comprueba la lista, marca Finalitzar servei y ejecuta. Los servicios pasan a finalizados.</p>
+
+                <h3>Finalizado por error</h3>
+
+                <p>Se han finalizado servicios que no correspondían. Se seleccionan con estado Fin, se ajusta la selección para que solo salgan esos servicios y, con clic derecho en Ejecutar, vuelven a pendientes.</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>No veo los servicios que acabo de generar.</p>
+
+                <p>Compruebe la fecha, el estado (Pen), los tipos de servicio marcados y la casilla Solo pendiente, que oculta los ya enviados a la tablet.</p>
+
+                <p>He ejecutado Adjudicar y algunos servicios siguen pendientes.</p>
+
+                <p>Los servicios sin vehículo o sin conductor no se procesan. Revise también los avisos que haya mostrado GAM.</p>
+
+                <p>No puedo cambiar el vehículo de un servicio.</p>
+
+                <p>Si GAM avisa "Servicio bloqueado por SITUACIÓN -1-", el servicio está marcado como revisado. Desmárquelo primero.</p>
+
+                <p>¿Puedo recuperar servicios anulados?</p>
+
+                <p>Sí: selecciónelos con el estado Anu y haga clic derecho en Ejecutar para devolverlos a pendientes.</p>
+
+                <p>¿Por qué algunos servicios aparecen en cursiva?</p>
+
+                <p>Son servicios preventivos.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Genera Servicios Programados y Colectivos- · -Ficha Programados- · -Rutas- · -Asignación Vehículo a Rutas- · -Adjudicación de servicios- · -Mantenimiento de Servicios- · -Pacientes- · -Valores Defecto Usuario-</p>
+            <!-- GAM:FIN:prog-308-planificacion-de-servicios -->
             </section>
 
 <section class="content-section" id="content-prog-310-servicios-preventivos">
             <!-- GAM:INICIO:prog-310-servicios-preventivos -->
-                <h1>Servicios preventivos</h1>
-                <div class="construction">
-                    <h3>🔲 Servicios preventivos <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>PROGRAMADOS</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Servicios preventivos</h1>
+
+                <figure>
+                    <img src="assets/capturas/0310 - Servicios_preventivos.png" alt="0310 - Servicios_preventivos.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana de servicios preventivos</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Da de alta y mantiene los servicios preventivos, con su lugar del evento, su inicio y su fin, y sus importes por horas y por recursos (médico, DUE, ayudante…). Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Dar de alta el servicio preventivo con su paciente o contacto, su inicio y su fin, el lugar del evento y los datos de facturación.</li>
+                    <li>Indicar los recursos del servicio (médico, DUE, ayudante, oxígeno, espera, aeropuerto) y sus importes.</li>
+                    <li>Añadir hasta cinco conceptos extra con unidades e importe.</li>
+                    <li>Buscar los preventivos ya creados por fechas, paciente, descripción, población, lote/mutua o número.</li>
+                    <li>Modificar un preventivo e imprimirlo.</li>
+                </ul>
+
+                <p>El servicio preventivo se graba directamente como servicio pendiente: desde ese momento aparece en coordinación para adjudicarlo.</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>El formulario es el mismo que el de -Presupuesto para un Servicio-. Esta ventana muestra solo la parte de servicio preventivo; las funciones propias de los presupuestos (estado, precio cerrado, pasar a servicio) se explican en esa ventana.</p>
                 </div>
-                        <!-- GAM:FIN:prog-310-servicios-preventivos -->
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan el personal de administración y de coordinación que contrata y organiza servicios preventivos.</li>
+                    <li>Una vez grabado, el servicio aparece como tipo Preventivo en -Adjudicación de servicios- (destacado en azul claro) y en -Planificación de Servicios- (en cursiva y subrayado), desde donde se adjudica y se sigue.</li>
+                    <li>Después se factura como el resto de servicios.</li>
+                </ul>
+
+                <h2>Antes de crear / Relaciones con otras ventanas</h2>
+
+                <p>Datos que esta ventana utiliza (deben existir antes):</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Pacientes-</td>
+                            <td>Si el paciente o contacto ya existe, se recuperan sus datos (teléfonos, dirección, lote/mutua, movilidad, observaciones).</td>
+                        </tr>
+                        <tr>
+                            <td>-Lotes Mutuas-</td>
+                            <td>Quién paga el servicio. Es obligatorio. Al elegirlo, GAM trae su tipo de facturación, su tarifa y su procedencia.</td>
+                        </tr>
+                        <tr>
+                            <td>-Tipos Facturación-</td>
+                            <td>El tipo de facturación es obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>-Tarifas-</td>
+                            <td>Tarifa con la que se calculan los importes.</td>
+                        </tr>
+                        <tr>
+                            <td>-Extras en Servicios-</td>
+                            <td>Conceptos extra: al elegir uno, GAM trae su precio y propone 1 unidad.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipos de vehículo</td>
+                            <td>El tipo de vehículo es obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>Motivos de traslado, Procedencia de la llamada, Empresas, Vehículos</td>
+                            <td>Completan el servicio. La empresa que genera es obligatoria.</td>
+                        </tr>
+                        <tr>
+                            <td>Direcciones estándar y Poblaciones</td>
+                            <td>Completan el inicio y el lugar del evento.</td>
+                        </tr>
+                        <tr>
+                            <td>-Valores Defecto Usuario-</td>
+                            <td>Propone tipo de vehículo, tipo de facturación, lote, empresa, provincia y población al crear el servicio.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas que usan el servicio creado aquí:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Adjudicación de servicios-</td>
+                            <td>Adjudica, sigue y finaliza el preventivo.</td>
+                        </tr>
+                        <tr>
+                            <td>Programados</td>
+                            <td>-Planificación de Servicios-</td>
+                            <td>Lo muestra con el filtro de tipo Preventivo.</td>
+                        </tr>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Mantenimiento de Servicios-</td>
+                            <td>Corrige o completa el servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>-Generación Facturas de Clientes-</td>
+                            <td>Factura el servicio.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La ventana tiene a la izquierda la ficha del servicio y a la derecha, arriba, los filtros de búsqueda y la lista de servicios encontrados.</p>
+
+                <h3>Búsqueda y lista</h3>
+
+                <figure>
+                    <img src="assets/capturas/0310 - Servicios_preventivos (1).png" alt="0310 - Servicios_preventivos (1).png" class="screenshot">
+                    <figcaption>Figura 2 - Filtros y lista de servicios</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Filtro</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fechas</td>
+                            <td>Desde y hasta. Por defecto, de hace 30 días a dentro de 30 días.</td>
+                        </tr>
+                        <tr>
+                            <td>Apellidos / Nom</td>
+                            <td>Del paciente o contacto.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción servicio</td>
+                            <td>Texto de la descripción.</td>
+                        </tr>
+                        <tr>
+                            <td>Población</td>
+                            <td>Población del servicio. Con clic derecho se vacía.</td>
+                        </tr>
+                        <tr>
+                            <td>Lote/Mútua</td>
+                            <td>Cliente del servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Núm.Servicio</td>
+                            <td>Número del servicio.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7). La lista muestra F.Recepción, F.Inicio servicio, Paciente, Descripción, Origen, Destino y Total. Con clic en el título de una columna se ordena por ella. Al elegir una línea, sus datos se cargan en la ficha.</p>
+
+                <h3>Paciente y fechas</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Núm.Servicio</td>
+                            <td>Número del servicio. GAM lo asigna al grabar, con el contador de servicios.</td>
+                        </tr>
+                        <tr>
+                            <td>Apellidos / Nombre</td>
+                            <td>Paciente o contacto. Si escribe apellidos y nombre y existe un único paciente, GAM carga sus datos; si no, abre la lista de pacientes para elegir. Doble clic: abre -Pacientes-.</td>
+                        </tr>
+                        <tr>
+                            <td>Código paciente</td>
+                            <td>Código de 8 dígitos (GAM completa con ceros). Si existe, carga sus datos. Doble clic: abre -Pacientes-.</td>
+                        </tr>
+                        <tr>
+                            <td>Teléfono</td>
+                            <td>Teléfono de contacto.</td>
+                        </tr>
+                        <tr>
+                            <td>Inicio servicio</td>
+                            <td>Fecha y hora de inicio. Obligatorio. Al crear, se propone la fecha y hora actuales.</td>
+                        </tr>
+                        <tr>
+                            <td>Fin servicio</td>
+                            <td>Fecha y hora de fin. Al crear, se propone la fecha y hora actuales.</td>
+                        </tr>
+                        <tr>
+                            <td>La fecha final no se actualiza con GamDroid</td>
+                            <td>Marcada, la fecha final no se modifica desde el terminal de la dotación.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción servicio</td>
+                            <td>Texto libre de hasta 50 caracteres para identificar el servicio.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Inicio y lugar del evento</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Inici/Esdeveniment</td>
+                            <td>Dirección de inicio. Puede escribir el código de 3 caracteres de una dirección estándar para que GAM complete la dirección, la población y la provincia.</td>
+                        </tr>
+                        <tr>
+                            <td>Final/Lugar evento</td>
+                            <td>Dirección del lugar del evento, con el mismo funcionamiento.</td>
+                        </tr>
+                        <tr>
+                            <td>Población/CP / Provincia</td>
+                            <td>De cada dirección.</td>
+                        </tr>
+                        <tr>
+                            <td>Coordenadas</td>
+                            <td>Posición de cada dirección.</td>
+                        </tr>
+                        <tr>
+                            <td>Botón de mapa</td>
+                            <td>Clic: muestra la dirección en Google Maps. Clic derecho: georreferencia la dirección.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Facturación y asignación</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Lot/Mutua</td>
+                            <td>Quién paga. Obligatorio. Trae el tipo de facturación, la tarifa y la procedencia.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipus vehicle</td>
+                            <td>Tipo de vehículo. Obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>Tarifa</td>
+                            <td>Tarifa del servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>Tipo de facturación. Obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>Motivo traslado</td>
+                            <td>Motivo del servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Proc.Trucada</td>
+                            <td>Procedencia de la llamada.</td>
+                        </tr>
+                        <tr>
+                            <td>Emp.Genera</td>
+                            <td>Empresa que genera el servicio. Obligatoria.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehicle</td>
+                            <td>Vehículo, si ya se conoce.</td>
+                        </tr>
+                        <tr>
+                            <td>Referencia</td>
+                            <td>Referencia del cliente.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Recursos e importes</h3>
+
+                <figure>
+                    <img src="assets/capturas/0310 - Servicios_preventivos (2).png" alt="0310 - Servicios_preventivos (2).png" class="screenshot">
+                    <figcaption>Figura 3 - Recursos e importes del servicio</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Espera / Médico / DUE / Ayudante / Oxígeno / Aeropuerto</td>
+                            <td>Casillas para indicar los recursos o circunstancias del servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Salida, Espera, Noche, Festivo, Médico, DUE, Urbano, Oxígeno, Aeropuerto, Ayudante</td>
+                            <td>Importe de cada concepto.</td>
+                        </tr>
+                        <tr>
+                            <td>Extra -1- a -5-</td>
+                            <td>Hasta cinco conceptos extra: código, unidades e importe. Al elegir el concepto, GAM trae su precio y pone 1 unidad si estaba a 0.</td>
+                        </tr>
+                        <tr>
+                            <td>Minutos servicio</td>
+                            <td>Duración del servicio en minutos.</td>
+                        </tr>
+                        <tr>
+                            <td>Horas espera</td>
+                            <td>Horas de espera.</td>
+                        </tr>
+                        <tr>
+                            <td>Precio hora</td>
+                            <td>Importe por hora.</td>
+                        </tr>
+                        <tr>
+                            <td>Km Man</td>
+                            <td>Kilómetros indicados a mano.</td>
+                        </tr>
+                        <tr>
+                            <td>Total</td>
+                            <td>Importe total del servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Observaciones servicio / Observaciones internas</td>
+                            <td>Texto libre.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Las unidades de los extras y los importes de horas de espera, oxígeno, aeropuerto y ayudante solo aparecen si su empresa tiene activada la facturación.</p>
+                </div>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Valores al crear un servicio</h3>
+
+                <p>Al pulsar Registro nuevo (F2), GAM propone la fecha y hora actuales en Inicio y Fin, la empresa del usuario y, de -Valores Defecto Usuario-, el tipo de vehículo, el tipo de facturación, el lote y la provincia y población de las dos direcciones. El cursor se sitúa en Apellidos.</p>
+
+                <h3>Datos que se traen del paciente</h3>
+
+                <p>Al identificar al paciente, GAM trae sus teléfonos, CIP, dirección (como inicio), lote/mutua, observaciones, zona y, según la configuración de la empresa, su movilidad (silla, rampa, oxígeno, acompañante…).</p>
+
+                <h3>Cálculo del servicio</h3>
+
+                <p>Al grabar, GAM calcula el servicio. Con clic derecho sobre Grabar se graba sin recalcular, para conservar los importes escritos a mano.</p>
+
+                <h3>Agrupar servicios</h3>
+
+                <p>El botón Agrupar une los servicios de la lista sobre el primero para poder imprimir uno solo. Antes comprueba que:</p>
+
+                <ul>
+                    <li>Todos son del mismo lote/mutua. Si no, avisa "Hay mas de un lote/cliente".</li>
+                    <li>Ninguno está ya agrupado. Si no, avisa "Hay presupuesto con número de agrupación".</li>
+                </ul>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Agrupar actúa sobre todos los servicios que aparecen en la lista. Filtre antes la selección para que solo salgan los que quiere agrupar.</p>
+                </div>
+
+                <h3>Copiar a otras fechas</h3>
+
+                <p>El botón Copiar tiene como ayuda emergente «Copia el servicio recien creado tantas veces como fechas indicadas».</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Abre una ficha en blanco con los valores por defecto.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Graba y calcula el servicio. Clic derecho: graba sin recalcular.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Busca con los filtros. Clic derecho: limpia el número de servicio y busca.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime el servicio.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_agrupar.png" alt="icon_agrupar.png" class="icon-inline"></td>
+                            <td>Agrupar</td>
+                            <td>Agrupa los servicios de la lista sobre el primero.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_copiar-visita.png" alt="icon_copiar-visita.png" class="icon-inline"></td>
+                            <td>Copiar</td>
+                            <td>Copia el servicio recién creado en las fechas indicadas.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12 / Esc. Clic derecho: recalcula.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Dar de alta un servicio preventivo</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2).</li>
+                    <li>Escriba apellidos y nombre del paciente o contacto. Si existe, GAM carga sus datos.</li>
+                    <li>Revise Inicio servicio y Fin servicio y escriba la Descripción servicio.</li>
+                    <li>Complete la dirección de inicio y el lugar del evento.</li>
+                    <li>Indique Lot/Mutua, Tipus vehicle, Facturación y Emp.Genera, que son obligatorios.</li>
+                    <li>Marque los recursos (médico, DUE, ayudante…) y revise los importes, los extras y el total.</li>
+                    <li>Pulse Grabar (F5). GAM asigna el número de servicio y lo deja pendiente para coordinación.</li>
+                </ul>
+
+                </div>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Para grabar son obligatorios Inicio servicio (fecha y hora), Lot/Mutua, Tipus vehicle, Facturación y Emp.Genera. Si falta alguno, GAM muestra "Faltan datos por rellenar", sitúa el cursor en el campo que falta y no graba.</p>
+                </div>
+
+                <h2>Acciones habituales</h2>
+
+                <ul>
+                    <li>Buscar un preventivo: ajuste las fechas y los filtros y pulse F7.</li>
+                    <li>Modificar: selecciónelo en la lista, cambie los datos y pulse F5.</li>
+                    <li>Imprimir: selecciónelo y pulse F11.</li>
+                    <li>Abrir la ficha del paciente: doble clic sobre el nombre o el código.</li>
+                </ul>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se adjudica ni se sigue el servicio: se hace en -Adjudicación de servicios-.</li>
+                    <li>No se crean presupuestos: se hace en -Presupuesto para un Servicio-.</li>
+                    <li>No se definen tarifas, extras ni lotes: tienen sus propias ventanas.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>El servicio preventivo nace como servicio pendiente: aparece en coordinación en cuanto se graba.</li>
+                    <li>Si modifica un servicio sin tener permiso, GAM avisa "No tiene permiso para modificar" y descarta los cambios.</li>
+                    <li>Revise los importes antes de grabar con clic derecho: así no se recalculan.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Para modificar servicios desde esta ventana su usuario necesita permiso de edición. Si no lo tiene, GAM avisa "No tiene permiso para modificar". Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Casos de uso comunes</h2>
+
+                <h3>Cobertura de un evento</h3>
+
+                <p>Se crea el preventivo con el contacto, el inicio y el fin, la descripción, el lugar del evento, el lote/mutua y los recursos que necesita (por ejemplo, DUE), y se graba. El servicio queda pendiente y aparece en -Adjudicación de servicios-.</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿El preventivo aparece en coordinación?</p>
+
+                <p>Sí. Se graba como servicio pendiente de tipo Preventivo y aparece en -Adjudicación de servicios- y en -Planificación de Servicios-.</p>
+
+                <p>Me sale "Faltan datos por rellenar".</p>
+
+                <p>Falta alguno de los obligatorios: Inicio servicio, Lot/Mutua, Tipus vehicle, Facturación o Emp.Genera. GAM sitúa el cursor en el campo que falta.</p>
+
+                <p>He corregido un importe a mano y al grabar ha cambiado.</p>
+
+                <p>Al grabar con F5 GAM recalcula el servicio. Grabe con clic derecho sobre Grabar para conservar sus importes.</p>
+
+                <p>¿Para qué sirve Agrupar?</p>
+
+                <p>Para unir varios servicios del mismo cliente sobre el primero y poder imprimirlos como uno solo.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Presupuesto para un Servicio- · -Adjudicación de servicios- · -Planificación de Servicios- · -Mantenimiento de Servicios- · -Pacientes- · -Lotes Mutuas- · -Tarifas- · -Extras en Servicios- · -Tipos Facturación-</p>
+            <!-- GAM:FIN:prog-310-servicios-preventivos -->
             </section>
 
 <section class="content-section" id="content-prog-311-presupuesto-para-un-servicio">
             <!-- GAM:INICIO:prog-311-presupuesto-para-un-servicio -->
-                <h1>Presupuesto para un servicio</h1>
-                <div class="construction">
-                    <h3>🔲 Presupuesto para un servicio <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>PROGRAMADOS</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Presupuesto para un servicio</h1>
+
+                <figure>
+                    <img src="assets/capturas/0311 - Presupuesto.png" alt="0311 - Presupuesto.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana de presupuestos de servicios</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Prepara y gestiona presupuestos de servicios antes de que se conviertan en un servicio real. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Dar de alta un presupuesto con el cliente, las fechas, el origen y el destino, los recursos y los importes.</li>
+                    <li>Seguir el estado de cada presupuesto: Pendiente, Enviado, Aceptado, Rechazado o Traspasado a SRV.</li>
+                    <li>Fijar un precio cerrado.</li>
+                    <li>Agrupar varios presupuestos del mismo cliente para imprimirlos como uno solo.</li>
+                    <li>Pasar el presupuesto aceptado a servicio pendiente, como servicio normal o como servicio preventivo.</li>
+                </ul>
+
+                <p>El formulario es el mismo que el de -Servicios Preventivos-: los campos, las zonas y el funcionamiento de alta, búsqueda e importes son iguales. Lo que cambia es que aquí se graba un presupuesto, no un servicio, y aparecen los campos y botones propios de los presupuestos.</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Un presupuesto no es todavía un servicio para realizar: no llega a coordinación hasta que se pasa a servicio con los botones de esta ventana.</p>
                 </div>
-                        <!-- GAM:FIN:prog-311-presupuesto-para-un-servicio -->
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan el personal comercial y de administración cuando un cliente pide precio para un traslado o un servicio especial.</li>
+                    <li>Cuando el cliente acepta, el presupuesto se pasa a servicio y continúa como cualquier otro servicio en -Adjudicación de servicios-.</li>
+                    <li>Desde -Mantenimiento de Servicios- se puede abrir el presupuesto del que procede un servicio: doble clic sobre el campo Presupuesto (o Presupuesto relacionado).</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Los datos necesarios son los mismos que en -Servicios Preventivos- (pacientes, lotes/mutuas, tipos de facturación, tarifas, extras, tipos de vehículo, direcciones y valores por defecto del usuario).</p>
+
+                <p>Ventanas que usan el presupuesto:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Mantenimiento de Servicios-</td>
+                            <td>El servicio creado desde el presupuesto guarda el número de presupuesto de origen y permite abrirlo con doble clic. Al pasarlo a servicio, GAM ofrece abrirlo en esta ventana.</td>
+                        </tr>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Adjudicación de servicios-</td>
+                            <td>Adjudica y sigue el servicio una vez pasado a servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Programados</td>
+                            <td>-Servicios Preventivos-</td>
+                            <td>Mismo formulario, para servicios preventivos.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La pantalla tiene las mismas zonas que -Servicios Preventivos-: búsqueda y lista, paciente y fechas, inicio y destino, facturación y asignación, y recursos e importes. La descripción de cada campo está en esa ventana. Aquí se detallan solo las diferencias.</p>
+
+                <h3>Número de presupuesto</h3>
+
+                <p>En la cabecera, el número aparece como N.Presupuesto. GAM lo asigna al grabar, con el mismo contador que los servicios.</p>
+
+                <h3>Estado del presupuesto</h3>
+
+                <figure>
+                    <img src="assets/capturas/0311 - Presupuesto (1).png" alt="0311 - Presupuesto (1).png" class="screenshot">
+                    <figcaption>Figura 2 - Estado, grupo y precio cerrado del presupuesto</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Estado</td>
+                            <td>Situación del presupuesto: Pendiente, Aceptado, Traspasado a SRV, Enviado o Rechazado. Al crear un presupuesto aparece Pendiente.</td>
+                        </tr>
+                        <tr>
+                            <td>Precio cerrado</td>
+                            <td>Importe pactado con el cliente para todo el presupuesto.</td>
+                        </tr>
+                        <tr>
+                            <td>Grupo presupuesto</td>
+                            <td>Número de agrupación. Lo pone GAM al agrupar (ver "Agrupar presupuestos").</td>
+                        </tr>
+                        <tr>
+                            <td>Km.Aut/Man</td>
+                            <td>Kilómetros calculados automáticamente y kilómetros indicados a mano, con el precio por kilómetro (solo lectura).</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Filtros propios</h3>
+
+                <p>Además de los filtros comunes, la búsqueda tiene:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Filtro</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Grupo presupuesto</td>
+                            <td>Muestra los presupuestos de un número de agrupación.</td>
+                        </tr>
+                        <tr>
+                            <td>Estado</td>
+                            <td>Muestra solo los presupuestos en ese estado.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>En la lista solo aparecen presupuestos, no servicios.</p>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Pasar el presupuesto a servicio</h3>
+
+                <p>En la barra superior hay dos botones para convertir el presupuesto seleccionado en un servicio:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Botón</th>
+                            <th>Resultado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Pasar a servicio (verde)</td>
+                            <td>Crea un servicio normal pendiente con los datos del presupuesto.</td>
+                        </tr>
+                        <tr>
+                            <td>Pasar a servicio preventivo (rosa)</td>
+                            <td>Crea un servicio preventivo pendiente con los datos del presupuesto.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>El servicio nuevo recibe su propio número de servicio, la fecha de recepción actual y el número del presupuesto de origen, y queda registrado en su historial como creado desde el presupuesto. El presupuesto se conserva.</p>
+
+                <p>Al terminar, GAM pregunta "Presupuesto pasado a servicio PENDIENTE. ¿Quiere verlo?". Si acepta, abre el servicio en -Mantenimiento de Servicios- para completarlo.</p>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Cada clic en un botón de pasar a servicio crea un servicio con los datos del presupuesto: púlselo una sola vez por presupuesto.</p>
+                </div>
+
+                <h3>Agrupar presupuestos</h3>
+
+                <p>Funciona como en -Servicios Preventivos-: une todos los presupuestos de la lista sobre el primero, cuyo número pasa a ser el Grupo presupuesto de todos. Así se pueden buscar juntos (filtro Grupo presupuesto) e imprimir como uno solo.</p>
+
+                <ul>
+                    <li>Si en la lista hay presupuestos de distintos lotes/mutuas, GAM avisa "Hay mas de un lote/cliente" y no agrupa.</li>
+                    <li>Si alguno ya tiene número de agrupación, avisa "Hay presupuesto con número de agrupación" y no agrupa.</li>
+                </ul>
+
+                <h2>Iconografía y acciones</h2>
+
+                <p>Los iconos de alta, grabación, selección, impresión, agrupar, copiar y salida son los mismos que en -Servicios Preventivos-. Además:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_pasar_a_servicio_verde.png" alt="icon_pasar_a_servicio_verde.png" class="icon-inline"></td>
+                            <td>Pasar a servicio</td>
+                            <td>Crea un servicio normal pendiente desde el presupuesto.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_pasar_a_servicio_preventivo_rosa.png" alt="icon_pasar_a_servicio_preventivo_rosa.png" class="icon-inline"></td>
+                            <td>Pasar a servicio preventivo</td>
+                            <td>Crea un servicio preventivo pendiente desde el presupuesto.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Hacer un presupuesto y pasarlo a servicio</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2). El estado aparece como Pendiente.</li>
+                    <li>Complete el cliente, las fechas, la descripción, el origen y el destino, y los obligatorios: Lot/Mutua, Tipus vehicle, Facturación y Emp.Genera.</li>
+                    <li>Marque los recursos y revise importes, extras y total. Si hay un precio pactado, indíquelo en Precio cerrado.</li>
+                    <li>Pulse Grabar (F5) e imprima el presupuesto (F11) para enviarlo. Cambie el estado a Enviado y grabe.</li>
+                    <li>Cuando el cliente responda, cambie el estado a Aceptado o Rechazado y grabe.</li>
+                    <li>Si se acepta, pulse Pasar a servicio (o Pasar a servicio preventivo) y abra el servicio para completarlo.</li>
+                </ul>
+
+                </div>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Para grabar son obligatorios Inicio servicio, Lot/Mutua, Tipus vehicle, Facturación y Emp.Genera. Si falta alguno, GAM muestra "Faltan datos por rellenar".</p>
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se adjudica el servicio: primero se pasa a servicio y después se adjudica en -Adjudicación de servicios-.</li>
+                    <li>No se crean servicios preventivos directamente: se hace en -Servicios Preventivos- (o pasando un presupuesto a preventivo).</li>
+                    <li>No se definen tarifas, extras ni lotes.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>El presupuesto no aparece en coordinación hasta que se pasa a servicio.</li>
+                    <li>El servicio creado guarda el número de presupuesto de origen: desde -Mantenimiento de Servicios- se puede volver al presupuesto.</li>
+                    <li>Mantenga el estado actualizado para poder filtrar los presupuestos pendientes, enviados o aceptados.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Igual que en -Servicios Preventivos-: para modificar presupuestos hace falta permiso de edición; sin él GAM avisa "No tiene permiso para modificar". Utilidades → -Permiso de Usuarios-.</p>
+
+                <h2>Casos de uso comunes</h2>
+
+                <h3>Traslado particular de larga distancia</h3>
+
+                <p>Un particular pide precio para un traslado a otra provincia. El administrativo crea el presupuesto, indica origen y destino, marca ayudante y graba. Lo imprime, lo envía y pone el estado Enviado. Cuando el cliente acepta, cambia el estado a Aceptado, pulsa Pasar a servicio y abre el servicio en -Mantenimiento de Servicios- para completar la hora definitiva.</p>
+
+                <h3>Varios presupuestos para el mismo cliente</h3>
+
+                <p>Una mutua pide precio para varios traslados. Se filtra por ese lote/mutua para que solo salgan esos presupuestos y se pulsa Agrupar. Todos quedan con el mismo grupo y se imprimen juntos.</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿En qué se diferencia de -Servicios Preventivos-?</p>
+
+                <p>El formulario es el mismo, pero aquí se graba un presupuesto (no un servicio) y aparecen el estado, el precio cerrado, el grupo de presupuesto y los botones para pasarlo a servicio.</p>
+
+                <p>He pasado el presupuesto a servicio. ¿Dónde está el servicio?</p>
+
+                <p>GAM ofrece abrirlo al terminar. También aparece como pendiente en -Adjudicación de servicios-.</p>
+
+                <p>¿Puedo pasar el presupuesto a servicio preventivo?</p>
+
+                <p>Sí, con el botón rosa Pasar a servicio preventivo.</p>
+
+                <p>Me sale "Hay mas de un lote/cliente" al agrupar.</p>
+
+                <p>En la lista hay presupuestos de distintos clientes. Filtre por un solo lote/mutua y vuelva a agrupar.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Servicios Preventivos- · -Mantenimiento de Servicios- · -Adjudicación de servicios- · -Lotes Mutuas- · -Tarifas- · -Extras en Servicios-</p>
+            <!-- GAM:FIN:prog-311-presupuesto-para-un-servicio -->
             </section>
 
 <section class="content-section" id="content-prog-312-lista-asistencias-a-pacientes">
             <!-- GAM:INICIO:prog-312-lista-asistencias-a-pacientes -->
-                <h1>Lista Asistencias a Pacientes</h1>
-                <div class="construction">
-                    <h3>🔲 Lista Asistencias a Pacientes <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>PROGRAMADOS</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Lista asistencias a pacientes</h1>
+
+                <figure>
+                    <img src="assets/capturas/0312 - Lista_asistencias.png" alt="0312 - Lista_asistencias.png" class="screenshot">
+                    <figcaption>Figura 1 - Lista de asistencias</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Reúne en una sola lista las asistencias registradas a los pacientes. Cada asistencia tiene un estado (en curso, derivada o finalizada), una fecha de aviso, un gestor y un responsable. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Buscar asistencias por fecha de aviso, fecha de alta, paciente, tipo, descripción, gestor, responsable, motivo de cierre y estado.</li>
+                    <li>Ver de un vistazo qué asistencias están en curso, derivadas o finalizadas y cuáles tienen el aviso vencido.</li>
+                    <li>Abrir una asistencia para consultarla o trabajarla.</li>
+                    <li>Cerrar una asistencia indicando el motivo.</li>
+                    <li>Dar de alta una asistencia nueva o una contingencia para el mismo paciente.</li>
+                    <li>Retrasar el aviso 10 o 30 minutos.</li>
+                    <li>Enviar un mensaje al responsable de la asistencia.</li>
+                    <li>Exportar la lista a Excel.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>Se utiliza para consultar y trabajar las asistencias de todos los pacientes, filtrando por estado, fecha de aviso, gestor o responsable.</li>
+                    <li>Las asistencias de un paciente concreto también se consultan en la pestaña Asistencias de -Pacientes-.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Pacientes-</td>
+                            <td>Cada asistencia pertenece a un paciente. Desde la lista se abre su ficha.</td>
+                        </tr>
+                        <tr>
+                            <td>Ficha de la asistencia (Asistencias del paciente)</td>
+                            <td>Ventana donde se consulta y trabaja cada asistencia: datos del paciente, intervención, guía de preguntas y respuestas, historial de consultas y acciones (derivar a enfermería, derivar a medicina, resolver y cerrar).</td>
+                        </tr>
+                        <tr>
+                            <td>Tipos de asistencia</td>
+                            <td>Valores del filtro Tipus assistència.</td>
+                        </tr>
+                        <tr>
+                            <td>Motivos de cierre</td>
+                            <td>Motivo que se pide al cerrar una asistencia.</td>
+                        </tr>
+                        <tr>
+                            <td>Usuarios</td>
+                            <td>Gestor y responsable de cada asistencia.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <h3>Filtros</h3>
+
+                <figure>
+                    <img src="assets/capturas/0312 - Lista_asistencias (1).png" alt="0312 - Lista_asistencias (1).png" class="screenshot">
+                    <figcaption>Figura 2 - Filtros de la lista de asistencias</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Filtro</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha aviso</td>
+                            <td>Desde y hasta. Por defecto, de ayer a mañana.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha alta</td>
+                            <td>Desde y hasta la fecha de alta de la asistencia.</td>
+                        </tr>
+                        <tr>
+                            <td>Paciente</td>
+                            <td>Apellidos y nombre.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipus assistència</td>
+                            <td>Tipo de asistencia.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Texto de la descripción.</td>
+                        </tr>
+                        <tr>
+                            <td>Gestor</td>
+                            <td>Usuario gestor de la asistencia.</td>
+                        </tr>
+                        <tr>
+                            <td>Responsable</td>
+                            <td>Usuario responsable.</td>
+                        </tr>
+                        <tr>
+                            <td>Motivo cierre</td>
+                            <td>Motivo con el que se cerró.</td>
+                        </tr>
+                        <tr>
+                            <td>En curso / Derivada / Finalizada</td>
+                            <td>Estados que se muestran. Por defecto, En curso y Derivada.</td>
+                        </tr>
+                        <tr>
+                            <td>Enfermería / Medicina</td>
+                            <td>Casillas de filtro Enfermería y Medicina.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista.</p>
+
+                <h3>Lista de asistencias</h3>
+
+                <p>Cada línea es una asistencia. Columnas: Asistencia (número), Paciente (código), Fecha alta, Fecha aviso, Fecha final, Código y Descripción de la asistencia, Descripción, Nombre, Apellidos, Edad, Tipo entrada, Estado, Contacto, teléfonos, Motivo cierre, Responsable, Usuario final, Usuario alta y Gestor.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Marca</th>
+                            <th>Significado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Número de asistencia en rojo</td>
+                            <td>En curso.</td>
+                        </tr>
+                        <tr>
+                            <td>Número de asistencia en amarillo</td>
+                            <td>Derivada.</td>
+                        </tr>
+                        <tr>
+                            <td>Número de asistencia en magenta</td>
+                            <td>Finalizada.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha aviso en rojo</td>
+                            <td>La fecha de aviso ya ha pasado.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>En la columna Estado aparece el código del estado: CUR (en curso), DER (derivada) o FIN (finalizada).</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Las columnas se pueden reordenar y redimensionar; al salir, la distribución se guarda para su usuario. Clic sobre el título de una columna: ordena por ella; con Ctrl + clic, en orden descendente.</p>
                 </div>
-                        <!-- GAM:FIN:prog-312-lista-asistencias-a-pacientes -->
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Menú contextual de una asistencia</h3>
+
+                <p>Clic derecho sobre una línea:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Opción</th>
+                            <th>Qué hace</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Cerrar asistencia</td>
+                            <td>Pide el motivo de cierre y la finaliza: estado finalizada, fecha final y usuario final actuales. Queda anotado "FINALIZA" en su historial. Si ya estaba finalizada, no hace nada.</td>
+                        </tr>
+                        <tr>
+                            <td>Ficha paciente</td>
+                            <td>Abre el paciente en -Pacientes-.</td>
+                        </tr>
+                        <tr>
+                            <td>Alta asistencia</td>
+                            <td>Abre una asistencia nueva para el mismo paciente.</td>
+                        </tr>
+                        <tr>
+                            <td>Contingencia de una asistencia</td>
+                            <td>Abre el alta de una contingencia para el mismo paciente.</td>
+                        </tr>
+                        <tr>
+                            <td>Enviar mensaje usuario</td>
+                            <td>Prepara un aviso al responsable de la asistencia con el texto "REVISAR ESTA ASISTENCIA" y los datos del paciente.</td>
+                        </tr>
+                        <tr>
+                            <td>Retrasar 10 Minutos / Retrasar 30 Minutos</td>
+                            <td>Pone la fecha de aviso a 10 o 30 minutos a partir de ahora.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Si cierra la ventana del motivo sin elegir ninguno, la asistencia no se cierra.</p>
+
+                <h3>Abrir una asistencia</h3>
+
+                <ul>
+                    <li>Doble clic sobre la línea: abre la ficha de la asistencia en modo consulta. Al volver, la lista se actualiza.</li>
+                    <li>Doble clic sobre el nombre o los apellidos: abre la ficha del paciente.</li>
+                </ul>
+
+                <h3>Exportar a Excel</h3>
+
+                <p>Clic derecho sobre el título de la primera columna (Asistencia): GAM pregunta "¿Quiere generar un Excel de estos datos?" y, si acepta, abre Excel con la lista tal como se ve.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los filtros. Clic derecho: limpia y selecciona.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_email_control_de_mando.png" alt="icon_email_control_de_mando.png" class="icon-inline"></td>
+                            <td>Email control de mando</td>
+                            <td>Envía a la aplicación Control de Mando una petición con el periodo de fechas de aviso del filtro.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Revisar las asistencias pendientes</p>
+                <ul>
+                    <li>Deje marcadas En curso y Derivada y ajuste la Fecha aviso.</li>
+                    <li>Pulse Selección (F7).</li>
+                    <li>Atienda primero las asistencias con la fecha de aviso en rojo.</li>
+                    <li>Abra cada asistencia con doble clic para trabajarla.</li>
+                    <li>Si necesita más tiempo, retrase el aviso 10 o 30 minutos desde el menú contextual.</li>
+                    <li>Cuando esté resuelta, ciérrela con clic derecho → Cerrar asistencia e indique el motivo.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se modifica el contenido de la asistencia (intervención, preguntas, derivaciones): se hace en la ficha de la asistencia.</li>
+                    <li>No se modifican los datos del paciente: se hace en -Pacientes-.</li>
+                    <li>No se definen los tipos de asistencia ni los motivos de cierre.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Una asistencia finalizada no se puede volver a cerrar desde la lista.</li>
+                    <li>Retrasar el aviso cambia la fecha de aviso de la asistencia, no su fecha de alta.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede acceder a la ventana o a alguna opción, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>No veo las asistencias cerradas.</p>
+
+                <p>Por defecto solo se muestran En curso y Derivada. Marque Finalizada y pulse F7.</p>
+
+                <p>¿Qué significa la fecha de aviso en rojo?</p>
+
+                <p>Que la hora de aviso ya ha pasado y la asistencia está pendiente de atender.</p>
+
+                <p>He cerrado la ventana del motivo y la asistencia sigue abierta.</p>
+
+                <p>Para cerrarla hay que elegir un motivo de cierre.</p>
+
+                <p>¿Puedo ver las asistencias de un solo paciente?</p>
+
+                <p>Sí: filtre por apellidos y nombre, o consulte la pestaña Asistencias de -Pacientes-.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Pacientes-</p>
+            <!-- GAM:FIN:prog-312-lista-asistencias-a-pacientes -->
             </section>
 
 <section class="content-section" id="content-coord-401-normales">
