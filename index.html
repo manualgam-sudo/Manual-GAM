@@ -26436,100 +26436,2784 @@ Puede diferir del habitual si, por programación, se ha ajustado la dotación pa
 
 <section class="content-section" id="content-stock-601-material">
             <!-- GAM:INICIO:stock-601-material -->
-                <h1>Material</h1>
-                <div class="construction">
-                    <h3>🔲 Material <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>FACTURACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Material</h1>
+
+                <figure>
+                    <img src="assets/capturas/0601 - Material.png" alt="0601 - Material.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Materiales</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es la ficha de cada artículo que la empresa compra, guarda en almacén y entrega: material sanitario, fungible, vestuario, recambios, etc. Todo el circuito de Stock (pedidos, entradas, salidas, regularizaciones y check-list) trabaja con los materiales dados de alta aquí. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Dar de alta, modificar, consultar y eliminar materiales.</li>
+                    <li>Clasificar el material por tipo, familia, gama, área e intervención, e indicar su proveedor habitual y su referencia o código de barras.</li>
+                    <li>Definir cómo se valora (coste manual o último coste), los precios de venta, el descuento y el IVA.</li>
+                    <li>Fijar el stock mínimo general y el stock mínimo por almacén, que usan los pedidos automáticos.</li>
+                    <li>Consultar el stock del material en un almacén.</li>
+                    <li>Adjuntar documentos al material (fichas técnicas, certificados…).</li>
+                    <li>Importar materiales desde una hoja Excel.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el responsable de almacén o de compras para mantener el catálogo de material.</li>
+                    <li>Se abre desde el menú STOCK → Material.</li>
+                    <li>También se abre desde otras ventanas: con doble clic sobre un material en la pestaña Material de -Proveedor-, y desde el botón de alta de la ventana de selección de material (al escribir «*» en un campo de material). En ese último caso la ventana se abre directamente en modo alta y, al cerrarla, devuelve el material creado a la ventana de origen.</li>
+                </ul>
+
+                <h2>Antes de crear un material</h2>
+
+                <p>Algunos campos se rellenan con desplegables que tienen su propio mantenimiento. Conviene tenerlos creados antes:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Tipos Material-</td>
+                            <td>Campo Tipo material.</td>
+                        </tr>
+                        <tr>
+                            <td>-Familias-</td>
+                            <td>Campo Familia.</td>
+                        </tr>
+                        <tr>
+                            <td>-Gamas-</td>
+                            <td>Campo Gama.</td>
+                        </tr>
+                        <tr>
+                            <td>-Proveedor-</td>
+                            <td>Proveedor habitual del material. Se usa al generar pedidos automáticos.</td>
+                        </tr>
+                        <tr>
+                            <td>-Almacenes-</td>
+                            <td>Almacén por defecto del material y stock mínimo por almacén.</td>
+                        </tr>
+                        <tr>
+                            <td>-Tipos Intervenciones-</td>
+                            <td>Campo Intervención.</td>
+                        </tr>
+                        <tr>
+                            <td>-Empresas-</td>
+                            <td>Empresa a la que pertenece el material.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas que usan los materiales:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Pedidos Proveedor- / -Pedidos Proveedor Automáticos-</td>
+                            <td>Líneas de pedido. El pedido automático se calcula con el stock mínimo.</td>
+                        </tr>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Entrada Material- / -Factura Proveedor-</td>
+                            <td>Líneas de entrada y de factura. Al grabar una línea, GAM actualiza el coste y el descuento del material.</td>
+                        </tr>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Pedido Interno- / -Salida de Material-</td>
+                            <td>Líneas de pedido interno y de salida.</td>
+                        </tr>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Regularización Stock- / -Stock Material-</td>
+                            <td>Ajuste y consulta del stock.</td>
+                        </tr>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Revisión Diaria Check List-</td>
+                            <td>Material que falta en los vehículos y pedidos internos generados desde el check-list.</td>
+                        </tr>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Histórico Entregas Material-</td>
+                            <td>Consulta de entregas por material, área o ubicación.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte superior izquierda está la lista de materiales y, a la derecha, la zona de selección y los botones. Debajo, la ficha del material seleccionado, organizada en pestañas.</p>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Material</td>
+                            <td>Busca por código de material.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Busca por el nombre del material.</td>
+                        </tr>
+                        <tr>
+                            <td>Área</td>
+                            <td>Muestra solo los materiales de esa área.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista (columnas Código y Descripción, ordenada por descripción). Al hacer clic en un material se muestra su ficha.</p>
+
+                <h3>Pestaña General</h3>
+
+                <figure>
+                    <img src="assets/capturas/0601 - Material.png" alt="0601 - Material.png" class="screenshot">
+                    <figcaption>Figura 2 - Pestaña General</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Material</td>
+                            <td>Código (hasta 10 caracteres) y descripción del material. Los dos son obligatorios. Al dar de alta, GAM propone el siguiente número de material.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo material</td>
+                            <td>Tipo de material (ver -Tipos Material-).</td>
+                        </tr>
+                        <tr>
+                            <td>Familia / Gama</td>
+                            <td>Clasificación del material (ver -Familias- y -Gamas-).</td>
+                        </tr>
+                        <tr>
+                            <td>Área</td>
+                            <td>Área a la que pertenece el material, elegida en un desplegable. Se usa como filtro en la selección de material y en -Histórico Entregas Material-.</td>
+                        </tr>
+                        <tr>
+                            <td>Intervención</td>
+                            <td>Tipo de intervención asociado (ver -Tipos Intervenciones-).</td>
+                        </tr>
+                        <tr>
+                            <td>Proveedor</td>
+                            <td>Proveedor habitual. Es el proveedor al que se asigna el material en los pedidos automáticos.</td>
+                        </tr>
+                        <tr>
+                            <td>Ref.Proveedor</td>
+                            <td>Referencia del artículo en el catálogo del proveedor.</td>
+                        </tr>
+                        <tr>
+                            <td>Referencia / Código barras</td>
+                            <td>Referencia interna o código de barras del material. En pedidos, entradas, salidas y en -Stock Material- puede escribir o leer con el lector esta referencia en lugar del código.</td>
+                        </tr>
+                        <tr>
+                            <td>Fabricante / Partida</td>
+                            <td>Fabricante y partida del material.</td>
+                        </tr>
+                        <tr>
+                            <td>Ubicación</td>
+                            <td>Ubicación física del material en el almacén. Se muestra en las líneas de pedidos, entradas y salidas.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha alta</td>
+                            <td>Fecha de alta del material.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa</td>
+                            <td>Empresa a la que pertenece. Al dar de alta, GAM propone la empresa con la que ha entrado.</td>
+                        </tr>
+                        <tr>
+                            <td>Almacén defecto</td>
+                            <td>Almacén habitual del material. Lo usa el check-list al generar pedidos internos.</td>
+                        </tr>
+                        <tr>
+                            <td>Control stock</td>
+                            <td>Indica que se controla el stock de este material. Al dar de alta viene marcado.</td>
+                        </tr>
+                        <tr>
+                            <td>Stock mínimo</td>
+                            <td>Stock mínimo general del material. Se usa en los pedidos automáticos cuando no hay un mínimo definido para el almacén (pestaña Almacenes).</td>
+                        </tr>
+                        <tr>
+                            <td>Coste manual / Último coste</td>
+                            <td>Qué coste se toma como precio de compra propuesto en pedidos, entradas y salidas. Al dar de alta viene marcado Último coste.</td>
+                        </tr>
+                        <tr>
+                            <td>Coste manual</td>
+                            <td>Coste fijado a mano.</td>
+                        </tr>
+                        <tr>
+                            <td>Último coste</td>
+                            <td>Coste de la última compra. Lo actualiza GAM al grabar las líneas de entrada de material y de factura de proveedor.</td>
+                        </tr>
+                        <tr>
+                            <td>% Dto.Coste</td>
+                            <td>Descuento de compra. GAM lo propone en las líneas de pedido y lo actualiza con el descuento de las entradas.</td>
+                        </tr>
+                        <tr>
+                            <td>% I.V.A.</td>
+                            <td>IVA del material. GAM lo propone en las líneas.</td>
+                        </tr>
+                        <tr>
+                            <td>Precio venta -1- / Precio venta -2-</td>
+                            <td>Precios de venta del material. El precio de venta se propone en los pedidos internos generados desde el check-list.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Pestaña Documentos</h3>
+
+                <figure>
+                    <img src="assets/capturas/0601 - Material (2).png" alt="0601 - Material (2).png" class="screenshot">
+                    <figcaption>Figura 3 - Pestaña Documentos</figcaption>
+                </figure>
+
+                <p>Lista de documentos asociados al material, con las columnas Fecha, Descripción y Documento.</p>
+
+                <ul>
+                    <li>Con Nuevo registro (Ctrl+F2) se añade una línea con la fecha actual.</li>
+                    <li>En la columna Documento, el clic derecho permite elegir un archivo y el doble clic lo abre.</li>
+                    <li>Con Borrar registro se elimina la línea, previa confirmación.</li>
+                </ul>
+
+                <h3>Pestaña Almacenes</h3>
+
+                <figure>
+                    <img src="assets/capturas/0601 - Material (3).png" alt="0601 - Material (3).png" class="screenshot">
+                    <figcaption>Figura 4 - Pestaña Almacenes</figcaption>
+                </figure>
+
+                <p>Lista del stock mínimo del material en cada almacén (columnas Almacén y Stock mínimo).</p>
+
+                <ul>
+                    <li>El botón Alta stock mínimo por almacén añade una línea por cada almacén dado de alta que todavía no esté en la lista, con mínimo 0. Después indique el mínimo de cada almacén.</li>
+                </ul>
+
+                <h3>Pestaña Stock</h3>
+
+                <figure>
+                    <img src="assets/capturas/0601 - Material (4).png" alt="0601 - Material (4).png" class="screenshot">
+                    <figcaption>Figura 5 - Pestaña Stock</figcaption>
+                </figure>
+
+                <p>Elija un almacén y GAM muestra el Stock real, el Stock disponible y el Stock pendiente del material en ese almacén. Son campos de solo lectura.</p>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Importar materiales desde Excel</h3>
+
+                <p>El botón de importación da de alta materiales a partir de una hoja Excel. Con el clic derecho sobre el botón se abre una hoja de ejemplo con el formato que hay que respetar.</p>
+
+                <ul>
+                    <li>GAM ignora las dos primeras filas de la hoja (cabeceras).</li>
+                    <li>Columnas que se leen: empresa, código de material, descripción, código de proveedor, referencia de proveedor, referencia o código de barras, ubicación, área, stock mínimo, tipo de material, partida y fabricante.</li>
+                    <li>Los materiales importados quedan con Último coste y Control stock marcados.</li>
+                    <li>Al terminar, GAM recarga la lista y avisa de que el proceso ha finalizado.</li>
+                </ul>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>La importación crea materiales nuevos con el código de la hoja. Revise antes que los códigos no existan ya en GAM.</p>
                 </div>
-                        <!-- GAM:FIN:stock-601-material -->
+
+                <h3>Stock mínimo por almacén</h3>
+
+                <p>Si un material tiene mínimo en la pestaña Almacenes para el almacén que se calcula, -Pedidos Proveedor Automáticos- usa ese mínimo; si no, usa el Stock mínimo general de la pestaña General. Con mínimo 0 el material no se pide automáticamente.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Da de alta un material nuevo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Guarda los cambios.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina el material, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los criterios de selección.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la lista de materiales.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_importar_excel.png" alt="Icon_importar_excel.png" class="icon-inline"></td>
+                            <td>Importar materiales desde Excel</td>
+                            <td>Izquierdo: elige la hoja y la importa. Derecho: abre la hoja de ejemplo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Nuevo registro (Documentos)</td>
+                            <td>Ctrl+F2. Añade un documento.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Borrar registro (Documentos)</td>
+                            <td>Elimina el documento seleccionado, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Alta stock mínimo por almacén</td>
+                            <td>En la pestaña Almacenes, añade una línea por cada almacén.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Dar de alta un material</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2). GAM propone el código, la empresa, Último coste y Control stock.</li>
+                    <li>Introduzca la descripción y, si lo desea, cambie el código.</li>
+                    <li>Elija Tipo material, Familia, Gama y Área.</li>
+                    <li>Indique el Proveedor habitual, la Ref.Proveedor y la Referencia o código de barras.</li>
+                    <li>Indique la Ubicación, el Almacén defecto y el Stock mínimo.</li>
+                    <li>Complete el coste, el descuento, el IVA y los precios de venta.</li>
+                    <li>Pulse Grabar (F5).</li>
+                    <li>Si el mínimo depende del almacén, en la pestaña Almacenes pulse Alta stock mínimo por almacén e indique el mínimo de cada uno.</li>
+                </ul>
+
+                </div>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Para grabar son obligatorios el código y la descripción del material. Si falta alguno, GAM muestra «Faltan datos por rellenar» y sitúa el cursor en el campo que falta.</p>
+                </div>
+
+                <h2>Acciones habituales</h2>
+
+                <ul>
+                    <li>Consultar el stock de un material: pestaña Stock y elija el almacén. También puede usar -Stock Material-.</li>
+                    <li>Ver qué materiales suministra un proveedor: pestaña Material de -Proveedor-.</li>
+                    <li>Adjuntar una ficha técnica: pestaña Documentos, Nuevo registro y clic derecho en Documento.</li>
+                </ul>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se mueve el stock: las entradas se registran en -Entrada Material-, las salidas en -Salida de Material- y los ajustes en -Regularización Stock-.</li>
+                    <li>No se definen los almacenes: se hacen en -Almacenes-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>El último coste lo actualiza GAM con cada entrada de material o factura de proveedor; no hace falta mantenerlo a mano.</li>
+                    <li>Un material sin stock mínimo (ni general ni por almacén) nunca aparece en los pedidos automáticos.</li>
+                </ul>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Eliminar un material es definitivo. Antes de hacerlo, compruebe que no tiene movimientos de stock.</p>
+                </div>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, es posible que su usuario no tenga permiso para modificar materiales. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Puedo buscar el material por su código de barras?</p>
+
+                <p>Sí. En las líneas de pedidos, entradas y salidas, y en -Stock Material-, puede escribir o leer la Referencia en lugar del código.</p>
+
+                <p>¿Qué precio propone GAM en un pedido a proveedor?</p>
+
+                <p>El Último coste o el Coste manual, según lo marcado en la ficha, junto con el % Dto.Coste y el % I.V.A. del material.</p>
+
+                <p>El material no aparece en los pedidos automáticos.</p>
+
+                <p>Compruebe que tiene stock mínimo (general o del almacén) mayor que 0 y que su stock disponible está por debajo del mínimo.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Tipos Material- · -Familias- · -Gamas- · -Proveedor- · -Almacenes- · -Stock Material- · -Pedidos Proveedor Automáticos- · -Entrada Material- · -Salida de Material-</p>
+            <!-- GAM:FIN:stock-601-material -->
             </section>
 <section class="content-section" id="content-stock-602-tipos-material">
             <!-- GAM:INICIO:stock-602-tipos-material -->
-                <h1>Tipos material</h1>
-                <div class="construction">
-                    <h3>🔲 Tipos material <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>STOCK</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Tipos de material</h1>
+
+                <figure>
+                    <img src="assets/capturas/0602 - Tipos Material.png" alt="0602 - Tipos Material.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Tipos de material</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es el mantenimiento de los tipos de material con los que se clasifica el material del almacén (por ejemplo, fungible o medicina). Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Dar de alta, modificar, consultar y eliminar tipos de material.</li>
+                    <li>Buscar un tipo por código o por descripción.</li>
+                    <li>Imprimir la lista de tipos.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el responsable de almacén o de compras al preparar las tablas básicas del módulo de Stock, antes de dar de alta el material.</li>
+                    <li>Se abre desde el menú STOCK → Tipos material.</li>
+                    <li>El tipo se asigna después a cada material en -Material- y a cada proveedor en -Proveedor-, y sirve como filtro al buscar material.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Esta ventana no necesita datos previos: es una tabla base del módulo de Stock.</p>
+
+                <p>Ventanas que usan los tipos de material:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Material-</td>
+                            <td>Campo Tipo material de la ficha del material.</td>
+                        </tr>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Proveedor-</td>
+                            <td>Campo Tipo material del proveedor (qué tipo de material suministra).</td>
+                        </tr>
+                        <tr>
+                            <td>Stock</td>
+                            <td>Selección de material</td>
+                            <td>Filtro Tipo material al buscar un material con «*» desde pedidos, entradas o salidas.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte superior izquierda está la lista de tipos. A la derecha, la zona de selección y los botones. Debajo, la ficha del tipo seleccionado.</p>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Código</td>
+                            <td>Busca por código (3 caracteres).</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Busca por el nombre del tipo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista, con las columnas Código y Descripción, ordenada por descripción. Haga clic en el título de una columna para ordenar por ella.</p>
+
+                <h3>Ficha del tipo de material</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Código</td>
+                            <td>Código del tipo (3 caracteres alfanuméricos). Obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Nombre del tipo de material. Obligatorio.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Da de alta un tipo nuevo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Guarda los cambios.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina el tipo seleccionado, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los criterios de selección.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la lista de tipos.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Dar de alta un tipo de material</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2).</li>
+                    <li>Introduzca el código (3 caracteres) y la descripción.</li>
+                    <li>Pulse Grabar (F5).</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:stock-602-tipos-material -->
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Para grabar son obligatorios el código y la descripción. Si falta alguno, GAM muestra «Faltan datos por rellenar» y sitúa el cursor en el campo que falta.</p>
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se asigna el tipo al material: se hace en -Material-.</li>
+                    <li>No se definen familias ni gamas: se hacen en -Familias- y -Gamas-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>El código no se numera automáticamente: debe escribirlo usted.</li>
+                    <li>Antes de eliminar un tipo, compruebe que no está asignado a ningún material ni proveedor.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, es posible que su usuario no tenga permiso para modificar esta tabla. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Qué diferencia hay entre tipo de material, familia y gama?</p>
+
+                <p>Son tres clasificaciones independientes del material. Cada empresa decide cómo las usa; por ejemplo, el tipo para la naturaleza del material y la familia o la gama para agruparlo en compras.</p>
+
+                <p>¿Para qué sirve el tipo en el proveedor?</p>
+
+                <p>Indica qué tipo de material suministra ese proveedor.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Material- · -Familias- · -Gamas- · -Proveedor-</p>
+            <!-- GAM:FIN:stock-602-tipos-material -->
             </section>
 
 <section class="content-section" id="content-stock-603-familias">
             <!-- GAM:INICIO:stock-603-familias -->
-                <h1>Familias</h1>
-                <div class="construction">
-                    <h3>🔲 Familias <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>STOCK</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Familias</h1>
+
+                <figure>
+                    <img src="assets/capturas/0603 - Familias.png" alt="0603 - Familias.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Familias</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es el mantenimiento de las familias con las que se agrupa el material del almacén. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Dar de alta, modificar, consultar y eliminar familias.</li>
+                    <li>Buscar una familia por código o por descripción.</li>
+                    <li>Imprimir la lista de familias.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el responsable de almacén o de compras al preparar las tablas básicas del módulo de Stock.</li>
+                    <li>Se abre desde el menú STOCK → Familias.</li>
+                    <li>La familia se asigna después a cada material y a cada proveedor, y se usa como filtro al generar pedidos automáticos.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Esta ventana no necesita datos previos: es una tabla base del módulo de Stock.</p>
+
+                <p>Ventanas que usan las familias:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Material-</td>
+                            <td>Campo Familia de la ficha del material.</td>
+                        </tr>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Proveedor-</td>
+                            <td>Campo Familia del proveedor.</td>
+                        </tr>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Pedidos Proveedor Automáticos-</td>
+                            <td>Filtro Familia para calcular qué material hay que pedir.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte superior izquierda está la lista de familias. A la derecha, la zona de selección y los botones. Debajo, la ficha de la familia seleccionada.</p>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Familia</td>
+                            <td>Busca por código (3 caracteres).</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Busca por el nombre de la familia.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista, con las columnas Código y Descripción, ordenada por descripción.</p>
+
+                <h3>Ficha de la familia</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Familia</td>
+                            <td>Código de la familia (3 caracteres alfanuméricos). Obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Nombre de la familia. Obligatorio.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Da de alta una familia nueva.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Guarda los cambios.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina la familia seleccionada, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los criterios de selección.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la lista de familias.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Dar de alta una familia</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2).</li>
+                    <li>Introduzca el código (3 caracteres) y la descripción.</li>
+                    <li>Pulse Grabar (F5).</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:stock-603-familias -->
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Para grabar son obligatorios el código y la descripción. Si falta alguno, GAM muestra «Faltan datos por rellenar» y sitúa el cursor en el campo que falta.</p>
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se asigna la familia al material: se hace en -Material-.</li>
+                    <li>No se definen tipos de material ni gamas: se hacen en -Tipos Material- y -Gamas-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>El código no se numera automáticamente: debe escribirlo usted.</li>
+                    <li>Antes de eliminar una familia, compruebe que no está asignada a ningún material ni proveedor.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, es posible que su usuario no tenga permiso para modificar esta tabla. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Para qué sirve la familia en los pedidos automáticos?</p>
+
+                <p>En -Pedidos Proveedor Automáticos- puede limitar el cálculo a una familia para generar solo los pedidos del material de esa familia.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Material- · -Tipos Material- · -Gamas- · -Proveedor- · -Pedidos Proveedor Automáticos-</p>
+            <!-- GAM:FIN:stock-603-familias -->
             </section>
 
 <section class="content-section" id="content-stock-604-gamas">
             <!-- GAM:INICIO:stock-604-gamas -->
-                <h1>Gamas</h1>
-                <div class="construction">
-                    <h3>🔲 Gamas <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>STOCK</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Gamas</h1>
+
+                <figure>
+                    <img src="assets/capturas/0604 - Gamas.png" alt="0604 - Gamas.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Gamas</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es el mantenimiento de las gamas, otra clasificación del material del almacén, independiente de la familia y del tipo de material. En pantalla la ventana aparece con el título "Gamma". Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Dar de alta, modificar, consultar y eliminar gamas.</li>
+                    <li>Buscar una gama por código o por descripción.</li>
+                    <li>Imprimir la lista de gamas.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el responsable de almacén o de compras al preparar las tablas básicas del módulo de Stock.</li>
+                    <li>Se abre desde el menú STOCK → Gamas.</li>
+                    <li>La gama se asigna a cada material en -Material- y se usa como filtro en -Pedidos Proveedor Automáticos-.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Esta ventana no necesita datos previos: es una tabla base del módulo de Stock.</p>
+
+                <p>Ventanas que usan las gamas:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Material-</td>
+                            <td>Campo Gama de la ficha del material.</td>
+                        </tr>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Pedidos Proveedor Automáticos-</td>
+                            <td>Filtro Gama para calcular qué material hay que pedir.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte superior izquierda está la lista de gamas. A la derecha, la zona de selección y los botones. Debajo, la ficha de la gama seleccionada.</p>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Gamma</td>
+                            <td>Busca por código (3 caracteres).</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Busca por el nombre de la gama.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista, con las columnas Código y Descripción, ordenada por descripción.</p>
+
+                <h3>Ficha de la gama</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Gamma</td>
+                            <td>Código de la gama (3 caracteres alfanuméricos) y su descripción. Los dos son obligatorios.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Da de alta una gama nueva.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Guarda los cambios.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina la gama seleccionada, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los criterios de selección.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la lista de gamas.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Dar de alta una gama</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2).</li>
+                    <li>Introduzca el código (3 caracteres) y la descripción.</li>
+                    <li>Pulse Grabar (F5).</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:stock-604-gamas -->
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Para grabar son obligatorios el código y la descripción. Si falta alguno, GAM muestra «Faltan datos por rellenar» y sitúa el cursor en el campo que falta.</p>
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se asigna la gama al material: se hace en -Material-.</li>
+                    <li>No se definen familias ni tipos de material: se hacen en -Familias- y -Tipos Material-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>El código no se numera automáticamente: debe escribirlo usted.</li>
+                    <li>Antes de eliminar una gama, compruebe que no está asignada a ningún material.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, es posible que su usuario no tenga permiso para modificar esta tabla. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Por qué la ventana se titula "Gamma"?</p>
+
+                <p>Es el título que muestra la ventana en pantalla. En el menú y en este manual aparece como Gamas.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Material- · -Familias- · -Tipos Material- · -Pedidos Proveedor Automáticos-</p>
+            <!-- GAM:FIN:stock-604-gamas -->
             </section>
 
 <section class="content-section" id="content-stock-606-proveedor">
             <!-- GAM:INICIO:stock-606-proveedor -->
-                <h1>Proveedor</h1>
-                <div class="construction">
-                    <h3>🔲 Proveedor <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>STOCK</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Proveedores</h1>
+
+                <figure>
+                    <img src="assets/capturas/0606 - Proveedor.png" alt="0606 - Proveedor.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Proveedor</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es la ficha de cada proveedor al que la empresa compra material. Los proveedores se usan en los pedidos, en las entradas de material y en las facturas de proveedor. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Dar de alta, modificar, consultar y eliminar proveedores, y marcarlos como inactivos.</li>
+                    <li>Registrar sus datos generales, de contacto, su dirección y sus coordenadas.</li>
+                    <li>Clasificarlos por tipo de proveedor, familia, tipo de material y área.</li>
+                    <li>Marcar un proveedor como no conforme para que no se pueda usar en los pedidos.</li>
+                    <li>Indicar sus condiciones de pago, su descuento, su % de IRPF y su cuenta contable.</li>
+                    <li>Guardar un histórico con documentos e importes asociados al proveedor.</li>
+                    <li>Ver el material que tiene asignado y consultar las compras que se le han hecho.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el responsable de compras o de administración para mantener la ficha de cada proveedor.</li>
+                    <li>Se abre desde el menú STOCK → Proveedor.</li>
+                    <li>El proveedor se elige después en la ficha del material, en los pedidos (manuales y automáticos), en las entradas de material y en las facturas de proveedor.</li>
+                </ul>
+
+                <h2>Antes de crear un proveedor</h2>
+
+                <p>Algunos campos se rellenan con desplegables que tienen su propio mantenimiento:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Tipo Proveedor-</td>
+                            <td>Campo T. Proveedor.</td>
+                        </tr>
+                        <tr>
+                            <td>-Familias-</td>
+                            <td>Campo Familia.</td>
+                        </tr>
+                        <tr>
+                            <td>-Tipos Material-</td>
+                            <td>Campo Tipo material.</td>
+                        </tr>
+                        <tr>
+                            <td>-Poblaciones- / -Provincias-</td>
+                            <td>Población y provincia de la dirección.</td>
+                        </tr>
+                        <tr>
+                            <td>-Formas Pago-</td>
+                            <td>Forma de pago del proveedor (pestaña Facturación).</td>
+                        </tr>
+                        <tr>
+                            <td>-Empresas-</td>
+                            <td>Empresa a la que pertenece el proveedor.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas que usan los proveedores:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Material-</td>
+                            <td>Proveedor habitual de cada material.</td>
+                        </tr>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Pedidos Proveedor-</td>
+                            <td>Proveedor del pedido. Obligatorio. Si está marcado como no conforme, GAM no deja usarlo.</td>
+                        </tr>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Pedidos Proveedor Automáticos-</td>
+                            <td>GAM genera un pedido por cada proveedor.</td>
+                        </tr>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Entrada Material- / -Factura Proveedor-</td>
+                            <td>Proveedor del albarán y de la factura. Obligatorio.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte superior izquierda está la lista de proveedores. A la derecha, la zona de selección y los botones. Debajo, la ficha del proveedor organizada en pestañas.</p>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Proveedor</td>
+                            <td>Busca por código (5 caracteres).</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Busca por nombre.</td>
+                        </tr>
+                        <tr>
+                            <td>Inactivos</td>
+                            <td>Marcado, muestra los proveedores inactivos; desmarcado, los activos.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista (columnas Código y Descripción).</p>
+
+                <h3>Pestaña General</h3>
+
+                <figure>
+                    <img src="assets/capturas/0606 - Proveedor.png" alt="0606 - Proveedor.png" class="screenshot">
+                    <figcaption>Figura 2 - Pestaña General</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Proveedor</td>
+                            <td>Código (5 caracteres) y nombre del proveedor. Los dos son obligatorios. Al dar de alta, GAM propone el siguiente código de proveedor.</td>
+                        </tr>
+                        <tr>
+                            <td>Inactivo</td>
+                            <td>Marca el proveedor como inactivo. Deja de salir en la lista salvo que se marque Inactivos en la selección.</td>
+                        </tr>
+                        <tr>
+                            <td>NIF</td>
+                            <td>NIF del proveedor.</td>
+                        </tr>
+                        <tr>
+                            <td>Dirección / C. Postal / Población / Provincia</td>
+                            <td>Dirección del proveedor.</td>
+                        </tr>
+                        <tr>
+                            <td>Coordenadas</td>
+                            <td>Latitud y longitud de la dirección. Son de solo lectura: se obtienen con el botón de mapa (clic derecho).</td>
+                        </tr>
+                        <tr>
+                            <td>Teléfono / Fax / E-mail / Contacto</td>
+                            <td>Datos de contacto generales.</td>
+                        </tr>
+                        <tr>
+                            <td>Web / Facebook / Twitter / Linkedin</td>
+                            <td>Direcciones web y redes sociales.</td>
+                        </tr>
+                        <tr>
+                            <td>T. Proveedor</td>
+                            <td>Tipo de proveedor (ver -Tipo Proveedor-).</td>
+                        </tr>
+                        <tr>
+                            <td>Familia / Tipo material / Área</td>
+                            <td>Qué material suministra el proveedor.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo / Estado</td>
+                            <td>Clasificación y estado del proveedor, elegidos en desplegables.</td>
+                        </tr>
+                        <tr>
+                            <td>Proveedor no CONFORME</td>
+                            <td>Si se marca, el proveedor no se puede elegir en -Pedidos Proveedor-: GAM avisa y borra el proveedor del pedido.</td>
+                        </tr>
+                        <tr>
+                            <td>Minutos en recargar vehículo eléctrico</td>
+                            <td>Minutos que tarda la recarga de un vehículo eléctrico (3 dígitos).</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa</td>
+                            <td>Empresa a la que pertenece. Al dar de alta, GAM propone la empresa con la que ha entrado.</td>
+                        </tr>
+                        <tr>
+                            <td>Delegación</td>
+                            <td>Solo visible en instalaciones con delegaciones, cuando se trabaja desde la central.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Pestaña Facturación</h3>
+
+                <figure>
+                    <img src="assets/capturas/0606 - Proveedor (2).png" alt="0606 - Proveedor (2).png" class="screenshot">
+                    <figcaption>Figura 3 - Pestaña Facturación</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Día pago</td>
+                            <td>Día del mes en que se paga al proveedor. Si pone un valor mayor que 31, GAM avisa de que el día no es coherente.</td>
+                        </tr>
+                        <tr>
+                            <td>Doc.Pago</td>
+                            <td>Documento de pago.</td>
+                        </tr>
+                        <tr>
+                            <td>Forma pago</td>
+                            <td>Forma de pago (ver -Formas Pago-).</td>
+                        </tr>
+                        <tr>
+                            <td>Descuento</td>
+                            <td>Porcentaje de descuento del proveedor.</td>
+                        </tr>
+                        <tr>
+                            <td>Cuenta contable</td>
+                            <td>Cuenta contable del proveedor (hasta 12 dígitos). Se usa al contabilizar sus facturas desde -Factura Proveedor-.</td>
+                        </tr>
+                        <tr>
+                            <td>% IRPF</td>
+                            <td>Porcentaje de IRPF del proveedor.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Pestaña Histórico</h3>
+
+                <figure>
+                    <img src="assets/capturas/0606 - Proveedor (3).png" alt="0606 - Proveedor (3).png" class="screenshot">
+                    <figcaption>Figura 4 - Pestaña Histórico</figcaption>
+                </figure>
+
+                <p>Lista de anotaciones del proveedor con las columnas Fecha, Descripción, Documento e Importe.</p>
+
+                <ul>
+                    <li>Con Nuevo registro (Ctrl+F2) se añade una línea con la fecha actual.</li>
+                    <li>En la columna Documento, el clic derecho permite elegir un archivo y el doble clic lo abre.</li>
+                    <li>Con Borrar registro se elimina la línea, previa confirmación.</li>
+                </ul>
+
+                <h3>Pestaña Material</h3>
+
+                <figure>
+                    <img src="assets/capturas/0606 - Proveedor (4).png" alt="0606 - Proveedor (4).png" class="screenshot">
+                    <figcaption>Figura 5 - Pestaña Material</figcaption>
+                </figure>
+
+                <p>Lista de los materiales que tienen a este proveedor como proveedor habitual, con Código, Descripción, Referencia del proveedor y Coste (último coste). Con doble clic sobre un material se abre su ficha en -Material-.</p>
+
+                <h3>Pestaña Contactos</h3>
+
+                <figure>
+                    <img src="assets/capturas/0606 - Proveedor (5).png" alt="0606 - Proveedor (5).png" class="screenshot">
+                    <figcaption>Figura 6 - Pestaña Contactos</figcaption>
+                </figure>
+
+                <p>Dos contactos del proveedor, cada uno con Contacto, Departamento, Teléfono y E-mail.</p>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Compras realizadas por este proveedor</h3>
+
+                <p>El botón Compras realizadas por este proveedor abre una ventana de consulta con las líneas de entrada de material del proveedor:</p>
+
+                <ul>
+                    <li>Filtros: Fecha desde/hasta (por defecto, los últimos 31 días) y Material inicial/final.</li>
+                    <li>Pulse Ejecutar (F8) para cargar la lista: Serie, Nº albarán, Fecha, Material, Descripción, Unidades, Precio y Total.</li>
+                </ul>
+
+                <h3>Situar en el mapa</h3>
+
+                <p>El botón de mapa muestra la dirección del proveedor en el mapa con el clic izquierdo. Con el clic derecho, GAM georreferencia la dirección y guarda las coordenadas.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Da de alta un proveedor nuevo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Guarda los cambios.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina el proveedor, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los criterios de selección.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la lista de proveedores.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_situar_en_mapa.png" alt="icon_situar_en_mapa.png" class="icon-inline"></td>
+                            <td>Mapa</td>
+                            <td>Izquierdo: muestra la dirección en el mapa. Derecho: georreferencia la dirección.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_compras_proveedor.png" alt="icon_compras_proveedor.png" class="icon-inline"></td>
+                            <td>Compras realizadas por este proveedor</td>
+                            <td>Abre la consulta de compras del proveedor.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Nuevo registro (Histórico)</td>
+                            <td>Ctrl+F2. Añade una línea al histórico.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Borrar registro (Histórico)</td>
+                            <td>Elimina la línea seleccionada, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Dar de alta un proveedor</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2). GAM propone el código y la empresa.</li>
+                    <li>En General, introduzca el nombre (obligatorio), el NIF, la dirección y los datos de contacto.</li>
+                    <li>Clasifíquelo con T. Proveedor, Familia, Tipo material y Área.</li>
+                    <li>En Facturación, indique el día y la forma de pago, el descuento, el % IRPF y la cuenta contable.</li>
+                    <li>En Contactos, anote las personas de contacto.</li>
+                    <li>Pulse Grabar (F5).</li>
+                    <li>Si lo desea, pulse el botón de mapa con el clic derecho para guardar las coordenadas.</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:stock-606-proveedor -->
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Para grabar son obligatorios el código y el nombre del proveedor. Si falta alguno, GAM muestra «Faltan datos por rellenar» y sitúa el cursor en el campo que falta.</p>
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Bloquear un proveedor no conforme</p>
+                <ul>
+                    <li>Seleccione el proveedor.</li>
+                    <li>Marque Proveedor no CONFORME en la pestaña General.</li>
+                    <li>Pulse Grabar (F5). A partir de ese momento GAM no deja elegirlo en los pedidos.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se hacen pedidos ni se registran entradas: se hacen en -Pedidos Proveedor- y -Entrada Material-.</li>
+                    <li>No se asigna el proveedor al material: se hace en -Material-.</li>
+                    <li>No se registran sus facturas: se hace en -Factura Proveedor-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Si el proveedor ya no se usa, es preferible marcarlo como Inactivo antes que eliminarlo.</li>
+                    <li>La marca Proveedor no CONFORME impide usarlo en los pedidos, pero no en las entradas ni en las facturas.</li>
+                </ul>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Eliminar un proveedor es definitivo. GAM pide confirmación antes de hacerlo.</p>
+                </div>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, es posible que su usuario no tenga permiso para modificar proveedores. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>Al elegir el proveedor en un pedido, GAM me avisa y lo borra.</p>
+
+                <p>El proveedor está marcado como Proveedor no CONFORME. Desmárquelo aquí si ya vuelve a ser válido, o elija otro proveedor.</p>
+
+                <p>¿Cómo veo lo que hemos comprado a un proveedor?</p>
+
+                <p>Pulse el botón Compras realizadas por este proveedor, indique el periodo y pulse Ejecutar (F8).</p>
+
+                <p>No encuentro un proveedor en la lista.</p>
+
+                <p>Puede estar inactivo. Marque Inactivos en la selección y pulse F7.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Tipo Proveedor- · -Material- · -Pedidos Proveedor- · -Entrada Material- · -Factura Proveedor- · -Formas Pago-</p>
+            <!-- GAM:FIN:stock-606-proveedor -->
             </section>
 
 <section class="content-section" id="content-stock-607-tipo-proveedor">
             <!-- GAM:INICIO:stock-607-tipo-proveedor -->
-                <h1>Tipo proveedor</h1>
-                <div class="construction">
-                    <h3>🔲 Tipo proveedor <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>STOCK</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Tipos de proveedor</h1>
+
+                <figure>
+                    <img src="assets/capturas/0607 - Tipo Proveedor.png" alt="0607 - Tipo Proveedor.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Tipo de proveedor</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es el mantenimiento de los tipos con los que se clasifican los proveedores (por ejemplo, proveedor de material sanitario, de recambios, de combustible o de servicios). Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Dar de alta, modificar, consultar y eliminar tipos de proveedor.</li>
+                    <li>Buscar un tipo por código o por descripción.</li>
+                    <li>Imprimir la lista de tipos.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el responsable de compras al preparar las tablas básicas del módulo de Stock, antes de dar de alta los proveedores.</li>
+                    <li>Se abre desde el menú STOCK → Tipo proveedor.</li>
+                    <li>El tipo se asigna después a cada proveedor en -Proveedor- (campo T. Proveedor).</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Esta ventana no necesita datos previos: es una tabla base del módulo de Stock.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Proveedor-</td>
+                            <td>Campo T. Proveedor de la ficha del proveedor.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte superior izquierda está la lista de tipos. A la derecha, la zona de selección y los botones. Debajo, la ficha del tipo seleccionado.</p>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Tipo proveedor</td>
+                            <td>Busca por código (3 caracteres).</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Busca por el nombre del tipo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista, con las columnas Código y Descripción, ordenada por descripción.</p>
+
+                <h3>Ficha del tipo de proveedor</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Tipo proveedor</td>
+                            <td>Código del tipo (3 caracteres alfanuméricos). Obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Nombre del tipo de proveedor. Obligatorio.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Da de alta un tipo nuevo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Guarda los cambios.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina el tipo seleccionado, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los criterios de selección.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la lista de tipos.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Dar de alta un tipo de proveedor</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2).</li>
+                    <li>Introduzca el código (3 caracteres) y la descripción.</li>
+                    <li>Pulse Grabar (F5).</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:stock-607-tipo-proveedor -->
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Para grabar son obligatorios el código y la descripción. Si falta alguno, GAM muestra «Faltan datos por rellenar» y sitúa el cursor en el campo que falta.</p>
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se dan de alta proveedores: se hace en -Proveedor-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>El código no se numera automáticamente: debe escribirlo usted.</li>
+                    <li>Antes de eliminar un tipo, compruebe que no está asignado a ningún proveedor.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, es posible que su usuario no tenga permiso para modificar esta tabla. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Es obligatorio asignar un tipo a cada proveedor?</p>
+
+                <p>No. GAM no lo exige para grabar el proveedor; sirve para clasificarlos.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Proveedor- · -Tipos Material- · -Familias-</p>
+            <!-- GAM:FIN:stock-607-tipo-proveedor -->
             </section>
 
 <section class="content-section" id="content-stock-608-almacenes">
             <!-- GAM:INICIO:stock-608-almacenes -->
-                <h1>Almacenes</h1>
-                <div class="construction">
-                    <h3>🔲 Almacenes <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>STOCK</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Almacenes</h1>
+
+                <figure>
+                    <img src="assets/capturas/0608 - Almacenes.png" alt="0608 - Almacenes.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Almacén</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es el mantenimiento de los almacenes donde la empresa guarda el material: almacén central, almacenes de base, el propio vehículo si se gestiona como almacén, etc. Cada movimiento de stock (entrada, salida, pedido o regularización) indica de qué almacén sale o a qué almacén entra el material. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Dar de alta, modificar, consultar y eliminar almacenes.</li>
+                    <li>Registrar su dirección, sus datos de contacto y sus coordenadas.</li>
+                    <li>Marcar un almacén como almacén solo para material caducado.</li>
+                    <li>Borrar un almacén con todos sus movimientos, sustituir un almacén por otro en todos los movimientos, o actualizar el stock real desde una hoja Excel.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el responsable de almacén al preparar las tablas básicas del módulo de Stock.</li>
+                    <li>Se abre desde el menú STOCK → Almacenes.</li>
+                    <li>El almacén se elige después en pedidos, entradas, salidas, pedidos internos, regularizaciones y en las consultas de stock.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Para la dirección se usan las poblaciones y provincias de -Poblaciones- y -Provincias-, y la empresa de -Empresas-.</p>
+
+                <p>Ventanas que usan los almacenes:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Material-</td>
+                            <td>Almacén por defecto y stock mínimo por almacén.</td>
+                        </tr>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Pedidos Proveedor- / -Pedidos Proveedor Automáticos-</td>
+                            <td>Almacén al que irá el material pedido. Obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Entrada Material- / -Factura Proveedor-</td>
+                            <td>Almacén en el que entra el material.</td>
+                        </tr>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Pedido Interno- / -Salida de Material-</td>
+                            <td>Almacén de salida y almacén que recibe el material.</td>
+                        </tr>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Stock Material- / -Regularización Stock-</td>
+                            <td>Consulta y ajuste del stock de cada almacén.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte superior izquierda está la lista de almacenes. A la derecha, la zona de selección y los botones. Debajo, la ficha del almacén seleccionado.</p>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Almacén</td>
+                            <td>Busca por código (3 caracteres).</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Busca por nombre.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista (columnas Código y Descripción).</p>
+
+                <h3>Ficha del almacén</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Almacén</td>
+                            <td>Código (3 caracteres alfanuméricos) y nombre del almacén. Los dos son obligatorios.</td>
+                        </tr>
+                        <tr>
+                            <td>Dirección / C. Postal / Población / Provincia</td>
+                            <td>Dirección del almacén.</td>
+                        </tr>
+                        <tr>
+                            <td>Coordenadas</td>
+                            <td>Latitud y longitud. Son de solo lectura: se obtienen con el botón de mapa (clic derecho).</td>
+                        </tr>
+                        <tr>
+                            <td>Teléfono / Fax / E-Mail / Contacto</td>
+                            <td>Datos de contacto.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa</td>
+                            <td>Empresa a la que pertenece el almacén.</td>
+                        </tr>
+                        <tr>
+                            <td>Delegación</td>
+                            <td>Solo visible en instalaciones con delegaciones, cuando se trabaja desde la central.</td>
+                        </tr>
+                        <tr>
+                            <td>Almacén solo para material caducado</td>
+                            <td>Marca el almacén como destino del material caducado.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Borrar almacén, sustituir almacén y actualizar stock real</h3>
+
+                <p>El botón Borrar almacén, sustituir almacén y actualizar stock real abre una ventana con tres opciones. Elija la opción, rellene los datos que aparecen y pulse Ejecutar (F8). Al terminar, GAM avisa de que el proceso ha finalizado.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Opción</th>
+                            <th>Qué hace</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Borrar almacén</td>
+                            <td>Pida el Almacén a borrar. Elimina todos los movimientos de ese almacén: líneas de pedidos a proveedor, entradas, salidas (también como almacén que recibe), pedidos internos, órdenes de trabajo y regularizaciones.</td>
+                        </tr>
+                        <tr>
+                            <td>Sustituir almacén</td>
+                            <td>Pida el Almacén origen y el Almacén destino. Cambia el almacén origen por el destino en todos esos movimientos.</td>
+                        </tr>
+                        <tr>
+                            <td>Actualizar stock real</td>
+                            <td>Pida el Excel a importar (botón «…»; con el clic derecho se abre una hoja de ejemplo). Crea líneas de entrada de material con las unidades de la hoja.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>En la hoja Excel de Actualizar stock real, GAM ignora las dos primeras filas y lee las columnas material, almacén, unidades, fecha de caducidad, número de lote y comentario. Las filas cuyo material no existe en GAM se saltan.</p>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Borrar almacén y Sustituir almacén cambian todos los movimientos de stock del almacén y no se pueden deshacer. GAM no pide confirmación: revise bien los códigos antes de pulsar Ejecutar.</p>
                 </div>
-                        <!-- GAM:FIN:stock-608-almacenes -->
+
+                <h3>Situar en el mapa</h3>
+
+                <p>El botón de mapa muestra el almacén en el mapa con el clic izquierdo. Con el clic derecho, GAM georreferencia la dirección y guarda las coordenadas. Si el almacén todavía no se ha grabado, GAM avisa de que debe grabarlo antes.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Da de alta un almacén nuevo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Guarda los cambios.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina el almacén, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los criterios de selección.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la lista de almacenes.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_situar_en_mapa.png" alt="icon_situar_en_mapa.png" class="icon-inline"></td>
+                            <td>Mapa</td>
+                            <td>Izquierdo: muestra el almacén en el mapa. Derecho: georreferencia la dirección.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_borrar_sustituir_almacen.png" alt="icon_borrar_sustituir_almacen.png" class="icon-inline"></td>
+                            <td>Borrar almacén, sustituir almacén y actualizar stock real</td>
+                            <td>Abre la ventana de procesos sobre almacenes.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_ejecutar.png" alt="icon_ejecutar.png" class="icon-inline"></td>
+                            <td>Ejecutar (ventana de procesos)</td>
+                            <td>F8. Ejecuta la opción elegida.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Dar de alta un almacén</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2).</li>
+                    <li>Introduzca el código (3 caracteres) y el nombre.</li>
+                    <li>Complete la dirección, los datos de contacto y la empresa.</li>
+                    <li>Pulse Grabar (F5).</li>
+                    <li>Si lo desea, pulse el botón de mapa con el clic derecho para guardar las coordenadas.</li>
+                </ul>
+
+                </div>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Para grabar son obligatorios el código y el nombre del almacén. Si falta alguno, GAM muestra «Faltan datos por rellenar» y sitúa el cursor en el campo que falta.</p>
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Unificar dos almacenes</p>
+                <ul>
+                    <li>Pulse el botón Borrar almacén, sustituir almacén y actualizar stock real.</li>
+                    <li>Elija Sustituir almacén.</li>
+                    <li>Indique el Almacén origen (el que desaparece) y el Almacén destino.</li>
+                    <li>Pulse Ejecutar (F8).</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se consulta el stock: se hace en -Stock Material-.</li>
+                    <li>No se ajusta el stock por inventario: se hace en -Regularización Stock-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>El código no se numera automáticamente: debe escribirlo usted.</li>
+                    <li>El botón Eliminar (F4) borra la ficha del almacén; la opción Borrar almacén de la ventana de procesos borra sus movimientos.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, es posible que su usuario no tenga permiso para modificar almacenes. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Cómo cargo el stock inicial de un almacén nuevo?</p>
+
+                <p>Puede hacerlo con la opción Actualizar stock real de la ventana de procesos (importando un Excel) o con -Regularización Stock-.</p>
+
+                <p>¿Qué pasa si me equivoco al sustituir un almacén?</p>
+
+                <p>El proceso no se deshace solo. Puede repetirlo con los códigos al revés, pero los movimientos que ya tuviera el almacén destino también cambiarán. Consulte antes con el administrador.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Material- · -Stock Material- · -Regularización Stock- · -Entrada Material- · -Salida de Material- · -Pedido Interno-</p>
+            <!-- GAM:FIN:stock-608-almacenes -->
             </section>
 
 <section class="content-section" id="content-stock-610-pedidos-proveedor">
             <!-- GAM:INICIO:stock-610-pedidos-proveedor -->
-                <h1>Pedidos proveedor</h1>
-                <div class="construction">
-                    <h3>🔲 Pedidos proveedor <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>STOCK</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Pedidos a proveedor</h1>
+
+                <figure>
+                    <img src="assets/capturas/0610 - Pedidos Proveedor.png" alt="0610 - Pedidos Proveedor.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Pedidos de proveedor</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Registra los pedidos de material que la empresa hace a sus proveedores y sigue cuánto se ha recibido de cada línea. Desde aquí, cuando llega el material, se genera el albarán de entrada. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Crear, consultar, modificar, imprimir y eliminar pedidos a proveedor.</li>
+                    <li>Añadir líneas de material con unidades, precio, descuento, IVA, fecha prevista, almacén, vehículo y orden de trabajo.</li>
+                    <li>Ver las unidades entregadas y pendientes de cada línea y el estado del pedido.</li>
+                    <li>Pasar el pedido a albarán de entrada (cuando llega el material) o a albarán de salida.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el responsable de compras o de almacén para pedir material y controlar lo pendiente de recibir.</li>
+                    <li>Se abre desde el menú STOCK → Pedidos proveedor.</li>
+                    <li>También se abre desde -Entrada Material- y -Factura Proveedor- con doble clic sobre el número de pedido de origen; en ese caso se abre en modo consulta, con el pedido ya cargado.</li>
+                    <li>Los pedidos también se pueden crear automáticamente desde -Pedidos Proveedor Automáticos-.</li>
+                </ul>
+
+                <h2>Antes de crear un pedido</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Proveedor-</td>
+                            <td>Proveedor del pedido. Obligatorio. No se puede usar un proveedor marcado como no conforme.</td>
+                        </tr>
+                        <tr>
+                            <td>-Almacenes-</td>
+                            <td>Almacén al que irá el material. Obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>-Material-</td>
+                            <td>Material de cada línea. GAM trae su descripción, coste, descuento e IVA.</td>
+                        </tr>
+                        <tr>
+                            <td>-Vehículos-</td>
+                            <td>Vehículo al que se destina el material (opcional).</td>
+                        </tr>
+                        <tr>
+                            <td>-Órdenes Trabajo-</td>
+                            <td>Orden de trabajo relacionada (opcional).</td>
+                        </tr>
+                        <tr>
+                            <td>-Empresas-</td>
+                            <td>Empresa del pedido.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas relacionadas:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Entrada Material-</td>
+                            <td>Albarán de entrada generado desde el pedido. Guarda el número de pedido de origen.</td>
+                        </tr>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Salida de Material-</td>
+                            <td>Albarán de salida generado desde el pedido.</td>
+                        </tr>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Pedidos Proveedor Automáticos-</td>
+                            <td>Genera pedidos de esta ventana a partir del stock mínimo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte superior está la lista de pedidos con su zona de selección. Debajo, la cabecera del pedido seleccionado y, en la parte inferior, las líneas del pedido.</p>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Serie / N.Pedido</td>
+                            <td>Busca un pedido concreto.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha desde / hasta</td>
+                            <td>Periodo de los pedidos. Al abrir, GAM propone los últimos 31 días hasta mañana.</td>
+                        </tr>
+                        <tr>
+                            <td>Proveedor</td>
+                            <td>Muestra solo los pedidos de ese proveedor.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa</td>
+                            <td>Empresa de los pedidos. Al abrir, GAM propone la empresa con la que ha entrado.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista (columnas Serie, N.Pedido, Fecha alta, Proveedor y nombre del proveedor). Al hacer clic en un pedido se muestran su cabecera y sus líneas.</p>
+
+                <h3>Cabecera del pedido</h3>
+
+                <figure>
+                    <img src="assets/capturas/0610 - Pedidos Proveedor (cabecera).png" alt="0610 - Pedidos Proveedor (cabecera).png" class="screenshot">
+                    <figcaption>Figura 2 - Cabecera del pedido</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Serie</td>
+                            <td>Serie del pedido (2 caracteres). Al dar de alta, GAM propone las dos últimas cifras del año. Obligatoria.</td>
+                        </tr>
+                        <tr>
+                            <td>N.Pedido</td>
+                            <td>Número del pedido. GAM lo asigna al grabar, con un contador por empresa y serie.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Fecha del pedido. Al dar de alta, GAM propone la fecha y hora actuales. Obligatoria.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa</td>
+                            <td>Empresa del pedido.</td>
+                        </tr>
+                        <tr>
+                            <td>Proveedor</td>
+                            <td>Proveedor. Obligatorio. Si está marcado como no conforme en -Proveedor-, GAM avisa y lo borra.</td>
+                        </tr>
+                        <tr>
+                            <td>Almacén</td>
+                            <td>Almacén al que irá el material. Obligatorio. Es el almacén que se propone en cada línea nueva.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo destinatario. Se propone en las líneas.</td>
+                        </tr>
+                        <tr>
+                            <td>O.T.</td>
+                            <td>Orden de trabajo relacionada. Escriba «*» para buscarla. Se propone en las líneas.</td>
+                        </tr>
+                        <tr>
+                            <td>Referencia</td>
+                            <td>Referencia libre del pedido (hasta 20 caracteres).</td>
+                        </tr>
+                        <tr>
+                            <td>Estado</td>
+                            <td>Estado del pedido, calculado por GAM a partir de sus líneas (solo lectura).</td>
+                        </tr>
+                        <tr>
+                            <td>Observaciones</td>
+                            <td>Texto libre.</td>
+                        </tr>
+                        <tr>
+                            <td>Total</td>
+                            <td>Importe total del pedido (solo lectura).</td>
+                        </tr>
+                        <tr>
+                            <td>Código barras</td>
+                            <td>Lea o escriba la referencia de un material para añadir una línea con él.</td>
+                        </tr>
+                        <tr>
+                            <td>Delegación</td>
+                            <td>Solo en instalaciones con delegaciones, cuando se trabaja desde la central. Obligatoria en ese caso.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Líneas del pedido</h3>
+
+                <figure>
+                    <img src="assets/capturas/0610 - Pedidos Proveedor (lineas).png" alt="0610 - Pedidos Proveedor (lineas).png" class="screenshot">
+                    <figcaption>Figura 3 - Líneas del pedido</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Material</td>
+                            <td>Código o referencia del material. Escriba «*» para abrir la selección de material. Al elegirlo, GAM trae la descripción, el precio (coste manual o último coste, según la ficha), el descuento y el IVA.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Descripción del material. Se puede modificar.</td>
+                        </tr>
+                        <tr>
+                            <td>Unidades</td>
+                            <td>Unidades pedidas.</td>
+                        </tr>
+                        <tr>
+                            <td>Precio / % Dto. / IVA</td>
+                            <td>Precio unitario, descuento e IVA de la línea.</td>
+                        </tr>
+                        <tr>
+                            <td>Total</td>
+                            <td>Importe de la línea: unidades × precio, menos el descuento y más el IVA. Lo calcula GAM.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha prevista</td>
+                            <td>Fecha prevista de entrega. Al crear la línea, GAM pone la fecha actual.</td>
+                        </tr>
+                        <tr>
+                            <td>Entregadas / Pendientes</td>
+                            <td>Unidades ya recibidas y pendientes de recibir. Las calcula GAM.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden de trabajo</td>
+                            <td>Orden de trabajo de la línea. Escriba «*» para buscarla. Si la deja vacía, GAM pone la de la cabecera.</td>
+                        </tr>
+                        <tr>
+                            <td>Comentario</td>
+                            <td>Texto libre.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo de la línea. Si lo deja vacío, GAM pone el de la cabecera.</td>
+                        </tr>
+                        <tr>
+                            <td>Almacén</td>
+                            <td>Almacén de la línea. Si lo deja vacío, GAM pone el de la cabecera. Las líneas siguientes proponen el último almacén usado.</td>
+                        </tr>
+                        <tr>
+                            <td>Estado</td>
+                            <td>Estado de la línea: P (pendiente), M (servida en parte) o S (servida). Lo calcula GAM.</td>
+                        </tr>
+                        <tr>
+                            <td>Ignorar stock</td>
+                            <td>Marca de la línea para no tenerla en cuenta en el stock.</td>
+                        </tr>
+                        <tr>
+                            <td>Ubicación</td>
+                            <td>Ubicación del material en el almacén (de su ficha).</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Las líneas ya servidas (estado S) no se pueden modificar.</p>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Estado del pedido y de las líneas</h3>
+
+                <p>Cada vez que se graba una línea, GAM recalcula las unidades pendientes (pedidas menos entregadas) y el estado:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Estado de la línea</th>
+                            <th>Cuándo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>P - Pendiente</td>
+                            <td>No se ha entregado ninguna unidad.</td>
+                        </tr>
+                        <tr>
+                            <td>M - Medio servida</td>
+                            <td>Se ha entregado una parte.</td>
+                        </tr>
+                        <tr>
+                            <td>S - Servida</td>
+                            <td>No queda nada pendiente.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>El estado del pedido es M si alguna línea está medio servida, S si todas están servidas y P en el resto de casos.</p>
+
+                <h3>Pasar el pedido a albarán de entrada</h3>
+
+                <figure>
+                    <img src="assets/capturas/0610 - Pedidos Proveedor (albaran entrada).png" alt="0610 - Pedidos Proveedor (albaran entrada).png" class="screenshot">
+                    <figcaption>Figura 4 - Ventana Generar albarán entrada</figcaption>
+                </figure>
+
+                <p>Cuando llega el material, el botón Pasa el pedido a albarán de entrada abre una ventana con las líneas que tienen unidades pendientes:</p>
+
+                <ul>
+                    <li>Columnas: Material, Descripción, Unidades, Entregadas, Pendientes, Servidas y Precio coste.</li>
+                    <li>GAM propone como Servidas todas las pendientes. Corrija las que no hayan llegado; no se pueden indicar más servidas que pendientes.</li>
+                    <li>Pulse Ejecuta proceso (F8). GAM crea el albarán en -Entrada Material- con el mismo almacén, proveedor, vehículo y serie del pedido, actualiza las unidades entregadas y el estado de cada línea, y actualiza el coste del material.</li>
+                    <li>GAM pregunta si quiere ver el documento generado; si acepta, se abre el albarán.</li>
+                </ul>
+
+                <p>Si todas las Servidas están a 0, la ventana se cierra sin generar nada.</p>
+
+                <h3>Pasar el pedido a albarán de salida</h3>
+
+                <p>El botón Pasa el pedido a albarán de salida funciona igual, pero genera un albarán en -Salida de Material- con la referencia del pedido.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Crea un pedido nuevo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Graba el pedido; en un pedido nuevo, GAM le asigna el número.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina el pedido y sus líneas, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los criterios de selección.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime el pedido.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Nuevo registro (líneas)</td>
+                            <td>Ctrl+F2. Añade una línea al pedido.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Borrar registro (líneas)</td>
+                            <td>Elimina la línea seleccionada, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_pasa_a_albaran_de_entrada.png" alt="icon_pasa_a_albaran_de_entrada.png" class="icon-inline"></td>
+                            <td>Pasa el pedido a albarán de entrada</td>
+                            <td>Genera el albarán de entrada con las unidades recibidas.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_pasa_a_albaran_de_salida.png" alt="icon_pasa_a_albaran_de_salida.png" class="icon-inline"></td>
+                            <td>Pasa el pedido a albarán de salida</td>
+                            <td>Genera un albarán de salida con las unidades indicadas.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Hacer un pedido a un proveedor</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2). GAM propone la serie, la fecha y la empresa.</li>
+                    <li>Elija el Proveedor y el Almacén. Si hace falta, indique Vehículo, O.T. y Referencia.</li>
+                    <li>Pulse Grabar (F5). GAM asigna el número de pedido.</li>
+                    <li>Pulse Nuevo registro (Ctrl+F2) y escriba el material (o «*» para buscarlo, o léalo con el lector en Código barras).</li>
+                    <li>Indique las unidades y revise precio, descuento e IVA. Repita para cada material.</li>
+                    <li>Pulse Imprimir (F11) si necesita enviar el pedido.</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:stock-610-pedidos-proveedor -->
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Para grabar un pedido nuevo son obligatorios Serie, Fecha, Proveedor y Almacén. Si falta alguno, GAM muestra «Faltan datos por rellenar».</p>
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Recibir el material de un pedido</p>
+                <ul>
+                    <li>Seleccione el pedido.</li>
+                    <li>Pulse Pasa el pedido a albarán de entrada.</li>
+                    <li>Revise las unidades Servidas de cada línea.</li>
+                    <li>Pulse Ejecuta proceso (F8) y acepte ver el albarán generado.</li>
+                    <li>En -Entrada Material-, complete el número de albarán del proveedor (Su albarán) y, si los hay, la caducidad y el lote.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se registran entradas sin pedido: se hacen directamente en -Entrada Material-.</li>
+                    <li>No se registran las facturas del proveedor: se hacen en -Factura Proveedor-.</li>
+                    <li>No se calculan las necesidades de compra: se hace en -Pedidos Proveedor Automáticos-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>El número de pedido se asigna al grabar la cabecera; hasta entonces no se pueden añadir líneas.</li>
+                    <li>Las líneas servidas no se pueden modificar: corrija las diferencias en el albarán de entrada.</li>
+                </ul>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Eliminar un pedido borra también todas sus líneas. GAM pide confirmación antes de hacerlo.</p>
+                </div>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, es posible que su usuario no tenga permiso para modificar pedidos. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>El proveedor desaparece al elegirlo.</p>
+
+                <p>Está marcado como Proveedor no CONFORME en -Proveedor-.</p>
+
+                <p>¿Puedo recibir un pedido en varias entregas?</p>
+
+                <p>Sí. Cada vez que pase el pedido a albarán de entrada indique solo las unidades recibidas. La línea queda en estado M hasta que se recibe todo.</p>
+
+                <p>¿De dónde sale el precio de la línea?</p>
+
+                <p>Del Coste manual o del Último coste del material, según lo indicado en su ficha. Puede cambiarlo en la línea.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Proveedor- · -Material- · -Almacenes- · -Entrada Material- · -Pedidos Proveedor Automáticos- · -Factura Proveedor- · -Salida de Material-</p>
+            <!-- GAM:FIN:stock-610-pedidos-proveedor -->
             </section>
 
 <section class="content-section" id="content-stock-611-pedidos-proveedor-automaticos">
             <!-- GAM:INICIO:stock-611-pedidos-proveedor-automaticos -->
-                <h1>Pedidos proveedor automáticos</h1>
-                <div class="construction">
-                    <h3>🔲 Pedidos proveedor automáticos <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>STOCK</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Pedidos a proveedor automáticos</h1>
+
+                <figure>
+                    <img src="assets/capturas/0611 - Pedidos Proveedor Automáticos.png" alt="0611 - Pedidos Proveedor Automáticos.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Pedidos proveedor automáticos</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Calcula qué material hay que reponer en un almacén comparando su stock disponible con el stock mínimo, y genera automáticamente los pedidos a proveedor, uno por proveedor. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Filtrar el material por rango de códigos, familia, gama y proveedor para un almacén.</li>
+                    <li>Ver la propuesta de material a pedir, con el stock mínimo, el precio y la cantidad calculada.</li>
+                    <li>Cambiar el proveedor, el precio o la cantidad de cada línea y marcar las que se quieren pedir.</li>
+                    <li>Generar los pedidos de las líneas marcadas en -Pedidos Proveedor-.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el responsable de compras o de almacén para reponer el material de forma periódica.</li>
+                    <li>Se abre desde el menú STOCK → Pedidos proveedor automáticos.</li>
+                </ul>
+
+                <h2>Antes de usar esta ventana</h2>
+
+                <p>El cálculo depende de los datos de la ficha de cada material:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Material-</td>
+                            <td>Stock mínimo general o por almacén, proveedor habitual, coste, descuento e IVA. Un material sin stock mínimo no se pide nunca.</td>
+                        </tr>
+                        <tr>
+                            <td>-Almacenes-</td>
+                            <td>Almacén que se repone. Obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>-Proveedor-</td>
+                            <td>Proveedor habitual de cada material: GAM agrupa las líneas por proveedor.</td>
+                        </tr>
+                        <tr>
+                            <td>-Familias- / -Gamas-</td>
+                            <td>Filtros opcionales.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas relacionadas:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Pedidos Proveedor-</td>
+                            <td>Donde quedan los pedidos generados, para revisarlos, imprimirlos y recibirlos.</td>
+                        </tr>
+                        <tr>
+                            <td>Stock</td>
+                            <td>-Stock Material-</td>
+                            <td>Consulta del stock de un material en un almacén.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La ventana tiene dos pasos: la pantalla de filtros y, al ejecutar, la pantalla de resultado con la propuesta de pedido.</p>
+
+                <h3>Filtros</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Material inicial / Material final</td>
+                            <td>Rango de códigos de material. Al abrir, GAM propone todo el rango. Obligatorios.</td>
+                        </tr>
+                        <tr>
+                            <td>Familia</td>
+                            <td>Limita el cálculo al material de esa familia.</td>
+                        </tr>
+                        <tr>
+                            <td>Gama</td>
+                            <td>Limita el cálculo al material de esa gama.</td>
+                        </tr>
+                        <tr>
+                            <td>Almacén</td>
+                            <td>Almacén que se quiere reponer. Obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>Proveedor</td>
+                            <td>Limita el cálculo al material de ese proveedor.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Ejecutar (F8). Si falta un dato obligatorio, GAM muestra «Faltan datos por rellenar». Mientras calcula, una barra de progreso muestra el avance.</p>
+
+                <h3>Resultado: propuesta de pedido</h3>
+
+                <figure>
+                    <img src="assets/capturas/0611 - Pedidos Proveedor Automáticos (2).png" alt="0611 - Pedidos Proveedor Automáticos (2).png" class="screenshot">
+                    <figcaption>Figura 2 - Propuesta de material a pedir</figcaption>
+                </figure>
+
+                <p>El título de la ventana muestra el almacén calculado. Cada línea es un material que está por debajo del mínimo.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Material / Descripción</td>
+                            <td>Material que hay que reponer.</td>
+                        </tr>
+                        <tr>
+                            <td>Proveedor / Descripción</td>
+                            <td>Proveedor al que se pedirá. Se puede cambiar escribiendo otro código.</td>
+                        </tr>
+                        <tr>
+                            <td>Stock mínimo</td>
+                            <td>Mínimo que se ha usado en el cálculo (solo lectura).</td>
+                        </tr>
+                        <tr>
+                            <td>Precio</td>
+                            <td>Precio de compra propuesto: coste manual o último coste, según la ficha del material. Se puede cambiar.</td>
+                        </tr>
+                        <tr>
+                            <td>Marcar</td>
+                            <td>Casilla para incluir la línea en los pedidos. Haga clic para marcar o desmarcar.</td>
+                        </tr>
+                        <tr>
+                            <td>Cantidad</td>
+                            <td>Unidades a pedir. Se puede cambiar.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Cómo calcula GAM la cantidad a pedir</h3>
+
+                <p>Para cada material del filtro:</p>
+
+                <ul>
+                    <li>Toma el stock mínimo del material en el almacén (pestaña Almacenes de -Material-). Si no lo tiene, toma el Stock mínimo general de la ficha.</li>
+                    <li>Si el mínimo es 0, el material no se propone.</li>
+                    <li>Si el stock disponible en el almacén es igual o mayor que el mínimo, no se propone.</li>
+                    <li>Si es menor, propone pedir la diferencia entre el mínimo y el stock disponible.</li>
+                </ul>
+
+                <h3>Generación de los pedidos</h3>
+
+                <p>Al pulsar Ejecutar (F8) en la pantalla de resultado, GAM pide confirmación y, para cada proveedor con líneas marcadas, crea un pedido en -Pedidos Proveedor-:</p>
+
+                <ul>
+                    <li>Serie: las dos últimas cifras del año; número asignado con el contador de pedidos; fecha actual; estado P.</li>
+                    <li>Almacén: el almacén calculado.</li>
+                    <li>Una línea por material marcado, con la cantidad, el precio, el descuento y el IVA de la propuesta y la fecha actual como fecha prevista.</li>
+                </ul>
+
+                <p>Después la ventana se cierra.</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Si ningún material está por debajo del mínimo, la ventana de resultado no se abre.</p>
                 </div>
-                        <!-- GAM:FIN:stock-611-pedidos-proveedor-automaticos -->
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_ejecutar.png" alt="icon_ejecutar.png" class="icon-inline"></td>
+                            <td>Ejecutar</td>
+                            <td>F8. En los filtros, calcula la propuesta. En el resultado, genera los pedidos de las líneas marcadas.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_marcar_todos.png" alt="icon_marcar_todos.png" class="icon-inline"></td>
+                            <td>Marcar todos</td>
+                            <td>Marca todas las líneas del resultado.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_desmarcar_todos.png" alt="icon_desmarcar_todos.png" class="icon-inline"></td>
+                            <td>Desmarcar todos</td>
+                            <td>Desmarca todas las líneas del resultado.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la propuesta.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Reponer un almacén</p>
+                <ul>
+                    <li>Indique el Almacén y, si quiere, limite por Familia, Gama, Proveedor o rango de material.</li>
+                    <li>Pulse Ejecutar (F8).</li>
+                    <li>Revise la propuesta: cambie el proveedor, el precio o la cantidad si es necesario.</li>
+                    <li>Marque las líneas que quiere pedir (o pulse Marcar todos).</li>
+                    <li>Pulse Ejecutar (F8) y confirme.</li>
+                    <li>Abra -Pedidos Proveedor- para revisar e imprimir los pedidos generados.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se definen los mínimos: se hacen en -Material-.</li>
+                    <li>No se modifican los pedidos una vez generados: se hace en -Pedidos Proveedor-.</li>
+                    <li>No se recibe el material: se hace desde -Pedidos Proveedor- (Pasa el pedido a albarán de entrada) o en -Entrada Material-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Solo se generan pedidos de las líneas marcadas.</li>
+                    <li>El cálculo usa el stock disponible del almacén, no el stock real.</li>
+                    <li>Cada ejecución crea pedidos nuevos. Antes de repetir el proceso, revise en -Pedidos Proveedor- los pedidos pendientes de recibir.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir la ventana o generar pedidos, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>Un material que sé que falta no aparece.</p>
+
+                <p>Compruebe en -Material- que tiene stock mínimo (general o del almacén) mayor que 0 y que entra en los filtros indicados.</p>
+
+                <p>¿Por qué me salen varios pedidos?</p>
+
+                <p>GAM genera un pedido por cada proveedor de las líneas marcadas.</p>
+
+                <p>¿Puedo pedir un material a otro proveedor distinto del habitual?</p>
+
+                <p>Sí. Cambie el código en la columna Proveedor antes de generar.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Pedidos Proveedor- · -Material- · -Almacenes- · -Proveedor- · -Stock Material-</p>
+            <!-- GAM:FIN:stock-611-pedidos-proveedor-automaticos -->
             </section>
 
 <section class="content-section" id="content-stock-612-entrada-material">
