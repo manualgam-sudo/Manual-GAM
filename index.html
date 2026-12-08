@@ -31991,90 +31991,2741 @@ Puede diferir del habitual si, por programación, se ha ajustado la dotación pa
 
 <section class="content-section" id="content-tall-701-ficha-vehiculo">
             <!-- GAM:INICIO:tall-701-ficha-vehiculo -->
-                <h1>Ficha vehículo</h1>
-                <div class="construction">
-                    <h3>🔲 Ficha vehículo <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>TALLER</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Ficha del vehículo</h1>
+
+                <figure>
+                    <img src="assets/capturas/0701 - Ficha Vehículo.png" alt="0701 - Ficha Vehículo.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Ficha vehículos</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es la ficha completa de cada vehículo de la flota desde el punto de vista del taller: datos técnicos, empresa y ubicación, seguros y costes, horarios, terminal embarcado, documentos, fotos y avisos de mantenimiento. Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Dar de alta, modificar, consultar y eliminar vehículos.</li>
+                    <li>Registrar los datos de identificación (matrícula, bastidor, marca, modelo, plazas) y técnicos (peso, medidas, tara, cilindrada, potencia).</li>
+                    <li>Asignar empresa, empresa que factura, zona, base, recurso, tipo de vehículo y demás datos operativos.</li>
+                    <li>Definir los avisos de mantenimiento del vehículo (revisiones, ITV, vencimientos) por fecha o por kilómetros, con su periodicidad.</li>
+                    <li>Adjuntar documentos y consultar fotos asociadas al vehículo.</li>
+                    <li>Indicar el terminal embarcado y las combinaciones de plazas (asientos, sillas de ruedas, camillas).</li>
+                    <li>Abrir los históricos del vehículo: órdenes de trabajo, entrada/salida de terminal, combustible, material, multas, siniestros, datos CANBUS y modificaciones.</li>
+                    <li>Importar vehículos y avisos desde Excel.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan el responsable de taller y de flota para mantener al día los datos de los vehículos y sus revisiones.</li>
+                    <li>Se abre desde el menú de Taller. También se abre desde otras ventanas con el vehículo ya cargado, por ejemplo con doble clic en -Calendario Avisos-. En ese caso no se pueden dar de alta ni eliminar vehículos desde la ficha.</li>
+                    <li>Los vehículos son los mismos que se mantienen en -Vehículos- (Mantenimientos): esta ficha muestra además los datos propios del taller.</li>
+                </ul>
+
+                <h2>Antes de crear un vehículo</h2>
+
+                <p>Muchos campos se rellenan con desplegables que tienen su propio mantenimiento. Conviene tenerlos creados antes:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Empresas-</td>
+                            <td>Empresa del vehículo y empresa que factura. Las dos son obligatorias.</td>
+                        </tr>
+                        <tr>
+                            <td>-Zonas- / -Bases- / -Sectores-</td>
+                            <td>Ubicación operativa del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>-Tipos de Vehículo-</td>
+                            <td>Tipo de vehículo y tipos de cada combinación de plazas.</td>
+                        </tr>
+                        <tr>
+                            <td>-Tipos de Traslado- / -Tipos Facturación-</td>
+                            <td>Tipo de traslado y tipo de facturación asociados al vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>-Recursos- / -Agrupaciones- / -Áreas de Trabajo-</td>
+                            <td>Recurso 1 y 2, agrupación y área de trabajo.</td>
+                        </tr>
+                        <tr>
+                            <td>-Lotes Mutuas-</td>
+                            <td>Lote/mutua del vehículo y cliente al que se facturan sus órdenes de trabajo.</td>
+                        </tr>
+                        <tr>
+                            <td>-Proveedor-</td>
+                            <td>Titular de renting, corredor de seguros, vendedor y carrocero.</td>
+                        </tr>
+                        <tr>
+                            <td>-Almacenes-</td>
+                            <td>Almacén asociado al vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>-Tipos de Check List-</td>
+                            <td>Check list que se aplica al vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>-Tipos Avisos-</td>
+                            <td>Tipos de revisión que se asignan en la lista de avisos.</td>
+                        </tr>
+                        <tr>
+                            <td>Modelos de vehículo, centros de coste, secciones y turnos</td>
+                            <td>Valores de los desplegables Modelo, C.Coste, Sección y Turno.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas que usan o se abren desde esta ficha:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Taller</td>
+                            <td>-Calendario Avisos-</td>
+                            <td>Reúne los avisos definidos en esta ficha. Doble clic abre la ficha del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Taller</td>
+                            <td>-Introducción Combustible-</td>
+                            <td>Al introducir un repostaje con más kilómetros de los que tiene el vehículo, GAM actualiza sus kilómetros actuales.</td>
+                        </tr>
+                        <tr>
+                            <td>Taller</td>
+                            <td>-Histórico OT- / -Histórico Combustible- / -Histórico Entregas Material- / -Histórico Multas- / -Histórico Siniestros-</td>
+                            <td>Se abren desde los botones superiores, filtrados por el vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Histórico Entrada Salida Terminal-</td>
+                            <td>Botón superior, filtrado por el vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Taller</td>
+                            <td>-Órdenes Trabajo- / -Salida de Material-</td>
+                            <td>Si el vehículo tiene líneas en órdenes de trabajo o en albaranes de material, GAM no deja eliminarlo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La ventana se organiza en zonas:</p>
+
+                <ul>
+                    <li>Arriba, la barra de botones de históricos e importación.</li>
+                    <li>La zona de selección y la lista de vehículos.</li>
+                    <li>A la izquierda, los datos principales del vehículo y del terminal.</li>
+                    <li>A la derecha, las pestañas Empresa, Extras1, Extras2, Ruta, Histórico, Fotos y Combis.</li>
+                    <li>Abajo a la izquierda, los documentos del vehículo; abajo a la derecha, sus avisos de mantenimiento.</li>
+                </ul>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Vehículo / Descripción</td>
+                            <td>Busca por código o por descripción.</td>
+                        </tr>
+                        <tr>
+                            <td>Recurso / Sección / T.Vehículo</td>
+                            <td>Filtra por recurso, sección o tipo de vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>N.Bastidor / Matrícula / Vehículo externo</td>
+                            <td>Busca por número de bastidor, matrícula o código de vehículo externo.</td>
+                        </tr>
+                        <tr>
+                            <td>GamRUTA</td>
+                            <td>Filtra por la clasificación para GamRUTA.</td>
+                        </tr>
+                        <tr>
+                            <td>Extra -1- / Extra -2- / Extra -3-</td>
+                            <td>Filtra por los campos extra del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Inactivos</td>
+                            <td>Marcado, muestra los vehículos inactivos.</td>
+                        </tr>
+                        <tr>
+                            <td>Delegación</td>
+                            <td>Solo aparece si su empresa trabaja con delegaciones y usted entra desde la central.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista (columnas Código, Descripción, Matrícula y Fecha de compra). Al hacer clic en un vehículo de la lista se cargan su ficha, sus documentos, sus avisos, su histórico y sus fotos.</p>
+
+                <h3>Datos principales</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Código de 3 caracteres y descripción. Los dos son obligatorios. Si escribe menos de 3 caracteres, GAM completa el código con ceros a la izquierda (5 → 005).</td>
+                        </tr>
+                        <tr>
+                            <td>Marca / Modelo</td>
+                            <td>Marca (texto libre) y modelo (desplegable).</td>
+                        </tr>
+                        <tr>
+                            <td>N.Bastidor / Matrícula</td>
+                            <td>Número de bastidor y matrícula.</td>
+                        </tr>
+                        <tr>
+                            <td>Plazas</td>
+                            <td>Número de plazas (2 dígitos).</td>
+                        </tr>
+                        <tr>
+                            <td>N.Serie terminal / Versión terminal / IMEI</td>
+                            <td>Datos del terminal embarcado. Solo lectura.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo de terminal</td>
+                            <td>Opciones ABBANZA o ANDROID New.</td>
+                        </tr>
+                        <tr>
+                            <td>CANBUS Mercedes</td>
+                            <td>Indica que el vehículo envía datos CANBUS.</td>
+                        </tr>
+                        <tr>
+                            <td>Dispositivo activado</td>
+                            <td>Activa el dispositivo de localización del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Enviar SMS dotación al adjudicar</td>
+                            <td>Si se marca, al adjudicar servicios al vehículo se envía un SMS a la dotación.</td>
+                        </tr>
+                        <tr>
+                            <td>Km</td>
+                            <td>Kilómetros actuales del vehículo. Se usan en la selección por kilómetros de -Calendario Avisos-.</td>
+                        </tr>
+                        <tr>
+                            <td>Urgencias</td>
+                            <td>Entidad de emergencias a la que se asocia el vehículo (desplegable).</td>
+                        </tr>
+                        <tr>
+                            <td>Origen GPS</td>
+                            <td>Origen de la posición GPS del vehículo (desplegable).</td>
+                        </tr>
+                        <tr>
+                            <td>Peso / Alto / Largo / Ancho / Tara</td>
+                            <td>Medidas y pesos del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Cilindrada / Potencia</td>
+                            <td>Datos del motor.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Pestaña Empresa</h3>
+
+                <figure>
+                    <img src="assets/capturas/0701 - Ficha Vehículo (Empresa).png" alt="0701 - Ficha Vehículo (Empresa).png" class="screenshot">
+                    <figcaption>Figura 2 - Pestaña Empresa</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>F.Compra / F.Matrícula / F.Garantía / F.Baja</td>
+                            <td>Fechas de compra, de matriculación, de fin de garantía y de baja.</td>
+                        </tr>
+                        <tr>
+                            <td>Inactivo</td>
+                            <td>Marca el vehículo como inactivo.</td>
+                        </tr>
+                        <tr>
+                            <td>Estado</td>
+                            <td>Estado del vehículo (desplegable junto a F.Baja).</td>
+                        </tr>
+                        <tr>
+                            <td>Teléfono</td>
+                            <td>Teléfono del vehículo. Con clic derecho se abre la ventana de envío de SMS a ese número.</td>
+                        </tr>
+                        <tr>
+                            <td>Zona / Base / Sección</td>
+                            <td>Ubicación operativa.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa</td>
+                            <td>Empresa a la que pertenece el vehículo. Obligatoria. Al dar de alta, GAM propone la empresa con la que ha entrado.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa factura</td>
+                            <td>Empresa que factura los servicios del vehículo. Obligatoria. Al dar de alta, GAM propone la empresa con la que ha entrado.</td>
+                        </tr>
+                        <tr>
+                            <td>Renting</td>
+                            <td>Proveedor titular del vehículo si es de renting.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo externo</td>
+                            <td>Código del vehículo en un sistema externo.</td>
+                        </tr>
+                        <tr>
+                            <td>Check-List</td>
+                            <td>Check list que se aplica al vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Individual/Colectivo</td>
+                            <td>Si el vehículo hace traslados individuales o colectivos.</td>
+                        </tr>
+                        <tr>
+                            <td>Delegación</td>
+                            <td>Solo visible para la central si su empresa trabaja con delegaciones. En ese caso es obligatoria y la empresa del vehículo debe pertenecer a esa delegación.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Pestaña Extras1</h3>
+
+                <figure>
+                    <img src="assets/capturas/0701 - Ficha Vehículo (Extras1).png" alt="0701 - Ficha Vehículo (Extras1).png" class="screenshot">
+                    <figcaption>Figura 3 - Pestaña Extras1</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Tipo traslado / Facturación / T.Vehículo</td>
+                            <td>Tipo de traslado, tipo de facturación y tipo de vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Recurso1 / Recurso2</td>
+                            <td>Recursos asociados al vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Agrupación</td>
+                            <td>Agrupación del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Área de trabajo</td>
+                            <td>Desplegable bajo T.Vehículo. Al dar de alta, GAM propone el área del usuario.</td>
+                        </tr>
+                        <tr>
+                            <td>Turno / C.Coste / Almacén / Sector</td>
+                            <td>Turno, centro de coste, almacén y sector del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo combustible</td>
+                            <td>Tipo de combustible del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Lote/Mutua</td>
+                            <td>Lote/mutua asociado al vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha y velocidad GPS / X / Y</td>
+                            <td>Última posición recibida del vehículo. Solo lectura. Con el botón Muestra dirección en GoogleMaps se abre esa posición en el mapa.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Pestaña Extras2</h3>
+
+                <figure>
+                    <img src="assets/capturas/0701 - Ficha Vehículo (Extras2).png" alt="0701 - Ficha Vehículo (Extras2).png" class="screenshot">
+                    <figcaption>Figura 4 - Pestaña Extras2</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Corredor seguros / Vendedor / Carrocero</td>
+                            <td>Proveedores relacionados con el vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturar OT</td>
+                            <td>Lote/mutua al que se facturan las órdenes de trabajo del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Póliza</td>
+                            <td>Número de póliza del seguro. GAM la propone al registrar un siniestro del vehículo en -Siniestros de Vehículos-.</td>
+                        </tr>
+                        <tr>
+                            <td>E-mail</td>
+                            <td>Correo electrónico asociado al vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Tarjeta gasolinera / PIN Tarjeta</td>
+                            <td>Tarjeta de combustible y su PIN.</td>
+                        </tr>
+                        <tr>
+                            <td>Color</td>
+                            <td>Rojo, blanco, azul o verde.</td>
+                        </tr>
+                        <tr>
+                            <td>Compra / Equipo méd. / Carrozar</td>
+                            <td>Importes de compra, equipamiento médico y carrozado.</td>
+                        </tr>
+                        <tr>
+                            <td>Coste x Hora / Coste x Km</td>
+                            <td>Costes de referencia del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Extra -1- / -2- / -3-</td>
+                            <td>Campos libres. Se pueden usar como filtro en la zona de selección.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Pestaña Ruta</h3>
+
+                <figure>
+                    <img src="assets/capturas/0701 - Ficha Vehículo (Ruta).png" alt="0701 - Ficha Vehículo (Ruta).png" class="screenshot">
+                    <figcaption>Figura 5 - Pestaña Ruta</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Turno completo o partido (Desde/Hasta)</td>
+                            <td>Horario de mañana y de tarde del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Horas trabajo dotación</td>
+                            <td>Horas que trabaja la dotación por la mañana y por la tarde.</td>
+                        </tr>
+                        <tr>
+                            <td>Franja descanso (Desde/Hasta)</td>
+                            <td>Franjas para desayuno, almuerzo y cena.</td>
+                        </tr>
+                        <tr>
+                            <td>Minutos descanso</td>
+                            <td>Duración de cada descanso.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Las horas se escriben en formato hh:mm. Si la hora es mayor que 23 o los minutos mayores que 59, GAM no acepta el valor y lo cambia por 00:01. Al dar de alta un vehículo, GAM propone: mañana de 06:00 a 06:00, tarde de 00:00 a 00:00, desayuno de 06:00 a 14:00 (30 minutos), almuerzo de 11:00 a 20:00 (60 minutos) y cena de 12:00 a 23:00 (60 minutos).</p>
+
+                <h3>Pestaña Histórico</h3>
+
+                <figure>
+                    <img src="assets/capturas/0701 - Ficha Vehículo (Historico).png" alt="0701 - Ficha Vehículo (Historico).png" class="screenshot">
+                    <figcaption>Figura 6 - Pestaña Histórico</figcaption>
+                </figure>
+
+                <p>Lista de periodos del vehículo con las columnas Fecha inicio, Fecha final, Descripción, Base y Recurso. Con Nuevo registro se añade una línea con la fecha de hoy, la fecha final un año después y la base del vehículo; con Borrar registro se elimina, previa confirmación. La pestaña no está disponible mientras se da de alta un vehículo.</p>
+
+                <h3>Pestaña Fotos</h3>
+
+                <figure>
+                    <img src="assets/capturas/0701 - Ficha Vehículo (Fotos).png" alt="0701 - Ficha Vehículo (Fotos).png" class="screenshot">
+                    <figcaption>Figura 7 - Pestaña Fotos</figcaption>
+                </figure>
+
+                <p>Lista de fotos del vehículo con las columnas Fecha, Dotación, Descripción y Documento. Con doble clic se abre la foto.</p>
+
+                <h3>Pestaña Combis</h3>
+
+                <figure>
+                    <img src="assets/capturas/0701 - Ficha Vehículo (Combis).png" alt="0701 - Ficha Vehículo (Combis).png" class="screenshot">
+                    <figcaption>Figura 8 - Pestaña Combis</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Combi -1- a Combi -6-</td>
+                            <td>Hasta seis combinaciones de plazas: número de asientos, sillas de ruedas (S.Ruedas) y camillas.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipos vehículo</td>
+                            <td>Tipo de vehículo de cada combinación.</td>
+                        </tr>
+                        <tr>
+                            <td>Clasificación para GamRUTA</td>
+                            <td>Clasificación del vehículo para GamRUTA.</td>
+                        </tr>
+                        <tr>
+                            <td>Km de autonomía eléctrica</td>
+                            <td>Autonomía del vehículo eléctrico.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Documentos</h3>
+
+                <p>Lista de documentos del vehículo (Fecha, Descripción, Documento). Con Nuevo registro se añade una línea con la fecha actual; en la columna Documento, el clic derecho permite elegir el archivo y el doble clic lo abre. Borrar registro elimina la línea, previa confirmación.</p>
+
+                <h3>Avisos del vehículo</h3>
+
+                <figure>
+                    <img src="assets/capturas/0701 - Ficha Vehículo (avisos).png" alt="0701 - Ficha Vehículo (avisos).png" class="screenshot">
+                    <figcaption>Figura 9 - Avisos de mantenimiento del vehículo</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Revisión</td>
+                            <td>Tipo de aviso, elegido entre los de -Tipos Avisos-. Si el código no existe, GAM avisa de que el código es inexistente.</td>
+                        </tr>
+                        <tr>
+                            <td>Comentario</td>
+                            <td>GAM copia la descripción del tipo de aviso; se puede modificar.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Fecha del aviso. No puede quedar vacía. Con doble clic se pone la fecha de hoy.</td>
+                        </tr>
+                        <tr>
+                            <td>Kilómetros</td>
+                            <td>Kilómetros a los que toca el aviso. Si se rellenan, el aviso se controla por kilómetros.</td>
+                        </tr>
+                        <tr>
+                            <td>Importe</td>
+                            <td>Importe previsto.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo</td>
+                            <td>Periodicidad del aviso (desplegable).</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Con Nuevo registro se añade un aviso con la fecha de hoy; con Borrar registro se elimina, previa confirmación.</p>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Generar trimestre</h3>
+
+                <p>Con un aviso seleccionado que tenga fecha, el botón Generar trimestre crea tres avisos más iguales (mismo tipo, comentario, importe y kilómetros) a 90, 180 y 270 días, con periodicidad anual. Así un aviso trimestral queda repetido cada tres meses en -Calendario Avisos-.</p>
+
+                <h3>Importar vehículos desde Excel</h3>
+
+                <p>El botón Importar vehículos desde Excel pide una hoja de cálculo y da de alta los vehículos que contiene. Con clic derecho se abre un Excel de ejemplo con las columnas que hay que rellenar. GAM ignora las dos primeras filas. Si el código de vehículo ya existe, solo actualiza su teléfono. Los vehículos nuevos se crean activos, con terminal ANDROID New y el dispositivo activado. Al terminar, GAM avisa de que el proceso ha finalizado.</p>
+
+                <h3>Importar calendario de avisos desde Excel</h3>
+
+                <p>El botón Importar calendario avisos desde Excel añade avisos a los vehículos a partir de una hoja de cálculo (código de vehículo o matrícula, tipo de aviso, periodicidad, fecha, importe y kilómetros). Con clic derecho se abre el Excel de ejemplo. Si la fila no tiene código de vehículo, GAM lo busca por la matrícula.</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>En las dos importaciones, si no se elige ningún archivo, GAM avisa y no hace nada.</p>
                 </div>
-                        <!-- GAM:FIN:tall-701-ficha-vehiculo -->
+
+                <h3>Alta en GamDroid</h3>
+
+                <p>Si cambia el tipo de terminal a ANDROID New y graba, GAM pregunta si quiere darlo de alta en GamDroid. Si acepta, se abre la ventana Alta GamDroid en tablas de configuración, donde se elige un vehículo ya configurado como modelo (origen) para copiar su configuración al vehículo nuevo (destino).</p>
+
+                <h3>Límite de vehículos</h3>
+
+                <p>Si su empresa tiene fijado un número máximo de vehículos, GAM no deja grabar un vehículo nuevo que supere ese límite y avisa de ello.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Da de alta un vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Guarda los cambios.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina el vehículo, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los criterios de selección.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_historico_ot.png" alt="icon_historico_ot.png" class="icon-inline"></td>
+                            <td>Histórico OT</td>
+                            <td>Abre -Histórico OT- del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_historico_entrada_salida_terminal.png" alt="icon_historico_entrada_salida_terminal.png" class="icon-inline"></td>
+                            <td>Histórico entrada/salida terminal</td>
+                            <td>Abre -Histórico Entrada Salida Terminal- del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_historico_combustible.png" alt="icon_historico_combustible.png" class="icon-inline"></td>
+                            <td>Histórico combustible</td>
+                            <td>Abre -Histórico Combustible- del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_historico_material.png" alt="icon_historico_material.png" class="icon-inline"></td>
+                            <td>Histórico material</td>
+                            <td>Abre -Histórico Entregas Material- del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_historico_multas.png" alt="icon_historico_multas.png" class="icon-inline"></td>
+                            <td>Histórico multas</td>
+                            <td>Abre -Histórico Multas- del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_historico_siniestros.png" alt="icon_historico_siniestros.png" class="icon-inline"></td>
+                            <td>Histórico siniestros</td>
+                            <td>Abre -Histórico Siniestros- del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_historico_canbus.png" alt="icon_historico_canbus.png" class="icon-inline"></td>
+                            <td>Histórico CANBUS</td>
+                            <td>Izquierdo: último dato CANBUS del vehículo. Derecho: histórico CANBUS.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_importar_excel.png" alt="Icon_importar_excel.png" class="icon-inline"></td>
+                            <td>Importar vehículos</td>
+                            <td>Izquierdo: importa vehículos desde Excel. Derecho: abre el Excel de ejemplo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_importar_calendario_avisos.png" alt="icon_importar_calendario_avisos.png" class="icon-inline"></td>
+                            <td>Importar avisos</td>
+                            <td>Izquierdo: importa avisos desde Excel. Derecho: abre el Excel de ejemplo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_historial_de_cambios.png" alt="Icon_historial_de_cambios.png" class="icon-inline"></td>
+                            <td>Histórico de modificaciones</td>
+                            <td>Muestra los cambios hechos en la ficha del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_googlemaps.png" alt="icon_googlemaps.png" class="icon-inline"></td>
+                            <td>Muestra dirección en GoogleMaps</td>
+                            <td>Pestaña Extras1. Abre en el mapa la última posición del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_registro.png" alt="icon_nuevo_registro.png" class="icon-inline"></td>
+                            <td>Nuevo registro</td>
+                            <td>En documentos, avisos e histórico: añade una línea.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_borrar_registro.png" alt="icon_borrar_registro.png" class="icon-inline"></td>
+                            <td>Borrar registro</td>
+                            <td>En documentos, avisos e histórico: elimina la línea, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_generar_trimestre.png" alt="icon_generar_trimestre.png" class="icon-inline"></td>
+                            <td>Generar trimestre</td>
+                            <td>En avisos: repite el aviso seleccionado a 90, 180 y 270 días.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Dar de alta un vehículo</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2). GAM propone la empresa, la empresa que factura, el área y los horarios por defecto.</li>
+                    <li>Introduzca el código (3 caracteres) y la descripción (obligatorios), la marca, el modelo, la matrícula, el bastidor y las plazas.</li>
+                    <li>En la pestaña Empresa, revise la Empresa y la Empresa factura (obligatorias) e indique zona, base, fechas y teléfono.</li>
+                    <li>Complete las pestañas Extras1, Extras2, Ruta y Combis según necesite.</li>
+                    <li>Pulse Grabar (F5).</li>
+                    <li>Añada los avisos de mantenimiento en la lista de avisos y, si quiere, los documentos.</li>
+                </ul>
+
+                </div>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Para grabar son obligatorios el código, la descripción, la Empresa y la Empresa factura. Si falta alguno, GAM avisa de que faltan datos y sitúa el cursor en el campo que falta.</p>
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Programar los avisos de mantenimiento de un vehículo</p>
+                <ul>
+                    <li>Seleccione el vehículo.</li>
+                    <li>En la lista de avisos, pulse Nuevo registro.</li>
+                    <li>Elija la Revisión (tipo de aviso), indique la fecha o los kilómetros, el importe previsto y la periodicidad.</li>
+                    <li>Si el aviso es trimestral, selecciónelo y pulse Generar trimestre.</li>
+                    <li>Consulte los avisos próximos en -Calendario Avisos-.</li>
+                </ul>
+
+                </div>
+
+                <h2>Acciones habituales</h2>
+
+                <ul>
+                    <li>Buscar un vehículo: escriba el código, la descripción, la matrícula o el bastidor en la zona de selección y pulse F7.</li>
+                    <li>Dar de baja un vehículo: indique la F.Baja y marque Inactivo en la pestaña Empresa.</li>
+                    <li>Adjuntar un documento (permiso de circulación, seguro, ITV): Nuevo registro en la lista de documentos y clic derecho en la columna Documento.</li>
+                    <li>Ver el consumo o las reparaciones: use los botones superiores de histórico.</li>
+                </ul>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se crean los tipos de aviso: se hace en -Tipos Avisos-.</li>
+                    <li>No se registran repostajes, multas ni siniestros: se hacen en -Introducción Combustible-, -Multas- y -Siniestros de Vehículos-.</li>
+                    <li>No se crean órdenes de trabajo: se hacen en -Órdenes Trabajo-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>GAM no deja eliminar un vehículo que tenga servicios asignados o que aparezca en albaranes de salida o entrada de material o en órdenes de trabajo. En ese caso, márquelo como Inactivo.</li>
+                    <li>Los kilómetros actuales del vehículo se actualizan desde -Introducción Combustible- cuando se introduce un repostaje con más kilómetros.</li>
+                    <li>Cuando la ficha se abre desde otra ventana con un vehículo concreto, no se pueden dar de alta ni eliminar vehículos.</li>
+                </ul>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Eliminar un vehículo es definitivo. GAM pide confirmación antes de borrarlo.</p>
+                </div>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados o GAM avisa de que no tiene permiso al grabar, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>No puedo eliminar un vehículo.</p>
+
+                <p>Tiene servicios asignados o aparece en documentos de material u órdenes de trabajo. Márquelo como Inactivo en la pestaña Empresa.</p>
+
+                <p>GAM no me deja grabar un vehículo nuevo.</p>
+
+                <p>Compruebe que ha rellenado el código, la descripción, la Empresa y la Empresa factura. Si todo está bien, es posible que su empresa haya alcanzado el número máximo de vehículos permitido.</p>
+
+                <p>Al elegir una revisión en los avisos me dice que el código no existe.</p>
+
+                <p>El tipo de aviso no está dado de alta. Créelo en -Tipos Avisos-.</p>
+
+                <p>¿Para qué sirve la columna Kilómetros de los avisos?</p>
+
+                <p>Si la rellena, el aviso se controla por kilómetros: aparecerá en la selección por kilómetros de -Calendario Avisos- cuando los kilómetros actuales del vehículo los superen.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Vehículos- · -Tipos Avisos- · -Calendario Avisos- · -Introducción Combustible- · -Histórico OT- · -Histórico Combustible- · -Histórico Entregas Material- · -Histórico Multas- · -Histórico Siniestros- · -Histórico Entrada Salida Terminal-</p>
+            <!-- GAM:FIN:tall-701-ficha-vehiculo -->
             </section>
 
 <section class="content-section" id="content-tall-702-tipos-avisos">
             <!-- GAM:INICIO:tall-702-tipos-avisos -->
-                <h1>Tipos avisos</h1>
-                <div class="construction">
-                    <h3>🔲 Tipos avisos <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>TALLER</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Tipos de avisos</h1>
+
+                <figure>
+                    <img src="assets/capturas/0702 - Tipos Avisos.png" alt="0702 - Tipos Avisos.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Revisiones a efectuar (tipos de avisos)</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es el mantenimiento de los tipos de aviso de taller: las revisiones, inspecciones o vencimientos que se quieren controlar en los vehículos (por ejemplo, ITV, cambio de aceite, seguro o revisión periódica). En pantalla la ventana aparece con el título "Revisiones a efectuar". Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Dar de alta, modificar, consultar y eliminar tipos de aviso.</li>
+                    <li>Buscar tipos de aviso por código o por descripción.</li>
+                    <li>Imprimir la lista de tipos de aviso.</li>
+                </ul>
+
+                <p>Cada tipo de aviso es solo un código con su descripción. La fecha, los kilómetros, el importe y la periodicidad de cada aviso se indican después en la ficha de cada vehículo.</p>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el responsable de taller o de flota para preparar la lista de revisiones que se van a controlar.</li>
+                    <li>Se rellena una vez al implantar el módulo de Taller y solo se modifica cuando aparece un tipo de revisión nuevo.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Esta ventana no necesita datos previos.</p>
+
+                <p>Ventanas que usan los tipos de aviso:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Taller</td>
+                            <td>-Ficha Vehículo-</td>
+                            <td>En la lista de avisos del vehículo, la columna Revisión se elige entre los tipos de aviso dados de alta aquí. GAM copia la descripción del tipo como comentario del aviso.</td>
+                        </tr>
+                        <tr>
+                            <td>Taller</td>
+                            <td>-Calendario Avisos-</td>
+                            <td>Filtro Tipo aviso y descripción de la revisión en la lista de avisos.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte superior está la zona de selección con la lista de tipos de aviso. Debajo, la ficha del tipo seleccionado.</p>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Código</td>
+                            <td>Busca por código.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Busca por descripción.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista (columnas Código y Descripción), ordenada por descripción. Haga clic en el título de una columna para ordenar la lista por esa columna.</p>
+
+                <h3>Ficha del tipo de aviso</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Código</td>
+                            <td>Código de 3 caracteres alfanuméricos. Obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Nombre de la revisión o del vencimiento. Obligatorio.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Da de alta un tipo de aviso.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Guarda los cambios.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina el tipo de aviso, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los criterios de selección.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Dar de alta un tipo de aviso</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2).</li>
+                    <li>Introduzca el código (3 caracteres) y la descripción.</li>
+                    <li>Pulse Grabar (F5).</li>
+                    <li>Asigne el aviso a los vehículos que corresponda desde -Ficha Vehículo-, indicando la fecha o los kilómetros y la periodicidad.</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:tall-702-tipos-avisos -->
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>El código y la descripción son obligatorios. Si falta alguno, GAM avisa de que faltan datos y sitúa el cursor en el campo vacío.</p>
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se asignan avisos a los vehículos ni se indican fechas o kilómetros: se hace en -Ficha Vehículo-.</li>
+                    <li>No se consultan los avisos pendientes: se hace en -Calendario Avisos-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Al eliminar un tipo de aviso, GAM no comprueba si está asignado a algún vehículo. Los avisos de los vehículos que lo usaban conservan el código, pero en -Calendario Avisos- (selección por fechas) se verán sin descripción de revisión.</li>
+                </ul>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Eliminar un tipo de aviso es definitivo. Si ya está en uso, es preferible cambiar su descripción en lugar de borrarlo.</p>
+                </div>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, es posible que su usuario no tenga permiso para modificar esta ventana. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Dónde pongo cada cuánto se repite una revisión?</p>
+
+                <p>En -Ficha Vehículo-, en la columna Tipo de la lista de avisos del vehículo. El tipo de aviso solo define el nombre de la revisión.</p>
+
+                <p>¿Por qué la ventana se titula "Revisiones a efectuar"?</p>
+
+                <p>Es el título que muestra la ventana en pantalla. En el menú de Taller aparece como Tipos avisos.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Ficha Vehículo- · -Calendario Avisos-</p>
+            <!-- GAM:FIN:tall-702-tipos-avisos -->
             </section>
 
 <section class="content-section" id="content-tall-703-calendario-avisos">
             <!-- GAM:INICIO:tall-703-calendario-avisos -->
-                <h1>Calendario avisos</h1>
-                <div class="construction">
-                    <h3>🔲 Calendario avisos <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>TALLER</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Calendario de avisos</h1>
+
+                <figure>
+                    <img src="assets/capturas/0703 - Calendario Avisos.png" alt="0703 - Calendario Avisos.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Calendario avisos</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Muestra los avisos de taller de la flota (revisiones, inspecciones, vencimientos) que tocan en un periodo o que ya han superado los kilómetros previstos. Los avisos se definen en la ficha de cada vehículo; esta ventana los reúne en una sola lista. Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Ver los avisos por fecha que caen dentro de un periodo, con sus repeticiones mensuales, semestrales o anuales.</li>
+                    <li>Ver los avisos por kilómetros que el vehículo ya ha superado.</li>
+                    <li>Filtrar por tipo de aviso, vehículo, titular (empresa) y vehículos activos o inactivos.</li>
+                    <li>Abrir la ficha del vehículo con doble clic.</li>
+                    <li>Imprimir la lista.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el responsable de taller o de flota para planificar las revisiones y no dejar vencer inspecciones ni documentos.</li>
+                    <li>Se abre desde el menú de Taller.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Esta ventana es de consulta: no crea ni modifica avisos.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Tipos Avisos-</td>
+                            <td>Tipos de revisión. Se usan en el filtro Tipo aviso y dan la descripción de la revisión.</td>
+                        </tr>
+                        <tr>
+                            <td>-Ficha Vehículo-</td>
+                            <td>Avisos de cada vehículo: tipo, fecha, kilómetros, importe y periodicidad. También los kilómetros actuales del vehículo, que se comparan con los avisos por kilómetros.</td>
+                        </tr>
+                        <tr>
+                            <td>-Empresas-</td>
+                            <td>Filtro Titular.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas que se abren desde aquí:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Taller</td>
+                            <td>-Ficha Vehículo-</td>
+                            <td>Doble clic sobre un aviso para abrir la ficha de ese vehículo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La parte superior es la lista de avisos. Debajo están los filtros y los botones.</p>
+
+                <h3>Filtros de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Tipo aviso</td>
+                            <td>Muestra solo los avisos de ese tipo. Vacío, todos.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Muestra solo los avisos de ese vehículo. Vacío, todos.</td>
+                        </tr>
+                        <tr>
+                            <td>Titular</td>
+                            <td>Empresa a la que pertenece el vehículo. Vacío, todas.</td>
+                        </tr>
+                        <tr>
+                            <td>Inactivos</td>
+                            <td>Selector de tres estados para incluir vehículos activos, inactivos o todos (ver la nota).</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha (desde / hasta)</td>
+                            <td>Periodo para la selección por fechas. Al abrir la ventana, la fecha final se propone 31 días después de hoy.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>La casilla Inactivos funciona con tres estados. Con el texto en gris no filtra (muestra todos los vehículos). Con clic derecho sobre el texto pasa a negrita: entonces, desmarcada muestra solo los vehículos activos y marcada solo los inactivos.</p>
                 </div>
-                        <!-- GAM:FIN:tall-703-calendario-avisos -->
+
+                <h3>Lista de avisos</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Código del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Descripción del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Revisión</td>
+                            <td>Tipo de aviso (en la selección por kilómetros, el comentario del aviso).</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Fecha en que vence el aviso.</td>
+                        </tr>
+                        <tr>
+                            <td>Km</td>
+                            <td>Kilómetros del aviso.</td>
+                        </tr>
+                        <tr>
+                            <td>Matrícula</td>
+                            <td>Matrícula del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Zona</td>
+                            <td>Zona del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Base</td>
+                            <td>Base del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Dotación</td>
+                            <td>Nombre del conductor habitual del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Observaciones</td>
+                            <td>Observaciones.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo</td>
+                            <td>Periodicidad del aviso.</td>
+                        </tr>
+                        <tr>
+                            <td>Importe</td>
+                            <td>Importe previsto del aviso.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Haga clic en el título de una columna para ordenar la lista por esa columna.</p>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Selección por fechas</h3>
+
+                <p>El botón Selección por fechas recorre los vehículos y sus avisos por fecha y muestra los que caen entre las fechas desde y hasta. Según la periodicidad del aviso en la ficha del vehículo, GAM lo repite dentro del periodo:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Periodicidad</th>
+                            <th>Cómo aparece en la lista</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Anual</td>
+                            <td>Una vez por cada año del periodo, el mismo día y mes.</td>
+                        </tr>
+                        <tr>
+                            <td>Semestral</td>
+                            <td>Cada seis meses, el mismo día.</td>
+                        </tr>
+                        <tr>
+                            <td>Mensual</td>
+                            <td>Cada mes, el mismo día.</td>
+                        </tr>
+                        <tr>
+                            <td>Sin periodicidad</td>
+                            <td>Una sola vez, en su fecha.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>No se incluyen los avisos que tienen kilómetros (se ven en la selección por kilómetros), los que no tienen tipo de aviso o fecha, ni los marcados como ignorados.</p>
+
+                <h3>Selección por kilómetros</h3>
+
+                <p>El botón Selección por kilómetros muestra los avisos cuyos kilómetros ya han sido superados por los kilómetros actuales del vehículo. No tiene en cuenta las fechas del filtro.</p>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Los kilómetros actuales del vehículo se guardan en su ficha y se actualizan al introducir repostajes en -Introducción Combustible-. Si no se mantienen al día, la selección por kilómetros no será fiable.</p>
+                </div>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_seleccion_por_fechas.png" alt="icon_seleccion_por_fechas.png" class="icon-inline"></td>
+                            <td>Selección por fechas</td>
+                            <td>Carga los avisos por fecha del periodo indicado.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_seleccion_por_kilometros.png" alt="icon_seleccion_por_kilometros.png" class="icon-inline"></td>
+                            <td>Selección por kilómetros</td>
+                            <td>Carga los avisos por kilómetros ya superados.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Revisar los avisos del próximo mes</p>
+                <ul>
+                    <li>Indique el periodo (por defecto, la fecha final es dentro de 31 días).</li>
+                    <li>Si quiere, filtre por tipo de aviso, vehículo o titular.</li>
+                    <li>Pulse Selección por fechas.</li>
+                    <li>Pulse Selección por kilómetros para ver también los avisos por kilómetros ya superados.</li>
+                    <li>Haga doble clic en un aviso para abrir la ficha del vehículo y actualizarlo.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se crean, modifican ni borran avisos: se hace en la lista de avisos de -Ficha Vehículo-.</li>
+                    <li>No se crean los tipos de aviso: se hace en -Tipos Avisos-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Las dos selecciones son independientes: cada botón vacía la lista y la carga de nuevo.</li>
+                    <li>Un aviso con kilómetros solo aparece en la selección por kilómetros, aunque también tenga fecha.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir la ventana, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>Un aviso de un vehículo no aparece.</p>
+
+                <p>Compruebe que tiene tipo de aviso y fecha, que no tiene kilómetros (si los tiene, use la selección por kilómetros), que no está marcado como ignorado y que su fecha cae dentro del periodo.</p>
+
+                <p>Un aviso anual aparece varias veces.</p>
+
+                <p>El periodo abarca varios años: GAM muestra una línea por cada año.</p>
+
+                <p>¿Cómo marco un aviso como hecho?</p>
+
+                <p>Desde -Ficha Vehículo-, actualizando la fecha o los kilómetros del aviso.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Ficha Vehículo- · -Tipos Avisos- · -Introducción Combustible-</p>
+            <!-- GAM:FIN:tall-703-calendario-avisos -->
             </section>
 
 <section class="content-section" id="content-tall-704-siniestros-de-vehiculos">
             <!-- GAM:INICIO:tall-704-siniestros-de-vehiculos -->
-                <h1>Siniestros de vehículos</h1>
-                <div class="construction">
-                    <h3>🔲 Siniestros de vehículos <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>TALLER</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Siniestros de vehículos</h1>
+
+                <figure>
+                    <img src="assets/capturas/0704 - Siniestros de Vehículos.png" alt="0704 - Siniestros de Vehículos.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Siniestros de vehículos</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Registra los siniestros (accidentes, golpes, daños) en los que se ven implicados los vehículos de la flota, con los datos propios y los del contrario, el estado de la tramitación, el peritaje y la resolución. Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Dar de alta, modificar, consultar y eliminar siniestros.</li>
+                    <li>Registrar el vehículo, la dotación (TES conductor y TES ayudante) y la póliza propios.</li>
+                    <li>Registrar el vehículo, la matrícula, la póliza, la compañía, el teléfono y los daños del contrario.</li>
+                    <li>Indicar fecha, lugar, estado, peritaje, lesionados, culpa, coste de reparación y resolución.</li>
+                    <li>Llevar un histórico de la tramitación y adjuntar documentos (partes, fotos, informes).</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan el responsable de flota y el personal de administración que tramita los siniestros con las aseguradoras.</li>
+                    <li>Se abre desde el menú de Taller. También se abre desde -Histórico Siniestros- (doble clic), con ese siniestro ya cargado.</li>
+                </ul>
+
+                <h2>Antes de crear un siniestro</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Ficha Vehículo-</td>
+                            <td>Vehículo propio. Al elegirlo, GAM rellena la póliza con la que tiene en su ficha.</td>
+                        </tr>
+                        <tr>
+                            <td>-Personal-</td>
+                            <td>TES conductor y TES ayudante implicados.</td>
+                        </tr>
+                        <tr>
+                            <td>-Lotes Mutuas-</td>
+                            <td>Compañía del contrario.</td>
+                        </tr>
+                        <tr>
+                            <td>-Poblaciones- / -Provincias-</td>
+                            <td>Lugar del siniestro.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas relacionadas:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Taller</td>
+                            <td>-Histórico Siniestros-</td>
+                            <td>Lista de siniestros por fecha, vehículo o conductor. Doble clic abre el siniestro aquí.</td>
+                        </tr>
+                        <tr>
+                            <td>Taller</td>
+                            <td>-Ficha Vehículo-</td>
+                            <td>Botón Histórico siniestros del vehículo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>Arriba está la zona de selección con la lista de siniestros. Debajo, la ficha del siniestro en tres pestañas: General, Histórico y Documentos.</p>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha siniestro (desde / hasta)</td>
+                            <td>Periodo de búsqueda. Al abrir la ventana, la fecha desde es el día anterior.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Busca por el texto de la descripción.</td>
+                        </tr>
+                        <tr>
+                            <td>Trabajador</td>
+                            <td>Busca por trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Busca por código de vehículo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista (columnas Fecha, Descripción, Trabajador y Vehículo), ordenada por fecha del siniestro. Al hacer clic en un siniestro se cargan su ficha, su histórico y sus documentos.</p>
+
+                <h3>Pestaña General</h3>
+
+                <figure>
+                    <img src="assets/capturas/0704 - Siniestros de Vehículos.png" alt="0704 - Siniestros de Vehículos.png" class="screenshot">
+                    <figcaption>Figura 2 - Pestaña General</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Explicación del siniestro. Obligatoria.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Propio</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo de la flota implicado. Al elegirlo, GAM rellena la Póliza con la de su ficha.</td>
+                        </tr>
+                        <tr>
+                            <td>TES Conductor / TES Ayudante</td>
+                            <td>Dotación del vehículo en el momento del siniestro.</td>
+                        </tr>
+                        <tr>
+                            <td>Póliza</td>
+                            <td>Póliza del vehículo propio.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Contrario</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Vehículo / Matrícula</td>
+                            <td>Vehículo y matrícula del contrario.</td>
+                        </tr>
+                        <tr>
+                            <td>Póliza / Teléfono</td>
+                            <td>Póliza y teléfono de contacto del contrario.</td>
+                        </tr>
+                        <tr>
+                            <td>Daños</td>
+                            <td>Daños del vehículo contrario.</td>
+                        </tr>
+                        <tr>
+                            <td>Compañía</td>
+                            <td>Aseguradora del contrario (desplegable de lotes/mutuas).</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Siniestro</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Fecha y hora del siniestro. Al dar de alta, GAM pone la fecha y hora actuales.</td>
+                        </tr>
+                        <tr>
+                            <td>Estado</td>
+                            <td>Estado de la tramitación (desplegable). Junto a él, la fecha del estado.</td>
+                        </tr>
+                        <tr>
+                            <td>Peritaje / Fecha peritaje</td>
+                            <td>Indica si hay peritaje y su fecha.</td>
+                        </tr>
+                        <tr>
+                            <td>Domicilio / Población / Provincia</td>
+                            <td>Lugar del siniestro.</td>
+                        </tr>
+                        <tr>
+                            <td>Lesionados</td>
+                            <td>Casillas TES Conductor, TES Ayudante y Paciente lesionado.</td>
+                        </tr>
+                        <tr>
+                            <td>Resolución</td>
+                            <td>Texto con la resolución del siniestro.</td>
+                        </tr>
+                        <tr>
+                            <td>Referencia</td>
+                            <td>Referencia del expediente (de la aseguradora, por ejemplo).</td>
+                        </tr>
+                        <tr>
+                            <td>Culpa nuestra</td>
+                            <td>Indica que la culpa es del vehículo propio.</td>
+                        </tr>
+                        <tr>
+                            <td>Coste reparación</td>
+                            <td>Importe de la reparación.</td>
+                        </tr>
+                        <tr>
+                            <td>Observaciones</td>
+                            <td>Texto libre.</td>
+                        </tr>
+                        <tr>
+                            <td>Delegación</td>
+                            <td>Solo visible para la central si su empresa trabaja con delegaciones.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Pestaña Histórico</h3>
+
+                <figure>
+                    <img src="assets/capturas/0704 - Siniestros de Vehículos (2).png" alt="0704 - Siniestros de Vehículos (2).png" class="screenshot">
+                    <figcaption>Figura 3 - Pestaña Histórico</figcaption>
+                </figure>
+
+                <p>Lista de anotaciones de la tramitación con las columnas Fecha, Descripción y Estado. Con Nuevo registro se añade una línea con la fecha y hora actuales y el estado que tiene el siniestro en ese momento. Con Borrar registro se elimina, previa confirmación.</p>
+
+                <h3>Pestaña Documentos</h3>
+
+                <figure>
+                    <img src="assets/capturas/0704 - Siniestros de Vehículos (3).png" alt="0704 - Siniestros de Vehículos (3).png" class="screenshot">
+                    <figcaption>Figura 4 - Pestaña Documentos</figcaption>
+                </figure>
+
+                <p>Lista de documentos del siniestro (Fecha, Descripción, Documento). Con Nuevo registro se añade una línea con la fecha actual; en la columna Documento, el clic derecho permite elegir el archivo y el doble clic lo abre. Borrar registro elimina la línea, previa confirmación.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Da de alta un siniestro.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Guarda los cambios.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina el siniestro, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los criterios de selección.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime los siniestros de la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_registro.png" alt="icon_nuevo_registro.png" class="icon-inline"></td>
+                            <td>Nuevo registro</td>
+                            <td>Pestañas Histórico y Documentos: añade una línea.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_borrar_registro.png" alt="icon_borrar_registro.png" class="icon-inline"></td>
+                            <td>Borrar registro</td>
+                            <td>Pestañas Histórico y Documentos: elimina la línea, previa confirmación.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Registrar un siniestro</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2). GAM pone la fecha y hora actuales.</li>
+                    <li>Escriba la descripción (obligatoria).</li>
+                    <li>En Propio, elija el vehículo (GAM rellena la póliza) y la dotación.</li>
+                    <li>En Contrario, anote vehículo, matrícula, póliza, compañía, teléfono y daños.</li>
+                    <li>Indique el lugar, el estado y, si procede, lesionados y peritaje.</li>
+                    <li>Pulse Grabar (F5).</li>
+                    <li>En Documentos, adjunte el parte amistoso y las fotos.</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:tall-704-siniestros-de-vehiculos -->
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Para grabar es obligatoria la descripción. Si está vacía, GAM avisa de que faltan datos y sitúa el cursor en ella.</p>
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Seguir la tramitación</p>
+                <ul>
+                    <li>Seleccione el siniestro.</li>
+                    <li>Cambie el Estado y grabe.</li>
+                    <li>En la pestaña Histórico, pulse Nuevo registro y anote lo ocurrido (llamada, peritaje, pago…).</li>
+                    <li>Al cerrarlo, complete Resolución, Coste reparación y Culpa nuestra.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se registran los partes de accidente de pacientes: se hace en -Partes de Accidente-.</li>
+                    <li>No se crean las órdenes de trabajo de reparación: se hacen en -Órdenes Trabajo-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Para escribir una fecha, entre en el campo con la tecla Tab (o Mayús+Tab) y teclee el día, el mes y el año. Si hace clic con el ratón en un campo de fecha vacío, lo que escriba puede no quedar guardado en ese campo. Compruebe la fecha antes de grabar.</p>
+                </div>
+
+                <ul>
+                    <li>Al abrir la ventana se buscan siniestros desde el día anterior. Para ver siniestros antiguos, cambie las fechas y pulse F7.</li>
+                    <li>La línea nueva del histórico toma el estado actual del siniestro: cambie y grabe el estado antes de añadir la anotación.</li>
+                </ul>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Eliminar un siniestro es definitivo. GAM pide confirmación.</p>
+                </div>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>No veo un siniestro que registré la semana pasada.</p>
+
+                <p>La fecha desde se propone en el día anterior. Amplíe el periodo y pulse Selección (F7).</p>
+
+                <p>La póliza no se rellena al elegir el vehículo.</p>
+
+                <p>El vehículo no tiene póliza en su ficha. Indíquela en la pestaña Extras2 de -Ficha Vehículo-.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Histórico Siniestros- · -Ficha Vehículo- · -Personal- · -Lotes Mutuas- · -Órdenes Trabajo-</p>
+            <!-- GAM:FIN:tall-704-siniestros-de-vehiculos -->
             </section>
 
 <section class="content-section" id="content-tall-705-multas">
             <!-- GAM:INICIO:tall-705-multas -->
-                <h1>Multas</h1>
-                <div class="construction">
-                    <h3>🔲 Multas <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>TALLER</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Multas</h1>
+
+                <figure>
+                    <img src="assets/capturas/0705 - Multas.png" alt="0705 - Multas.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Multas</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Registra las multas de tráfico que reciben los vehículos de la flota y su seguimiento hasta el pago. Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Dar de alta, modificar, consultar y eliminar multas.</li>
+                    <li>Indicar el vehículo, el trabajador, la fecha, el expediente, el motivo y el servicio relacionado.</li>
+                    <li>Registrar el importe de la multa y del recargo, el número de notificaciones, el estado y si está pagada.</li>
+                    <li>Llevar un histórico de anotaciones y adjuntar documentos (notificación, justificante de pago, identificación del conductor).</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan el responsable de flota y el personal de administración para identificar al conductor y controlar los pagos.</li>
+                    <li>Se abre desde el menú de Taller. También se abre desde -Histórico Multas-, con esa multa ya cargada.</li>
+                </ul>
+
+                <h2>Antes de crear una multa</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Ficha Vehículo-</td>
+                            <td>Vehículo multado.</td>
+                        </tr>
+                        <tr>
+                            <td>-Personal-</td>
+                            <td>Trabajador responsable.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas relacionadas:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Mantenimiento de Servicios-</td>
+                            <td>Doble clic en el campo Servicio abre el servicio relacionado con la multa.</td>
+                        </tr>
+                        <tr>
+                            <td>Taller</td>
+                            <td>-Histórico Multas-</td>
+                            <td>Lista de multas. Abre la multa en esta ventana.</td>
+                        </tr>
+                        <tr>
+                            <td>Taller</td>
+                            <td>-Ficha Vehículo-</td>
+                            <td>Botón Histórico multas del vehículo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>Arriba está la zona de selección con la lista de multas. Debajo, la ficha de la multa en tres pestañas: General, Histórico y Documentos.</p>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha (desde / hasta)</td>
+                            <td>Periodo de búsqueda. Al abrir la ventana se propone desde hace 30 días hasta mañana.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Busca por texto.</td>
+                        </tr>
+                        <tr>
+                            <td>Trabajador</td>
+                            <td>Busca por trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Busca por código de vehículo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista (columnas Fecha, Motivo, Vehículo y Trabajador), ordenada por fecha. Al hacer clic en una multa se cargan su ficha, su histórico y sus documentos.</p>
+
+                <h3>Pestaña General</h3>
+
+                <figure>
+                    <img src="assets/capturas/0705 - Multas.png" alt="0705 - Multas.png" class="screenshot">
+                    <figcaption>Figura 2 - Pestaña General</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo multado.</td>
+                        </tr>
+                        <tr>
+                            <td>Trabajador</td>
+                            <td>Trabajador responsable de la multa.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Fecha de la multa. Obligatoria. Al dar de alta, GAM pone la fecha y hora actuales.</td>
+                        </tr>
+                        <tr>
+                            <td>Importe multa / Importe recargo</td>
+                            <td>Importe de la sanción y del recargo.</td>
+                        </tr>
+                        <tr>
+                            <td>Estado</td>
+                            <td>Estado de la multa (desplegable).</td>
+                        </tr>
+                        <tr>
+                            <td>Expediente</td>
+                            <td>Número de expediente de la sanción.</td>
+                        </tr>
+                        <tr>
+                            <td>Motivo</td>
+                            <td>Motivo de la multa.</td>
+                        </tr>
+                        <tr>
+                            <td>Servicio</td>
+                            <td>Servicio que se estaba haciendo (9 dígitos; GAM completa con ceros a la izquierda). Si el número no existe, GAM avisa de que el código es inexistente. Con doble clic se abre en -Mantenimiento de Servicios-.</td>
+                        </tr>
+                        <tr>
+                            <td>Notificaciones</td>
+                            <td>Número de notificaciones recibidas.</td>
+                        </tr>
+                        <tr>
+                            <td>Pagada</td>
+                            <td>Indica que la multa ya está pagada.</td>
+                        </tr>
+                        <tr>
+                            <td>Observaciones</td>
+                            <td>Texto libre.</td>
+                        </tr>
+                        <tr>
+                            <td>Delegación</td>
+                            <td>Solo visible para la central si su empresa trabaja con delegaciones.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Pestaña Histórico</h3>
+
+                <figure>
+                    <img src="assets/capturas/0705 - Multas (2).png" alt="0705 - Multas (2).png" class="screenshot">
+                    <figcaption>Figura 3 - Pestaña Histórico</figcaption>
+                </figure>
+
+                <p>Lista de anotaciones (Fecha y Descripción). Con Nuevo registro se añade una línea con la fecha y hora actuales; con Borrar registro se elimina, previa confirmación.</p>
+
+                <h3>Pestaña Documentos</h3>
+
+                <figure>
+                    <img src="assets/capturas/0705 - Multas (3).png" alt="0705 - Multas (3).png" class="screenshot">
+                    <figcaption>Figura 4 - Pestaña Documentos</figcaption>
+                </figure>
+
+                <p>Lista de documentos (Fecha, Descripción, Documento). Con Nuevo registro se añade una línea con la fecha actual; en la columna Documento, el clic derecho permite elegir el archivo y el doble clic lo abre. Borrar registro elimina la línea, previa confirmación.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Da de alta una multa.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Guarda los cambios.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina la multa, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los criterios de selección.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime las multas de la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_registro.png" alt="icon_nuevo_registro.png" class="icon-inline"></td>
+                            <td>Nuevo registro</td>
+                            <td>Pestañas Histórico y Documentos: añade una línea.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_borrar_registro.png" alt="icon_borrar_registro.png" class="icon-inline"></td>
+                            <td>Borrar registro</td>
+                            <td>Pestañas Histórico y Documentos: elimina la línea, previa confirmación.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Registrar una multa</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2). GAM pone la fecha y hora actuales: cámbiela por la fecha de la infracción.</li>
+                    <li>Elija el vehículo y, si se conoce, el trabajador.</li>
+                    <li>Indique expediente, motivo, importes y estado.</li>
+                    <li>Si quiere relacionarla con un servicio, escriba su número en Servicio (doble clic para consultarlo y ver quién iba en el vehículo).</li>
+                    <li>Pulse Grabar (F5).</li>
+                    <li>En Documentos, adjunte la notificación.</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:tall-705-multas -->
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>La fecha es obligatoria. Si está vacía, GAM avisa de que faltan datos y sitúa el cursor en ella.</p>
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Registrar el pago</p>
+                <ul>
+                    <li>Seleccione la multa.</li>
+                    <li>Marque Pagada y actualice el Estado.</li>
+                    <li>Pulse Grabar (F5) y adjunte el justificante en Documentos.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se modifican los datos del servicio: se abre con doble clic en -Mantenimiento de Servicios-.</li>
+                    <li>No se registran siniestros: se hacen en -Siniestros de Vehículos-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Para escribir una fecha, entre en el campo con la tecla Tab (o Mayús+Tab) y teclee el día, el mes y el año. Si hace clic con el ratón en un campo de fecha vacío, lo que escriba puede no quedar guardado en ese campo. Compruebe la fecha antes de grabar.</p>
+                </div>
+
+                <ul>
+                    <li>Al abrir la ventana se buscan las multas de los últimos 30 días. Para ver otras, cambie las fechas y pulse F7.</li>
+                </ul>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Eliminar una multa es definitivo. GAM pide confirmación.</p>
+                </div>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Cómo sé quién conducía el vehículo?</p>
+
+                <p>Escriba el número del servicio en el campo Servicio y haga doble clic para abrirlo en -Mantenimiento de Servicios-, donde se ve la dotación.</p>
+
+                <p>Al escribir el servicio me dice que el código no existe.</p>
+
+                <p>El número de servicio no está en GAM. Revíselo.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Histórico Multas- · -Ficha Vehículo- · -Mantenimiento de Servicios- · -Personal-</p>
+            <!-- GAM:FIN:tall-705-multas -->
             </section>
 
 <section class="content-section" id="content-tall-706-introduccion-combustible">
             <!-- GAM:INICIO:tall-706-introduccion-combustible -->
-                <h1>Introducción combustible</h1>
-                <div class="construction">
-                    <h3>🔲 Introducción combustible <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>TALLER</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Introducción de combustible</h1>
+
+                <figure>
+                    <img src="assets/capturas/0706 - Introducción Combustible.png" alt="0706 - Introducción Combustible.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Combustible</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Registra los repostajes de combustible de los vehículos: fecha, kilómetros, litros, importe, tipo de combustible, proveedor y dotación. Los repostajes pueden llegar desde el terminal del vehículo, importarse desde Excel o introducirse a mano aquí. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Dar de alta, modificar, consultar y eliminar repostajes.</li>
+                    <li>Filtrar por vehículo, fecha, zona, revisados y altas manuales.</li>
+                    <li>Marcar los repostajes como revisados.</li>
+                    <li>Importar repostajes desde un Excel con un nombre y ubicación fijos.</li>
+                </ul>
+
+                <p>Al introducir los kilómetros de un repostaje, GAM actualiza los kilómetros actuales del vehículo si son mayores que los que tiene.</p>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan el responsable de flota o el personal de administración para registrar y revisar los repostajes.</li>
+                    <li>Se abre desde el menú de Taller (Combustible). También se abre desde -Histórico Combustible- con doble clic, con ese repostaje ya cargado.</li>
+                </ul>
+
+                <h2>Antes de introducir repostajes</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Ficha Vehículo-</td>
+                            <td>Vehículo que reposta. Obligatorio. Su empresa que factura se usa como empresa del repostaje.</td>
+                        </tr>
+                        <tr>
+                            <td>-Personal-</td>
+                            <td>TES conductor y TES ayudante. Al elegir el conductor, GAM rellena la tarjeta con la del trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td>-Proveedor-</td>
+                            <td>Gasolinera o proveedor del combustible.</td>
+                        </tr>
+                        <tr>
+                            <td>-Empresas-</td>
+                            <td>Empresa del repostaje.</td>
+                        </tr>
+                        <tr>
+                            <td>-Zonas-</td>
+                            <td>Filtro por zona.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas relacionadas:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Taller</td>
+                            <td>-Histórico Combustible-</td>
+                            <td>Consulta de repostajes por periodo, vehículo, conductor, proveedor o tarjeta. Doble clic abre el repostaje aquí.</td>
+                        </tr>
+                        <tr>
+                            <td>Taller</td>
+                            <td>-Calendario Avisos-</td>
+                            <td>Usa los kilómetros actuales del vehículo, que se actualizan desde esta ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>Arriba está la zona de selección con la lista de repostajes. Debajo, la ficha del repostaje.</p>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Busca por código de vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha (desde / hasta)</td>
+                            <td>Periodo. Al abrir la ventana se propone desde hace 31 días hasta mañana.</td>
+                        </tr>
+                        <tr>
+                            <td>Zona</td>
+                            <td>Filtra por zona.</td>
+                        </tr>
+                        <tr>
+                            <td>Revisado</td>
+                            <td>Selector de tres estados: todos, solo revisados o solo pendientes de revisar.</td>
+                        </tr>
+                        <tr>
+                            <td>Manual</td>
+                            <td>Selector de tres estados: todos, solo altas manuales o solo los demás.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista (columnas Fecha, Vehículo, Litros, Importe y Km), ordenada por fecha.</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Las casillas Revisado y Manual funcionan con tres estados. Con el texto en gris no filtran. Con clic derecho sobre el texto pasa a negrita: entonces, marcada muestra solo lo que cumple el literal y desmarcada solo lo contrario.</p>
                 </div>
-                        <!-- GAM:FIN:tall-706-introduccion-combustible -->
+
+                <h3>Ficha del repostaje</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo que reposta. Obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Fecha del repostaje. GAM no acepta años anteriores a 1900. Al dar de alta, GAM pone la fecha actual.</td>
+                        </tr>
+                        <tr>
+                            <td>TES Conductor</td>
+                            <td>Conductor. Al elegirlo, GAM rellena Tarjeta con la tarjeta del trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td>TES Ayudante</td>
+                            <td>Ayudante.</td>
+                        </tr>
+                        <tr>
+                            <td>Km.</td>
+                            <td>Kilómetros del vehículo en el repostaje.</td>
+                        </tr>
+                        <tr>
+                            <td>Importe / Litros</td>
+                            <td>Importe y litros repostados.</td>
+                        </tr>
+                        <tr>
+                            <td>Tarjeta</td>
+                            <td>Número de tarjeta (hasta 5 dígitos).</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa</td>
+                            <td>Empresa del repostaje. Al dar de alta, GAM propone la empresa con la que ha entrado; al indicar los kilómetros, la cambia por la empresa que factura del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo combustible</td>
+                            <td>Gasoil, gasolina, gas, AdBlue u otros.</td>
+                        </tr>
+                        <tr>
+                            <td>Proveedor</td>
+                            <td>Gasolinera o proveedor.</td>
+                        </tr>
+                        <tr>
+                            <td>Cuadrante</td>
+                            <td>Si indica un registro de cuadrante, GAM rellena el vehículo y el conductor con los de ese cuadrante. Si no existe, avisa de que no hay registros.</td>
+                        </tr>
+                        <tr>
+                            <td>Tarjeta gasolinera / Referencia</td>
+                            <td>Datos de la tarjeta de la gasolinera y referencia del ticket.</td>
+                        </tr>
+                        <tr>
+                            <td>Revisado</td>
+                            <td>Marca el repostaje como revisado.</td>
+                        </tr>
+                        <tr>
+                            <td>Manual</td>
+                            <td>Indica que el repostaje se ha introducido a mano. Solo lectura: GAM lo marca al dar de alta desde esta ventana.</td>
+                        </tr>
+                        <tr>
+                            <td>Delegación</td>
+                            <td>Solo visible para la central si su empresa trabaja con delegaciones. En ese caso es obligatoria y la empresa debe pertenecer a esa delegación.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Actualización de los kilómetros del vehículo</h3>
+
+                <p>Al dar de alta un repostaje, cuando sale del campo Km. GAM comprueba el vehículo: pone como empresa del repostaje la empresa que factura del vehículo y, si los kilómetros indicados son mayores que los kilómetros actuales del vehículo, actualiza estos en su ficha.</p>
+
+                <h3>Importar Excel de combustible</h3>
+
+                <p>El botón Importa Excel busca en la carpeta de documentos de GAM un archivo llamado COMBUSTIBLEGAM.xls (hoja Hoja1) y añade sus líneas como repostajes. Antes pide confirmación. Si el archivo no existe, GAM avisa y no hace nada.</p>
+
+                <p>Columnas que lee el proceso:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna del Excel</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>fecha</td>
+                            <td>Fecha del repostaje (si está vacía, la actual).</td>
+                        </tr>
+                        <tr>
+                            <td>matricula</td>
+                            <td>GAM busca el vehículo por la matrícula.</td>
+                        </tr>
+                        <tr>
+                            <td>conductor / ayudante</td>
+                            <td>Código de trabajador del TES conductor y del TES ayudante.</td>
+                        </tr>
+                        <tr>
+                            <td>kilometros / litros / Importe</td>
+                            <td>Datos del repostaje.</td>
+                        </tr>
+                        <tr>
+                            <td>producto</td>
+                            <td>Tipo de combustible: G (gasoil), A (gasolina), S (gas), B (AdBlue), C (otros).</td>
+                        </tr>
+                        <tr>
+                            <td>Tarjeta / referencia</td>
+                            <td>Tarjeta gasolinera y referencia.</td>
+                        </tr>
+                        <tr>
+                            <td>establecimiento</td>
+                            <td>Código del proveedor.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Da de alta un repostaje.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Guarda los cambios.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina el repostaje, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los criterios de selección.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_importa_excel_combustible.png" alt="icon_importa_excel_combustible.png" class="icon-inline"></td>
+                            <td>Importa Excel</td>
+                            <td>Importa el archivo COMBUSTIBLEGAM.xls de la carpeta de GAM.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Introducir un repostaje a mano</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2).</li>
+                    <li>Elija el vehículo (obligatorio) y el TES conductor (GAM rellena la tarjeta).</li>
+                    <li>Indique la fecha, los kilómetros, los litros, el importe y el tipo de combustible.</li>
+                    <li>Elija el proveedor y, si lo tiene, anote la referencia del ticket.</li>
+                    <li>Pulse Grabar (F5).</li>
+                </ul>
+
+                </div>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>El vehículo es obligatorio. Si está vacío, GAM avisa de que faltan datos y sitúa el cursor en él.</p>
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Revisar los repostajes del mes</p>
+                <ul>
+                    <li>Indique el periodo y deje Revisado en negrita y desmarcado (pendientes).</li>
+                    <li>Pulse Selección (F7).</li>
+                    <li>Compruebe cada repostaje, marque Revisado y grabe.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se consultan totales ni consumos por vehículo: se hace en -Histórico Combustible-.</li>
+                    <li>No se modifica la ficha del vehículo, salvo la actualización automática de sus kilómetros.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Los kilómetros que introduzca actualizan los kilómetros actuales del vehículo si son mayores. Un error de tecleo (un cero de más) dejará el vehículo con kilómetros incorrectos y afectará a los avisos por kilómetros de -Calendario Avisos-.</li>
+                    <li>El botón Imprimir no está disponible en esta ventana.</li>
+                </ul>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Eliminar un repostaje es definitivo. GAM pide confirmación.</p>
+                </div>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados o GAM avisa de que no tiene permiso al grabar, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>Al importar el Excel me dice que el archivo no existe.</p>
+
+                <p>El archivo debe llamarse exactamente COMBUSTIBLEGAM.xls y estar en la carpeta de documentos de GAM.</p>
+
+                <p>¿Por qué ha cambiado la empresa al poner los kilómetros?</p>
+
+                <p>GAM pone como empresa del repostaje la empresa que factura del vehículo.</p>
+
+                <p>Me he equivocado en los kilómetros y el vehículo ha quedado con más de los reales.</p>
+
+                <p>Corrija el repostaje aquí y los kilómetros actuales en -Ficha Vehículo-: GAM solo los actualiza hacia arriba.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Histórico Combustible- · -Ficha Vehículo- · -Calendario Avisos- · -Proveedor- · -Personal-</p>
+            <!-- GAM:FIN:tall-706-introduccion-combustible -->
             </section>
 
 <section class="content-section" id="content-tall-708-historico-entregas-material">
             <!-- GAM:INICIO:tall-708-historico-entregas-material -->
-                <h1>Histórico entregas material</h1>
-                <div class="construction">
-                    <h3>🔲 Histórico entregas material <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>TALLER</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>- Histórico Entregas Material</h1>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Esta opción del menú Taller abre la misma ventana que -Histórico Entregas Material- del módulo Stock. Los campos, filtros, botones y el modo de uso son los mismos y se explican en esa página.</p>
+
+                <p>Desde Taller lo habitual es consultar el material entregado a cada vehículo.</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>La ventana es única: se abra desde Stock o desde Taller, funciona igual y muestra los mismos datos.</p>
                 </div>
-                        <!-- GAM:FIN:tall-708-historico-entregas-material -->
+
+                <h2>Enlaces recomendados</h2>
+
+                <ul>
+                    <li>-Histórico Entregas Material-</li>
+                </ul>
+            <!-- GAM:FIN:tall-708-historico-entregas-material -->
             </section>
 
 <section class="content-section" id="content-tall-709-historico-combustible">
             <!-- GAM:INICIO:tall-709-historico-combustible -->
-                <h1>Histórico combustible</h1>
-                <div class="construction">
-                    <h3>🔲 Histórico combustible <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>TALLER</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Histórico de combustible</h1>
+
+                <figure>
+                    <img src="assets/capturas/0709 - Histórico Combustible.png" alt="0709 - Histórico Combustible.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Histórico combustible</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Muestra los repostajes de combustible de un periodo con sus litros, kilómetros, importe, dotación, centro de coste y tarjeta. Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Consultar los repostajes por fecha, vehículo, proveedor, tarjeta, TES conductor, centro de coste, zona y empresa.</li>
+                    <li>Distinguir los repostajes introducidos a mano y filtrar por trabajadores activos.</li>
+                    <li>Abrir con doble clic el repostaje en -Introducción Combustible-.</li>
+                    <li>Ver en el mapa dónde estaba el vehículo al repostar.</li>
+                    <li>Imprimir la lista.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usan el responsable de flota y el personal de administración para controlar el consumo y el gasto de combustible.</li>
+                    <li>Se abre desde el menú de Taller y desde el botón Histórico combustible de -Ficha Vehículo-; en ese caso se abre filtrada por el vehículo y carga la lista directamente.</li>
+                    <li>La misma ventana se abre desde Recursos Humanos (-Histórico Combustible-), filtrada por trabajador.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Esta ventana es de consulta: los repostajes se registran en -Introducción Combustible-.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Ficha Vehículo-</td>
+                            <td>Filtro por vehículo, y zona y centro de coste del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>-Personal-</td>
+                            <td>Filtro por TES conductor, y centro de coste del trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td>-Proveedor-</td>
+                            <td>Filtro por proveedor.</td>
+                        </tr>
+                        <tr>
+                            <td>-Zonas- / -Empresas-</td>
+                            <td>Filtros por zona del vehículo y por empresa.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas que se abren desde aquí:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Taller</td>
+                            <td>-Introducción Combustible-</td>
+                            <td>Doble clic sobre un repostaje para consultarlo o corregirlo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La parte superior es la lista de repostajes. Debajo están los filtros y los botones.</p>
+
+                <h3>Filtros de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha (desde / hasta)</td>
+                            <td>Periodo. Al abrir la ventana se propone de hoy a mañana.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Muestra solo ese vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Proveedor</td>
+                            <td>Muestra solo ese proveedor.</td>
+                        </tr>
+                        <tr>
+                            <td>Tarjeta</td>
+                            <td>Muestra solo los repostajes con ese número de tarjeta. Vacío o 0, todos.</td>
+                        </tr>
+                        <tr>
+                            <td>TES Conductor</td>
+                            <td>Muestra solo los repostajes de ese conductor.</td>
+                        </tr>
+                        <tr>
+                            <td>Centro coste</td>
+                            <td>Muestra solo los repostajes cuyo conductor pertenece a ese centro de coste.</td>
+                        </tr>
+                        <tr>
+                            <td>Zona</td>
+                            <td>Muestra solo los vehículos de esa zona.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa</td>
+                            <td>Muestra solo esa empresa.</td>
+                        </tr>
+                        <tr>
+                            <td>Dotación activa</td>
+                            <td>Selector de tres estados. Al abrir la ventana viene en negrita y marcado: solo muestra repostajes de conductores activos.</td>
+                        </tr>
+                        <tr>
+                            <td>Alta manual</td>
+                            <td>Selector de tres estados: todos, solo introducidos a mano o solo los demás.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Las casillas Dotación activa y Alta manual funcionan con tres estados. Con el texto en gris no filtran. Con clic derecho sobre el texto pasan a negrita: marcada muestra solo lo que cumple el literal; desmarcada, solo lo contrario.</p>
                 </div>
-                        <!-- GAM:FIN:tall-709-historico-combustible -->
+
+                <h3>Lista de repostajes</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Código del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Fecha del repostaje.</td>
+                        </tr>
+                        <tr>
+                            <td>Litros / Km / Importe</td>
+                            <td>Datos del repostaje.</td>
+                        </tr>
+                        <tr>
+                            <td>Chófer / Ayudante</td>
+                            <td>Código y nombre del TES conductor y del TES ayudante.</td>
+                        </tr>
+                        <tr>
+                            <td>Centro de coste</td>
+                            <td>Centro de coste del conductor.</td>
+                        </tr>
+                        <tr>
+                            <td>Tarjeta</td>
+                            <td>Número de tarjeta.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Haga clic en el título de una columna para ordenar la lista por esa columna; con Ctrl + clic se ordena de forma descendente.</p>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Situar en el mapa</h3>
+
+                <p>Con un repostaje seleccionado, el botón Situar en mapa busca la posición GPS que envió el vehículo en el momento exacto del repostaje y la abre en el mapa del navegador, con la fecha y la velocidad. Si no hay posición registrada para ese momento, GAM avisa de que no hay registros.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los filtros indicados.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_situar_en_mapa.png" alt="icon_situar_en_mapa.png" class="icon-inline"></td>
+                            <td>Situar en mapa</td>
+                            <td>Muestra en el mapa la posición del vehículo al repostar.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Revisar el combustible de un vehículo en un mes</p>
+                <ul>
+                    <li>Abra la ventana desde el botón Histórico combustible de -Ficha Vehículo-, o desde el menú e indique el vehículo.</li>
+                    <li>Ponga el periodo del mes.</li>
+                    <li>Pulse Selección (F7).</li>
+                    <li>Revise litros, kilómetros e importes; para corregir un repostaje, haga doble clic y modifíquelo en -Introducción Combustible-.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se introducen ni se corrigen repostajes: se hace en -Introducción Combustible-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>El periodo por defecto es solo el día de hoy. Amplíe las fechas para ver repostajes anteriores.</li>
+                    <li>Con Dotación activa en su estado inicial no se ven los repostajes de conductores dados de baja.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir la ventana, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>Pulso Situar en mapa y me dice que no hay registros.</p>
+
+                <p>El vehículo no envió posición en el momento del repostaje (por ejemplo, si se introdujo a mano o se importó desde Excel).</p>
+
+                <p>Faltan repostajes de un conductor que ya no trabaja con nosotros.</p>
+
+                <p>Ponga Dotación activa en gris (clic derecho sobre el texto).</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Introducción Combustible- · -Ficha Vehículo- · -Proveedor- · -Personal-</p>
+            <!-- GAM:FIN:tall-709-historico-combustible -->
             </section>
 
 <section class="content-section" id="content-tall-710-historico-comidas-vehiculo">
