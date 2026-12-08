@@ -48242,134 +48242,1108 @@ Puede diferir del habitual si, por programación, se ha ajustado la dotación pa
 
 <section class="content-section" id="content-rrhh-1119-categorias-laborales">
             <!-- GAM:INICIO:rrhh-1119-categorias-laborales -->
-                <h1>Categorías laborales</h1>
-                <div class="construction">
-                    <h3>🔲 Categorías laborales <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>RRHH</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Categorías laborales</h1>
+
+                <figure>
+                    <img src="assets/capturas/1119 - Categorías Laborales.png" alt="1119 - Categorías Laborales.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Categorías laborales</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es el mantenimiento de las categorías profesionales de los trabajadores (por ejemplo, conductor, ayudante, médico o personal de oficina). La categoría se asigna después a cada trabajador en su ficha. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Dar de alta, modificar, consultar y eliminar categorías laborales.</li>
+                    <li>Indicar el periodo de vigencia de la categoría (fecha de inicio y de final).</li>
+                    <li>Guardar para cada categoría las horas anuales y los importes de referencia: salario, salario plus, nocturnidad, extra, precio de la hora de presencia y precio de la hora de descanso.</li>
+                    <li>Fijar el nivel de la categoría, que GAM usa para controlar qué usuarios pueden validar las peticiones de cambio de turno de los trabajadores de esa categoría.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el departamento de personal (RRHH) al preparar la estructura de la plantilla, antes de dar de alta a los trabajadores.</li>
+                    <li>Se abre desde el menú RRHH → Categorías laborales.</li>
+                    <li>La categoría se elige después en la ficha de cada trabajador (-Personal-) y es la base de -Categorías Salariales-.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Esta ventana no necesita datos previos: es una tabla base del módulo RRHH.</p>
+
+                <p>Ventanas que usan las categorías laborales:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>RRHH</td>
+                            <td>-Personal-</td>
+                            <td>Campo Categoría de la ficha del trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td>RRHH</td>
+                            <td>-Categorías Salariales-</td>
+                            <td>Cada categoría salarial se crea a partir de una categoría laboral, con sus importes para un periodo.</td>
+                        </tr>
+                        <tr>
+                            <td>Web</td>
+                            <td>-Validar Cambio de Turno-</td>
+                            <td>Usa el Nivel categoría del trabajador para decidir si el usuario puede validar su petición.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte superior izquierda está la lista de categorías. A la derecha, la zona de selección y los botones. Debajo, la ficha de la categoría seleccionada.</p>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Categorías</td>
+                            <td>Busca por código de categoría (3 caracteres).</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Busca por el nombre de la categoría.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista, con las columnas Código y Descripción, ordenada por descripción. Al hacer clic en una categoría de la lista se muestra su ficha. Haga clic en el título de una columna para ordenar la lista por esa columna.</p>
+
+                <h3>Ficha de la categoría</h3>
+
+                <figure>
+                    <img src="assets/capturas/1119 - Categorías Laborales (ficha).png" alt="1119 - Categorías Laborales (ficha).png" class="screenshot">
+                    <figcaption>Figura 2 - Datos de la categoría laboral</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Categoría</td>
+                            <td>Código de la categoría (3 caracteres alfanuméricos) y su descripción. Los dos son obligatorios.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha inicio/final</td>
+                            <td>Periodo de vigencia de la categoría. Al dar de alta una categoría, GAM propone del 1 de enero al 31 de diciembre del año en curso.</td>
+                        </tr>
+                        <tr>
+                            <td>Horas Año</td>
+                            <td>Número de horas anuales de la categoría (hasta 4 dígitos).</td>
+                        </tr>
+                        <tr>
+                            <td>Nivel categoría</td>
+                            <td>Nivel de la categoría (2 dígitos). Ver "Nivel de categoría y validación de cambios de turno".</td>
+                        </tr>
+                        <tr>
+                            <td>Salario</td>
+                            <td>Importe del salario.</td>
+                        </tr>
+                        <tr>
+                            <td>Salario Plus</td>
+                            <td>Importe del plus salarial.</td>
+                        </tr>
+                        <tr>
+                            <td>Nocturnidad</td>
+                            <td>Importe de nocturnidad.</td>
+                        </tr>
+                        <tr>
+                            <td>Extra</td>
+                            <td>Importe de las horas extra.</td>
+                        </tr>
+                        <tr>
+                            <td>Precio hora presencia</td>
+                            <td>Precio de la hora de presencia.</td>
+                        </tr>
+                        <tr>
+                            <td>Precio hora descanso</td>
+                            <td>Precio de la hora de descanso.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Los listados del cuadrante que calculan costes de personal toman los importes (horas año, salario, plus, nocturnidad, precio de la hora de descanso) de -Categorías Salariales-, eligiendo el registro cuyo periodo incluye la fecha trabajada. Si los importes cambian de un año a otro, mantenga allí un registro por periodo.</p>
                 </div>
-                        <!-- GAM:FIN:rrhh-1119-categorias-laborales -->
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Nivel de categoría y validación de cambios de turno</h3>
+
+                <p>Cuando un usuario valida en -Validar Cambio de Turno- la petición de un trabajador, GAM compara el Nivel categoría de la categoría del trabajador con el nivel de categoría del usuario (se configura en la ficha del usuario, Utilidades → -Permiso de Usuarios-). Si el nivel del usuario es inferior al de la categoría del trabajador, GAM no deja grabar y avisa de que el usuario no tiene permiso.</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Si tanto la categoría como el usuario tienen el nivel a 0, GAM no hace este control.</p>
+                </div>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Da de alta una categoría nueva.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Guarda los cambios.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina la categoría seleccionada, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los criterios de selección.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>En esta ventana no está disponible la impresión.</p>
+                </div>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Dar de alta una categoría laboral</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2). GAM propone como vigencia el año en curso.</li>
+                    <li>Introduzca el código (3 caracteres) y la descripción de la categoría.</li>
+                    <li>Si lo necesita, ajuste las fechas de inicio y final.</li>
+                    <li>Indique las horas anuales y, si los usa, los importes de referencia.</li>
+                    <li>Si su empresa controla quién valida los cambios de turno, indique el Nivel categoría.</li>
+                    <li>Pulse Grabar (F5).</li>
+                </ul>
+
+                </div>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Para grabar son obligatorios el código y la descripción de la categoría. Si falta alguno, GAM muestra «Faltan datos por rellenar» y sitúa el cursor en el campo que falta.</p>
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Asignar la categoría a un trabajador</p>
+                <ul>
+                    <li>Cree la categoría en esta ventana.</li>
+                    <li>Abra la ficha del trabajador en -Personal-.</li>
+                    <li>Elija la categoría en el campo Categoría y grabe.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se asigna la categoría a los trabajadores: se hace en -Personal-.</li>
+                    <li>No se mantienen los importes por periodos para los listados de costes: se hace en -Categorías Salariales-.</li>
+                    <li>No se configura el nivel de categoría de los usuarios: se hace en la ficha del usuario (Utilidades → -Permiso de Usuarios-).</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>El código de categoría tiene 3 caracteres alfanuméricos y no se numera automáticamente: debe escribirlo usted.</li>
+                    <li>Antes de eliminar una categoría, compruebe que no está asignada a ningún trabajador ni usada en -Categorías Salariales-.</li>
+                </ul>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Eliminar una categoría es definitivo. GAM pide confirmación antes de borrarla.</p>
+                </div>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados o no puede abrir la ventana, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Qué diferencia hay entre Categorías laborales y Categorías salariales?</p>
+
+                <p>La categoría laboral define la categoría del trabajador (código, nombre y nivel). En -Categorías Salariales- se guardan, para cada categoría laboral, los importes que se aplican en un periodo concreto, y son los que usan los listados de costes del cuadrante.</p>
+
+                <p>Un usuario no puede validar el cambio de turno de un trabajador y GAM dice que no tiene permiso.</p>
+
+                <p>El nivel de categoría del usuario es inferior al Nivel categoría de la categoría del trabajador. Revise los dos niveles.</p>
+
+                <p>¿Por qué al dar de alta aparecen ya unas fechas?</p>
+
+                <p>GAM propone como vigencia el año en curso (del 1 de enero al 31 de diciembre). Puede cambiarlas antes de grabar.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Personal- · -Categorías Salariales- · -Tipos de Jornada Laboral- · -Validar Cambio de Turno- · -Permiso de Usuarios-</p>
+            <!-- GAM:FIN:rrhh-1119-categorias-laborales -->
             </section>
 
 <section class="content-section" id="content-rrhh-1120-categorias-salariales">
             <!-- GAM:INICIO:rrhh-1120-categorias-salariales -->
-                <h1>Categorías salariales</h1>
-                <div class="construction">
-                    <h3>🔲 Categorías salariales <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>RRHH</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Categorías salariales</h1>
+
+                <figure>
+                    <img src="assets/capturas/1120 - Categorías Salariales.png" alt="1120 - Categorías Salariales.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Categorías salariales</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Guarda las condiciones económicas de cada categoría laboral para un periodo: horas anuales, salario, plus, nocturnidad, extras y precios por hora. Una misma categoría puede tener varios registros, uno por cada periodo (por ejemplo, uno por año o por convenio). Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Dar de alta, modificar, consultar y eliminar las condiciones salariales de una categoría.</li>
+                    <li>Indicar el periodo en que se aplican (fecha de inicio y de final).</li>
+                    <li>Imprimir la lista.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el departamento de personal (RRHH) cada vez que cambian las condiciones salariales (nuevo año, nuevo convenio).</li>
+                    <li>Se abre desde el menú RRHH → Categorías salariales.</li>
+                    <li>Los listados del cuadrante que calculan el coste del personal toman de aquí los importes de la categoría de cada trabajador, según la fecha trabajada.</li>
+                </ul>
+
+                <h2>Antes de crear una categoría salarial</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Categorías Laborales-</td>
+                            <td>La categoría salarial se crea para una categoría laboral existente. Su descripción se copia de allí al grabar.</td>
+                        </tr>
+                        <tr>
+                            <td>-Personal-</td>
+                            <td>Cada trabajador debe tener asignada su categoría laboral para que los listados de costes encuentren sus importes.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas que usan las categorías salariales:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>RRHH / Información</td>
+                            <td>Listados de costes del cuadrante</td>
+                            <td>Toman las horas año, el salario, el plus, la nocturnidad y el precio de la hora de descanso del registro cuyo periodo incluye la fecha trabajada.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte superior izquierda está la lista. A la derecha, la zona de selección y los botones. Debajo, los datos del registro seleccionado.</p>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Categorías</td>
+                            <td>Busca por código de categoría (3 caracteres).</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Busca por la descripción.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista, con las columnas Código y Descripción, ordenada por código de categoría. Si una categoría tiene varios periodos, aparece varias veces. Haga clic en el título de una columna para ordenar la lista por esa columna.</p>
+
+                <h3>Datos de la categoría salarial</h3>
+
+                <figure>
+                    <img src="assets/capturas/1120 - Categorías Salariales (ficha).png" alt="1120 - Categorías Salariales (ficha).png" class="screenshot">
+                    <figcaption>Figura 2 - Datos de la categoría salarial</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Categoría</td>
+                            <td>Categoría laboral a la que se aplican estas condiciones. Se elige por código o en el desplegable, entre las dadas de alta en -Categorías Laborales-. Obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha inicio/final</td>
+                            <td>Periodo en que se aplican estos importes. Al dar de alta, GAM propone del 1 de enero al 31 de diciembre del año en curso.</td>
+                        </tr>
+                        <tr>
+                            <td>Horas Año</td>
+                            <td>Horas anuales de la categoría en ese periodo.</td>
+                        </tr>
+                        <tr>
+                            <td>Salario</td>
+                            <td>Importe del salario.</td>
+                        </tr>
+                        <tr>
+                            <td>Salario Plus</td>
+                            <td>Importe del plus salarial.</td>
+                        </tr>
+                        <tr>
+                            <td>Nocturnidad</td>
+                            <td>Importe de nocturnidad.</td>
+                        </tr>
+                        <tr>
+                            <td>Extra</td>
+                            <td>Importe de las horas extra.</td>
+                        </tr>
+                        <tr>
+                            <td>Precio hora presencia</td>
+                            <td>Precio de la hora de presencia.</td>
+                        </tr>
+                        <tr>
+                            <td>Precio hora descanso</td>
+                            <td>Precio de la hora de descanso.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Un registro por periodo</h3>
+
+                <p>Para cada trabajador y fecha trabajada, los listados de costes buscan entre los registros de su categoría el que tiene un periodo (Fecha inicio/final) que incluye esa fecha. Por eso conviene:</p>
+
+                <ul>
+                    <li>Crear un registro nuevo para cada periodo en lugar de sobrescribir el anterior, así los listados de meses pasados siguen calculándose con los importes que correspondían.</li>
+                    <li>Evitar que los periodos de una misma categoría se solapen o dejen huecos.</li>
+                </ul>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Da de alta un registro nuevo. GAM propone el año en curso como periodo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Guarda los cambios. Al grabar, GAM copia la descripción de la categoría laboral elegida.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina el registro seleccionado, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los criterios de selección.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Cargar las condiciones salariales de un nuevo año</p>
+                <ul>
+                    <li>Compruebe que la categoría existe en -Categorías Laborales-.</li>
+                    <li>Pulse Registro nuevo (F2). GAM propone del 1 de enero al 31 de diciembre del año en curso.</li>
+                    <li>Elija la Categoría.</li>
+                    <li>Ajuste las fechas si el periodo es distinto (por ejemplo, un convenio que empieza a mitad de año).</li>
+                    <li>Introduzca las horas anuales y los importes.</li>
+                    <li>Pulse Grabar (F5).</li>
+                    <li>Repita para cada categoría.</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:rrhh-1120-categorias-salariales -->
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Para grabar es obligatoria la Categoría. Si falta, GAM muestra «Faltan datos por rellenar» y sitúa el cursor en ese campo.</p>
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se crean las categorías: se crean en -Categorías Laborales-.</li>
+                    <li>No se asigna la categoría a los trabajadores: se hace en -Personal-.</li>
+                    <li>No se calculan nóminas: los importes se usan en los listados de costes del cuadrante.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Si un trabajador no tiene categoría en su ficha, o su categoría no tiene ningún registro que cubra la fecha trabajada, los listados de costes no podrán calcular sus importes correctamente.</li>
+                    <li>La descripción no se escribe a mano: GAM la toma de la categoría laboral al grabar.</li>
+                </ul>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Eliminar un registro es definitivo y afecta a los listados de costes del periodo que cubría. GAM pide confirmación antes de borrarlo.</p>
+                </div>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados o no puede abrir la ventana, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Puedo tener varios registros para la misma categoría?</p>
+
+                <p>Sí, uno por cada periodo. GAM usa en cada caso el que cubre la fecha trabajada.</p>
+
+                <p>He cambiado el salario y los listados del año pasado han cambiado.</p>
+
+                <p>Ha modificado el registro que cubría también el año pasado. Para conservar los importes antiguos, cree un registro nuevo con el nuevo periodo en lugar de modificar el existente.</p>
+
+                <p>La categoría no aparece en el desplegable.</p>
+
+                <p>Debe darla de alta antes en -Categorías Laborales-.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Categorías Laborales- · -Personal- · -Cuadrante Resumen Mensual- · -Cuadrante Teórico Real-</p>
+            <!-- GAM:FIN:rrhh-1120-categorias-salariales -->
             </section>
 
 <section class="content-section" id="content-rrhh-1122-historico-entrada-salida-base">
             <!-- GAM:INICIO:rrhh-1122-historico-entrada-salida-base -->
-                <h1>Histórico entrada/salida base</h1>
-                <div class="construction">
-                    <h3>🔲 Histórico entrada/salida base <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>RRHH</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Histórico entrada salida base</h1>
+
+                <figure>
+                    <img src="assets/capturas/1122 - Histórico Entrada Salida Base.png" alt="1122 - Histórico Entrada Salida Base.png" class="screenshot">
+                    <figcaption>Figura 1 - Histórico de entradas y salidas de base</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Muestra los fichajes de entrada y salida de los trabajadores registrados en el sistema central (fichajes de base), con la fecha y hora y el vehículo. Es el control de presencia del personal. Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Consultar los fichajes de un periodo, filtrando por trabajador, vehículo, empresa, zona, sector, sección, base, recurso, agrupación, base del trabajador y tipo de contrato.</li>
+                    <li>Ver solo los registros de pausa.</li>
+                    <li>Corregir la fecha y hora o el tipo (entrada / salida) de un fichaje. Cada corrección queda registrada en el histórico de modificaciones.</li>
+                    <li>Borrar fichajes y dar de alta fichajes nuevos.</li>
+                    <li>Incorporar las horas reales fichadas al cuadrante teórico de los trabajadores.</li>
+                    <li>Situar en el mapa el punto donde se hizo el fichaje.</li>
+                    <li>Imprimir la lista.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el departamento de personal (RRHH) para revisar las horas realmente trabajadas, corregir olvidos o errores de fichaje y trasladar las horas reales al cuadrante.</li>
+                    <li>Se abre desde el menú RRHH → Histórico entrada salida base.</li>
+                    <li>También se abre desde el cuadrante (-Cuadrante Dotación-), con la opción de ver los fichajes de base de un trabajador: en ese caso la ventana se abre con ese trabajador, el periodo desde el día elegido hasta dos días después y la lista ya cargada.</li>
+                    <li>Los fichajes llegan desde -Inicio Final de Turno Base-, donde coordinación registra la entrada y la salida de la dotación.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Personal-</td>
+                            <td>Da el nombre, la base, el tipo de contrato y la empresa del trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td>-Vehículos-</td>
+                            <td>Da la zona, el sector, la sección, la base, el recurso, la agrupación y la empresa del vehículo, que se usan en los filtros.</td>
+                        </tr>
+                        <tr>
+                            <td>-Zonas- / -Sectores- / -Bases- / -Recursos- / -Agrupaciones- / -Empresas-</td>
+                            <td>Datos por los que se puede filtrar.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas relacionadas:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Inicio Final de Turno Base-</td>
+                            <td>Registra los fichajes que se consultan aquí. Se abre con clic derecho sobre el botón Borrar registro / Alta.</td>
+                        </tr>
+                        <tr>
+                            <td>Coordinación / RRHH</td>
+                            <td>-Cuadrante Dotación-</td>
+                            <td>Recibe las horas reales al usar Incorporar al cuadrante. Desde el cuadrante se abre esta ventana para un trabajador y día.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La parte superior es la lista de fichajes. Debajo están los filtros de selección y los botones.</p>
+
+                <h3>Filtros de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha (desde / hasta)</td>
+                            <td>Periodo de consulta. Al abrir la ventana se precarga desde hoy a las 00:00 hasta mañana a las 00:00.</td>
+                        </tr>
+                        <tr>
+                            <td>TES Conductor</td>
+                            <td>Trabajador del que se quieren ver los fichajes.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo del fichaje.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa (Vhi) / Zona (Vhi) / Sector (Vhi) / Sección (Vhi) / Base (Vhi) / Recurso (Vhi) / Agrupación (Vhi)</td>
+                            <td>Filtran por el dato correspondiente de la ficha del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Base (Trb)</td>
+                            <td>Base asignada al trabajador en su ficha.</td>
+                        </tr>
+                        <tr>
+                            <td>T.Contrato (Trb)</td>
+                            <td>Tipo de contrato del trabajador.</td>
+                        </tr>
+                        <tr>
+                            <td>Solo pausas</td>
+                            <td>Si se marca, muestra solo los registros de pausa.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Lista de fichajes</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo con el que se fichó. Solo lectura.</td>
+                        </tr>
+                        <tr>
+                            <td>Código</td>
+                            <td>Código del trabajador. Solo lectura.</td>
+                        </tr>
+                        <tr>
+                            <td>Nombre</td>
+                            <td>Nombre del trabajador. Solo lectura.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Fecha y hora del fichaje. Se puede corregir (ver Funcionalidades especiales).</td>
+                        </tr>
+                        <tr>
+                            <td>Acción</td>
+                            <td>E = entrada; S = salida. Se puede corregir escribiendo E o S.</td>
+                        </tr>
+                        <tr>
+                            <td>(casilla)</td>
+                            <td>Marca la fila para borrarla.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Haga clic en el título de una columna para ordenar la lista; con Ctrl pulsado, el orden es descendente.</p>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Corregir un fichaje</h3>
+
+                <ul>
+                    <li>Fecha: escriba la fecha y hora correctas y salga de la celda. Con doble clic sobre la celda, GAM pone la fecha y hora actuales.</li>
+                    <li>Acción: escriba E (entrada) o S (salida). Si escribe otro valor, GAM recupera el anterior.</li>
+                </ul>
+
+                <p>Los cambios se graban al salir de la celda. GAM guarda cada corrección (usuario, fecha, campo, valor anterior y valor nuevo), que se consulta con el botón Histórico de modificaciones.</p>
+
+                <h3>Borrar y dar de alta fichajes</h3>
+
+                <ul>
+                    <li>Borrar: marque la casilla de los fichajes que quiere eliminar (o use Marcar / desmarcar todos) y pulse el botón Borrar registro / Alta con el clic izquierdo. GAM pregunta «¿Quiere eliminar este registro?» y, si acepta, borra todos los marcados y recarga la lista.</li>
+                    <li>Alta: con el clic derecho sobre el mismo botón se abre -Inicio Final de Turno Base- para registrar un fichaje.</li>
+                </ul>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>El borrado elimina todos los fichajes marcados y no se puede deshacer. Revise las casillas antes de confirmar.</p>
                 </div>
-                        <!-- GAM:FIN:rrhh-1122-historico-entrada-salida-base -->
+
+                <h3>Incorporar al cuadrante</h3>
+
+                <p>Traslada las horas reales fichadas al cuadrante teórico (-Cuadrante Dotación-). Para cada trabajador y día del periodo que tiene turnos en el cuadrante, GAM empareja cada entrada de la lista con la siguiente salida del trabajador y:</p>
+
+                <ul>
+                    <li>Si hay tantos fichajes como turnos ese día, pone las horas fichadas como horas reales de cada turno, y el vehículo fichado.</li>
+                    <li>Si hay más fichajes que turnos, completa los turnos existentes y añade al cuadrante líneas nuevas con los fichajes que sobran.</li>
+                    <li>Si hay menos fichajes que turnos, completa los que puede y marca los turnos sin fichaje con una incidencia. Según la configuración de su empresa, esos turnos quedan con las horas reales a cero o con las horas teóricas.</li>
+                </ul>
+
+                <p>Al terminar, GAM avisa de que el proceso ha finalizado.</p>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>El proceso trabaja con todos los fichajes de la lista (no solo los marcados) y con todos los días del cuadrante del periodo y los filtros indicados: un día con turnos en el cuadrante pero sin fichajes en la lista queda marcado como turno sin fichaje. Ajuste bien el periodo y los filtros y revise la lista antes de lanzarlo.</p>
+                </div>
+
+                <h3>Situar en mapa</h3>
+
+                <p>Seleccione un fichaje y pulse Situar en mapa: GAM abre en el navegador el mapa de GamFleet en el punto donde se registró el fichaje.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Seleccionar</td>
+                            <td>F7. Carga la lista con los filtros indicados.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_marcar.png" alt="icon_marcar.png" class="icon-inline"></td>
+                            <td>Marcar / desmarcar todos</td>
+                            <td>Marca o desmarca todas las filas de la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Borrar registro / Alta</td>
+                            <td>Izquierdo: borra los fichajes marcados, previa confirmación. Derecho: abre -Inicio Final de Turno Base-.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_incorporar_horarios_al_cuadrante.png" alt="icon_incorporar_horarios_al_cuadrante.png" class="icon-inline"></td>
+                            <td>Incorporar al cuadrante</td>
+                            <td>Incorpora las horas reales de la lista al cuadrante teórico.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_historial_de_cambios.png" alt="Icon_historial_de_cambios.png" class="icon-inline"></td>
+                            <td>Histórico de modificaciones</td>
+                            <td>Muestra las correcciones hechas sobre el fichaje seleccionado.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_situar_en_mapa.png" alt="icon_situar_en_mapa.png" class="icon-inline"></td>
+                            <td>Situar en mapa</td>
+                            <td>Abre GamFleet en el punto del fichaje.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Cerrar</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Revisar y corregir los fichajes de un trabajador</p>
+                <ul>
+                    <li>Indique el periodo en Fecha y elija el trabajador en TES Conductor.</li>
+                    <li>Pulse Seleccionar (F7).</li>
+                    <li>Compruebe que cada entrada (E) tiene su salida (S).</li>
+                    <li>Si una hora es incorrecta, corríjala en la columna Fecha. Si un fichaje está como entrada y era una salida (o al revés), corrija la columna Acción.</li>
+                    <li>Si falta un fichaje, haga clic derecho sobre Borrar registro / Alta y regístrelo en -Inicio Final de Turno Base-.</li>
+                    <li>Si sobra un fichaje, márquelo y bórrelo.</li>
+                </ul>
+
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Pasar las horas reales al cuadrante</p>
+                <ul>
+                    <li>Revise y corrija antes los fichajes del periodo.</li>
+                    <li>Indique el periodo y los filtros (trabajador, base, zona…) y pulse Seleccionar (F7).</li>
+                    <li>Pulse Incorporar al cuadrante y espere a que GAM avise de que el proceso ha terminado.</li>
+                    <li>Compruebe el resultado en -Cuadrante Dotación-.</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se ficha desde aquí: el fichaje se registra en -Inicio Final de Turno Base- (se abre con clic derecho sobre Borrar registro / Alta).</li>
+                    <li>No se consultan los fichajes hechos desde el terminal del vehículo: están en -Histórico Entrada Salida Terminal-.</li>
+                    <li>No se planifica el cuadrante: se hace en -Cuadrante Dotación-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Al abrir la ventana solo se carga el día de hoy. Para revisar otros días, cambie las fechas y pulse Seleccionar (F7).</li>
+                    <li>Las correcciones de fecha y acción se graban al salir de la celda, sin pedir confirmación, y quedan registradas en el histórico de modificaciones.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir la ventana o no puede corregir ni borrar fichajes, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>Un trabajador olvidó fichar la salida. ¿Cómo lo arreglo?</p>
+
+                <p>Haga clic derecho sobre el botón Borrar registro / Alta y registre la salida en -Inicio Final de Turno Base- con la fecha y hora correctas.</p>
+
+                <p>¿Cómo sé quién ha cambiado la hora de un fichaje?</p>
+
+                <p>Seleccione el fichaje y pulse Histórico de modificaciones: verá el usuario, la fecha del cambio y los valores anterior y nuevo.</p>
+
+                <p>He escrito una letra en Acción y ha vuelto el valor anterior.</p>
+
+                <p>En Acción solo se admite E (entrada) o S (salida).</p>
+
+                <p>Después de Incorporar al cuadrante, algunos turnos aparecen con incidencia.</p>
+
+                <p>Son turnos del cuadrante para los que no había fichajes en la lista ese día. Revise los fichajes del trabajador, corríjalos y vuelva a lanzar el proceso.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Inicio Final de Turno Base- · -Histórico Entrada Salida Terminal- · -Cuadrante Dotación- · -Personal- · -Vehículos-</p>
+            <!-- GAM:FIN:rrhh-1122-historico-entrada-salida-base -->
             </section>
 
 <section class="content-section" id="content-rrhh-1123-historico-entrada-salida-terminal">
             <!-- GAM:INICIO:rrhh-1123-historico-entrada-salida-terminal -->
-                <h1>Histórico entrada/salida terminal</h1>
-                <div class="construction">
-                    <h3>🔲 Histórico entrada/salida terminal <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>RRHH</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>- Histórico Entrada Salida Terminal</h1>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Esta opción del menú RRHH abre la misma ventana que -Histórico Entrada Salida Terminal- del módulo Coordinación. Los campos, filtros, botones y el modo de uso son los mismos y se explican en esa página.</p>
+
+                <p>Desde RRHH lo habitual es consultar las entradas y salidas por trabajador.</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>La ventana es única: se abra desde Coordinación o desde RRHH, funciona igual y muestra los mismos datos.</p>
                 </div>
-                        <!-- GAM:FIN:rrhh-1123-historico-entrada-salida-terminal -->
+
+                <h2>Enlaces recomendados</h2>
+
+                <ul>
+                    <li>-Histórico Entrada Salida Terminal-</li>
+                </ul>
+            <!-- GAM:FIN:rrhh-1123-historico-entrada-salida-terminal -->
             </section>
 
 <section class="content-section" id="content-rrhh-1124-historico-entrega-material">
             <!-- GAM:INICIO:rrhh-1124-historico-entrega-material -->
-                <h1>Histórico entrega material</h1>
-                <div class="construction">
-                    <h3>🔲 Histórico entrega material <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>RRHH</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>- Histórico Entrega Material</h1>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Esta opción del menú RRHH abre la misma ventana que -Histórico Entregas Material- del módulo Stock. Los campos, filtros, botones y el modo de uso son los mismos y se explican en esa página.</p>
+
+                <p>Desde RRHH lo habitual es consultar el material entregado a cada trabajador.</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>La ventana es única: se abra desde Stock o desde RRHH, funciona igual y muestra los mismos datos.</p>
                 </div>
-                        <!-- GAM:FIN:rrhh-1124-historico-entrega-material -->
+
+                <h2>Enlaces recomendados</h2>
+
+                <ul>
+                    <li>-Histórico Entregas Material-</li>
+                </ul>
+            <!-- GAM:FIN:rrhh-1124-historico-entrega-material -->
             </section>
 
 <section class="content-section" id="content-rrhh-1125-historico-combustible">
             <!-- GAM:INICIO:rrhh-1125-historico-combustible -->
-                <h1>Histórico combustible</h1>
-                <div class="construction">
-                    <h3>🔲 Histórico combustible <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>RRHH</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>- Histórico Combustible</h1>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Esta opción del menú RRHH abre la misma ventana que -Histórico Combustible- del módulo Taller. Los campos, filtros, botones y el modo de uso son los mismos y se explican en esa página.</p>
+
+                <p>Desde RRHH lo habitual es consultar los repostajes por trabajador.</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>La ventana es única: se abra desde Taller o desde RRHH, funciona igual y muestra los mismos datos.</p>
                 </div>
-                        <!-- GAM:FIN:rrhh-1125-historico-combustible -->
+
+                <h2>Enlaces recomendados</h2>
+
+                <ul>
+                    <li>-Histórico Combustible-</li>
+                </ul>
+            <!-- GAM:FIN:rrhh-1125-historico-combustible -->
             </section>
 
 <section class="content-section" id="content-rrhh-1126-historico-multas">
             <!-- GAM:INICIO:rrhh-1126-historico-multas -->
-                <h1>Histórico multas</h1>
-                <div class="construction">
-                    <h3>🔲 Histórico multas <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>RRHH</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>- Histórico Multas</h1>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Esta opción del menú RRHH abre la misma ventana que -Histórico Multas- del módulo Taller. Los campos, filtros, botones y el modo de uso son los mismos y se explican en esa página.</p>
+
+                <p>Desde RRHH lo habitual es consultar las multas por trabajador.</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>La ventana es única: se abra desde Taller o desde RRHH, funciona igual y muestra los mismos datos.</p>
                 </div>
-                        <!-- GAM:FIN:rrhh-1126-historico-multas -->
+
+                <h2>Enlaces recomendados</h2>
+
+                <ul>
+                    <li>-Histórico Multas-</li>
+                </ul>
+            <!-- GAM:FIN:rrhh-1126-historico-multas -->
             </section>
 
 <section class="content-section" id="content-rrhh-1127-historico-siniestros">
             <!-- GAM:INICIO:rrhh-1127-historico-siniestros -->
-                <h1>Histórico siniestros</h1>
-                <div class="construction">
-                    <h3>🔲 Histórico siniestros <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>RRHH</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>- Histórico Siniestros</h1>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Esta opción del menú RRHH abre la misma ventana que -Histórico Siniestros- del módulo Taller. Los campos, filtros, botones y el modo de uso son los mismos y se explican en esa página.</p>
+
+                <p>Desde RRHH lo habitual es consultar los siniestros por trabajador.</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>La ventana es única: se abra desde Taller o desde RRHH, funciona igual y muestra los mismos datos.</p>
                 </div>
-                        <!-- GAM:FIN:rrhh-1127-historico-siniestros -->
+
+                <h2>Enlaces recomendados</h2>
+
+                <ul>
+                    <li>-Histórico Siniestros-</li>
+                </ul>
+            <!-- GAM:FIN:rrhh-1127-historico-siniestros -->
             </section>
 
 <section class="content-section" id="content-rrhh-1128-historico-comidas">
             <!-- GAM:INICIO:rrhh-1128-historico-comidas -->
-                <h1>Histórico comidas</h1>
-                <div class="construction">
-                    <h3>🔲 Histórico comidas <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>RRHH</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>- Histórico Comidas</h1>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Esta opción del menú RRHH abre la misma ventana que -Histórico Comidas Dotaciones- del módulo Coordinación. Los campos, filtros, botones y el modo de uso son los mismos y se explican en esa página.</p>
+
+                <p>Desde RRHH lo habitual es consultar las comidas por trabajador.</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>La ventana es única: se abra desde Coordinación o desde RRHH, funciona igual y muestra los mismos datos.</p>
                 </div>
-                        <!-- GAM:FIN:rrhh-1128-historico-comidas -->
+
+                <h2>Enlaces recomendados</h2>
+
+                <ul>
+                    <li>-Histórico Comidas Dotaciones-</li>
+                </ul>
+            <!-- GAM:FIN:rrhh-1128-historico-comidas -->
             </section>
 
 <section class="content-section" id="content-rrhh-1129-historico-paradas-dotacion">
             <!-- GAM:INICIO:rrhh-1129-historico-paradas-dotacion -->
-                <h1>Histórico paradas dotación</h1>
-                <div class="construction">
-                    <h3>🔲 Histórico paradas dotación <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>RRHH</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>- Histórico Paradas Dotación</h1>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Esta opción del menú RRHH abre la misma ventana que -Histórico Paradas Dotación- del módulo Coordinación. Los campos, filtros, botones y el modo de uso son los mismos y se explican en esa página.</p>
+
+                <p>Desde RRHH lo habitual es consultar las paradas por trabajador.</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>La ventana es única: se abra desde Coordinación o desde RRHH, funciona igual y muestra los mismos datos.</p>
                 </div>
-                        <!-- GAM:FIN:rrhh-1129-historico-paradas-dotacion -->
+
+                <h2>Enlaces recomendados</h2>
+
+                <ul>
+                    <li>-Histórico Paradas Dotación-</li>
+                </ul>
+            <!-- GAM:FIN:rrhh-1129-historico-paradas-dotacion -->
             </section>
 
 <section class="content-section" id="content-rrhh-1130-historico-gastos-dotacion">
             <!-- GAM:INICIO:rrhh-1130-historico-gastos-dotacion -->
-                <h1>Histórico gastos dotación</h1>
-                <div class="construction">
-                    <h3>🔲 Histórico gastos dotación <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>RRHH</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>- Histórico Gastos Dotación</h1>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Esta opción del menú RRHH abre la misma ventana que -Histórico Gastos Vehículo- del módulo Facturación. Los campos, filtros, botones y el modo de uso son los mismos y se explican en esa página.</p>
+
+                <p>Desde RRHH lo habitual es consultar los gastos por trabajador.</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>La ventana es única: se abra desde Facturación o desde RRHH, funciona igual y muestra los mismos datos.</p>
                 </div>
-                        <!-- GAM:FIN:rrhh-1130-historico-gastos-dotacion -->
+
+                <h2>Enlaces recomendados</h2>
+
+                <ul>
+                    <li>-Histórico Gastos Vehículo-</li>
+                </ul>
+            <!-- GAM:FIN:rrhh-1130-historico-gastos-dotacion -->
             </section>
 
 <section class="content-section" id="content-rrhh-1131-historico-mensajes-trabajadores">
             <!-- GAM:INICIO:rrhh-1131-historico-mensajes-trabajadores -->
-                <h1>Histórico mensajes trabajadores</h1>
-                <div class="construction">
-                    <h3>🔲 Histórico mensajes trabajadores <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>RRHH</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>- Histórico Mensajes Trabajadores</h1>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Esta opción del menú RRHH abre la misma ventana que -Histórico Mensajes Terminal- del módulo Coordinación. Los campos, filtros, botones y el modo de uso son los mismos y se explican en esa página.</p>
+
+                <p>Desde RRHH lo habitual es consultar los mensajes por trabajador.</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>La ventana es única: se abra desde Coordinación o desde RRHH, funciona igual y muestra los mismos datos.</p>
                 </div>
-                        <!-- GAM:FIN:rrhh-1131-historico-mensajes-trabajadores -->
+
+                <h2>Enlaces recomendados</h2>
+
+                <ul>
+                    <li>-Histórico Mensajes Terminal-</li>
+                </ul>
+            <!-- GAM:FIN:rrhh-1131-historico-mensajes-trabajadores -->
             </section>
 
 <section class="content-section" id="content-rrhh-1132-historico-viajes-y-preventivos">
