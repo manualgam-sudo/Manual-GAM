@@ -20755,79 +20755,3500 @@ Puede diferir del habitual si, por programación, se ha ajustado la dotación pa
 
 <section class="content-section" id="content-fact-501-lotes-mutuas">
             <!-- GAM:INICIO:fact-501-lotes-mutuas -->
-                <h1>Lotes/Mutuas</h1>
-                <div class="construction">
-                    <h3>🔲 Lotes/Mutuas <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>FACTURACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Lotes/Mutuas</h1>
+
+                <figure>
+                    <img src="assets/capturas/0501 - Lotes_mutuas (datos).png" alt="0501 - Lotes_mutuas (datos).png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Lote / Mutua</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es el mantenimiento de los clientes que pagan los servicios: mutuas, compañías aseguradoras, administraciones públicas, empresas y particulares. En GAM se llaman lotes o mutuas. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Dar de alta, modificar, consultar y eliminar lotes/mutuas.</li>
+                    <li>Registrar sus datos generales, de contacto y sus direcciones.</li>
+                    <li>Definir cómo se les factura: tipo de facturación, tarifa, empresa que factura, serie, banco, forma y día de pago, cuentas contables, descuentos e IVA.</li>
+                    <li>Indicar si es una administración pública y sus datos de contrato y de factura electrónica (Factura-e).</li>
+                    <li>Configurar avisos y el color con el que sus servicios se ven en coordinación.</li>
+                    <li>Fijar los márgenes de tiempo que usa GamRUTA para sus pacientes.</li>
+                    <li>Guardar un histórico con documentos e importes asociados al cliente.</li>
+                </ul>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>El lote/mutua es obligatorio en todos los servicios: sin él no se puede grabar ni facturar un servicio. Dé de alta los lotes/mutuas antes de empezar a coger servicios.</p>
                 </div>
-                        <!-- GAM:FIN:fact-501-lotes-mutuas -->
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el personal de administración y facturación para mantener la ficha de cada cliente.</li>
+                    <li>Los coordinadores la consultan para conocer las condiciones de un cliente (avisos, comentarios, márgenes).</li>
+                    <li>El lote/mutua se elige después en el alta de servicios, en las programaciones, en la ficha del paciente, en los filtros de coordinación y en todo el proceso de facturación.</li>
+                </ul>
+
+                <h2>Antes de crear un lote/mutua</h2>
+
+                <p>Algunos campos se rellenan con desplegables que tienen su propio mantenimiento. Conviene tenerlos creados antes:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Poblaciones- / -Provincias-</td>
+                            <td>Población y provincia de la dirección del cliente y de sus direcciones adicionales.</td>
+                        </tr>
+                        <tr>
+                            <td>-Grupos Lotes Mutuas-</td>
+                            <td>Agrupa varios lotes/mutuas (campo Grupo).</td>
+                        </tr>
+                        <tr>
+                            <td>-Procedencias-</td>
+                            <td>Procedencia de llamada habitual del cliente (campo Proc.Llamada).</td>
+                        </tr>
+                        <tr>
+                            <td>-Empresas-</td>
+                            <td>Empresa a la que pertenece el lote y empresa que factura.</td>
+                        </tr>
+                        <tr>
+                            <td>-Tipos Facturación-</td>
+                            <td>Forma en que se factura al cliente (campo Facturación).</td>
+                        </tr>
+                        <tr>
+                            <td>-Tarifas-</td>
+                            <td>Tarifa actual y tarifa anterior del cliente. Si el código no existe, GAM no lo acepta.</td>
+                        </tr>
+                        <tr>
+                            <td>-Formas pago-</td>
+                            <td>Formas de pago que se eligen en la pestaña Facturación.</td>
+                        </tr>
+                        <tr>
+                            <td>-Unidades Productivas-</td>
+                            <td>Unidad productiva asociada (pestaña Administración).</td>
+                        </tr>
+                        <tr>
+                            <td>Tipos de cliente, centros de coste, bancos e integraciones</td>
+                            <td>Valores que se eligen en los desplegables Tipo cliente, C.Coste, banco e Integración con.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas que usan los lotes/mutuas:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Servicios esporádicos- / -Siniestros- / -Urgencias-</td>
+                            <td>El lote/mutua es obligatorio para grabar el servicio. Si está inactivo, GAM no deja grabar («Lote/cliente inactivo»).</td>
+                        </tr>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Adjudicación de Servicios-</td>
+                            <td>Filtro por lote/mutua, color LOTE y color lila para servicios privados (lote que no es de la Administración).</td>
+                        </tr>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Mantenimiento de Servicios-</td>
+                            <td>Corrección del lote/mutua de un servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Programados</td>
+                            <td>-Pacientes- / -Ficha Programados-</td>
+                            <td>Lote/mutua habitual del paciente y de sus programaciones.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>-Introducción Servicios Manuales-</td>
+                            <td>Lote/mutua del servicio introducido a mano.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>-Tarifas- / -Grupos Lotes Mutuas-</td>
+                            <td>Precios y agrupación de clientes.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>-Preparar Servicios Facturación Lista Grande- / -Generación Facturas de Clientes-</td>
+                            <td>Preparación y emisión de las facturas de cada cliente.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>En la parte superior derecha está la zona de selección, con la lista de lotes/mutuas. Debajo, la ficha del lote/mutua seleccionado, organizada en pestañas.</p>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Lote / Mutua</td>
+                            <td>Busca por código.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Busca por nombre.</td>
+                        </tr>
+                        <tr>
+                            <td>NIF</td>
+                            <td>Busca por NIF.</td>
+                        </tr>
+                        <tr>
+                            <td>Inactivos</td>
+                            <td>Marcado, muestra los lotes/mutuas inactivos.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7) para cargar la lista (columnas Código y Descripción). Al hacer clic en un registro de la lista, se muestra su ficha.</p>
+
+                <h3>Pestaña General</h3>
+
+                <figure>
+                    <img src="assets/capturas/0501 - Lotes_mutuas (1) (datos).png" alt="0501 - Lotes_mutuas (1) (datos).png" class="screenshot">
+                    <figcaption>Figura 2 - Pestaña General</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Lote / Mutua</td>
+                            <td>Código y nombre del cliente. Los dos son obligatorios.</td>
+                        </tr>
+                        <tr>
+                            <td>Inactivo</td>
+                            <td>Marca el lote/mutua como inactivo. Un lote inactivo no se puede usar al grabar servicios.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo</td>
+                            <td>Cliente, Particular, Posible cliente, Administración o Privado.</td>
+                        </tr>
+                        <tr>
+                            <td>Estado</td>
+                            <td>Activo, Baja, Pasivo, Potencial contactado o Potencial.</td>
+                        </tr>
+                        <tr>
+                            <td>Marca</td>
+                            <td>Nombre comercial.</td>
+                        </tr>
+                        <tr>
+                            <td>Dirección / C.Postal / Provincia</td>
+                            <td>Dirección fiscal. Junto al código postal se elige la población.</td>
+                        </tr>
+                        <tr>
+                            <td>Teléfono / Fax / E-mail</td>
+                            <td>Datos de contacto generales.</td>
+                        </tr>
+                        <tr>
+                            <td>NIF</td>
+                            <td>NIF del cliente. Al grabar, GAM comprueba el formato (NIF de empresa o DNI/NIE) salvo que esté marcada Empresa extranjera.</td>
+                        </tr>
+                        <tr>
+                            <td>Web / Facebook / Twitter / Linkedin</td>
+                            <td>Direcciones web y redes sociales.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo cliente / Grupo / C.Coste</td>
+                            <td>Clasificación del cliente. El grupo se define en -Grupos Lotes Mutuas-.</td>
+                        </tr>
+                        <tr>
+                            <td>Proc.Llamada</td>
+                            <td>Procedencia de llamada asociada al cliente.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa</td>
+                            <td>Empresa a la que pertenece el lote/mutua. Al dar de alta, GAM propone la empresa con la que ha entrado.</td>
+                        </tr>
+                        <tr>
+                            <td>Tramitador</td>
+                            <td>Persona que tramita los servicios en el cliente.</td>
+                        </tr>
+                        <tr>
+                            <td>Dirección envío</td>
+                            <td>Admite los valores 0, 1 o 2. Al dar de alta, GAM pone 0.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa que pertenece al grupo</td>
+                            <td>Indica que el cliente es una empresa del propio grupo.</td>
+                        </tr>
+                        <tr>
+                            <td>El paciente debe firmar en la aplicación GamDroid al recogerlo?</td>
+                            <td>Si se marca, en los servicios de este cliente la dotación debe recoger la firma del paciente en GamDroid.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa extranjera</td>
+                            <td>Para clientes de fuera de España. Si se marca, GAM no comprueba el formato del NIF.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Pestaña Contactos</h3>
+
+                <p>Permite guardar hasta cuatro contactos del cliente. Para cada uno: Contacto, Dpto. (departamento), Teléfono, Fax y E-mail.</p>
+
+                <h3>Pestaña Avisos</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Comentario aviso</td>
+                            <td>Texto libre de aviso sobre el cliente.</td>
+                        </tr>
+                        <tr>
+                            <td>Comentario factura</td>
+                            <td>Texto libre relacionado con la facturación del cliente.</td>
+                        </tr>
+                        <tr>
+                            <td>Color coordinación</td>
+                            <td>Color con el que se identifican los servicios de este cliente en -Adjudicación de Servicios- (columna de color LOTE). Con el botón «…» se abre la paleta para elegirlo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Pestaña Facturación</h3>
+
+                <figure>
+                    <img src="assets/capturas/0501 - Lotes_mutuas (2) (datos).png" alt="0501 - Lotes_mutuas (2) (datos).png" class="screenshot">
+                    <figcaption>Figura 3 - Pestaña Facturación</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>Tipo de facturación del cliente (ver -Tipos Facturación-).</td>
+                        </tr>
+                        <tr>
+                            <td>Tarifa / Tarifa anterior</td>
+                            <td>Tarifa vigente y tarifa anterior (ver -Tarifas-). Si el código no existe, GAM no lo acepta.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa factura</td>
+                            <td>Empresa que emite las facturas a este cliente.</td>
+                        </tr>
+                        <tr>
+                            <td>Serie factura</td>
+                            <td>Serie con la que se numeran sus facturas.</td>
+                        </tr>
+                        <tr>
+                            <td>Formato factura</td>
+                            <td>Código de formato de la factura (un dígito).</td>
+                        </tr>
+                        <tr>
+                            <td>Nuestro banco</td>
+                            <td>Banco, elegido en el desplegable. Al elegirlo, GAM rellena automáticamente el nombre, el IBAN y la cuenta, el Swift y el pago con los datos de ese banco.</td>
+                        </tr>
+                        <tr>
+                            <td>Su banco (IBAN + CC) / Swift</td>
+                            <td>IBAN y número de cuenta, y código Swift.</td>
+                        </tr>
+                        <tr>
+                            <td>Doc.Pago / Forma pago</td>
+                            <td>Documento y forma de pago del cliente (ver -Formas pago-).</td>
+                        </tr>
+                        <tr>
+                            <td>Día pago</td>
+                            <td>Día del mes en que paga el cliente. Si pone un valor mayor que 31, GAM avisa «Esta fecha es imposible».</td>
+                        </tr>
+                        <tr>
+                            <td>Contabilidad: Cuenta, Moroso, Banco, Ingreso, Efectivo</td>
+                            <td>Cuentas contables del cliente (hasta 12 dígitos).</td>
+                        </tr>
+                        <tr>
+                            <td>%IVA</td>
+                            <td>Porcentaje de IVA que se aplica.</td>
+                        </tr>
+                        <tr>
+                            <td>Franquicia: Km. / Precio Km.</td>
+                            <td>Kilómetros de franquicia y precio por kilómetro.</td>
+                        </tr>
+                        <tr>
+                            <td>% Incremento</td>
+                            <td>Incremento que se aplica sobre la tarifa.</td>
+                        </tr>
+                        <tr>
+                            <td>% Descuento / % Dto.Línea</td>
+                            <td>Descuento general o descuento por línea. Son excluyentes: si rellena uno, GAM pone el otro a 0.</td>
+                        </tr>
+                        <tr>
+                            <td>Código cliente</td>
+                            <td>Código del cliente en contabilidad. Con el botón Asignar cuenta/cliente, GAM le asigna el siguiente número de cliente de la empresa que factura y forma la cuenta contable a partir de él.</td>
+                        </tr>
+                        <tr>
+                            <td>Integración con</td>
+                            <td>Integración externa asociada al cliente.</td>
+                        </tr>
+                        <tr>
+                            <td>Importe total servicio</td>
+                            <td>Cómo se calcula el importe del servicio: según el resultado de la tarifa, según la «Propuesta cliente», o tarifa + «Propuesta cliente».</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Para usar Asignar cuenta/cliente deben estar informados el código del lote/mutua y la Empresa factura. Si falta alguno, el botón no hace nada.</p>
+                </div>
+
+                <h3>Pestaña Administración</h3>
+
+                <figure>
+                    <img src="assets/capturas/0501 - Lotes_mutuas (3) (datos).png" alt="0501 - Lotes_mutuas (3) (datos).png" class="screenshot">
+                    <figcaption>Figura 4 - Pestaña Administración</figcaption>
+                </figure>
+
+                <p>Administración</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>UP</td>
+                            <td>Unidad productiva asociada al cliente.</td>
+                        </tr>
+                        <tr>
+                            <td>Es administración</td>
+                            <td>Marca el cliente como administración pública. Los servicios de clientes que no son administración se ven en color lila en -Adjudicación de Servicios- (servicio privado).</td>
+                        </tr>
+                        <tr>
+                            <td>Código contrato</td>
+                            <td>Código del contrato con la administración. En Cataluña tiene el formato de 4 caracteres seguidos de 7 dígitos.</td>
+                        </tr>
+                        <tr>
+                            <td>Cláusula / Posició pressupostària</td>
+                            <td>Datos del contrato y posición presupuestaria.</td>
+                        </tr>
+                        <tr>
+                            <td>Importe concertado 95%</td>
+                            <td>Importe concertado.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>GamRUTA</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Límite de minutos de un paciente en un traslado</td>
+                            <td>Tiempo máximo que un paciente de este cliente puede estar dentro del vehículo. Al dar de alta, GAM propone 240.</td>
+                        </tr>
+                        <tr>
+                            <td>Minutos margen recoger antes / después (Origen)</td>
+                            <td>Margen para recoger al paciente antes o después de la hora prevista. Por defecto, 10.</td>
+                        </tr>
+                        <tr>
+                            <td>Minutos margen dejar antes (Destino)</td>
+                            <td>Margen para dejar al paciente antes de la hora de cita. Por defecto, 10.</td>
+                        </tr>
+                        <tr>
+                            <td>Los pacientes de esta mutua/compañía no pueden mezclarse con otros</td>
+                            <td>Si se marca, sus pacientes no se agrupan con pacientes de otros clientes en el mismo vehículo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Factura-e</p>
+
+                <p>Datos necesarios para emitir la factura electrónica a la administración: Código del contrato Factura-e; código y descripción de la oficina contable, del órgano gestor, de la unidad tramitadora y del centro administrativo; y un contacto con teléfono y e-mail.</p>
+
+                <h3>Pestaña Observaciones</h3>
+
+                <p>Dos cuadros de texto libre: Documentación y Observaciones.</p>
+
+                <h3>Pestaña Direcciones</h3>
+
+                <p>Dos direcciones adicionales del cliente (Dirección 1 y Dirección 2), cada una con Domicilio, C.Postal y población, y Provincia.</p>
+
+                <h3>Pestaña Histórico</h3>
+
+                <figure>
+                    <img src="assets/capturas/0501 - Lotes_mutuas (4) (datos).png" alt="0501 - Lotes_mutuas (4) (datos).png" class="screenshot">
+                    <figcaption>Figura 5 - Pestaña Histórico</figcaption>
+                </figure>
+
+                <p>Lista de anotaciones asociadas al cliente, con las columnas Fecha, Descripción, Documento, Importe y Estado.</p>
+
+                <ul>
+                    <li>Con el botón Nuevo registro (Ctrl+F2) se añade una línea con la fecha actual, importe 0 y estado PEN.</li>
+                    <li>En la columna Documento, el clic derecho permite elegir un archivo y el doble clic lo abre.</li>
+                    <li>Con el botón Borrar registro se elimina la línea, previa confirmación.</li>
+                </ul>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Da de alta un lote/mutua nuevo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Guarda los cambios.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina el lote/mutua, previa confirmación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los criterios de selección.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_buscar_color.png" alt="icon_buscar_color.png" class="icon-inline"></td>
+                            <td>Busca y agrega color</td>
+                            <td>En la pestaña Avisos, abre la paleta para elegir el color de coordinación.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_asignar_cuenta_cliente.png" alt="icon_asignar_cuenta_cliente.png" class="icon-inline"></td>
+                            <td>Asignar cuenta / cliente</td>
+                            <td>En la pestaña Facturación, asigna el código de cliente y la cuenta contable.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Nuevo registro (Histórico)</td>
+                            <td>Ctrl+F2. Añade una línea al histórico.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Borrar registro (Histórico)</td>
+                            <td>Elimina la línea del histórico seleccionada.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Dar de alta un lote/mutua</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2). GAM propone la empresa con la que ha entrado y los márgenes por defecto de GamRUTA.</li>
+                    <li>En General, introduzca el código y el nombre (obligatorios), el NIF, la dirección y los datos de contacto. Elija Tipo y Estado.</li>
+                    <li>Si es un cliente extranjero, marque Empresa extranjera.</li>
+                    <li>En Facturación, indique el tipo de facturación, la tarifa, la empresa que factura, la serie, la forma y el día de pago y el IVA.</li>
+                    <li>Si lo necesita, pulse Asignar cuenta/cliente para generar el código de cliente y la cuenta contable.</li>
+                    <li>Si es una administración pública, marque Es administración en la pestaña Administración y complete los datos de contrato y de Factura-e.</li>
+                    <li>Elija el color de coordinación en Avisos.</li>
+                    <li>Pulse Grabar (F5).</li>
+                </ul>
+
+                </div>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Para grabar son obligatorios el código y el nombre del lote/mutua. Si falta alguno, GAM muestra «Faltan datos por rellenar» y sitúa el cursor en el campo que falta.</p>
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Desactivar un cliente que ya no se usa</p>
+                <ul>
+                    <li>Seleccione el lote/mutua.</li>
+                    <li>Marque Inactivo en la pestaña General.</li>
+                    <li>Pulse Grabar (F5).</li>
+                </ul>
+
+                </div>
+
+                <h2>Acciones habituales</h2>
+
+                <ul>
+                    <li>Buscar un cliente: escriba parte del código, del nombre o el NIF en la zona de selección y pulse F7.</li>
+                    <li>Ver clientes inactivos: marque Inactivos y pulse F7.</li>
+                    <li>Cambiar la tarifa: indique la nueva en Tarifa y, si quiere conservar la anterior como referencia, póngala en Tarifa anterior.</li>
+                    <li>Adjuntar un documento (contrato, condiciones): pestaña Histórico, Nuevo registro y clic derecho en Documento.</li>
+                </ul>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se definen los precios: se hacen en -Tarifas-.</li>
+                    <li>No se crean grupos de clientes: se hacen en -Grupos Lotes Mutuas-.</li>
+                    <li>No se emiten facturas: se hace en -Generación Facturas de Clientes-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Al eliminar un lote/mutua, GAM no comprueba si tiene servicios. Si el cliente ya no se usa, es preferible marcarlo como Inactivo.</li>
+                    <li>Si el NIF no tiene un formato válido, GAM avisa «Formato del NIF erróneo».</li>
+                    <li>El color de coordinación y la marca Es administración cambian cómo se ven los servicios del cliente en -Adjudicación de Servicios-.</li>
+                </ul>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Eliminar un lote/mutua es definitivo. GAM pide confirmación con «¿Quiere eliminar este registro?».</p>
+                </div>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si los iconos aparecen desactivados, es posible que su usuario no tenga permiso para modificar lotes/mutuas. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Casos de uso comunes</h2>
+
+                <h3>Alta de una nueva mutua de accidentes</h3>
+
+                <p>La empresa firma un acuerdo con una mutua. Administración crea el lote/mutua con su código y nombre, el NIF y la dirección; en Contactos anota al tramitador; en Facturación asigna el tipo de facturación, la tarifa pactada, la serie y la forma de pago, y genera el código de cliente con Asignar cuenta/cliente. Elige un color de coordinación para distinguir sus servicios y graba. A partir de ese momento, los coordinadores ya pueden elegir esa mutua al dar de alta servicios.</p>
+
+                <h3>Cliente de la Administración con factura electrónica</h3>
+
+                <p>Para un servicio público concertado se marca Es administración, se informa el Código contrato y, en el bloque Factura-e, la oficina contable, el órgano gestor, la unidad tramitadora y el centro administrativo que facilita la administración.</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>Al grabar un servicio me sale «Lote/cliente inactivo».</p>
+
+                <p>El lote/mutua está marcado como Inactivo. Desmárquelo aquí o elija otro cliente.</p>
+
+                <p>Me sale «Formato del NIF erróneo».</p>
+
+                <p>El NIF no tiene un formato válido. Revíselo. Si el cliente es extranjero, marque Empresa extranjera.</p>
+
+                <p>¿Por qué no puedo rellenar % Descuento y % Dto.Línea a la vez?</p>
+
+                <p>Son excluyentes: al rellenar uno, GAM pone el otro a 0.</p>
+
+                <p>¿Para qué sirve el color de coordinación?</p>
+
+                <p>Para identificar los servicios de este cliente en la pantalla de -Adjudicación de Servicios-.</p>
+
+                <p>El botón Asignar cuenta/cliente no hace nada.</p>
+
+                <p>Compruebe que el lote/mutua tiene código y que está informada la Empresa factura.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Tarifas- · -Grupos Lotes Mutuas- · -Tipos Facturación- · -Formas pago- · -Adjudicación de Servicios- · -Introducción Servicios Manuales- · -Generación Facturas de Clientes- · -Pacientes- · -Ficha Programados-</p>
+            <!-- GAM:FIN:fact-501-lotes-mutuas -->
             </section>
 
 <section class="content-section" id="content-fact-502-introduccion-servicios-manuales">
             <!-- GAM:INICIO:fact-502-introduccion-servicios-manuales -->
-                <h1>Introducción servicios manuales</h1>
-                <div class="construction">
-                    <h3>🔲 Introducción servicios manuales <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>FACTURACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Introducción servicios manuales</h1>
+
+                <figure>
+                    <img src="assets/capturas/0502 - Introduccion_servicios_manuales.png" alt="0502 - Introduccion_servicios_manuales.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Introducción servicios manuales</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Permite introducir a mano servicios que ya se han realizado y que no han pasado por la pantalla de coordinación, para que puedan facturarse. El servicio se graba directamente como finalizado, con todos sus horarios, su dotación y sus datos de facturación. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Dar de alta servicios realizados (por ejemplo, partes en papel o servicios atendidos sin GAM) de forma rápida y en serie.</li>
+                    <li>Recuperar los datos del paciente y sus domicilios, y usar direcciones estándar para el origen y el destino.</li>
+                    <li>Registrar todas las horas del servicio, de la recepción al fin del servicio.</li>
+                    <li>Indicar el vehículo, la dotación, el motivo y el tipo de servicio.</li>
+                    <li>Generar el servicio de vuelta a partir del de ida.</li>
+                    <li>Buscar y corregir servicios finalizados ya introducidos.</li>
+                </ul>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Los servicios que se dan de alta aquí no aparecen como pendientes en -Adjudicación de Servicios-: nacen finalizados y pasan directamente a la operativa de facturación.</p>
                 </div>
-                        <!-- GAM:FIN:fact-502-introduccion-servicios-manuales -->
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el personal de facturación y administración para incorporar servicios realizados que no se registraron en coordinación.</li>
+                    <li>Los servicios introducidos se preparan y facturan después en -Preparar Servicios Facturación Lista Grande- y -Generación Facturas de Clientes-.</li>
+                </ul>
+
+                <h2>Antes de introducir servicios</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Lotes Mutuas-</td>
+                            <td>El lote/mutua es obligatorio: define quién paga el servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>-Pacientes-</td>
+                            <td>Para recuperar los datos del paciente (CIP, NASS, domicilios).</td>
+                        </tr>
+                        <tr>
+                            <td>-Vehículos- / -Personal-</td>
+                            <td>El vehículo y el TES conductor son obligatorios; el ayudante es opcional.</td>
+                        </tr>
+                        <tr>
+                            <td>-Empresas-</td>
+                            <td>Empresa que genera y empresa que factura. En -Empresas- se definen también los nombres de las casillas Revisado.</td>
+                        </tr>
+                        <tr>
+                            <td>-Direcciones estándar-</td>
+                            <td>Para rellenar origen y destino con un código.</td>
+                        </tr>
+                        <tr>
+                            <td>-Poblaciones- / -Provincias-</td>
+                            <td>Completan origen y destino.</td>
+                        </tr>
+                        <tr>
+                            <td>-Motivos de traslado- / -Tipos de traslado- / -Tipos de vehículo-</td>
+                            <td>Clasificación del servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>-Tipos Facturación- / -Unidades Productivas-</td>
+                            <td>Tipo de facturación, UP a facturar y UP especial.</td>
+                        </tr>
+                        <tr>
+                            <td>-Médicos-</td>
+                            <td>Médico prescriptor (N.Colegiado), en las comunidades donde se usa.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas que usan los servicios introducidos aquí:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Mantenimiento de Servicios-</td>
+                            <td>Consulta y corrección del servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>-Preparar Servicios Facturación Lista Grande-</td>
+                            <td>Revisión y preparación para facturar.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>-Generación Facturas de Clientes-</td>
+                            <td>Emisión de la factura.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La ventana tiene una zona de selección (arriba a la derecha) con la lista de servicios y, debajo, la ficha del servicio.</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Los campos importantes que están vacíos se muestran con el fondo en rojo, para que se vea de un vistazo qué falta por rellenar.</p>
+                </div>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fechas</td>
+                            <td>Rango de fechas del servicio. La fecha final se propone el último día del mes actual.</td>
+                        </tr>
+                        <tr>
+                            <td>Lote/Mutua</td>
+                            <td>Filtra por cliente.</td>
+                        </tr>
+                        <tr>
+                            <td>Apellidos / Nombre</td>
+                            <td>Filtra por paciente.</td>
+                        </tr>
+                        <tr>
+                            <td>Servicio</td>
+                            <td>Número de servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>NASS</td>
+                            <td>Número de afiliación del paciente.</td>
+                        </tr>
+                        <tr>
+                            <td>Referencia</td>
+                            <td>Referencia del servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo / Empresa</td>
+                            <td>Filtra por vehículo o empresa.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Pulse Selección (F7). La lista muestra solo servicios finalizados, con las columnas F.Inicio servicio, Paciente y Origen.</p>
+
+                <h3>Cabecera y datos del paciente</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Situación</td>
+                            <td>Solo lectura. Estado y subestado del servicio, en color.</td>
+                        </tr>
+                        <tr>
+                            <td>N.Servicio</td>
+                            <td>Número del servicio. GAM lo asigna automáticamente al grabar, con el contador de servicios.</td>
+                        </tr>
+                        <tr>
+                            <td>Lote/Mutua</td>
+                            <td>Cliente que paga el servicio. Obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>UP facturar</td>
+                            <td>Unidad productiva a la que se factura.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo vehículo / Facturación / Tipo traslado / Proc.Llamada</td>
+                            <td>Clasificación del servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Apellidos / Nombre</td>
+                            <td>Paciente. Al salir del nombre, si apellidos y nombre coinciden con un único paciente, GAM carga sus datos; si no, abre la lista de pacientes para elegirlo.</td>
+                        </tr>
+                        <tr>
+                            <td>Código de paciente</td>
+                            <td>Junto al nombre. Con doble clic se abre la ficha del paciente en -Pacientes-.</td>
+                        </tr>
+                        <tr>
+                            <td>CIP / NASS</td>
+                            <td>Solo lectura. Se rellenan con los datos del paciente.</td>
+                        </tr>
+                        <tr>
+                            <td>Referencia / C.Externo / Póliza</td>
+                            <td>Referencias del servicio en el cliente.</td>
+                        </tr>
+                        <tr>
+                            <td>N.Colegiado</td>
+                            <td>Médico prescriptor. Solo aparece en Andalucía, Comunidad Valenciana, Murcia y Cataluña. Al escribir el número o el nombre, GAM muestra la lista de médicos que coinciden.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Origen (Inicio) y destino (Final)</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Código de dirección estándar</td>
+                            <td>Al indicarlo, GAM rellena la dirección, la población, la unidad productiva y el código postal con los datos de -Direcciones estándar-.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo de origen / destino</td>
+                            <td>Origen: Vía pública, Domicilio, Unidad productiva u Otros. Destino: Domicilio, Unidad productiva u Otros.</td>
+                        </tr>
+                        <tr>
+                            <td>Dirección</td>
+                            <td>Dirección de recogida o de destino. Clic derecho: pone el domicilio 1 del paciente. Doble clic: pone el domicilio 2.</td>
+                        </tr>
+                        <tr>
+                            <td>Población / C.Postal / Provincia</td>
+                            <td>Al elegir la población, GAM completa el código de población, la provincia y, si está vacío, el código postal.</td>
+                        </tr>
+                        <tr>
+                            <td>UP</td>
+                            <td>Unidad productiva de origen o destino. Si el destino es de tipo Unidad productiva y la UP está vacía, se marca en rojo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Fechas del servicio</h3>
+
+                <figure>
+                    <img src="assets/capturas/0502 - Introduccion_servicios_manuales (1).png" alt="0502 - Introduccion_servicios_manuales (1).png" class="screenshot">
+                    <figcaption>Figura 2 - Horarios del servicio</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Recepción</td>
+                            <td>Fecha y hora en que se recibió la petición. Al salir de este campo, GAM copia su valor en todas las fechas que estén vacías, para que solo tenga que ajustar las horas.</td>
+                        </tr>
+                        <tr>
+                            <td>Adjudicación / Activación / Llegada origen</td>
+                            <td>Momentos de adjudicación, activación del vehículo y llegada al origen.</td>
+                        </tr>
+                        <tr>
+                            <td>Inicio servicio</td>
+                            <td>Fecha y hora del servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Evacuación / En centro / Llegada destino</td>
+                            <td>Salida con el paciente, hora en el centro (no aparece en los servicios de vuelta) y llegada al destino.</td>
+                        </tr>
+                        <tr>
+                            <td>Transfer / Libre</td>
+                            <td>Fechas y horas opcionales: no son obligatorias para grabar.</td>
+                        </tr>
+                        <tr>
+                            <td>Fin servicio</td>
+                            <td>Final del servicio.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Dotación, tipo de servicio y facturación</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo que hizo el servicio. Obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>TES Conductor</td>
+                            <td>Obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>TES Ayudante</td>
+                            <td>Opcional.</td>
+                        </tr>
+                        <tr>
+                            <td>Motivo traslado</td>
+                            <td>Motivo del servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo servicio</td>
+                            <td>Normal, Urgente, Siniestro/UVI/VIR, Colectivo, Programado, Preventivo, Presupuesto o Va ayudar. Obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>Es la vuelta</td>
+                            <td>Indica que el servicio es la vuelta de otro.</td>
+                        </tr>
+                        <tr>
+                            <td>Revisado</td>
+                            <td>Hasta cinco casillas de control. Su nombre lo define cada empresa en -Empresas-; las que no tienen nombre no se muestran.</td>
+                        </tr>
+                        <tr>
+                            <td>Km.Aut/Man</td>
+                            <td>Kilómetros calculados por GAM (solo lectura) y kilómetros manuales.</td>
+                        </tr>
+                        <tr>
+                            <td>Precio km / Salida / Urbano</td>
+                            <td>Importes que GAM muestra una vez grabado y calculado el servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>UP especial / Patología / Destino</td>
+                            <td>Datos adicionales de facturación.</td>
+                        </tr>
+                        <tr>
+                            <td>Emp.Genera / Emp.Factura</td>
+                            <td>Empresa que genera el servicio y empresa que lo factura. La empresa que genera es obligatoria; al dar de alta se propone la empresa con la que ha entrado.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Introducción en serie</h3>
+
+                <p>Al pulsar Registro nuevo (F2), GAM conserva los datos del servicio anterior que suelen repetirse: lote/mutua, UP facturar, tipo de facturación, vehículo, conductor, ayudante, motivo, tipo de vehículo, empresa que factura, fecha de recepción, tipo de servicio y casillas Revisado. Así se pueden introducir varios servicios seguidos del mismo parte cambiando solo el paciente, las direcciones y las horas. Si tiene población y provincia por defecto en -Valores Defecto Usuario-, también se proponen en origen y destino.</p>
+
+                <h3>Cálculo de kilómetros y destino</h3>
+
+                <p>Al grabar, GAM calcula el servicio con los datos introducidos. Una vez grabado, se muestran los kilómetros y los importes calculados.</p>
+
+                <h3>Generar el servicio de vuelta</h3>
+
+                <p>Con el botón Genera servicio de vuelta (F8) se prepara la vuelta del servicio. Al grabarla, GAM intercambia origen y destino, la marca como vuelta y la relaciona con el servicio de ida.</p>
+
+                <h3>Fechas bloqueadas en servicios finalizados</h3>
+
+                <p>Según la configuración de su empresa, las fechas de un servicio finalizado pueden quedar bloqueadas y no se pueden modificar.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Registro nuevo</td>
+                            <td>F2. Abre un servicio nuevo conservando los datos repetitivos del anterior.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Graba el servicio como finalizado o guarda los cambios.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Busca servicios finalizados con los criterios de selección.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_servei_tornada.png" alt="icon_servei_tornada.png" class="icon-inline"></td>
+                            <td>Genera servicio de vuelta</td>
+                            <td>F8. Crea la vuelta del servicio.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12 o Esc. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Desde esta ventana no se pueden eliminar servicios ni imprimir.</p>
+                </div>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Introducir un servicio realizado</p>
+                <ul>
+                    <li>Pulse Registro nuevo (F2).</li>
+                    <li>Indique el Lote/Mutua y revise la UP facturar, el tipo de facturación y el tipo de vehículo.</li>
+                    <li>Escriba los apellidos y el nombre del paciente y selecciónelo.</li>
+                    <li>Complete el origen y el destino (con código de dirección estándar, o con clic derecho / doble clic en Dirección para usar los domicilios del paciente).</li>
+                    <li>Introduzca la fecha y hora de Recepción: GAM la copia en el resto de fechas vacías. Ajuste después cada hora (adjudicación, activación, llegada origen, inicio, evacuación, en centro, llegada destino y fin).</li>
+                    <li>Indique el Vehículo, el TES Conductor, el Motivo traslado y el Tipo servicio.</li>
+                    <li>Revise la Emp.Genera y la Emp.Factura.</li>
+                    <li>Pulse Grabar (F5). GAM asigna el número de servicio y calcula kilómetros e importes.</li>
+                    <li>Si el servicio tuvo vuelta, pulse F8 para generarla y ajuste sus horas.</li>
+                </ul>
+
+                </div>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Para grabar son obligatorios el Lote/Mutua, la Emp.Genera, el Vehículo, el TES Conductor, el Tipo servicio y las fechas de Recepción, Adjudicación, Activación, Llegada origen, Inicio servicio, Evacuación, En centro, Llegada destino y Fin servicio. Si falta alguno, GAM muestra «Faltan datos por rellenar» y sitúa el cursor en el campo.</p>
+                </div>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Las horas deben ser coherentes: la adjudicación no puede ser anterior a la recepción, la activación anterior a la adjudicación, la llegada al origen anterior a la activación, ni el fin del servicio anterior a la llegada al destino. Si no lo son, GAM avisa «El horario ha de ser superior o igual al anterior», indicando entre paréntesis qué horas fallan.</p>
+                </div>
+
+                <h2>Acciones habituales</h2>
+
+                <ul>
+                    <li>Corregir un servicio introducido: búsquelo en la zona de selección, cámbielo y pulse Grabar (F5). Necesita permiso de modificación.</li>
+                    <li>Ver la ficha del paciente: doble clic en el código de paciente.</li>
+                </ul>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se coordinan servicios pendientes: eso se hace en -Adjudicación de Servicios-.</li>
+                    <li>No se eliminan servicios.</li>
+                    <li>No se pueden introducir servicios de clientes integrados con PANDORA: GAM avisa «No es posible, servicio de PANDORA».</li>
+                    <li>No se factura: el servicio se factura después en el proceso de facturación.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>El servicio se graba directamente como finalizado.</li>
+                    <li>El CIP del paciente es necesario para facturar el servicio a la Administración Pública: si aparece en rojo, revise la ficha del paciente.</li>
+                    <li>Si no tiene permiso de modificación, al grabar cambios GAM avisa «No tiene permiso para modificar» y descarta los cambios.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Para modificar servicios ya introducidos necesita permiso de modificación en esta ventana. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Casos de uso comunes</h2>
+
+                <h3>Partes en papel de un día sin conexión</h3>
+
+                <p>Durante una caída del sistema, las dotaciones anotan los servicios en papel. Al día siguiente, facturación los introduce aquí: indica el lote/mutua, el vehículo y la dotación en el primero; para los siguientes pulsa F2 y solo cambia paciente, direcciones y horas, porque GAM conserva el resto. Los servicios quedan finalizados y listos para facturar.</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Por qué no veo el servicio en -Adjudicación de Servicios-?</p>
+
+                <p>Porque se graba directamente como finalizado; no pasa por coordinación.</p>
+
+                <p>Me sale «El horario ha de ser superior o igual al anterior».</p>
+
+                <p>Alguna hora es anterior a la del paso previo. El texto entre paréntesis indica cuáles; corríjalas.</p>
+
+                <p>Me sale «No es posible, servicio de PANDORA».</p>
+
+                <p>El lote/mutua está integrado con PANDORA y sus servicios no se pueden introducir manualmente.</p>
+
+                <p>¿Tengo que escribir todas las fechas?</p>
+
+                <p>Sí, pero al introducir la Recepción GAM la copia en el resto de fechas vacías y solo tiene que ajustar las horas.</p>
+
+                <p>¿Por qué el CIP aparece en rojo?</p>
+
+                <p>Porque el paciente no tiene CIP en su ficha. Complételo en -Pacientes-.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Lotes Mutuas- · -Pacientes- · -Mantenimiento de Servicios- · -Preparar Servicios Facturación Lista Grande- · -Generación Facturas de Clientes- · -Direcciones estándar- · -Empresas- · -Valores Defecto Usuario-</p>
+            <!-- GAM:FIN:fact-502-introduccion-servicios-manuales -->
             </section>
 
 <section class="content-section" id="content-fact-503-historico-gastos-vehiculo">
             <!-- GAM:INICIO:fact-503-historico-gastos-vehiculo -->
-                <h1>Histórico gastos vehículo</h1>
-                <div class="construction">
-                    <h3>🔲 Histórico gastos vehículo <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>FACTURACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Histórico gastos vehículo</h1>
+
+                <figure>
+                    <img src="assets/capturas/0503 - Historico_gastos_vehiculo.png" alt="0503 - Historico_gastos_vehiculo.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Histórico de gastos</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Consulta los gastos que las dotaciones han registrado para cada vehículo. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Filtrar los gastos por vehículo, conductor, rango de fechas y dotación activa o inactiva.</li>
+                    <li>Ver, para cada gasto, el vehículo, la fecha, el tipo de gasto, las unidades, los kilómetros, el importe y la dotación.</li>
+                    <li>Corregir las unidades, los kilómetros y el importe de un gasto.</li>
+                    <li>Imprimir el listado.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el personal de administración y facturación para revisar y controlar los gastos de los vehículos.</li>
+                    <li>Los gastos que se muestran proceden de los datos enviados desde el terminal del vehículo.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Gastos-</td>
+                            <td>Tipos de gasto (código y descripción) que puede registrar la dotación.</td>
+                        </tr>
+                        <tr>
+                            <td>-Vehículos-</td>
+                            <td>Vehículo al que se imputa el gasto.</td>
+                        </tr>
+                        <tr>
+                            <td>-Personal-</td>
+                            <td>Conductor y ayudante que registraron el gasto.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <h3>Zona de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Filtro</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Muestra solo los gastos de un vehículo. Si lo deja en blanco, muestra todos.</td>
+                        </tr>
+                        <tr>
+                            <td>TES Conductor</td>
+                            <td>Muestra solo los gastos registrados por un conductor.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha (desde / hasta)</td>
+                            <td>Rango de fechas. Por defecto, desde hoy a las 00:00 hasta mañana a las 00:00.</td>
+                        </tr>
+                        <tr>
+                            <td>Dotación activa</td>
+                            <td>Filtro de tres estados según si el conductor está activo o inactivo en -Personal-.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>El literal «Dotación activa» funciona como los selectores en gris: con clic derecho sobre el texto pasa de gris (no filtra) a negrita; en negrita, marcado muestra solo los gastos de conductores activos y desmarcado solo los de inactivos.</p>
                 </div>
-                        <!-- GAM:FIN:fact-503-historico-gastos-vehiculo -->
+
+                <h3>Lista de gastos</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo del gasto. Solo lectura.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Fecha y hora en que se registró el gasto. Solo lectura.</td>
+                        </tr>
+                        <tr>
+                            <td>Gasto / Descripción</td>
+                            <td>Código y descripción del tipo de gasto. Solo lectura.</td>
+                        </tr>
+                        <tr>
+                            <td>Unidades</td>
+                            <td>Cantidad. Se puede corregir.</td>
+                        </tr>
+                        <tr>
+                            <td>Km.</td>
+                            <td>Kilómetros del vehículo al registrar el gasto. Se puede corregir.</td>
+                        </tr>
+                        <tr>
+                            <td>Importe</td>
+                            <td>Importe del gasto. Se puede corregir.</td>
+                        </tr>
+                        <tr>
+                            <td>TES Conductor / Ayudante</td>
+                            <td>Código y nombre del conductor y del ayudante.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Puede ordenar la lista haciendo clic en la cabecera de una columna (con la tecla Ctrl pulsada, en orden descendente).</p>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Los cambios en Unidades, Km. e Importe se guardan en cuanto sale de la celda, sin pedir confirmación.</p>
+                </div>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga los gastos con los filtros indicados.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime el listado ordenado por tipo de gasto y fecha.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Revisar los gastos de un vehículo en un periodo</p>
+                <ul>
+                    <li>Indique el Vehículo (o déjelo en blanco para ver todos).</li>
+                    <li>Ajuste el rango de Fecha.</li>
+                    <li>Pulse Selección (F7).</li>
+                    <li>Revise los importes y, si hay un error, corrija Unidades, Km. o Importe directamente en la celda.</li>
+                    <li>Si necesita el listado en papel, pulse Imprimir (F11).</li>
+                </ul>
+
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se dan de alta ni se borran gastos.</li>
+                    <li>No se definen los tipos de gasto: se hacen en -Gastos-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Por defecto solo se muestran los gastos del día actual: amplíe el rango de fechas para ver periodos anteriores.</li>
+                    <li>Revise bien la celda antes de salir de ella: las correcciones se graban al momento.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir la ventana, es posible que su usuario no tenga permiso. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>No veo ningún gasto.</p>
+
+                <p>Revise el rango de fechas: por defecto solo muestra el día actual. Compruebe también el filtro Dotación activa.</p>
+
+                <p>Una dotación anotó mal el importe de un gasto. ¿Puedo corregirlo?</p>
+
+                <p>Sí. Haga clic en la celda Importe del gasto, escriba el valor correcto y salga de la celda.</p>
+
+                <p>¿Puedo ver los gastos de todos los vehículos a la vez?</p>
+
+                <p>Sí. Deje el Vehículo en blanco y pulse F7.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Gastos- · -Vehículos- · -Personal- · -Histórico gastos dotación-</p>
+            <!-- GAM:FIN:fact-503-historico-gastos-vehiculo -->
             </section>
 
 <section class="content-section" id="content-fact-504-preparar-servicios-facturacion-lista-grande">
             <!-- GAM:INICIO:fact-504-preparar-servicios-facturacion-lista-grande -->
-                <h1>Preparar servicios facturación (Lista grande)</h1>
-                <div class="construction">
-                    <h3>🔲 Preparar servicios facturación (Lista grande) <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>FACTURACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Preparar servicios facturación (Lista grande)</h1>
+
+                <figure>
+                    <img src="assets/capturas/0504 - Preparar_servicios_facturacion (datos).png" alt="0504 - Preparar_servicios_facturacion (datos).png" class="screenshot">
+                    <figcaption>Figura 1 - Repaso de servicios para facturación</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es la pantalla de repaso de los servicios antes de facturarlos. Muestra en una lista muy amplia (más de cien columnas) todos los datos que influyen en el precio y en la factura de cada servicio, y permite corregirlos directamente sobre la lista. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Seleccionar los servicios por fechas, lote/mutua, empresa, tipo de servicio, estado, situación de facturación y muchos otros criterios.</li>
+                    <li>Revisar en una sola pantalla el importe, los kilómetros, las horas, el tipo de facturación, los precios de cada concepto, el paciente, el origen y el destino de cada servicio.</li>
+                    <li>Corregir sobre la propia lista los datos de un servicio. Si se cambia un dato que afecta al precio (fechas, lote, tipo de facturación, tipo de vehículo, horas de espera, unidades o precio del extra 1), GAM vuelve a calcular el importe del servicio.</li>
+                    <li>Marcar las situaciones de revisión que define su empresa (por ejemplo, Revisado), servicio a servicio o para toda la lista de golpe.</li>
+                    <li>Ver qué servicios ya están facturados y en qué factura, y abrir esa factura con doble clic.</li>
+                    <li>Generar directamente una factura con todos los servicios de la lista, cuando son de un único lote/mutua.</li>
+                    <li>Imprimir la lista.</li>
+                </ul>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Esta ventana no tiene botón de grabar: los cambios que hace sobre la lista se guardan en el servicio al salir de la celda.</p>
                 </div>
-                        <!-- GAM:FIN:fact-504-preparar-servicios-facturacion-lista-grande -->
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el personal de administración y facturación para repasar los servicios finalizados en coordinación antes de facturarlos.</li>
+                    <li>Es habitual trabajar por periodos (un mes, una quincena) y por lote/mutua: se seleccionan los servicios, se corrigen los errores y se marcan como revisados.</li>
+                    <li>Una vez revisados, los servicios se facturan de forma masiva con -Proceso Facturación de Clientes- o, para un único lote, con el botón de generar factura de esta misma ventana.</li>
+                </ul>
+
+                <h3>Lugar de esta ventana en el circuito de facturación</h3>
+
+                <p>El proceso de facturación de GAM encadena varias ventanas. Esta es la segunda etapa: el repaso.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Etapa</th>
+                            <th>Ventana</th>
+                            <th>Qué se hace</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>1. Servicios realizados</td>
+                            <td>-Adjudicación de servicios- / -Mantenimiento de servicios-</td>
+                            <td>Los servicios se finalizan. GAM calcula su precio según la tarifa del lote/mutua.</td>
+                        </tr>
+                        <tr>
+                            <td>2. Repaso</td>
+                            <td>-Preparar Servicios Facturación Lista Grande- (esta ventana)</td>
+                            <td>Se revisan y corrigen los datos que afectan al precio y se marcan las situaciones de revisión.</td>
+                        </tr>
+                        <tr>
+                            <td>3. Complementos</td>
+                            <td>-Extras en Servicios- / -Introducción Servicios Manuales-</td>
+                            <td>Se añaden extras (peajes, dietas, oxígeno…) o servicios que no han pasado por coordinación.</td>
+                        </tr>
+                        <tr>
+                            <td>4. Generación</td>
+                            <td>-Proceso Facturación de Clientes-</td>
+                            <td>Se generan en bloque las facturas de los servicios seleccionados.</td>
+                        </tr>
+                        <tr>
+                            <td>5. Gestión de la factura</td>
+                            <td>-Generación Facturas de Clientes-</td>
+                            <td>Se consulta, corrige, recalcula, imprime, cobra, abona o contabiliza cada factura.</td>
+                        </tr>
+                        <tr>
+                            <td>6. Administración pública</td>
+                            <td>-Impresión Factura Administración Autonómica-</td>
+                            <td>Se generan los ficheros que exige la administración autonómica.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Antes de crear / Relaciones con otras ventanas</h2>
+
+                <p>Datos que esta ventana utiliza (deben existir antes):</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Lotes Mutuas-</td>
+                            <td>Cliente del servicio. Sus datos de facturación (tarifa, serie de factura, "Es administración", grupo, código cliente) se usan en los filtros, en el cálculo del precio y al generar la factura.</td>
+                        </tr>
+                        <tr>
+                            <td>-Tarifas-</td>
+                            <td>Fijan el precio de cada servicio según lote, tipo de vehículo y tipo de facturación. GAM las usa al recalcular.</td>
+                        </tr>
+                        <tr>
+                            <td>-Tipos Facturación-</td>
+                            <td>Columna Facturación. Cambiarla recalcula el precio.</td>
+                        </tr>
+                        <tr>
+                            <td>-Grupos Lotes Mutuas-</td>
+                            <td>Filtro Grupo cliente.</td>
+                        </tr>
+                        <tr>
+                            <td>-Vehículos- / Tipos de vehículo</td>
+                            <td>Columnas Vehículo y Tipo vehículo, y filtro Vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Unidades productivas</td>
+                            <td>Filtro UP Facturar y columnas UP.</td>
+                        </tr>
+                        <tr>
+                            <td>Procedencias de llamada / Motivos de traslado / Extra1 / Extra2 / Zonas / Motivos de anulación</td>
+                            <td>Filtros Proceden., Motivo, Extra1, Extra2, Zona servicio y Motivo anula. Cada uno tiene su propio mantenimiento.</td>
+                        </tr>
+                        <tr>
+                            <td>-Personal-</td>
+                            <td>Las columnas TES Conductor y Ayudante solo admiten trabajadores dados de alta.</td>
+                        </tr>
+                        <tr>
+                            <td>-Empresas-</td>
+                            <td>Nombres de las cinco situaciones de revisión. Si una situación no tiene nombre, no aparece.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas relacionadas con esta:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Mantenimiento de servicios-</td>
+                            <td>Se abre con doble clic sobre el número de servicio, para ver o corregir el servicio completo.</td>
+                        </tr>
+                        <tr>
+                            <td>Programados</td>
+                            <td>-Pacientes-</td>
+                            <td>Se abre con doble clic sobre el código de paciente.</td>
+                        </tr>
+                        <tr>
+                            <td>Programados</td>
+                            <td>-Ficha Programados-</td>
+                            <td>Se abre con doble clic sobre el código de programación.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>-Partes de Accidente-</td>
+                            <td>Se abre con doble clic sobre el número de parte.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>-Generación Facturas de Clientes-</td>
+                            <td>Se abre con doble clic sobre la columna Factura, y también al generar una factura desde esta ventana.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>-Proceso Facturación de Clientes-</td>
+                            <td>Factura en bloque los servicios ya repasados.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La ventana ocupa toda la pantalla. Arriba está la lista de servicios y abajo la zona de filtros y botones.</p>
+
+                <h3>Zona de filtros</h3>
+
+                <figure>
+                    <img src="assets/capturas/0504 - Preparar_servicios_facturacion (1).png" alt="0504 - Preparar_servicios_facturacion (1).png" class="screenshot">
+                    <figcaption>Figura 2 - Zona de filtros</figcaption>
+                </figure>
+
+                <p>Al abrir la ventana la lista está vacía. Rellene los filtros que necesite y pulse Selección (F7). Los filtros que deje en blanco no se aplican.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Periodo de los servicios (desde / hasta). Por defecto, de hoy a mañana.</td>
+                        </tr>
+                        <tr>
+                            <td>Lote/Mutua</td>
+                            <td>Cliente de los servicios.</td>
+                        </tr>
+                        <tr>
+                            <td>Apelli/Nom</td>
+                            <td>Apellidos y nombre del paciente.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Vehículo que hizo el servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Referencia</td>
+                            <td>Referencia del servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>UP Facturar</td>
+                            <td>Unidad productiva a la que se factura.</td>
+                        </tr>
+                        <tr>
+                            <td>Servicio</td>
+                            <td>Número de servicio. GAM lo completa con ceros a la izquierda hasta 9 dígitos y lanza la selección al salir del campo.</td>
+                        </tr>
+                        <tr>
+                            <td>Ida y vuelta / Ida / Vuelta</td>
+                            <td>Muestra los servicios de ida y de vuelta, solo las idas o solo las vueltas.</td>
+                        </tr>
+                        <tr>
+                            <td>Emp.Genera</td>
+                            <td>Hasta dos códigos de empresa que genera el servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Emp.Factura</td>
+                            <td>Hasta dos códigos de empresa que factura el servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturado</td>
+                            <td>No facturado, Facturado o en blanco para ver ambos.</td>
+                        </tr>
+                        <tr>
+                            <td>Estado</td>
+                            <td>Finalizado (valor por defecto), Finalizado+Anulado o Anulado.</td>
+                        </tr>
+                        <tr>
+                            <td>Proceden.</td>
+                            <td>Procedencia de la llamada.</td>
+                        </tr>
+                        <tr>
+                            <td>Zona servicio</td>
+                            <td>Zona del servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>N.Factura</td>
+                            <td>Serie y número de factura: muestra los servicios incluidos en esa factura.</td>
+                        </tr>
+                        <tr>
+                            <td>Administración</td>
+                            <td>Selector de tres estados: servicios de lotes marcados (o no) como "Es administración" en -Lotes Mutuas-.</td>
+                        </tr>
+                        <tr>
+                            <td>Individual</td>
+                            <td>Selector de tres estados con el literal Individual.</td>
+                        </tr>
+                        <tr>
+                            <td>Pendientes de cerrar</td>
+                            <td>Si está marcada, solo se muestran los servicios pendientes de cerrar.</td>
+                        </tr>
+                        <tr>
+                            <td>Motivo</td>
+                            <td>Motivo de traslado.</td>
+                        </tr>
+                        <tr>
+                            <td>Motivo anula</td>
+                            <td>Motivo de anulación (útil con el estado Anulado).</td>
+                        </tr>
+                        <tr>
+                            <td>Extra1 / Extra2</td>
+                            <td>Campos de clasificación propios de la empresa.</td>
+                        </tr>
+                        <tr>
+                            <td>Código cliente</td>
+                            <td>Código de cliente del lote/mutua.</td>
+                        </tr>
+                        <tr>
+                            <td>Grupo Cliente</td>
+                            <td>Grupo de lotes/mutuas (ver -Grupos Lotes Mutuas-).</td>
+                        </tr>
+                        <tr>
+                            <td>Normal / Programado / Colectivo / Urgente / Siniestro/UVI/VIR / Preventivo / Manual FCT</td>
+                            <td>Tipos de servicio que se incluyen. Por defecto están todos marcados.</td>
+                        </tr>
+                        <tr>
+                            <td>Situaciones (Revisado…)</td>
+                            <td>Hasta cinco selectores de tres estados con los nombres que define su empresa.</td>
+                        </tr>
+                        <tr>
+                            <td>Columna tiempo</td>
+                            <td>Cómo se calcula la columna Tiempo: H.Inicio - H.Final, o H.Llegada - H.Final (en este caso la columna de inicio muestra la hora de llegada).</td>
+                        </tr>
+                        <tr>
+                            <td>Orden</td>
+                            <td>Orden de la lista: fecha del servicio, nombre, direcciones, poblaciones, empresa, UP, importe, vehículo, facturación, lote, km, nº de servicio, fecha de cierre, código de programación, código externo, nº de factura, etc.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Las casillas Administración, Individual y las de situación son selectores de tres estados. Con clic derecho sobre el texto se pasa de gris a negrita y viceversa. Texto en gris (por defecto): no filtra por ese criterio y muestra todos. Texto en negrita y sin marcar: solo los servicios que NO cumplen el criterio. Texto en negrita y marcado: solo los que lo cumplen.</p>
+                </div>
+
+                <h3>Lista de servicios</h3>
+
+                <figure>
+                    <img src="assets/capturas/0504 - Preparar_servicios_facturacion (2) (datos).png" alt="0504 - Preparar_servicios_facturacion (2) (datos).png" class="screenshot">
+                    <figcaption>Figura 3 - Lista de servicios cargada</figcaption>
+                </figure>
+
+                <p>Cada fila es un servicio. Las columnas principales son:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Total</td>
+                            <td>Importe del servicio calculado por GAM.</td>
+                        </tr>
+                        <tr>
+                            <td>Nº.Servicio</td>
+                            <td>Número del servicio. Doble clic: abre -Mantenimiento de servicios-.</td>
+                        </tr>
+                        <tr>
+                            <td>F.Inicio servicio / F.Final servicio</td>
+                            <td>Fecha y hora de inicio y final. Si las cambia, GAM recalcula el servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Lote / Mutua</td>
+                            <td>Cliente. Si lo cambia, GAM recalcula el servicio. Con clic derecho sobre el título de la columna se alterna entre escribir el código y elegirlo en un desplegable.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo / UP / UP especial</td>
+                            <td>Vehículo y unidades productivas del servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>Tipo de facturación. Si lo cambia, GAM recalcula el servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Paciente / Apellidos / Nombre / CIP / NASS / F.Nacimiento / Póliza / DNI</td>
+                            <td>Datos del paciente. Doble clic sobre el código de paciente: abre -Pacientes-.</td>
+                        </tr>
+                        <tr>
+                            <td>Origen y destino</td>
+                            <td>Dirección estándar, traslado, dirección, población, UP, código postal y provincia, de origen y de destino.</td>
+                        </tr>
+                        <tr>
+                            <td>Motivo traslado / T.Servicio / Tipo traslado</td>
+                            <td>Clasificación del servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Tiempo</td>
+                            <td>Minutos del servicio, según la opción Columna tiempo. Solo lectura.</td>
+                        </tr>
+                        <tr>
+                            <td>Urbano / Km. / Km.Manual / Km.reales</td>
+                            <td>Datos de distancia.</td>
+                        </tr>
+                        <tr>
+                            <td>Precio Km. / Precio salida / Precio espera / Precio urbano / Precio noche / Precio festivo / Precio oxígeno / Precio aeropuerto</td>
+                            <td>Desglose del precio según la tarifa.</td>
+                        </tr>
+                        <tr>
+                            <td>Horas espera</td>
+                            <td>Si las cambia, GAM recalcula el servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Extra 1…5 / Unidades 1…5 / Precio 1…5</td>
+                            <td>Conceptos extra del servicio. Cambiar las unidades o el precio del extra 1 recalcula el servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa / Emp.Factura</td>
+                            <td>Empresa que genera y empresa que factura.</td>
+                        </tr>
+                        <tr>
+                            <td>Situaciones (Revisado…)</td>
+                            <td>Una casilla por cada situación de revisión definida por la empresa.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo vehículo</td>
+                            <td>Si lo cambia, GAM recalcula el servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Tarifa</td>
+                            <td>Tarifa aplicada.</td>
+                        </tr>
+                        <tr>
+                            <td>TES Conductor / Ayudante</td>
+                            <td>Solo admite códigos de trabajadores existentes.</td>
+                        </tr>
+                        <tr>
+                            <td>H.Llegada / H.Activación</td>
+                            <td>Horas del servicio. Doble clic en H.Activación: pone la fecha y hora actuales.</td>
+                        </tr>
+                        <tr>
+                            <td>Prioridad</td>
+                            <td>Coloreada con los mismos colores de prioridad que la pantalla de coordinación.</td>
+                        </tr>
+                        <tr>
+                            <td>Parte de accidente</td>
+                            <td>Doble clic: abre -Partes de Accidente-.</td>
+                        </tr>
+                        <tr>
+                            <td>Ind./Col.</td>
+                            <td>Individual o colectivo. Solo lectura.</td>
+                        </tr>
+                        <tr>
+                            <td>F.Cierre</td>
+                            <td>Fecha de cierre.</td>
+                        </tr>
+                        <tr>
+                            <td>Programado</td>
+                            <td>Código de programación. Doble clic: abre -Ficha Programados-.</td>
+                        </tr>
+                        <tr>
+                            <td>Cód.Externo</td>
+                            <td>Código externo. No se puede modificar en los lotes con integración externa.</td>
+                        </tr>
+                        <tr>
+                            <td>Factura</td>
+                            <td>Serie y número de la factura que incluye el servicio. Doble clic: abre la factura en -Generación Facturas de Clientes-.</td>
+                        </tr>
+                        <tr>
+                            <td>Lote original</td>
+                            <td>Lote/mutua que tenía el servicio originalmente.</td>
+                        </tr>
+                        <tr>
+                            <td>Auxiliares</td>
+                            <td>Resumen, con abreviaturas, de los recursos marcados en el servicio: Aco (acompañante), Oxi (oxígeno), Ayu (ayuda), Ram (rampa), Med (médico), DUE (enfermería) y Ais.</td>
+                        </tr>
+                        <tr>
+                            <td>H.Médico / Colegiado</td>
+                            <td>Solo visibles en las empresas de Andalucía.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Haga clic sobre el título de una columna para ordenar la lista por ella; con Ctrl + clic se ordena de forma descendente.</p>
+                </div>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Corrección directa sobre la lista con recálculo del precio</h3>
+
+                <p>Puede corregir los datos de un servicio escribiendo directamente en la celda. Al salir de la celda, el cambio se guarda en el servicio. Si el dato afecta al precio (fechas de inicio y final, lote/mutua, tipo de facturación, tipo de vehículo, horas de espera, unidades o precio del extra 1), GAM vuelve a calcular los kilómetros y el importe del servicio.</p>
+
+                <p>Cada cambio queda registrado con el usuario, la fecha, el valor anterior y el valor nuevo.</p>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Los cambios hechos en esta lista se graban en el servicio en el momento, sin pedir confirmación. Revise bien antes de salir de la celda.</p>
+                </div>
+
+                <h3>Marcar situaciones en bloque</h3>
+
+                <p>A la derecha de los selectores de situación hay un botón por cada situación definida por la empresa (al posar el ratón se ve su nombre). Al pulsarlo, GAM marca esa situación en todos los servicios de la lista; al pulsarlo otra vez, la desmarca en todos.</p>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>El botón de situación actúa sobre todos los servicios que hay en la lista, no solo sobre el seleccionado. Antes de pulsarlo, compruebe que la lista contiene solo los servicios que quiere marcar.</p>
+                </div>
+
+                <h3>Generar una factura con los servicios de la lista</h3>
+
+                <p>El botón de generar factura crea una factura con todos los servicios que aparecen en la lista:</p>
+
+                <ul>
+                    <li>GAM pide confirmación: "Va a generar una factura con estos servicios. ¿Seguro?".</li>
+                    <li>Todos los servicios de la lista deben ser del mismo lote/mutua. Si hay más de uno, GAM avisa y no factura.</li>
+                    <li>Ninguno puede estar ya facturado. Si alguno lo está, GAM avisa "Sólo no facturados" y no factura.</li>
+                    <li>La serie de la factura es la serie de factura del lote/mutua; si el lote no tiene, se usa el año en dos dígitos (por ejemplo, 26). El número lo da el contador de facturas de la empresa y la serie.</li>
+                    <li>La fecha de emisión es la de hoy. Banco, cuenta, forma y documento de pago, % de descuento, formato y dirección de envío se copian del lote/mutua.</li>
+                    <li>Los servicios quedan facturados y se registra la acción en su historial.</li>
+                    <li>Al terminar, GAM abre la factura en -Generación Facturas de Clientes- y vuelve a cargar la lista.</li>
+                </ul>
+
+                <p>Con el botón izquierdo, la empresa genera y la empresa factura de la factura son las del servicio. Con el botón derecho, son las de la empresa con la que ha entrado en GAM.</p>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Filtre por un único lote/mutua y por "No facturado" antes de generar la factura. Así evitará los avisos de lote único y de servicios ya facturados.</p>
+                </div>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los filtros indicados.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_generar.png" alt="icon_generar.png" class="icon-inline"></td>
+                            <td>Generar factura de estos servicios</td>
+                            <td>Clic izquierdo: empresa según el servicio. Clic derecho: empresa según el usuario conectado.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_marcar.png" alt="icon_marcar.png" class="icon-inline"></td>
+                            <td>Marcar/desmarcar situación</td>
+                            <td>Un botón por situación. Marca o desmarca esa situación en todos los servicios de la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la lista de servicios cargada.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Repasar los servicios de un periodo antes de facturar</p>
+                <ul>
+                    <li>Indique el periodo en Fecha y, si trabaja por cliente, el Lote/Mutua.</li>
+                    <li>Deje Estado en Finalizado y ponga Facturado en "No facturado".</li>
+                    <li>Si su empresa usa situaciones de revisión, ponga en negrita y sin marcar la situación Revisado para ver solo los pendientes de revisar.</li>
+                    <li>Elija el Orden que le resulte más cómodo y pulse Selección (F7).</li>
+                    <li>Recorra la lista y corrija sobre la celda los datos erróneos. GAM recalcula el importe cuando el dato afecta al precio.</li>
+                    <li>Para ver o corregir un servicio completo, haga doble clic sobre su número.</li>
+                    <li>Marque como revisados los servicios correctos, uno a uno en su columna o todos a la vez con el botón de la situación.</li>
+                </ul>
+
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Facturar desde esta ventana los servicios de un lote</p>
+                <ul>
+                    <li>Filtre por el Lote/Mutua, el periodo, Estado Finalizado y Facturado "No facturado".</li>
+                    <li>Pulse Selección (F7) y compruebe que en la lista están solo los servicios que quiere facturar.</li>
+                    <li>Pulse el botón de generar factura y confirme.</li>
+                    <li>Revise la factura en -Generación Facturas de Clientes-, que se abre automáticamente.</li>
+                </ul>
+
+                </div>
+
+                <h2>Acciones habituales</h2>
+
+                <ul>
+                    <li>Buscar un servicio concreto: escriba su número en Servicio; la selección se lanza al salir del campo.</li>
+                    <li>Ver los servicios de una factura: indique la serie y el número en N.Factura y pulse F7.</li>
+                    <li>Abrir la factura de un servicio: doble clic sobre la columna Factura.</li>
+                    <li>Revisar los anulados de un periodo: ponga Estado en Anulado y, si quiere, un Motivo anula.</li>
+                    <li>Imprimir la lista de repaso: cargue la lista y pulse F11.</li>
+                </ul>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se dan de alta servicios: se hace en coordinación o en -Introducción Servicios Manuales-.</li>
+                    <li>No se añaden extras de forma guiada: se hace en -Extras en Servicios-.</li>
+                    <li>No se generan facturas de varios lotes a la vez: se hace en -Proceso Facturación de Clientes-.</li>
+                    <li>No se modifican, abonan ni cobran facturas: se hace en -Generación Facturas de Clientes-.</li>
+                    <li>No se definen las tarifas ni los nombres de las situaciones: tienen sus propios mantenimientos.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Los cambios se guardan al salir de la celda y quedan registrados.</li>
+                    <li>Si cambia un dato que afecta al precio, GAM recalcula el importe del servicio con la tarifa del lote/mutua.</li>
+                    <li>Los botones de situación y el de generar factura actúan sobre todos los servicios de la lista.</li>
+                    <li>Si el filtro no devuelve resultados, GAM avisa "No existen registros con esta selección".</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Para corregir servicios y generar facturas, su usuario necesita los permisos de facturación. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Casos de uso comunes</h2>
+
+                <h3>Repaso mensual de un lote/mutua</h3>
+
+                <p>A principio de mes, el departamento de facturación selecciona los servicios finalizados y no facturados del mes anterior de una mutua. Ordena por nombre, detecta un servicio con el tipo de facturación equivocado y lo corrige en la celda: GAM recalcula el importe. Cuando todo está correcto, pulsa el botón de la situación Revisado para marcar todos los servicios de la lista.</p>
+
+                <h3>Factura rápida de un cliente privado</h3>
+
+                <p>Una aseguradora pide la factura de sus servicios de la última semana. El administrativo filtra por su lote, el periodo y "No facturado", comprueba la lista y pulsa generar factura. GAM crea la factura y la abre en -Generación Facturas de Clientes- para imprimirla.</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Tengo que grabar los cambios que hago en la lista?</p>
+
+                <p>No. Se guardan en el servicio al salir de la celda.</p>
+
+                <p>He cambiado el lote de un servicio y ha cambiado el importe. ¿Es normal?</p>
+
+                <p>Sí. El lote, las fechas, el tipo de facturación, el tipo de vehículo, las horas de espera y las unidades o el precio del extra 1 afectan al precio, y GAM recalcula el servicio.</p>
+
+                <p>Al generar la factura me avisa "Sólo no facturados".</p>
+
+                <p>Algún servicio de la lista ya está facturado. Filtre por Facturado "No facturado" y vuelva a seleccionar.</p>
+
+                <p>No puedo generar la factura porque hay varios lotes.</p>
+
+                <p>El botón de generar factura solo admite servicios de un único lote/mutua. Filtre por un lote, o use -Proceso Facturación de Clientes- para facturar varios lotes a la vez.</p>
+
+                <p>¿Por qué no veo algunas casillas de situación?</p>
+
+                <p>Solo aparecen las situaciones que su empresa ha definido con nombre.</p>
+
+                <p>¿Cómo ordeno la lista de mayor a menor importe?</p>
+
+                <p>Haga Ctrl + clic sobre el título de la columna Total.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Proceso Facturación de Clientes- · -Generación Facturas de Clientes- · -Extras en Servicios- · -Introducción Servicios Manuales- · -Mantenimiento de servicios- · -Lotes Mutuas- · -Tarifas- · -Tipos Facturación- · -Grupos Lotes Mutuas-</p>
+            <!-- GAM:FIN:fact-504-preparar-servicios-facturacion-lista-grande -->
             </section>
 
 <section class="content-section" id="content-fact-506-generacion-facturas-de-clientes">
             <!-- GAM:INICIO:fact-506-generacion-facturas-de-clientes -->
-                <h1>Generación facturas de clientes</h1>
-                <div class="construction">
-                    <h3>🔲 Generación facturas de clientes <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>FACTURACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Generación facturas de clientes</h1>
+
+                <figure>
+                    <img src="assets/capturas/0506 - Generacion_facturas_clientes (datos).png" alt="0506 - Generacion_facturas_clientes (datos).png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Facturas</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es el mantenimiento de las facturas de clientes. Reúne en una sola ventana la búsqueda de facturas, sus datos, los servicios que incluyen y todas las acciones posteriores a la generación. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Buscar facturas por serie y número, fecha de emisión, lote/mutua, empresa que factura, importe y estado.</li>
+                    <li>Consultar y modificar los datos de una factura: cliente, datos bancarios, forma y documento de pago, descuento, fechas de vencimiento, cobro, impago, devolución, contabilización, observaciones…</li>
+                    <li>Ver los servicios incluidos en la factura y abrir cualquiera de ellos.</li>
+                    <li>Crear una factura manual, añadirle servicios o líneas que no corresponden a ningún servicio, y quitarle servicios.</li>
+                    <li>Recalcular la factura a partir de sus servicios.</li>
+                    <li>Cambiar el número de una factura.</li>
+                    <li>Hacer facturas de abono y copias de factura para refacturar.</li>
+                    <li>Gestionar los recibos y cobros de la factura.</li>
+                    <li>Imprimir la factura, generar la factura electrónica (fichero XML) y, según la configuración de su empresa, contabilizarla o enviarla a VeriFactu o al SII.</li>
+                    <li>Eliminar una factura y dejar sus servicios otra vez sin facturar.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el departamento de facturación y administración para revisar, imprimir, enviar, cobrar, abonar y contabilizar las facturas.</li>
+                    <li>Se abre desde el menú de Facturación y también desde otras ventanas: al generar una factura en -Preparar Servicios Facturación Lista Grande-, y con doble clic sobre la columna Factura de esa misma ventana.</li>
+                </ul>
+
+                <h3>Lugar de esta ventana en el circuito de facturación</h3>
+
+                <p>Es la etapa de gestión de cada factura, una vez generada.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Etapa</th>
+                            <th>Ventana</th>
+                            <th>Qué se hace</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>1. Servicios realizados</td>
+                            <td>-Adjudicación de servicios- / -Mantenimiento de servicios-</td>
+                            <td>Los servicios se finalizan y GAM calcula su precio.</td>
+                        </tr>
+                        <tr>
+                            <td>2. Repaso</td>
+                            <td>-Preparar Servicios Facturación Lista Grande-</td>
+                            <td>Se revisan y corrigen los servicios. Desde aquí también se puede generar la factura de un lote.</td>
+                        </tr>
+                        <tr>
+                            <td>3. Complementos</td>
+                            <td>-Extras en Servicios- / -Introducción Servicios Manuales-</td>
+                            <td>Se añaden extras o servicios manuales.</td>
+                        </tr>
+                        <tr>
+                            <td>4. Generación</td>
+                            <td>-Proceso Facturación de Clientes-</td>
+                            <td>Se generan en bloque las facturas, en estado Pendiente.</td>
+                        </tr>
+                        <tr>
+                            <td>5. Gestión de la factura</td>
+                            <td>-Generación Facturas de Clientes- (esta ventana)</td>
+                            <td>Se revisa, recalcula, imprime, envía, cobra, abona o contabiliza cada factura. También se crean facturas manuales.</td>
+                        </tr>
+                        <tr>
+                            <td>6. Administración pública</td>
+                            <td>-Impresión Factura Administración Autonómica-</td>
+                            <td>Se generan los ficheros de la factura para la administración autonómica.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Antes de crear / Relaciones con otras ventanas</h2>
+
+                <p>Datos que esta ventana utiliza (deben existir antes):</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Lotes Mutuas-</td>
+                            <td>Cliente de la factura. Obligatorio. Al elegirlo, GAM copia a la factura sus datos de facturación: banco, IBAN y cuenta, forma y documento de pago, % de descuento, formato, dirección de envío, "Alquiler elementos de transporte" y, si la tiene, su serie de factura. Si el lote tiene un comentario de factura, GAM ofrece pasarlo a Observaciones. Si el lote está inactivo, GAM no deja grabar.</td>
+                        </tr>
+                        <tr>
+                            <td>-Formas Pago-</td>
+                            <td>Documento pago de la factura.</td>
+                        </tr>
+                        <tr>
+                            <td>-Conceptos Facturación-</td>
+                            <td>Concepto de la factura.</td>
+                        </tr>
+                        <tr>
+                            <td>-Tarifas- / -Tipos Facturación-</td>
+                            <td>Determinan el importe de los servicios y, por tanto, el de la factura cuando se recalcula.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresas</td>
+                            <td>Empresa factura y empresa genera.</td>
+                        </tr>
+                        <tr>
+                            <td>Utilidades → -Contadores de la Aplicación-</td>
+                            <td>Contador de facturas por empresa y serie, que da el número de cada factura nueva.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas relacionadas:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>-Proceso Facturación de Clientes-</td>
+                            <td>Genera en bloque las facturas que luego se gestionan aquí.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>-Preparar Servicios Facturación Lista Grande-</td>
+                            <td>Repaso previo de los servicios. Abre esta ventana con la factura de un servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Mantenimiento de servicios-</td>
+                            <td>Se abre con doble clic sobre un servicio de la factura.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>-Impresión Factura Administración Autonómica-</td>
+                            <td>Genera los ficheros de una factura para la administración autonómica.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La ventana tiene cuatro zonas: la selección de facturas y su lista (arriba a la derecha), los datos de la factura (centro), los servicios de la factura (abajo) y los totales (pie).</p>
+
+                <h3>Selección de facturas</h3>
+
+                <figure>
+                    <img src="assets/capturas/0506 - Generacion_facturas_clientes (1).png" alt="0506 - Generacion_facturas_clientes (1).png" class="screenshot">
+                    <figcaption>Figura 2 - Selección y lista de facturas</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Serie / N.Factura</td>
+                            <td>Serie y número de la factura que busca. GAM completa el número con ceros a la izquierda hasta 10 dígitos.</td>
+                        </tr>
+                        <tr>
+                            <td>F.Emisión</td>
+                            <td>Periodo de emisión (desde / hasta). Por defecto, del último mes hasta mañana.</td>
+                        </tr>
+                        <tr>
+                            <td>Lote/Mutua</td>
+                            <td>Cliente de las facturas.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa factura</td>
+                            <td>Empresa que emite las facturas.</td>
+                        </tr>
+                        <tr>
+                            <td>Importe</td>
+                            <td>Importe de la factura.</td>
+                        </tr>
+                        <tr>
+                            <td>Pendiente / Cobrada / Contabilizada / Impagada / Abono</td>
+                            <td>Estados de factura que se incluyen en la búsqueda.</td>
+                        </tr>
+                        <tr>
+                            <td>Factura contabilizada / Factura enviada VeriFactu / Factura en reclamación</td>
+                            <td>Selectores de tres estados.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Los selectores Factura contabilizada, Factura enviada VeriFactu y Factura en reclamación tienen tres estados. Con clic derecho sobre el texto se pasa de gris a negrita y viceversa. Texto en gris (por defecto): no filtra y muestra todas. Texto en negrita y sin marcar: solo las facturas que NO cumplen el criterio. Texto en negrita y marcado: solo las que lo cumplen.</p>
                 </div>
-                        <!-- GAM:FIN:fact-506-generacion-facturas-de-clientes -->
+
+                <p>Al pulsar Selección (F7), la lista muestra las facturas encontradas con su número, fecha, lote, empresa genera, serie, importe y empresa factura. Al moverse por la lista, la zona central muestra los datos de la factura seleccionada. Haga clic sobre el título de una columna para ordenar; con Ctrl + clic, en orden descendente.</p>
+
+                <h3>Datos de la factura</h3>
+
+                <figure>
+                    <img src="assets/capturas/0506 - Generacion_facturas_clientes (2) (datos).png" alt="0506 - Generacion_facturas_clientes (2) (datos).png" class="screenshot">
+                    <figcaption>Figura 3 - Datos de la factura</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>N.Factura</td>
+                            <td>Serie y número. La serie solo se escribe al crear una factura nueva: GAM propone el año en dos dígitos (por ejemplo, 26) o la serie de factura del lote. El número no se escribe: GAM lo asigna con su contador al grabar. Para cambiarlo, use el botón Cambiar número de factura.</td>
+                        </tr>
+                        <tr>
+                            <td>Estado</td>
+                            <td>Pendiente, Cobrada, Impagada o Contabilizada. Al crear la factura es Pendiente. Cambia solo al informar algunas fechas (ver más abajo).</td>
+                        </tr>
+                        <tr>
+                            <td>Lote/Mutua</td>
+                            <td>Cliente. Obligatorio. Al elegirlo se copian sus datos de facturación a la factura.</td>
+                        </tr>
+                        <tr>
+                            <td>Emp.Factura</td>
+                            <td>Empresa que emite la factura. No se puede cambiar en facturas que forman parte de un abono.</td>
+                        </tr>
+                        <tr>
+                            <td>% Descuento</td>
+                            <td>Descuento global de la factura. Solo se puede modificar si el lote lo permite (según el descuento general y el descuento por línea del lote).</td>
+                        </tr>
+                        <tr>
+                            <td>Dirección envío</td>
+                            <td>0, 1 o 2. GAM lo copia del lote/mutua.</td>
+                        </tr>
+                        <tr>
+                            <td>Formato</td>
+                            <td>Formato de impresión de la factura (un dígito). Lo propone el lote.</td>
+                        </tr>
+                        <tr>
+                            <td>Documento pago / Forma pago</td>
+                            <td>Cómo se paga la factura. La forma de pago determina el vencimiento del recibo.</td>
+                        </tr>
+                        <tr>
+                            <td>Banco / IBAN+CC</td>
+                            <td>Datos bancarios, copiados del lote.</td>
+                        </tr>
+                        <tr>
+                            <td>Código cliente</td>
+                            <td>Código de cliente del lote/mutua.</td>
+                        </tr>
+                        <tr>
+                            <td>Concepto</td>
+                            <td>Concepto de facturación.</td>
+                        </tr>
+                        <tr>
+                            <td>Referencia</td>
+                            <td>Texto libre. En las facturas de abono, GAM escribe aquí "ABONO FACTURA: serie-número" de la factura original.</td>
+                        </tr>
+                        <tr>
+                            <td>Observaciones</td>
+                            <td>Texto libre.</td>
+                        </tr>
+                        <tr>
+                            <td>Periodo inicial/final</td>
+                            <td>Periodo que cubre la factura.</td>
+                        </tr>
+                        <tr>
+                            <td>Factura rectificativa origen</td>
+                            <td>Serie y número de la factura que rectifica. Si la indica y no existe, GAM avisa "La factura rectificativa indicada, no existe" y no graba.</td>
+                        </tr>
+                        <tr>
+                            <td>Alquiler elementos de transporte</td>
+                            <td>Casilla que se copia del lote.</td>
+                        </tr>
+                        <tr>
+                            <td>F.Emisión</td>
+                            <td>Fecha de la factura. Obligatoria. Si la cambia, también se actualiza la fecha de factura de sus servicios.</td>
+                        </tr>
+                        <tr>
+                            <td>F.Vencimiento</td>
+                            <td>Vencimiento. GAM la calcula al generar el recibo (ver Recibos y cobros).</td>
+                        </tr>
+                        <tr>
+                            <td>F.Cobro</td>
+                            <td>Al cambiarla, el estado pasa a Cobrada.</td>
+                        </tr>
+                        <tr>
+                            <td>F.Impagado</td>
+                            <td>Al cambiarla, el estado pasa a Impagada.</td>
+                        </tr>
+                        <tr>
+                            <td>F.Contabilización</td>
+                            <td>Al cambiarla, se marca Factura contabilizada.</td>
+                        </tr>
+                        <tr>
+                            <td>F.Abono</td>
+                            <td>Fecha en que se abonó la factura. La pone GAM al hacer el abono.</td>
+                        </tr>
+                        <tr>
+                            <td>F.Devolución / F.Juicio / F.En reclamación / F.Administración</td>
+                            <td>Fechas de devolución, juicio, reclamación y administración de la factura.</td>
+                        </tr>
+                        <tr>
+                            <td>F.VeriFactu</td>
+                            <td>Fecha de envío a VeriFactu. Solo lectura.</td>
+                        </tr>
+                        <tr>
+                            <td>F. Alta factura</td>
+                            <td>Fecha y hora de creación. Solo lectura.</td>
+                        </tr>
+                        <tr>
+                            <td>Factura contabilizada / Factura enviada VeriFactu / Factura en reclamación</td>
+                            <td>Marcas de la factura. Una factura contabilizada no se puede modificar.</td>
+                        </tr>
+                        <tr>
+                            <td>Operador</td>
+                            <td>Usuario que creó la factura. Solo lectura.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Servicios de la factura y totales</h3>
+
+                <figure>
+                    <img src="assets/capturas/0506 - Generacion_facturas_clientes (3).png" alt="0506 - Generacion_facturas_clientes (3).png" class="screenshot">
+                    <figcaption>Figura 4 - Servicios incluidos y totales</figcaption>
+                </figure>
+
+                <p>La lista inferior muestra los servicios de la factura: número de servicio, fecha de inicio, paciente, origen, destino e importe. Se carga al pulsar el botón Muestra las líneas de esta factura y después de las acciones que modifican la factura. Con doble clic sobre un servicio se abre -Mantenimiento de servicios-; al volver, GAM recalcula la factura.</p>
+
+                <p>En el pie aparecen los totales, todos de solo lectura y calculados por GAM: Suma (importe de los servicios), Base e I.V.A. (dos líneas, porque una factura puede tener dos tipos de IVA), % Descuento, Importe descuento y Total.</p>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Recalcular la factura</h3>
+
+                <p>Con el botón derecho sobre Grabar (F5), GAM recalcula la factura: asigna a todos sus servicios el lote/mutua de la factura, vuelve a calcular el precio de cada servicio, suma los importes, aplica el descuento y el IVA, actualiza los totales y graba. Úselo después de corregir servicios, de cambiar el lote de la factura o de añadir líneas.</p>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Al recalcular, todos los servicios de la factura pasan al lote/mutua de la factura y se vuelve a calcular su precio con la tarifa de ese lote.</p>
+                </div>
+
+                <h3>Añadir, quitar servicios y crear líneas</h3>
+
+                <ul>
+                    <li>Actualizar servicios de esta factura: abre la ventana -Selección de servicios-, con filtros (fechas, tipo de servicio, situaciones, UP, zona, empresa, vehículo, apellidos y nombre). Los servicios marcados quedan en la factura y los desmarcados salen de ella y vuelven a quedar sin facturar. El botón Marcar o desmarcar todos ayuda en listas largas. Al pulsar Actualización de factura, GAM pregunta "¿ Actualizar factura ?" y recalcula.</li>
+                    <li>Desfacturar servicios: abre la ventana -Desfacturar servicios- con los servicios de la factura. Marque los que quiere quitar y pulse Actualización de factura: esos servicios vuelven a quedar sin facturar y la factura se recalcula.</li>
+                    <li>Crea una línea independiente de un servicio: permite añadir una línea con concepto, tarifa, descripción, precio, unidades y total, sin servicio asociado. Al cerrar, GAM recalcula la factura.</li>
+                </ul>
+
+                <h3>Cambiar el número de factura</h3>
+
+                <p>Pulse Cambiar número de factura. GAM pregunta "¿ Cambiar el número de  factura ?" y deja escribir el nuevo número. Al salir del campo:</p>
+
+                <ul>
+                    <li>Si ese número ya existe para la misma empresa y serie, avisa "Número de factura existente" y no lo cambia.</li>
+                    <li>Si no existe, pregunta "¿ Proceder a cambiar el  número de factura ?" y, si acepta, lo cambia.</li>
+                </ul>
+
+                <h3>Abonos y copias de factura</h3>
+
+                <p>El botón Abono facturas solo está activo si su empresa tiene configurada una serie de abonos.</p>
+
+                <ul>
+                    <li>Clic izquierdo (abono): GAM crea una factura de abono en la serie de abonos, con fecha de hoy, todos los importes en negativo y la referencia "ABONO FACTURA: serie-número". Los servicios de la factura se duplican en negativo y se vinculan al abono, y los servicios originales cambian de estado. La factura original queda marcada como abonada, con su F.Abono, y ya no se puede volver a abonar. Al terminar, GAM muestra el abono y avisa "El proceso ha terminado".</li>
+                    <li>Clic derecho (copia de factura): además del abono, GAM crea una factura nueva en positivo (en la serie del lote o, si no tiene, en la del año) con una copia de los servicios, para volver a facturarlos. Es útil cuando hay que corregir una factura ya emitida.</li>
+                </ul>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>Un abono no se deshace con otro botón. Si se ha equivocado, elimine la factura de abono: GAM devuelve la factura original a su situación anterior.</p>
+                </div>
+
+                <h3>Recibos y cobros</h3>
+
+                <p>El botón Mantenimiento recibos de esta factura abre la ventana -Cobro facturas-. Antes, si la factura no tiene recibos, GAM crea uno por el total:</p>
+
+                <ul>
+                    <li>El vencimiento es la fecha de emisión más los días del primer recibo de la forma de pago.</li>
+                    <li>Si el lote tiene un día de pago, el vencimiento se ajusta a ese día (del mismo mes o del siguiente).</li>
+                    <li>Ese vencimiento se graba también en F.Vencimiento.</li>
+                </ul>
+
+                <p>En -Cobro facturas- se ven el total de recibos, el total de la factura, lo cobrado y lo pendiente; se pueden crear y borrar recibos, indicar su fecha de cobro y contabilizarlos.</p>
+
+                <h3>Contabilidad, VeriFactu y SII</h3>
+
+                <p>Según la configuración de su empresa, aparecen botones adicionales:</p>
+
+                <ul>
+                    <li>Contabiliza factura: uno solo, para la aplicación contable de su empresa (A3, ContaPlus, Dimoni, Axional, ContaSol o ClassicConta6). En algunos, el botón derecho contabiliza el cobro.</li>
+                    <li>Contabiliza masivamente facturas / recibos.</li>
+                    <li>Proceso VeriFactu: si su empresa tiene activado el envío a VeriFactu.</li>
+                    <li>Envía facturas a la Administración con formato SII: si su empresa tiene activado el SII.</li>
+                </ul>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Una factura contabilizada no se puede modificar: GAM avisa "Factura contabilizada no se puede modificar" y deshace los cambios.</p>
+                </div>
+
+                <h3>Factura electrónica (eFactura)</h3>
+
+                <p>Con el botón eFactura, GAM genera la factura en formato XML de factura electrónica en la carpeta de documentos de GAM, con el nombre FACTURA_XML_ seguido de la fecha y la hora, y avisa "El proceso ha terminado". Con el botón derecho se exporta la factura para UTE.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Busca las facturas con los criterios indicados.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
+                            <td>Nueva factura</td>
+                            <td>F2. Crea una factura manual en blanco.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
+                            <td>Grabar</td>
+                            <td>F5. Graba la factura. Clic derecho: recalcula la factura a partir de sus servicios y graba.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
+                            <td>Eliminar</td>
+                            <td>F4. Elimina la factura y deja sus servicios sin facturar.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la factura.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_actualizar_servicios_de_la_factura.png" alt="icon_actualizar_servicios_de_la_factura.png" class="icon-inline"></td>
+                            <td>Actualizar servicios de esta factura</td>
+                            <td>Añade o quita servicios de la factura.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_mostrar_lineas.png" alt="icon_mostrar_lineas.png" class="icon-inline"></td>
+                            <td>Muestra las líneas de esta factura</td>
+                            <td>Carga los servicios de la factura en la lista inferior.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_crear_linea.png" alt="icon_crear_linea.png" class="icon-inline"></td>
+                            <td>Crea una línea independiente de un servicio</td>
+                            <td>Añade una línea manual y recalcula.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cambiar_numero_de_factura.png" alt="icon_cambiar_numero_de_factura.png" class="icon-inline"></td>
+                            <td>Cambiar número de factura</td>
+                            <td>Permite escribir un número nuevo.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_desfacturar_servicios.png" alt="icon_desfacturar_servicios.png" class="icon-inline"></td>
+                            <td>Desfacturar servicios</td>
+                            <td>Quita de la factura los servicios marcados.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_efactura.png" alt="icon_efactura.png" class="icon-inline"></td>
+                            <td>eFactura</td>
+                            <td>Genera el XML de factura electrónica. Clic derecho: exportar factura para UTE.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_abono.png" alt="icon_abono.png" class="icon-inline"></td>
+                            <td>Abono facturas</td>
+                            <td>Clic izquierdo: abono. Clic derecho: abono y copia de la factura.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_recibos.png" alt="icon_recibos.png" class="icon-inline"></td>
+                            <td>Mantenimiento recibos de esta factura</td>
+                            <td>Abre -Cobro facturas-.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_contabilizar.png" alt="icon_contabilizar.png" class="icon-inline"></td>
+                            <td>Contabiliza factura</td>
+                            <td>Según la aplicación contable configurada.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/Icon_historial_de_cambios.png" alt="Icon_historial_de_cambios.png" class="icon-inline"></td>
+                            <td>Histórico</td>
+                            <td>Muestra el histórico de cambios.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Algunos botones solo aparecen si su empresa tiene configurada la aplicación contable, VeriFactu, el SII o la serie de abonos.</p>
+                </div>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Revisar e imprimir las facturas generadas en un proceso</p>
+                <ul>
+                    <li>Indique la Empresa factura, el periodo de F.Emisión y, si quiere, la Serie y el Lote/Mutua.</li>
+                    <li>Pulse Selección (F7).</li>
+                    <li>Recorra la lista de facturas. Para cada una, pulse Muestra las líneas de esta factura y revise los servicios y los totales.</li>
+                    <li>Si corrige algún servicio (doble clic sobre él), GAM recalcula la factura al volver.</li>
+                    <li>Imprima la factura con F11 o genere la eFactura si el cliente la pide.</li>
+                </ul>
+
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Crear una factura manual</p>
+                <ul>
+                    <li>Pulse Nueva factura (F2).</li>
+                    <li>Revise la Serie (GAM propone el año o la serie del lote) y elija el Lote/Mutua. Acepte, si lo desea, pasar el comentario del lote a Observaciones.</li>
+                    <li>Revise la F.Emisión y el resto de datos.</li>
+                    <li>Pulse Grabar (F5). GAM asigna el número de factura.</li>
+                    <li>Añada servicios con Actualizar servicios de esta factura o líneas con Crea una línea independiente de un servicio.</li>
+                    <li>Pulse el botón derecho sobre Grabar para recalcular los totales.</li>
+                </ul>
+
+                </div>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Para grabar una factura nueva son obligatorios la Serie, el Lote/Mutua y la F.Emisión. Si falta alguno, GAM muestra "Faltan datos por rellenar". Si ya existe otra factura de la misma serie con fecha posterior, GAM avisa "Existe otra factura con esta misma serie y fecha superior. Esto no es posible, ¿Continuar?".</p>
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Corregir una factura ya emitida con abono y copia</p>
+                <ul>
+                    <li>Busque la factura y selecciónela en la lista.</li>
+                    <li>Pulse con el botón derecho sobre Abono facturas.</li>
+                    <li>GAM crea el abono (en negativo) y una copia en positivo, y muestra el abono.</li>
+                    <li>Busque la copia, corrija sus servicios o datos y recalcúlela con el botón derecho sobre Grabar.</li>
+                </ul>
+
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Registrar el cobro de una factura</p>
+                <ul>
+                    <li>Seleccione la factura y pulse Mantenimiento recibos de esta factura.</li>
+                    <li>En -Cobro facturas-, indique la fecha de cobro del recibo.</li>
+                    <li>Si cobra la factura entera, también puede informar F.Cobro en la factura: el estado pasa a Cobrada.</li>
+                </ul>
+
+                </div>
+
+                <h2>Acciones habituales</h2>
+
+                <ul>
+                    <li>Buscar una factura: escriba la serie y el número y pulse F7.</li>
+                    <li>Ver las facturas impagadas de un cliente: indique el lote, marque solo Impagada y pulse F7.</li>
+                    <li>Ver las facturas en reclamación: ponga Factura en reclamación en negrita y marcada.</li>
+                    <li>Marcar una factura como impagada: informe F.Impagado; el estado pasa a Impagada.</li>
+                    <li>Eliminar una factura: selecciónela y pulse F4. GAM pregunta "¿Quiere eliminar este registro?".</li>
+                </ul>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se generan facturas en bloque: se hace en -Proceso Facturación de Clientes-.</li>
+                    <li>No se repasan servicios de forma masiva: se hace en -Preparar Servicios Facturación Lista Grande-.</li>
+                    <li>No se definen tarifas ni datos de facturación del cliente: se hacen en -Tarifas- y -Lotes Mutuas-.</li>
+                    <li>No se generan los ficheros de la administración autonómica: se hace en -Impresión Factura Administración Autonómica-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>El número de factura lo asigna GAM al grabar, con el contador de la empresa que factura y la serie.</li>
+                    <li>Al eliminar una factura, sus servicios quedan otra vez sin facturar. Si era la última factura de su serie, GAM retrocede el contador.</li>
+                    <li>Al eliminar una factura de abono, la factura original vuelve a su situación anterior y se borran los servicios en negativo del abono.</li>
+                    <li>Una factura contabilizada no se puede modificar.</li>
+                    <li>Recalcule la factura (clic derecho en Grabar) después de cualquier cambio en sus servicios.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si al grabar aparece "No tiene permiso para modificar", su usuario no tiene permiso para modificar facturas. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Casos de uso comunes</h2>
+
+                <h3>Un servicio mal tarifado en una factura ya generada</h3>
+
+                <p>Después del proceso de facturación, el cliente reclama un importe. El administrativo busca la factura, carga sus líneas y abre el servicio con doble clic en -Mantenimiento de servicios-. Corrige el tipo de facturación y, al volver, GAM recalcula la factura. Imprime de nuevo la factura.</p>
+
+                <h3>Quitar un servicio de la factura</h3>
+
+                <p>Un servicio se ha facturado a la mutua equivocada. Desde la factura, el administrativo pulsa Desfacturar servicios, marca ese servicio y pulsa Actualización de factura. El servicio queda sin facturar y la factura se recalcula. Después corrige el lote del servicio y lo factura a la mutua correcta.</p>
+
+                <h3>Factura ya enviada que hay que rehacer</h3>
+
+                <p>El cliente pide que se emita de nuevo una factura con otro dato. Como la factura ya está emitida, se pulsa con el botón derecho sobre Abono facturas: GAM crea el abono y una copia. Sobre la copia se hace la corrección y se recalcula.</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Por qué no puedo escribir el número de factura?</p>
+
+                <p>GAM lo asigna al grabar. Para cambiarlo después, use Cambiar número de factura.</p>
+
+                <p>La lista de servicios aparece vacía.</p>
+
+                <p>Pulse Muestra las líneas de esta factura para cargarlos.</p>
+
+                <p>He corregido un servicio y el total de la factura no cambia.</p>
+
+                <p>Recalcule la factura con el botón derecho sobre Grabar.</p>
+
+                <p>El botón de abono está desactivado.</p>
+
+                <p>Su empresa no tiene configurada la serie de abonos, o no hay ninguna factura seleccionada.</p>
+
+                <p>Me sale "Lote/cliente inactivo" al grabar.</p>
+
+                <p>El lote/mutua de la factura está desactivado en -Lotes Mutuas-.</p>
+
+                <p>Me sale "Factura contabilizada no se puede modificar".</p>
+
+                <p>La factura está marcada como contabilizada y no admite cambios.</p>
+
+                <p>¿Por qué no puedo cambiar la empresa factura?</p>
+
+                <p>La factura forma parte de un abono (es la original, el abono o la copia).</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Proceso Facturación de Clientes- · -Preparar Servicios Facturación Lista Grande- · -Impresión Factura Administración Autonómica- · -Lotes Mutuas- · -Tarifas- · -Formas Pago- · -Conceptos Facturación- · -Mantenimiento de servicios-</p>
+            <!-- GAM:FIN:fact-506-generacion-facturas-de-clientes -->
             </section>
 
 <section class="content-section" id="content-fact-507-proceso-facturacion-de-clientes">
             <!-- GAM:INICIO:fact-507-proceso-facturacion-de-clientes -->
-                <h1>Proceso facturación de clientes</h1>
-                <div class="construction">
-                    <h3>🔲 Proceso facturación de clientes <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>FACTURACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Proceso facturación de clientes</h1>
+
+                <figure>
+                    <img src="assets/capturas/0507 - Proceso_facturacion_clientes.png" alt="0507 - Proceso_facturacion_clientes.png" class="screenshot">
+                    <figcaption>Figura 1 - Proceso facturación</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Es el proceso de facturación masiva de GAM: genera de una sola vez las facturas de todos los servicios que cumplen los criterios indicados, para un lote/mutua o para un rango de lotes. Desde esta ventana se puede:</p>
+
+                <ul>
+                    <li>Seleccionar los servicios a facturar por periodo, rango de lotes/mutuas, empresa que genera, empresa que factura, tipo de facturación, zona, base, sección y tipo de vehículo, grupo de clientes, zona de servicio, tipo de servicio y situación de revisión.</li>
+                    <li>Indicar los datos comunes de las facturas: serie, concepto, fecha de emisión, fecha de vencimiento, dirección de envío y formato de factura.</li>
+                    <li>Generar automáticamente una factura por cada lote/mutua o, si el lote factura por paciente, una factura por cada paciente.</li>
+                    <li>Obtener al terminar el listado de las facturas generadas, para revisarlo o imprimirlo.</li>
+                </ul>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Las facturas se crean en estado Pendiente. A partir de ahí se consultan, corrigen, imprimen, cobran o abonan en -Generación Facturas de Clientes-.</p>
                 </div>
-                        <!-- GAM:FIN:fact-507-proceso-facturacion-de-clientes -->
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el departamento de facturación en el cierre de cada periodo (normalmente mensual), una vez repasados los servicios.</li>
+                    <li>Es la forma habitual de facturar a mutuas, aseguradoras y administraciones con muchos servicios: en lugar de crear las facturas una a una, GAM las genera todas a partir de los servicios.</li>
+                </ul>
+
+                <h3>El circuito de facturación completo</h3>
+
+                <p>Esta ventana es el núcleo del proceso: convierte los servicios repasados en facturas.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Etapa</th>
+                            <th>Ventana</th>
+                            <th>Qué se hace</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>1. Servicios realizados</td>
+                            <td>-Adjudicación de servicios- / -Mantenimiento de servicios-</td>
+                            <td>Los servicios se finalizan. GAM calcula su precio según la tarifa del lote/mutua, el tipo de vehículo y el tipo de facturación.</td>
+                        </tr>
+                        <tr>
+                            <td>2. Repaso</td>
+                            <td>-Preparar Servicios Facturación Lista Grande-</td>
+                            <td>Se revisan y corrigen los servicios, y se marcan las situaciones de revisión (por ejemplo, Revisado).</td>
+                        </tr>
+                        <tr>
+                            <td>3. Complementos</td>
+                            <td>-Extras en Servicios- / -Introducción Servicios Manuales-</td>
+                            <td>Se añaden extras o servicios que no han pasado por coordinación.</td>
+                        </tr>
+                        <tr>
+                            <td>4. Generación</td>
+                            <td>-Proceso Facturación de Clientes- (esta ventana)</td>
+                            <td>Se generan en bloque las facturas. Los servicios quedan facturados.</td>
+                        </tr>
+                        <tr>
+                            <td>5. Gestión de la factura</td>
+                            <td>-Generación Facturas de Clientes-</td>
+                            <td>Se revisa, recalcula, imprime, envía, cobra, abona o contabiliza cada factura.</td>
+                        </tr>
+                        <tr>
+                            <td>6. Administración pública</td>
+                            <td>-Impresión Factura Administración Autonómica-</td>
+                            <td>Se generan los ficheros de la factura que exige la administración autonómica.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Los servicios que factura este proceso dejan de estar disponibles para otra factura. Revise los servicios en -Preparar Servicios Facturación Lista Grande- antes de lanzarlo.</p>
+                </div>
+
+                <h2>Antes de crear / Relaciones con otras ventanas</h2>
+
+                <p>Datos que deben estar configurados:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Lotes Mutuas-</td>
+                            <td>Imprescindible. De la ficha del lote, pestaña Facturación, salen el % de descuento, el % de IVA, la casilla "Facturar por paciente", el formato de factura y los datos bancarios; de la pestaña General, la dirección de envío.</td>
+                        </tr>
+                        <tr>
+                            <td>-Tarifas-</td>
+                            <td>Determinan el importe de cada servicio, que es lo que se suma en la factura.</td>
+                        </tr>
+                        <tr>
+                            <td>-Tipos Facturación-</td>
+                            <td>Filtro Tipo facturación.</td>
+                        </tr>
+                        <tr>
+                            <td>-Conceptos Facturación-</td>
+                            <td>Concepto que se asigna a las facturas generadas.</td>
+                        </tr>
+                        <tr>
+                            <td>-Grupos Lotes Mutuas-</td>
+                            <td>Filtro Grupo: factura solo los lotes de ese grupo.</td>
+                        </tr>
+                        <tr>
+                            <td>Zonas / Bases / Secciones / Tipos de vehículo</td>
+                            <td>Filtros por vehículo y zona de servicio. Cada uno tiene su propio mantenimiento.</td>
+                        </tr>
+                        <tr>
+                            <td>Utilidades → -Contadores de la Aplicación-</td>
+                            <td>Contador de facturas por empresa y serie, que da el número a cada factura.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas que trabajan con el resultado:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>-Generación Facturas de Clientes-</td>
+                            <td>Consulta y gestión de cada factura generada.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>-Preparar Servicios Facturación Lista Grande-</td>
+                            <td>Muestra los servicios como facturados, con su número de factura.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>-Impresión Factura Administración Autonómica-</td>
+                            <td>Genera los ficheros para la administración a partir de las facturas.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La ventana tiene dos bloques: los criterios de selección de servicios, arriba, y los datos de facturación, abajo.</p>
+
+                <h3>Selección de servicios</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha In./Fi.</td>
+                            <td>Periodo de los servicios. Por defecto, hoy de 00:00 a 23:59.</td>
+                        </tr>
+                        <tr>
+                            <td>Lote/Mutua inicial / Lote/Mutua final</td>
+                            <td>Rango de lotes/mutuas que se facturan. Obligatorios. Por defecto, GAM propone el primero y el último lote existentes. Para un único lote, ponga el mismo en los dos campos.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa genera</td>
+                            <td>Empresa que genera los servicios. Por defecto, la de su usuario.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa factura</td>
+                            <td>Empresa que factura los servicios.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo facturación</td>
+                            <td>Tipo de facturación de los servicios.</td>
+                        </tr>
+                        <tr>
+                            <td>Zona vehículo / Base vehículo / Sección vehículo / Tipo vehículo</td>
+                            <td>Filtros por el vehículo que hizo el servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Grupo</td>
+                            <td>Grupo de lotes/mutuas. Si lo indica, solo se facturan los servicios de lotes que pertenecen a ese grupo.</td>
+                        </tr>
+                        <tr>
+                            <td>Zona servicio</td>
+                            <td>Zona del servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo servicio</td>
+                            <td>Normal, Programado, Colectivo, Urgentes y Siniestro/UVI/VIR. Por defecto todos marcados. Desmarque los que no quiera facturar.</td>
+                        </tr>
+                        <tr>
+                            <td>Situación</td>
+                            <td>Hasta cinco selectores de tres estados con las situaciones de revisión que define su empresa (por ejemplo, Revisado). Solo aparecen las que tienen nombre.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Los selectores del bloque Situación tienen tres estados. Con clic derecho sobre el texto se pasa de gris a negrita y viceversa. Texto en gris (por defecto): no filtra y factura tanto los servicios con esa situación como sin ella. Texto en negrita y sin marcar: solo los servicios que NO tienen esa situación. Texto en negrita y marcado: solo los que la tienen.</p>
+                </div>
+
+                <h3>Datos facturación</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Serie</td>
+                            <td>Serie de las facturas que se van a generar. Obligatoria.</td>
+                        </tr>
+                        <tr>
+                            <td>Concepto</td>
+                            <td>Concepto que se asigna a todas las facturas (ver -Conceptos Facturación-).</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha emisión</td>
+                            <td>Fecha de las facturas. Obligatoria. Por defecto, hoy. También se graba como fecha de factura en cada servicio.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha Vto.</td>
+                            <td>Fecha de vencimiento de las facturas. Obligatoria. Por defecto, hoy.</td>
+                        </tr>
+                        <tr>
+                            <td>Dirección envío</td>
+                            <td>0, 1 o 2. Se usa solo cuando el lote/mutua no tiene dirección de envío en su ficha.</td>
+                        </tr>
+                        <tr>
+                            <td>Formato factura</td>
+                            <td>Número de 0 a 6. Con 0, cada factura usa el formato definido en su lote/mutua. Con un valor de 1 a 6, ese formato se aplica a todas las facturas generadas. Por defecto aparece 1.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Con el valor por defecto 1 en Formato factura, todas las facturas se generan con el formato 1 aunque el lote/mutua tenga otro. Si quiere respetar el formato de cada lote, ponga 0.</p>
+                </div>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Cómo agrupa GAM los servicios en facturas</h3>
+
+                <p>GAM recorre los lotes/mutuas del rango, en orden de código, y para cada uno:</p>
+
+                <ul>
+                    <li>Si el lote no tiene marcada "Facturar por paciente" en -Lotes Mutuas-, crea una factura para el lote con todos sus servicios seleccionados.</li>
+                    <li>Si el lote tiene marcada "Facturar por paciente", crea una factura por cada paciente del lote, con los servicios de ese paciente.</li>
+                    <li>Si la suma de los servicios de un lote (o de un paciente) es 0, no crea factura.</li>
+                </ul>
+
+                <h3>Datos que lleva cada factura</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Dato</th>
+                            <th>De dónde sale</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Número</td>
+                            <td>Del contador de facturas de la empresa que factura y la serie indicada.</td>
+                        </tr>
+                        <tr>
+                            <td>Serie, fecha de emisión, fecha de vencimiento, concepto</td>
+                            <td>De los datos de facturación de esta ventana.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa genera / Empresa factura</td>
+                            <td>De los servicios incluidos.</td>
+                        </tr>
+                        <tr>
+                            <td>Banco, cuenta, % descuento</td>
+                            <td>Del lote/mutua.</td>
+                        </tr>
+                        <tr>
+                            <td>Dirección de envío</td>
+                            <td>Del lote/mutua; si está vacía, la indicada en esta ventana.</td>
+                        </tr>
+                        <tr>
+                            <td>Formato de factura</td>
+                            <td>Del lote/mutua, salvo que indique un formato de 1 a 6 en esta ventana.</td>
+                        </tr>
+                        <tr>
+                            <td>Importes</td>
+                            <td>Suma de los importes de los servicios, menos el descuento, más el IVA. GAM admite dos tipos de IVA en la misma factura.</td>
+                        </tr>
+                        <tr>
+                            <td>Estado</td>
+                            <td>Pendiente.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Cada servicio incluido queda marcado como facturado, enlazado a su factura y con la fecha de emisión como fecha de factura.</p>
+
+                <h3>Confirmación y listado final</h3>
+
+                <p>Al ejecutar, GAM muestra la ventana -Selección de servicios- con el aviso "Va ha ejecutar el proceso de facturación. Está seguro?". Si pulsa Ejecutar (F8), genera las facturas mostrando una barra de progreso y, al terminar, abre la vista previa del listado de facturas generadas, desde la que puede imprimirlo. Si sale de esa ventana sin ejecutar, no se genera nada.</p>
+
+                <div class="warn-box">
+                    <div class="box-title">Advertencia</div>
+                    <p>El proceso no se puede deshacer de forma automática. Si se ha equivocado, tendrá que eliminar o abonar las facturas una a una en -Generación Facturas de Clientes-.</p>
+                </div>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_ejecutar.png" alt="icon_ejecutar.png" class="icon-inline"></td>
+                            <td>Ejecuta proceso</td>
+                            <td>F8. Comprueba los datos obligatorios, busca los servicios y pasa a la confirmación. En la confirmación, genera las facturas.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana sin generar facturas.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Facturar el mes de un lote/mutua o de un rango de lotes</p>
+                <ul>
+                    <li>Repase antes los servicios del periodo en -Preparar Servicios Facturación Lista Grande- y márquelos como revisados.</li>
+                    <li>Indique el periodo en Fecha In./Fi. (por ejemplo, del día 1 a las 00:00 al último día del mes a las 23:59).</li>
+                    <li>Indique el Lote/Mutua inicial y final. Para un único lote, ponga el mismo en los dos.</li>
+                    <li>Indique la Empresa factura y, si hace falta, la Empresa genera y el resto de filtros.</li>
+                    <li>Revise los tipos de servicio que quiere incluir.</li>
+                    <li>Si trabaja con situaciones de revisión, ponga en negrita y marcada la situación Revisado para facturar solo los servicios revisados.</li>
+                    <li>En Datos facturación, indique la Serie, el Concepto, la Fecha emisión y la Fecha Vto.</li>
+                    <li>Revise Formato factura: 0 para usar el formato de cada lote, o el formato que quiera aplicar a todas.</li>
+                    <li>Pulse Ejecuta proceso (F8).</li>
+                    <li>En la confirmación, pulse Ejecutar (F8).</li>
+                    <li>Revise el listado de facturas generadas e imprímalo si lo necesita.</li>
+                    <li>Abra las facturas en -Generación Facturas de Clientes- para revisarlas, imprimirlas o enviarlas.</li>
+                </ul>
+
+                </div>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Para ejecutar el proceso son obligatorios el Lote/Mutua inicial, el Lote/Mutua final, la Serie, la Fecha emisión y la Fecha Vto. Si falta alguno, GAM muestra "Faltan datos por rellenar" y sitúa el cursor en el campo que falta. Si ningún servicio cumple los criterios, avisa "No existen registros con esta selección".</p>
+                </div>
+
+                <h2>Acciones habituales</h2>
+
+                <ul>
+                    <li>Facturar un solo cliente: ponga el mismo lote en Lote/Mutua inicial y final.</li>
+                    <li>Facturar todos los clientes de un grupo: deje el rango completo de lotes e indique el Grupo.</li>
+                    <li>Facturar solo lo revisado: use el selector de la situación Revisado en negrita y marcado.</li>
+                    <li>Separar facturas por empresa: lance el proceso una vez por cada Empresa factura.</li>
+                </ul>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se repasan ni corrigen servicios: se hace en -Preparar Servicios Facturación Lista Grande- o en -Mantenimiento de servicios-.</li>
+                    <li>No se crea una factura manual ni se modifica una factura generada: se hace en -Generación Facturas de Clientes-.</li>
+                    <li>No se eligen uno a uno los servicios que entran en cada factura: entran todos los que cumplen los criterios. Para añadir o quitar servicios de una factura, use -Generación Facturas de Clientes-.</li>
+                    <li>No se generan los ficheros para la administración autonómica: se hace en -Impresión Factura Administración Autonómica-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Las facturas se generan en estado Pendiente y numeradas con el contador de la empresa que factura y la serie.</li>
+                    <li>Un lote con "Facturar por paciente" genera una factura por paciente, no una por lote.</li>
+                    <li>No se generan facturas de importe 0.</li>
+                    <li>Formato factura 0 respeta el formato de cada lote; de 1 a 6 lo impone a todas las facturas.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Para lanzar el proceso de facturación, su usuario necesita los permisos de facturación. Consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Casos de uso comunes</h2>
+
+                <h3>Cierre mensual de las mutuas</h3>
+
+                <p>El día 1, el departamento de facturación repasa los servicios del mes anterior y los marca como revisados. Después abre esta ventana, indica el mes completo, deja el rango de lotes completo, elige la empresa que factura, la serie del año y la situación Revisado en negrita y marcada, y pone Formato factura a 0. Ejecuta el proceso: GAM genera una factura por mutua y, para las mutuas que facturan por paciente, una por paciente. Imprime el listado de facturas generadas para el control interno.</p>
+
+                <h3>Facturar un solo cliente</h3>
+
+                <p>El administrativo pone el lote del cliente como Lote/Mutua inicial y final, indica el periodo y los datos de facturación, y lanza el proceso: GAM genera la factura (o las facturas por paciente) solo para ese lote.</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>¿Por qué algunos lotes tienen una factura por paciente?</p>
+
+                <p>Porque tienen marcada la casilla "Facturar por paciente" en la pestaña Facturación de -Lotes Mutuas-.</p>
+
+                <p>Un lote con servicios no ha generado factura.</p>
+
+                <p>Si la suma de sus servicios seleccionados es 0, GAM no crea la factura. Revise también los filtros (tipo de servicio, situación, grupo, empresa).</p>
+
+                <p>Me sale "Faltan datos por rellenar".</p>
+
+                <p>Falta algún dato obligatorio: lote inicial o final, serie, fecha de emisión o fecha de vencimiento.</p>
+
+                <p>¿Puedo ver los servicios antes de generar?</p>
+
+                <p>Esta ventana no muestra la lista de servicios. Revíselos antes con los mismos criterios en -Preparar Servicios Facturación Lista Grande-.</p>
+
+                <p>Las facturas han salido con un formato distinto al del lote.</p>
+
+                <p>Formato factura tenía un valor de 1 a 6. Para respetar el formato de cada lote, ponga 0.</p>
+
+                <p>¿Cómo deshago un proceso lanzado por error?</p>
+
+                <p>Las facturas se eliminan o se abonan una a una en -Generación Facturas de Clientes-. Al eliminar una factura, sus servicios vuelven a quedar sin facturar.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Preparar Servicios Facturación Lista Grande- · -Generación Facturas de Clientes- · -Impresión Factura Administración Autonómica- · -Lotes Mutuas- · -Tarifas- · -Conceptos Facturación- · -Grupos Lotes Mutuas- · -Extras en Servicios-</p>
+            <!-- GAM:FIN:fact-507-proceso-facturacion-de-clientes -->
             </section>
 
 <section class="content-section" id="content-fact-509-impresion-factura-administracion-autonomica">
             <!-- GAM:INICIO:fact-509-impresion-factura-administracion-autonomica -->
-                <h1>Impresión factura Administración Autonómica</h1>
-                <div class="construction">
-                    <h3>🔲 Impresión factura Administración Autonómica <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>FACTURACION</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Impresión factura Administración Autonómica</h1>
+
+                <figure>
+                    <img src="assets/capturas/0509 - Impresion_factura_administracion_autonomica.png" alt="0509 - Impresion_factura_administracion_autonomica.png" class="screenshot">
+                    <figcaption>Figura 1 - Imprimir factura Gobierno Autonómico</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Genera, a partir de una factura ya emitida, los ficheros que piden algunas administraciones autonómicas para tramitar la facturación del transporte sanitario. Hoy la ventana trabaja con dos administraciones:</p>
+
+                <ul>
+                    <li>Andalucía: genera la factura en uno o varios ficheros de Access (formatos 1 a 6), con el detalle de los servicios que incluye.</li>
+                    <li>Aragón: en determinadas instalaciones, genera un Excel de facturación de un lote/mutua para un periodo y lo envía por correo electrónico.</li>
+                </ul>
+
+                <p>Lo que se ve en la ventana depende de la comunidad de su empresa: las empresas de Andalucía ven la selección de la factura y los formatos de Access; las instalaciones que tienen activada la opción de Aragón ven el periodo y el botón del Excel.</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Esta ventana no crea ni modifica facturas. Trabaja sobre facturas que ya existen en -Generación Facturas de Clientes-.</p>
                 </div>
-                        <!-- GAM:FIN:fact-509-impresion-factura-administracion-autonomica -->
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el departamento de facturación cuando el cliente es la administración sanitaria autonómica y esta exige la factura en un fichero con un formato determinado.</li>
+                    <li>Es el último paso del circuito de facturación.</li>
+                </ul>
+
+                <h3>Lugar de esta ventana en el circuito de facturación</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Etapa</th>
+                            <th>Ventana</th>
+                            <th>Qué se hace</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>1. Servicios realizados</td>
+                            <td>-Adjudicación de servicios- / -Mantenimiento de servicios-</td>
+                            <td>Los servicios se finalizan y GAM calcula su precio.</td>
+                        </tr>
+                        <tr>
+                            <td>2. Repaso</td>
+                            <td>-Preparar Servicios Facturación Lista Grande-</td>
+                            <td>Se revisan y corrigen los servicios.</td>
+                        </tr>
+                        <tr>
+                            <td>3. Complementos</td>
+                            <td>-Extras en Servicios- / -Introducción Servicios Manuales-</td>
+                            <td>Se añaden extras o servicios manuales.</td>
+                        </tr>
+                        <tr>
+                            <td>4. Generación</td>
+                            <td>-Proceso Facturación de Clientes-</td>
+                            <td>Se generan las facturas.</td>
+                        </tr>
+                        <tr>
+                            <td>5. Gestión de la factura</td>
+                            <td>-Generación Facturas de Clientes-</td>
+                            <td>Se revisa, recalcula, imprime y gestiona cada factura.</td>
+                        </tr>
+                        <tr>
+                            <td>6. Administración pública</td>
+                            <td>-Impresión Factura Administración Autonómica- (esta ventana)</td>
+                            <td>Se generan los ficheros de la factura para la administración autonómica.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Antes de crear / Relaciones con otras ventanas</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Generación Facturas de Clientes-</td>
+                            <td>La factura debe existir y tener servicios.</td>
+                        </tr>
+                        <tr>
+                            <td>-Lotes Mutuas-</td>
+                            <td>El lote/mutua de la administración. Su tarifa debe existir para los tipos de vehículo y de facturación de los servicios.</td>
+                        </tr>
+                        <tr>
+                            <td>-Tarifas-</td>
+                            <td>GAM comprueba que existe la tarifa del lote para el tipo de vehículo y el tipo de facturación del servicio. Si no existe, avisa "Tarifa incorrecta" y no continúa.</td>
+                        </tr>
+                        <tr>
+                            <td>-Vehículos-</td>
+                            <td>La matrícula del vehículo de cada servicio se incluye en el fichero.</td>
+                        </tr>
+                        <tr>
+                            <td>-Pacientes- / Tipos y motivos de traslado / Direcciones estándar / Poblaciones</td>
+                            <td>Datos de cada servicio que se vuelcan en el fichero.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Además, en el equipo deben existir las plantillas de Access en la carpeta C:\\GAM\\FACTURA.</p>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <h3>Selección de la factura (Andalucía)</h3>
+
+                <figure>
+                    <img src="assets/capturas/0509 - Impresion_factura_administracion_autonomica (1).png" alt="0509 - Impresion_factura_administracion_autonomica (1).png" class="screenshot">
+                    <figcaption>Figura 2 - Selección de la factura</figcaption>
+                </figure>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Lote/Mutua</td>
+                            <td>Lote/mutua de la administración. Al elegirlo, el desplegable Facturas se carga con sus facturas.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturas</td>
+                            <td>Lista de facturas del lote. Al elegir una, GAM rellena la serie y el número.</td>
+                        </tr>
+                        <tr>
+                            <td>N.Factura</td>
+                            <td>Serie y número de la factura. Se pueden escribir directamente; GAM completa el número con ceros a la izquierda hasta 10 dígitos. Por defecto la serie es el año en dos dígitos.</td>
+                        </tr>
+                        <tr>
+                            <td>Empresa genera</td>
+                            <td>Empresa que generó los servicios. Por defecto, la de su usuario. Si la indica, solo se incluyen los servicios de esa empresa.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Fecha de emisión de la factura localizada. Con doble clic se pone la fecha de mañana.</td>
+                        </tr>
+                        <tr>
+                            <td>N.Servicios</td>
+                            <td>Número de servicios de la factura. Solo lectura.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Opciones (Andalucía)</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Genera ACCES formato -1- a -6-</td>
+                            <td>Marque el formato o formatos de fichero que quiere generar. Puede marcar varios. Cada formato tiene una estructura distinta, y algunos tienen una variante propia para determinadas empresas.</td>
+                        </tr>
+                        <tr>
+                            <td>Título</td>
+                            <td>Nombre de la empresa. Lo propone GAM.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Periodo (Aragón)</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Lote/Mutua</td>
+                            <td>Lote/mutua de la administración.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha (desde / hasta)</td>
+                            <td>Periodo de los servicios que se incluyen en el Excel. Por defecto, hoy.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Funcionalidades especiales</h2>
+
+                <h3>Ficheros de Access para Andalucía</h3>
+
+                <p>Al pulsar Impresión ANDALUCÍA (F11), GAM genera un fichero por cada formato marcado:</p>
+
+                <ul>
+                    <li>Parte de la plantilla del formato que hay en C:\\GAM\\FACTURA, borra su contenido y escribe una fila por cada servicio de la factura (paciente, número de afiliación, domicilio, fecha y hora, vehículo y matrícula, tipo de ambulancia, origen y destino, kilómetros, vuelta, motivo, acompañante, referencia, datos del médico colegiado…, según el formato).</li>
+                    <li>Guarda el resultado en C:\\GAM\\FACTURA con el nombre formado por la serie y el número de la factura, con extensión .mdb.</li>
+                    <li>Muestra una barra de progreso mientras escribe los servicios.</li>
+                </ul>
+
+                <p>Si GAM no puede abrir la plantilla, muestra "Error de Conexión con la base de datos". Si una fila no se puede escribir, muestra el mensaje de error de Access.</p>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Todos los formatos guardan el fichero con el mismo nombre (serie + número de factura). Para evitar confusiones, genere un solo formato cada vez y recoja el fichero antes de generar otro.</p>
+                </div>
+
+                <h3>Excel para Aragón</h3>
+
+                <p>El botón Genera excel ARAGÓN ejecuta una aplicación externa de GAM con el lote/mutua y el periodo indicados. Esa aplicación genera el Excel y lo envía por correo electrónico; GAM va mostrando "Generando EXCEL...", "Proceso finalizado...", "Enviando email..." y cierra la ventana al terminar. Si la aplicación no está instalada, avisa "No existe la aplicación" con la ruta donde la busca.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_ejecutar.png" alt="icon_ejecutar.png" class="icon-inline"></td>
+                            <td>Ejecuta proceso</td>
+                            <td>F8. Localiza la factura indicada y sus servicios.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Impresión ANDALUCÍA</td>
+                            <td>F11. Genera los ficheros de Access de los formatos marcados. Solo se activa si la factura tiene servicios.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Genera excel ARAGÓN</td>
+                            <td>Genera y envía el Excel de facturación de Aragón.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Generar el fichero de una factura para Andalucía</p>
+                <ul>
+                    <li>Elija el Lote/Mutua de la administración.</li>
+                    <li>Elija la factura en el desplegable Facturas, o escriba la serie y el número en N.Factura.</li>
+                    <li>Revise la Empresa genera.</li>
+                    <li>Pulse Ejecuta proceso (F8). GAM localiza la factura y muestra su fecha y el número de servicios.</li>
+                    <li>Marque el formato de Access que le pide la administración.</li>
+                    <li>Pulse Impresión ANDALUCÍA (F11).</li>
+                    <li>Recoja el fichero en C:\\GAM\\FACTURA (nombre: serie + número de factura).</li>
+                </ul>
+
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Generar el Excel de facturación para Aragón</p>
+                <ul>
+                    <li>Elija el Lote/Mutua.</li>
+                    <li>Indique el periodo (desde / hasta).</li>
+                    <li>Pulse Genera excel ARAGÓN y espere a que termine el proceso.</li>
+                </ul>
+
+                </div>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Para localizar la factura son obligatorios la serie y el número. Si falta alguno, GAM muestra "Faltan datos por rellenar". Si la factura no existe, avisa "No existen registros con esta selección".</p>
+                </div>
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se crean, modifican ni recalculan facturas: se hace en -Generación Facturas de Clientes- y en -Proceso Facturación de Clientes-.</li>
+                    <li>No se imprime la factura en papel: se imprime desde -Generación Facturas de Clientes-.</li>
+                    <li>No se envía la factura a VeriFactu, al SII ni como factura electrónica: se hace desde -Generación Facturas de Clientes-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Una vez localizada una factura, el botón Ejecuta proceso y los campos de serie y número quedan bloqueados. Para trabajar con otra factura, cierre la ventana y vuelva a abrirla.</li>
+                    <li>Si falta la tarifa del lote para el tipo de vehículo y el tipo de facturación de los servicios, GAM avisa "Tarifa incorrecta" con la tarifa, el tipo de vehículo y el tipo de facturación, y no continúa. Revise -Tarifas-.</li>
+                    <li>Los ficheros se guardan en el equipo desde el que se lanza el proceso, en C:\\GAM\\FACTURA.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir la ventana o los botones aparecen desactivados, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>No veo la selección de facturas ni los formatos.</p>
+
+                <p>Esas opciones solo aparecen en las empresas de Andalucía.</p>
+
+                <p>El botón Impresión ANDALUCÍA está desactivado.</p>
+
+                <p>Primero hay que localizar una factura con servicios con Ejecuta proceso (F8).</p>
+
+                <p>Me sale "Tarifa incorrecta".</p>
+
+                <p>No existe en -Tarifas- la combinación de la tarifa del lote con el tipo de vehículo y el tipo de facturación del servicio que indica el mensaje. Créela o corrija el servicio.</p>
+
+                <p>Me sale "Error de Conexión con la base de datos".</p>
+
+                <p>GAM no encuentra o no puede abrir la plantilla de Access en C:\\GAM\\FACTURA. Consulte con el administrador.</p>
+
+                <p>¿Qué formato tengo que marcar?</p>
+
+                <p>El que le exija la administración. Si no lo sabe, consulte con el administrador o con Original Soft.</p>
+
+                <p>¿Dónde está el fichero generado?</p>
+
+                <p>En C:\\GAM\\FACTURA del equipo, con el nombre formado por la serie y el número de la factura.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Generación Facturas de Clientes- · -Proceso Facturación de Clientes- · -Lotes Mutuas- · -Tarifas- · -Preparar Servicios Facturación Lista Grande-</p>
+            <!-- GAM:FIN:fact-509-impresion-factura-administracion-autonomica -->
             </section>
 
 <section class="content-section" id="content-fact-512-tarifas">
