@@ -5862,121 +5862,234 @@ Puede diferir del habitual si, por programación, se ha ajustado la dotación pa
 
 <section class="content-section" id="content-prog-302-ficha-programados">
             <!-- GAM:INICIO:prog-302-ficha-programados -->
-<h1>FICHA PROGRAMADOS</h1>
+<h1>Ficha Programados</h1>
 
-                <h2>UBICACIÓN EN GAM</h2>
+                <figure>
+                    <img src="assets/capturas/0302-ficha_programados.png" alt="0302-ficha_programados.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Ficha de programados</figcaption>
+                </figure>
 
-                <p>Menú: Programados &gt; Ficha de Programados</p>
+                <h2>¿Qué permite esta ventana?</h2>
 
-                <p>Código ventana (depende de versión)</p>
-
-                <p>Ficha Paciente &gt;Pestaña Programados&gt;Clic sobre el servicio de programados a consultar</p>
-
-                <p>Ficha de paciente&gt;Clic sobre icono programados&gt;Se abrirá nueva programación con datos del paciente</p>
-
-                <h2>PESTAÑAS /VENTANAS A CONFIGURAR PREVIAMENTE</h2>
-
-                <p>Pestaña de Mantenimientos (TODAS)</p>
-
-                <p>Pestaña Coordinación (Pacientes, Rutas)</p>
-
-                <p>Pestaña de Facturación (Lote/Mutuas)</p>
-
-                <p>Pestaña Taller (Ficha de Vehículo)</p>
-
-                <p>Pestaña RRHH (Personal)</p>
-
-                <h2>¿QUÉ PERMITE ESTA VENTANA?</h2>
-
-                <p>La Ficha Programados gestiona tratamientos periódicos y traslados recurrentes. Es la herramienta fundamental para diálisis, rehabilitación, hospital de día y cualquier servicio con periodicidad.</p>
+                <p>La Ficha Programados gestiona los tratamientos periódicos y los traslados recurrentes. Es la herramienta fundamental para diálisis, rehabilitación, hospital de día y cualquier servicio que se repite con una periodicidad. La programación se crea una sola vez y, a partir de ella, GAM genera los servicios de cada día. Desde esta ventana se puede:</p>
 
                 <ul>
-                    <li>Crear programaciones periódicas con horarios fijos (Lunes/Miércoles/Viernes, semanas pares/impares...)</li>
-                    <li>Gestionar períodos de suspensión temporal (ingresos, vacaciones, bajas)</li>
-                    <li>Controlar servicios periódicos autorizados por mutuas y aseguradoras</li>
-                    <li>Asignar rutas y vehículos fijos a las programaciones para optimización logística</li>
-                    <li>Registrar incidencias puntuales en las programaciones (cambio de hora, recogida en otra dirección, anulaciones)</li>
-                    <li>Consultar el histórico de cambios y servicios generados</li>
-                    <li>Generar servicios para un día concreto sin esperar a la generación masiva (generar por Zonas de Servicios) o después de una generación masiva</li>
-                    <li>Vincular documentación (autorizaciones, informes médicos, partes de accidente)</li>
+                    <li>Crear programaciones periódicas con horarios fijos por día de la semana (por ejemplo, lunes, miércoles y viernes) y con semanas pares o impares.</li>
+                    <li>Indicar la duración del tratamiento y los periodos de suspensión temporal (ingresos, vacaciones…).</li>
+                    <li>Controlar los servicios autorizados por las mutuas y calcular cuántos quedan y cuándo se acabarán.</li>
+                    <li>Asignar rutas y vehículos a cada día, a la ida y a la vuelta.</li>
+                    <li>Registrar incidencias puntuales (cambio de hora, recogida en otro lugar, anulación de un día…).</li>
+                    <li>Consultar los servicios generados, el histórico de la lista de espera y las comunicaciones con la administración.</li>
+                    <li>Generar los servicios de una programación sin esperar a la generación general.</li>
+                    <li>Dar de alta un servicio normal o un servicio relacionado con la programación.</li>
+                    <li>Copiar o duplicar una programación (por ejemplo, al renovar una autorización).</li>
+                    <li>Vincular documentación y partes de accidente.</li>
                 </ul>
 
                 <div class="note-box">
                     <div class="box-title">Nota</div>
-                    <p>Esta ventana trabaja de forma conjunta con la Generación automática de servicios (0404). Las programaciones se crean aquí, y la generación automática las convierte en servicios individuales según su periodicidad.</p>
+                    <p>Esta ventana trabaja de forma conjunta con -Genera Servicios Programados y Colectivos-: las programaciones se crean aquí y la generación las convierte en servicios individuales según sus días y horarios.</p>
                 </div>
 
-                <h2>DESCRIPCIÓN DE LA PANTALLA</h2>
+                <h2>¿Dónde se utiliza?</h2>
 
-                <p>La ventana está dividida en tres zonas principales:</p>
+                <ul>
+                    <li>La usan el personal de programados, administración y coordinación que da de alta y mantiene los tratamientos periódicos de los pacientes.</li>
+                    <li>Se accede desde el menú Programados → -Ficha Programados-.</li>
+                    <li>También se abre desde -Pacientes-: en la pestaña Programados de la ficha del paciente, con clic sobre la programación que se quiere consultar, o con el icono de programados, que abre una programación nueva con los datos del paciente ya cargados.</li>
+                    <li>Desde -Lista de Espera-, con doble clic sobre una línea, se abre la programación directamente en la pestaña Horarios.</li>
+                </ul>
+
+                <h2>Antes de crear / Relaciones con otras ventanas</h2>
+
+                <p>Datos que hay que tener creados antes (los campos con desplegable toman sus valores de estas ventanas):</p>
 
                 <table class="table-manual">
                     <thead>
                         <tr>
-                            <th>ZONA</th>
-                            <th>DESCRIPCIÓN</th>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
                         </tr>
                     </thead>
                     <tbody>
                     <tbody>
                         <tr>
-                            <td>Listado (superior izquierdo)</td>
-                            <td>Muestra todas las programaciones que cumplen los criterios de filtro. Columnas: Apellidos, Nombre, Fecha inicio, Fecha final, Lote/Mutua.</td>
+                            <td>-Pacientes-</td>
+                            <td>El paciente es obligatorio. Al identificarlo, GAM carga sus datos (teléfonos, CIP, DNI, NASS, póliza, movilidad, direcciones, zona, prioridad).</td>
                         </tr>
                         <tr>
-                            <td>Filtros (superior derecho)</td>
-                            <td>Panel de búsqueda y filtrado con checks de tres estados. Incluye búsqueda por apellidos, nombre, población, lote, fechas...</td>
+                            <td>-Lotes/Mutuas-</td>
+                            <td>Quién paga el tratamiento. Es obligatorio, y si el lote/mutua está inactivo GAM no deja grabar. Si el lote tiene un comentario de aviso, GAM lo muestra unos segundos al cargar el paciente.</td>
                         </tr>
                         <tr>
-                            <td>Pestañas (inferior)</td>
-                            <td>10 pestañas organizan toda la información: General, Datos, Horarios, Extras, Incidencias, Histórico, Documentos, Servicios, Observaciones, Notificaciones.</td>
+                            <td>-Motivos de traslado-</td>
+                            <td>Obligatorio. Algunos motivos marcan automáticamente Día festivo al validar la programación o envían un SMS al paciente.</td>
+                        </tr>
+                        <tr>
+                            <td>-Tipos de traslado- / -Tipos de vehículo-</td>
+                            <td>Condiciones del traslado.</td>
+                        </tr>
+                        <tr>
+                            <td>-Tipos facturación-</td>
+                            <td>Campo Facturación.</td>
+                        </tr>
+                        <tr>
+                            <td>-Empresas-</td>
+                            <td>Empresa que genera y empresa que factura (obligatorias).</td>
+                        </tr>
+                        <tr>
+                            <td>-Zonas- / -Turnos dotación-</td>
+                            <td>Zona de servicio y turno de la ida y de la vuelta.</td>
+                        </tr>
+                        <tr>
+                            <td>-Poblaciones- / -Provincias-</td>
+                            <td>Origen y destino. Las poblaciones deben existir en GAM. Una población puede tener una ruta por defecto.</td>
+                        </tr>
+                        <tr>
+                            <td>-Direcciones Standards-</td>
+                            <td>Rellenan de golpe la dirección de origen o de destino (dirección, población, código postal, UP, coordenadas y minutos en dejar).</td>
+                        </tr>
+                        <tr>
+                            <td>-Rutas- / -Vehículos-</td>
+                            <td>Ruta y vehículo de cada día en la pestaña Horarios.</td>
+                        </tr>
+                        <tr>
+                            <td>-Unidades productivas-</td>
+                            <td>UP facturar y UP especial.</td>
+                        </tr>
+                        <tr>
+                            <td>-Procedencias- / -Departamentos procedencias-</td>
+                            <td>Procedencia de la llamada y su departamento.</td>
+                        </tr>
+                        <tr>
+                            <td>-Médicos- / -Fisioterapeutas-</td>
+                            <td>Médico prescriptor (N.Colegiado) y fisioterapeuta.</td>
+                        </tr>
+                        <tr>
+                            <td>-Motivos anulación/incidencias-</td>
+                            <td>Motivo de anulación al dar de baja la programación.</td>
+                        </tr>
+                        <tr>
+                            <td>-Extras en Servicios-</td>
+                            <td>Extra -1- y Extra -2- de la pestaña Extras, con su precio.</td>
                         </tr>
                     </tbody>
                 </table>
 
-                <figure>
-                    <img src="assets/capturas/0302-ficha_programados.png" alt="0302-ficha_programados.png" class="screenshot">
-                    <figcaption>Figura: Ventana Ficha de programados</figcaption>
-                </figure>
-
-                <h2>ZONA DE FILTROS</h2>
-
-                <p>El panel de filtros superior derecho permite localizar programaciones con múltiples criterios combinables.</p>
-
-                <h3>Checks de tres estados</h3>
-
-                <p>Los checks de la zona de filtros tienen TRES estados diferentes:</p>
+                <p>Ventanas que usan las programaciones:</p>
 
                 <table class="table-manual">
                     <thead>
                         <tr>
-                            <th>Estado visual</th>
-                            <th>Significado</th>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
                         </tr>
                     </thead>
                     <tbody>
                     <tbody>
                         <tr>
-                            <td>Texto en GRIS</td>
-                            <td>Muestra TODOS (ignora ese filtro)</td>
+                            <td>Programados</td>
+                            <td>-Genera Servicios Programados y Colectivos-</td>
+                            <td>Genera los servicios de cada día según los horarios de la programación.</td>
                         </tr>
                         <tr>
-                            <td>Texto en NEGRITA sin check</td>
-                            <td>Muestra LO CONTRARIO del literal</td>
+                            <td>Programados</td>
+                            <td>-Lista de Espera-</td>
+                            <td>Gestiona las programaciones que todavía no se pueden iniciar.</td>
                         </tr>
                         <tr>
-                            <td>Texto normal CON CHECK marcado</td>
-                            <td>Muestra LO QUE DICE el literal</td>
+                            <td>Programados</td>
+                            <td>-Planificación de Servicios-</td>
+                            <td>Planifica y asigna los servicios generados.</td>
+                        </tr>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Incidencias Programados-</td>
+                            <td>Registra las incidencias de un día concreto.</td>
+                        </tr>
+                        <tr>
+                            <td>Coordinación</td>
+                            <td>-Adjudicación de Servicios- / -Mantenimiento de Servicios-</td>
+                            <td>Adjudican, siguen y corrigen los servicios ya generados.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>-Partes de Accidente-</td>
+                            <td>Datos del accidente que origina el tratamiento.</td>
                         </tr>
                     </tbody>
                 </table>
 
-                <figure>
-                    <img src="assets/capturas/0302-ficha_programados (15)" alt="0302-ficha_programados (15)" class="screenshot">
-                    <figcaption>Ejemplo con "F. Duración válida": Estado gris → todas. Negrita sin check → solo SIN fecha final. Check marcado → solo CON fecha final.</figcaption>
-                </figure>
+                <h2>Descripción de la pantalla</h2>
 
-                <h3>Campos de filtro disponibles</h3>
+                <p>La ventana está dividida en tres zonas:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Zona</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Listado (arriba a la izquierda)</td>
+                            <td>Programaciones que cumplen los filtros. Columnas: Apellidos, Nombre, Fecha inicio, Fecha final, Lote / Mutua y Motivo traslado. Haga clic en el título de una columna para ordenar.</td>
+                        </tr>
+                        <tr>
+                            <td>Filtros (arriba a la derecha)</td>
+                            <td>Campos de búsqueda y casillas de estado. Encima aparece el estado de la programación seleccionada.</td>
+                        </tr>
+                        <tr>
+                            <td>Pestañas (abajo)</td>
+                            <td>Diez pestañas con toda la información: General, Datos, Horarios, Extras, Incidencias, Histórico, Documentos, Servicios, Observaciones y Notificaciones.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Estado de la programación</h3>
+
+                <p>Sobre los filtros aparece en letra grande el estado de la programación seleccionada:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Estado</th>
+                            <th>Cuándo aparece</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Activo (verde)</td>
+                            <td>La programación está vigente.</td>
+                        </tr>
+                        <tr>
+                            <td>En espera (rojo)</td>
+                            <td>Está marcada la casilla En espera (pestaña Datos).</td>
+                        </tr>
+                        <tr>
+                            <td>Baja (rojo)</td>
+                            <td>Está marcada la casilla Baja.</td>
+                        </tr>
+                        <tr>
+                            <td>Ignorar (rojo)</td>
+                            <td>Está marcada la casilla Ignorar/Suspender.</td>
+                        </tr>
+                        <tr>
+                            <td>Baja por fechas (rojo)</td>
+                            <td>La fecha final del tratamiento ya ha pasado.</td>
+                        </tr>
+                        <tr>
+                            <td>Suspendido (rojo)</td>
+                            <td>Hoy está dentro del periodo de suspensión.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Zona de filtros</h3>
 
                 <table class="table-manual">
                     <thead>
@@ -5989,82 +6102,130 @@ Puede diferir del habitual si, por programación, se ha ajustado la dotación pa
                     <tbody>
                         <tr>
                             <td>Apellidos / Nombre</td>
-                            <td>Búsqueda parcial. Combina ambos para afinar. Utilizar % antes de apellido para buscar todos los apellidos que contengan texto (ej. %Garcia)</td>
+                            <td>Búsqueda por el inicio del texto. Combine los dos para afinar. Ponga % delante para buscar un texto en cualquier parte (por ejemplo, %Garcia).</td>
                         </tr>
                         <tr>
                             <td>Dirección / Población</td>
-                            <td>Busca en origen del traslado. Desplegable con poblaciones.</td>
+                            <td>Dirección y población de origen del traslado.</td>
                         </tr>
                         <tr>
                             <td>N.Programación</td>
-                            <td>Código numérico único de la programación.</td>
+                            <td>Número de la programación. Puede escribirlo sin ceros a la izquierda: GAM lo completa.</td>
                         </tr>
                         <tr>
                             <td>Referencia / Código externo</td>
-                            <td>Autorización, nº expediente, código sistema externo.</td>
+                            <td>Número de autorización, expediente o código de un sistema externo.</td>
                         </tr>
                         <tr>
-                            <td>UP / Lote</td>
-                            <td>Unidad Productiva y Lote o Mutua financiadora.</td>
+                            <td>UP</td>
+                            <td>Unidad productiva (5 caracteres; GAM completa con ceros).</td>
+                        </tr>
+                        <tr>
+                            <td>Lote</td>
+                            <td>Lote o mutua que financia el tratamiento.</td>
                         </tr>
                         <tr>
                             <td>Motivo traslado</td>
-                            <td>Tipo de traslado (diálisis, rehabilitación, hospital de día...).</td>
+                            <td>Diálisis, rehabilitación, hospital de día…</td>
                         </tr>
                         <tr>
-                            <td>Dirección final / Fisioterapeuta</td>
-                            <td>Destino del traslado, fisioterapeuta asignado.</td>
+                            <td>Dirección final</td>
+                            <td>Dirección estándar de destino.</td>
                         </tr>
                         <tr>
                             <td>Zona servicio</td>
-                            <td>Zona geográfica del servicio.</td>
+                            <td>Zona de servicio de la ida.</td>
+                        </tr>
+                        <tr>
+                            <td>CIP</td>
+                            <td>CIP del paciente.</td>
+                        </tr>
+                        <tr>
+                            <td>Fisioterapeuta</td>
+                            <td>Fisioterapeuta asignado.</td>
                         </tr>
                     </tbody>
                 </table>
 
-                <h3>Checks de estado</h3>
+                <p>Las casillas de estado tienen tres estados:</p>
 
                 <table class="table-manual">
                     <thead>
                         <tr>
-                            <th>Check</th>
-                            <th>Qué filtra (cuando está marcado)</th>
+                            <th>Estado</th>
+                            <th>Qué muestra</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Texto en gris (por defecto)</td>
+                            <td>No filtra por ese criterio: muestra todas.</td>
+                        </tr>
+                        <tr>
+                            <td>Texto en negrita y sin marcar</td>
+                            <td>Solo las programaciones que NO cumplen el literal.</td>
+                        </tr>
+                        <tr>
+                            <td>Texto en negrita y marcado</td>
+                            <td>Solo las programaciones que cumplen el literal.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>El color del texto se cambia con clic derecho sobre el literal (gris ↔ negrita); la casilla se marca y desmarca con clic normal.</p>
+                </div>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Casilla</th>
+                            <th>Qué filtra cuando está en negrita y marcada</th>
                         </tr>
                     </thead>
                     <tbody>
                     <tbody>
                         <tr>
                             <td>F. Duración válida</td>
-                            <td>Programaciones con fecha de finalización definida.</td>
+                            <td>Programaciones vigentes: sin fecha final o con la fecha final todavía no superada. En negrita sin marcar, solo las que ya han terminado.</td>
                         </tr>
                         <tr>
                             <td>Baja</td>
-                            <td>Programaciones finalizadas (tratamiento terminado).</td>
+                            <td>Programaciones de baja. Por defecto aparece en negrita sin marcar: el listado muestra solo las que no están de baja.</td>
                         </tr>
                         <tr>
                             <td>Ignorar</td>
-                            <td>Programaciones suspendidas indefinidamente.</td>
+                            <td>Programaciones suspendidas indefinidamente (casilla Ignorar/Suspender).</td>
                         </tr>
                         <tr>
                             <td>Suspendido</td>
-                            <td>Programaciones con suspensión temporal activa.</td>
+                            <td>Programaciones con un periodo de suspensión cuya fecha final todavía no ha llegado.</td>
                         </tr>
                         <tr>
                             <td>En espera</td>
-                            <td>Programaciones en lista de espera para ruta/vehículo.</td>
+                            <td>Programaciones en lista de espera.</td>
                         </tr>
                         <tr>
                             <td>Pendientes validar</td>
-                            <td>En servicios que entran por internet y requieren revisión o validación administrativa. </td>
+                            <td>Programaciones que han entrado por internet y están pendientes de validar.</td>
                         </tr>
                     </tbody>
                 </table>
 
-                <h2>PESTAÑA GENERAL</h2>
+                <p>Pulse Refrescar (F7) para aplicar los filtros.</p>
 
-                <p>Recoge los datos básicos del paciente y del servicio. Se copian automáticamente desde la Ficha de Paciente.</p>
+                <h3>Pestaña General</h3>
 
-                <h3>Bloque izquierdo - Datos del paciente</h3>
+                <figure>
+                    <img src="assets/capturas/0302 - ficha_programados (12).png" alt="0302 - ficha_programados (12).png" class="screenshot">
+                    <figcaption>Figura 2 - Pestaña General</figcaption>
+                </figure>
+
+                <p>Recoge los datos del paciente y las condiciones del traslado. Al identificar al paciente, GAM copia los datos de su ficha.</p>
+
+                <p>Datos del paciente</p>
 
                 <table class="table-manual">
                     <thead>
@@ -6077,86 +6238,48 @@ Puede diferir del habitual si, por programación, se ha ajustado la dotación pa
                     <tbody>
                         <tr>
                             <td>N.Programación</td>
-                            <td>Código único asignado por GAM. No editable.</td>
+                            <td>Número de la programación. Solo lectura: GAM lo asigna al grabar con su contador (Utilidades → -Contadores de la Aplicación-).</td>
                         </tr>
                         <tr>
-                            <td>Apellidos / Nombre / Paciente</td>
-                            <td>Identificación. Se cargan de la ficha del paciente.</td>
+                            <td>Apellidos / Nombre</td>
+                            <td>Identificación del paciente. Al escribirlos, GAM busca al paciente (ver Funcionalidades especiales).</td>
+                        </tr>
+                        <tr>
+                            <td>Paciente</td>
+                            <td>Código del paciente (8 dígitos). Doble clic: abre la ficha en -Pacientes-; si está vacío y ha escrito apellidos y nombre, da de alta el paciente con los datos de la programación.</td>
                         </tr>
                         <tr>
                             <td>DNI / CIP / NASS / CIP-SNS</td>
-                            <td>Documentación sanitaria.</td>
+                            <td>Documentación sanitaria. Se cargan de la ficha del paciente.</td>
                         </tr>
                         <tr>
-                            <td>Móvil / Teléfonos</td>
-                            <td>Contacto para avisos y confirmaciones.</td>
+                            <td>Móbil / Teléfonos</td>
+                            <td>Teléfonos de contacto. GAM propone como móvil el primer teléfono del paciente que empieza por 6 o 7. Clic derecho sobre un teléfono: abre el envío de SMS a ese número.</td>
                         </tr>
                         <tr>
-                            <td>Referencia / Póliza</td>
-                            <td>Nº autorización mutua, póliza de seguro.</td>
+                            <td>Referencia / Pólissa</td>
+                            <td>Número de autorización de la mutua y póliza del seguro.</td>
                         </tr>
                         <tr>
-                            <td>Código externo</td>
-                            <td>Código sistema externo para integraciones.</td>
+                            <td>Codi extern</td>
+                            <td>Código de un sistema externo, para integraciones.</td>
                         </tr>
                         <tr>
-                            <td>Zona servicio ida/vuelta</td>
-                            <td>Zona geográfica de recogida y destino.</td>
+                            <td>Emp.Genera / Emp.Factura</td>
+                            <td>Empresa que genera y empresa que factura los servicios. Obligatorias. Por defecto, la empresa del usuario.</td>
                         </tr>
                         <tr>
-                            <td>Turno ida / vuelta</td>
-                            <td>Turno asignado (mañana, tarde, noche).</td>
+                            <td>Zona servicio ida / vuelta</td>
+                            <td>Zona de servicio de la ida y de la vuelta. Se proponen desde los valores por defecto del usuario o desde la ficha del paciente.</td>
+                        </tr>
+                        <tr>
+                            <td>Turno ida / Turno vuelta</td>
+                            <td>Turno de la ida y de la vuelta.</td>
                         </tr>
                     </tbody>
                 </table>
 
-                <h3>Bloque derecho - Datos del servicio</h3>
-
-                <table class="table-manual">
-                    <thead>
-                        <tr>
-                            <th>Campo</th>
-                            <th>Descripción</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                    <tbody>
-                        <tr>
-                            <td>Lote/Mutua</td>
-                            <td>Entidad financiadora. Campo crítico para facturación.</td>
-                        </tr>
-                        <tr>
-                            <td>Motivo traslado</td>
-                            <td>Diálisis, Rehabilitación, Hospital de día, Consultas...</td>
-                        </tr>
-                        <tr>
-                            <td>Tipo traslado / vehículo</td>
-                            <td>Sentado/Camilla/Silla. Colectivo/Individual/UVI.</td>
-                        </tr>
-                        <tr>
-                            <td>Facturación</td>
-                            <td>Código de tipo de facturación. Normalmente: NOR.</td>
-                        </tr>
-                        <tr>
-                            <td>Movilidad recogida/subir/vehículo</td>
-                            <td>Autónomo, Con ayuda, Camilla. Elevador, Rampa. Sentado, Silla.</td>
-                        </tr>
-                        <tr>
-                            <td>Tiene Covid / Sospechoso / Aislamiento</td>
-                            <td>Estado COVID y tipo de aislamiento (Contacto, Respiratorio, Estricto).</td>
-                        </tr>
-                        <tr>
-                            <td>Domicilio sin ascensor</td>
-                            <td>Requiere más tiempo y ayudantes.</td>
-                        </tr>
-                        <tr>
-                            <td>Ayudante / Acompañante / Oxígeno</td>
-                            <td>Número de ayudantes, si va acompañado, litros oxígeno.</td>
-                        </tr>
-                    </tbody>
-                </table>
-
-                <h3>Bloque inferior - Datos administrativos</h3>
+                <p>Datos del servicio</p>
 
                 <table class="table-manual">
                     <thead>
@@ -6169,63 +6292,65 @@ Puede diferir del habitual si, por programación, se ha ajustado la dotación pa
                     <tbody>
                         <tr>
                             <td>Fecha recepción</td>
-                            <td>Fecha solicitud de tratamiento.</td>
+                            <td>Fecha en que se recibe la petición. Al crear la programación, GAM pone la fecha y hora actuales.</td>
                         </tr>
                         <tr>
-                            <td>Pendiente validar / Paciente avisado</td>
-                            <td>En servicios que entran por internet / Checks control aviso a paciente, si no hay que llamarlo diariamente dejar marcado en la ficha del tratamiento</td>
+                            <td>Mutua/Lote</td>
+                            <td>Entidad financiadora. Obligatorio y crítico para la facturación.</td>
+                        </tr>
+                        <tr>
+                            <td>Motivo traslado</td>
+                            <td>Diálisis, rehabilitación, hospital de día, consultas… Obligatorio.</td>
+                        </tr>
+                        <tr>
+                            <td>Tipo traslado / Tipo vehículo</td>
+                            <td>Condiciones del traslado. Si cambia el tipo de traslado, GAM pregunta si quiere actualizar las condiciones de movilidad.</td>
+                        </tr>
+                        <tr>
+                            <td>Facturación</td>
+                            <td>Tipo de facturación.</td>
                         </tr>
                         <tr>
                             <td>Lote/Mutua original</td>
-                            <td>Lote inicial si hubo cambio de facturación.</td>
+                            <td>Lote inicial si ha habido un cambio de facturación.</td>
                         </tr>
                         <tr>
-                            <td>Ruta / N.Parte</td>
-                            <td>Ruta asignada, número parte de accidente.</td>
+                            <td>Ruta</td>
+                            <td>Campo de ruta de la pestaña General. Para generar los servicios, GAM usa la ruta indicada para cada día en la pestaña Horarios.</td>
+                        </tr>
+                        <tr>
+                            <td>N.Parte</td>
+                            <td>Número de parte de accidente. GAM comprueba que existe ("Este parte no existe" si no). Doble clic: abre el parte en -Partes de Accidente-.</td>
+                        </tr>
+                        <tr>
+                            <td>Pendiente de validar</td>
+                            <td>Marcada en las programaciones que entran por internet y requieren revisión. Al desmarcarla (validar), GAM deja constancia en la pestaña Histórico con el texto "Validado por" y el usuario.</td>
+                        </tr>
+                        <tr>
+                            <td>Paciente avisado</td>
+                            <td>Control del aviso al paciente. Si no hay que llamarlo cada día, déjela marcada en la ficha del tratamiento.</td>
+                        </tr>
+                        <tr>
+                            <td>Movilidad</td>
+                            <td>Desplegables y casillas con las condiciones de movilidad del paciente, como ayuda, acompañante u oxígeno (con litros y concentración). Salvo que la empresa lo tenga desactivado, se cargan de la ficha del paciente.</td>
+                        </tr>
+                        <tr>
+                            <td>Observaciones</td>
+                            <td>Observaciones de la programación. Al crearla desde un paciente, se cargan las observaciones de servicio de su ficha.</td>
                         </tr>
                     </tbody>
                 </table>
 
-                <h2>PESTAÑA DATOS</h2>
+                <h3>Pestaña Datos</h3>
 
                 <figure>
-                    <img src="assets/capturas/0302 -Ficha programados (2).png" alt="0302 -Ficha programados (2).png" class="screenshot">
-                    <figcaption>Define la duración del tratamiento, períodos de suspensión y datos médicos/administrativos complementarios.</figcaption>
+                    <img src="assets/capturas/0302 - Ficha_de_Programados (2).png" alt="0302 - Ficha_de_Programados (2).png" class="screenshot">
+                    <figcaption>Figura 3 - Pestaña Datos</figcaption>
                 </figure>
 
-                <p class="figcaption-orphan">Ventana de Ficha de programados (pestaña Datos)</p>
+                <p>Define la duración del tratamiento, las direcciones, la suspensión y los datos médicos y administrativos.</p>
 
-                <h3>Duración del tratamiento</h3>
-
-                <table class="table-manual">
-                    <thead>
-                        <tr>
-                            <th>Campo</th>
-                            <th>Descripción</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                    <tbody>
-                        <tr>
-                            <td>Desde (fecha)</td>
-                            <td>Fecha inicio. Primer día en que se generarán servicios.</td>
-                        </tr>
-                        <tr>
-                            <td>Hasta (fecha)</td>
-                            <td>Fecha finalización. En blanco = duración indefinida.</td>
-                        </tr>
-                        <tr>
-                            <td>Dirección origen / destino</td>
-                            <td>Recogida (domicilio) y destino (hospital, centro...).</td>
-                        </tr>
-                        <tr>
-                            <td>Población/CP / UP/Municipio</td>
-                            <td>Localización geográfica completa.</td>
-                        </tr>
-                    </tbody>
-                </table>
-
-                <h3>Suspensión temporal</h3>
+                <p>Duración y direcciones</p>
 
                 <table class="table-manual">
                     <thead>
@@ -6237,214 +6362,224 @@ Puede diferir del habitual si, por programación, se ha ajustado la dotación pa
                     <tbody>
                     <tbody>
                         <tr>
-                            <td>Suspensión (fechas)</td>
-                            <td>Rango de fechas SIN generación de servicios (ingreso, vacaciones, baja).</td>
+                            <td>Duración Desde</td>
+                            <td>Primer día en que se generarán servicios. Obligatorio.</td>
                         </tr>
                         <tr>
-                            <td>H.Médico / Proc.Llamada</td>
-                            <td>Historial médico, procedencia solicitud.</td>
+                            <td>Duración Hasta</td>
+                            <td>Último día del tratamiento. En blanco, la duración es indefinida. No puede ser anterior a la fecha Desde.</td>
                         </tr>
                         <tr>
-                            <td>UP Facturar / UP Especial</td>
-                            <td>Unidad Productiva de facturación.</td>
+                            <td>Dirección (origen / destino)</td>
+                            <td>Código de dirección estándar (opcional), dirección y complemento. Con un código de dirección estándar, GAM rellena dirección, población, código postal, UP y coordenadas. Clic derecho sobre la dirección: carga la dirección principal del paciente; doble clic: carga su segunda dirección.</td>
                         </tr>
                         <tr>
-                            <td>Extra 1 / Médico / DUE</td>
-                            <td>Campo auxiliar/ si requiere médico/enfermera.</td>
+                            <td>Población/CP</td>
+                            <td>Población y código postal. Si la empresa trabaja con coordenadas y la dirección no está georreferenciada, el código postal aparece con el borde en rojo.</td>
                         </tr>
                         <tr>
-                            <td>N.Colegiado / Patología</td>
-                            <td>Nº colegiado prescriptor/ patología principal.</td>
+                            <td>UP/Municipio</td>
+                            <td>UP, código INE de la población y provincia. GAM los rellena a partir de la población.</td>
                         </tr>
                         <tr>
-                            <td>Fisioterapeuta / Prioridad</td>
-                            <td>Fisioterapeuta asignado/ nivel prioridad (0-9).</td>
+                            <td>Botón de mapa</td>
+                            <td>Clic izquierdo: muestra la dirección en el mapa. Clic derecho: georreferencia la dirección (la programación debe estar grabada antes).</td>
                         </tr>
                     </tbody>
                 </table>
 
-                <h3>Servicios autorizados y estado</h3>
+                <p>Suspensión y estado</p>
 
                 <table class="table-manual">
                     <thead>
                         <tr>
-                            <th>Campo/Check</th>
+                            <th>Campo</th>
                             <th>Descripción</th>
                         </tr>
                     </thead>
                     <tbody>
                     <tbody>
                         <tr>
-                            <td>Servicios autorizados</td>
-                            <td>Número total autorizado por mutua. Ej: 10 sesiones RHB = 20 servicios (10 idas + 10 vueltas).</td>
-                        </tr>
-                        <tr>
-                            <td>Pendientes (botón)</td>
-                            <td>Calcula automáticamente los servicios restantes.</td>
+                            <td>Suspensión</td>
+                            <td>Rango de fechas en que no se generan servicios (ingreso, vacaciones…). Al terminar el periodo, la programación vuelve a generar sin hacer nada.</td>
                         </tr>
                         <tr>
                             <td>Baja</td>
-                            <td>Finaliza programación. Deja de generar servicios. Check en el caso que finalice tratamiento antes de Fecha Fin o si recibimos una nueva programación y copiemos esta en otra ficha.</td>
+                            <td>Finaliza la programación: deja de generar servicios. Al marcarla, GAM pone la fecha de anulación y desmarca Pendiente de validar. Úsela si el tratamiento termina antes de la fecha final o si la programación se sustituye por otra.</td>
                         </tr>
                         <tr>
-                            <td>Ignorar</td>
-                            <td>Suspende indefinidamente sin fecha reactivación.</td>
-                        </tr>
-                        <tr>
-                            <td>En espera</td>
-                            <td>Pendiente asignación ruta/vehículo.</td>
+                            <td>Ignorar/Suspender</td>
+                            <td>Suspende la programación de forma indefinida. Para reactivarla hay que desmarcarla.</td>
                         </tr>
                         <tr>
                             <td>Día festivo</td>
-                            <td>También genera en días festivos (diálisis especiales).</td>
+                            <td>La programación también genera servicios en días festivos.</td>
                         </tr>
                         <tr>
-                            <td>Código externo / Anulación</td>
-                            <td>Código expediente mutua, código/fecha anulación.</td>
+                            <td>En espera</td>
+                            <td>La programación está en lista de espera. Al grabar con esta casilla marcada, GAM marca también Ignorar/Suspender. Ver -Lista de Espera-.</td>
+                        </tr>
+                        <tr>
+                            <td>Anulación / Fecha anulación</td>
+                            <td>Motivo y fecha de anulación. Al indicar un motivo de anulación, GAM marca automáticamente Baja y pone la fecha actual.</td>
                         </tr>
                         <tr>
                             <td>Operador alta</td>
-                            <td>Usuario GAM que creó la programación (automático).</td>
+                            <td>Usuario que creó la programación. GAM lo rellena al crearla.</td>
                         </tr>
                     </tbody>
                 </table>
 
-                <div class="warn-box">
-                    <div class="box-title">Advertencia</div>
-                    <p>El campo "Servicios autorizados" es crítico para mutuas. Al agotarse, el sistema puede bloquear generación o generar alertas para nueva autorización.</p>
-                </div>
+                <p>Datos médicos y administrativos</p>
 
-                <h2>PESTAÑA HORARIOS</h2>
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>H.Médico</td>
+                            <td>Número de historia médica.</td>
+                        </tr>
+                        <tr>
+                            <td>Proc.Trucada</td>
+                            <td>Procedencia de la solicitud y su departamento.</td>
+                        </tr>
+                        <tr>
+                            <td>UP Facturar / UP.Especial</td>
+                            <td>Unidad productiva de facturación y unidad productiva especial.</td>
+                        </tr>
+                        <tr>
+                            <td>Extra1</td>
+                            <td>Campo auxiliar que se escoge de un desplegable.</td>
+                        </tr>
+                        <tr>
+                            <td>Médico / DUE</td>
+                            <td>El traslado requiere médico o enfermera.</td>
+                        </tr>
+                        <tr>
+                            <td>N.Colegiado</td>
+                            <td>Médico prescriptor. Al escribir el número o el nombre, aparece una lista de médicos: doble clic para escoger uno, clic derecho para cerrarla. Clic derecho sobre el número: abre -Médicos-.</td>
+                        </tr>
+                        <tr>
+                            <td>Patologia</td>
+                            <td>Patología principal.</td>
+                        </tr>
+                        <tr>
+                            <td>Prioridad</td>
+                            <td>Nivel de prioridad (1 carácter). Se carga de la ficha del paciente y se puede filtrar por ella en -Lista de Espera-.</td>
+                        </tr>
+                        <tr>
+                            <td>Fisioterapeuta</td>
+                            <td>Fisioterapeuta asignado.</td>
+                        </tr>
+                        <tr>
+                            <td>Servicios autorizados</td>
+                            <td>Número total de servicios autorizados por la mutua. Ejemplo: 10 sesiones de rehabilitación = 20 servicios (10 idas y 10 vueltas).</td>
+                        </tr>
+                        <tr>
+                            <td>Pendientes (botón)</td>
+                            <td>Calcula los servicios que quedan (autorizados menos generados) y muestra la Fecha prevista finalización. Solo está activo si hay servicios autorizados.</td>
+                        </tr>
+                        <tr>
+                            <td>Discapacidad / % Discapacidad / Dependencia</td>
+                            <td>Tipo y porcentaje de discapacidad y grado de dependencia (Grado I, II, III, Alta).</td>
+                        </tr>
+                        <tr>
+                            <td>Codi extern</td>
+                            <td>Código de expediente de la mutua o de un sistema externo.</td>
+                        </tr>
+                    </tbody>
+                </table>
 
-                <p>Define los días de la semana del tratamiento, horas de recogida/llegada y asignación de rutas o vehículos.</p>
+                <h3>Pestaña Horarios</h3>
 
                 <figure>
-                    <img src="assets/capturas/0302-ficha_programados (3).png" alt="0302-ficha_programados (3).png" class="screenshot">
-                    <figcaption>pestaña “Datos” Recogida de horarios tratamiento</figcaption>
+                    <img src="assets/capturas/0302 - ficha_programados (3).png" alt="0302 - ficha_programados (3).png" class="screenshot">
+                    <figcaption>Figura 4 - Pestaña Horarios</figcaption>
                 </figure>
 
-                <h3>Estructura de la cuadrícula</h3>
-
-                <p>Una línea por día de la semana (Lunes a Domingo). Cada línea con IDA y VUELTA.</p>
-
-                <p>Columnas de IDA</p>
+                <p>Define los días de la semana del tratamiento, las horas y la ruta o el vehículo. Hay una línea por día (lunes a domingo), con la ida y la vuelta.</p>
 
                 <table class="table-manual">
                     <thead>
                         <tr>
-                            <th>Campo</th>
+                            <th>Columna</th>
                             <th>Descripción</th>
                         </tr>
                     </thead>
                     <tbody>
                     <tbody>
                         <tr>
-                            <td>Check IDA</td>
-                            <td>Se marca automáticamente al poner horario. Indica que ese día hay servicio de ida.</td>
+                            <td>IDA · Hora recogida</td>
+                            <td>Hora teórica de recogida en el domicilio. Es la hora que se comunica al paciente.</td>
                         </tr>
                         <tr>
-                            <td>Horario recogida</td>
-                            <td>Hora TEÓRICA de recogida en domicilio. Hora comunicada al paciente.</td>
+                            <td>IDA · Hora cita</td>
+                            <td>Hora del tratamiento en el centro. Clave para calcular rutas y demoras.</td>
                         </tr>
                         <tr>
-                            <td>Hora cita</td>
-                            <td>Hora de tratamiento en el centro. Crítico para calcular rutas y demoras.</td>
+                            <td>VUELTA · Hora sale cita</td>
+                            <td>Hora en que termina el tratamiento y el paciente está listo para la recogida.</td>
                         </tr>
                         <tr>
-                            <td>Ruta / Vehículo</td>
-                            <td>Código ruta o vehículo asignado. Vacío = asignar manualmente cada día.</td>
-                        </tr>
-                    </tbody>
-                </table>
-
-                <p>Columnas de VUELTA</p>
-
-                <table class="table-manual">
-                    <thead>
-                        <tr>
-                            <th>Campo</th>
-                            <th>Descripción</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                    <tbody>
-                        <tr>
-                            <td>Check VUELTA</td>
-                            <td>Se marca automáticamente al poner horario de vuelta.</td>
+                            <td>VUELTA · Hora recogida</td>
+                            <td>Hora de recogida en el centro.</td>
                         </tr>
                         <tr>
-                            <td>Hora sale cita</td>
-                            <td>Hora finalización del tratamiento, listo para recogida.</td>
+                            <td>VUELTA · Hora llegada</td>
+                            <td>Hora estimada de llegada al domicilio.</td>
                         </tr>
                         <tr>
-                            <td>Hora recogida</td>
-                            <td>Hora real recogida. Puede ser posterior si es colectivo y hay espera.</td>
+                            <td>Anada/Tornada</td>
+                            <td>Casillas de ida y vuelta del día. GAM las marca solas al escribir la hora de recogida de la ida o de la vuelta, y las desmarca si la borra.</td>
                         </tr>
                         <tr>
-                            <td>Hora llegada</td>
-                            <td>Hora ESTIMADA llegada a domicilio. Para control tiempos.</td>
+                            <td>Ruta</td>
+                            <td>Ruta de la ida y de la vuelta. Si la población de origen tiene una ruta por defecto, GAM la propone al escribir la hora.</td>
                         </tr>
                         <tr>
-                            <td>Ruta / Vehículo</td>
-                            <td>Código ruta o vehículo asignado para vuelta.</td>
+                            <td>Vehículo</td>
+                            <td>Vehículo de la ida y de la vuelta.</td>
+                        </tr>
+                        <tr>
+                            <td>Semana Par/Impar</td>
+                            <td>Días que solo se hacen en semanas pares o impares. Sin marcar, el servicio se hace todas las semanas.</td>
                         </tr>
                     </tbody>
                 </table>
 
                 <div class="note-box">
                     <div class="box-title">Nota</div>
-                    <p>Rellenar TODOS los horarios (recogida, cita, sale cita, llegada) permite control preciso de demoras, estimaciones de carga y optimización correcta de rutas con GAMRUTA.</p>
+                    <p>Rellenar todos los horarios (recogida, cita, sale cita, recogida de vuelta y llegada) permite controlar las demoras, estimar la carga y optimizar las rutas con GamRuta.</p>
                 </div>
-
-                <h3>Función de arrastre de horarios</h3>
-
-                <ul>
-                    <li>Configura completamente la línea del LUNES o MARTES (todos los horarios ida/vuelta)</li>
-                    <li>Haz clic sobre el día y MANTÉN presionado el botón del ratón</li>
-                    <li>ARRASTRA hacia los días donde quieras copiar (Miércoles, Viernes...)</li>
-                    <li>Suelta → los horarios se copian automáticamente</li>
-                </ul>
 
                 <div class="alert-box">
                     <div class="box-title">Importante</div>
-                    <p>LIMITACIÓN! El arrastre solo funciona desde LUNES o MARTES. No desde otros días.</p>
+                    <p>Las horas deben ir en orden dentro de cada día: si una hora es anterior a la anterior, GAM avisa con "El horario ha de ser superior o igual al anterior" y no la acepta. Tampoco acepta horas por encima de 23 ni minutos por encima de 59, y convierte 00:00 en 00:01.</p>
                 </div>
 
-                <h3>Semanas Par/Impar</h3>
+                <p>Ruta o vehículo</p>
 
                 <ul>
-                    <li>Check "Semana Par": días que SOLO se realizan en semanas pares (2, 4, 6, 8...)</li>
-                    <li>Check "Semana Impar": días que SOLO se realizan en semanas impares (1, 3, 5, 7...)</li>
-                    <li>Sin checks → el servicio se realiza TODAS las semanas en ese día </li>
+                    <li>En blanco: máxima flexibilidad, el vehículo se asigna cada día.</li>
+                    <li>Vehículo: garantiza la continuidad, el mismo vehículo hace siempre el servicio.</li>
+                    <li>Ruta (recomendado): al generar, GAM pone el vehículo que tiene la ruta en ese momento, aunque haya un vehículo indicado. Para cambiar el vehículo de todos los pacientes de una ruta basta con cambiarlo en -Rutas- o en -Asignación Vehículo a Rutas-.</li>
                 </ul>
 
-                <figure>
-                    <img src="assets/capturas/0302-ficha_programados (16)" alt="0302-ficha_programados (16)" class="screenshot">
-                    <figcaption>En el calendario de GAM podemos ver si una semana es par o impar. Nos ayuda a saber por qué semana empezará su tratamiento.</figcaption>
-                </figure>
+                <p>Semanas pares e impares</p>
 
-                <h3>Ruta vs Vehículo</h3>
+                <p>En el calendario de GAM se puede consultar si una semana es par o impar. Así sabrá en qué semana empezará el tratamiento.</p>
 
-                <p>Dos formas de asignar transporte:</p>
-
-                <ul>
-                    <li>Dejar en BLANCO: máxima flexibilidad. Cada día se asigna el vehículo óptimo disponible.</li>
-                    <li>Asignar VEHÍCULO: garantiza continuidad. El mismo conductor conoce al paciente.</li>
-                    <li>Asignar RUTA (RECOMENDADO): más ágil. Se cambia vehículo de toda la ruta a la vez sin tocar programaciones.</li>
-                </ul>
-
-                <div class="note-box">
-                    <div class="box-title">Nota</div>
-                    <p>Trabajar con RUTAS. Más fáciles de gestionar. Existe cuadro para asignar vehículo a ruta antes de generar. Si el sistema tiene horarios de trabajo y vehículos diarios, este proceso puede ser automático.</p>
-                </div>
-
-                <h2>PESTAÑA EXTRAS</h2>
-
-                <p>Datos adicionales: kilómetros, extras económicos, justificación del transporte y tiempos estimados.</p>
+                <h3>Pestaña Extras</h3>
 
                 <figure>
                     <img src="assets/capturas/0302 - ficha_programados (4).png" alt="0302 - ficha_programados (4).png" class="screenshot">
-                    <figcaption>Pestaña Extras en al ventana de programados</figcaption>
+                    <figcaption>Figura 5 - Pestaña Extras</figcaption>
                 </figure>
 
                 <table class="table-manual">
@@ -6457,161 +6592,94 @@ Puede diferir del habitual si, por programación, se ha ajustado la dotación pa
                     <tbody>
                     <tbody>
                         <tr>
-                            <td>Extra1 / Extra2</td>
-                            <td>Costes adicionales: peajes, párking, dietas, acompañante de pago...</td>
+                            <td>Extra -1- / Extra -2-</td>
+                            <td>Costes adicionales (peajes, aparcamiento, dietas…), con sus unidades y precio. Los extras disponibles dependen del lote/mutua. Al escoger un extra, si el precio está a cero, GAM pone el precio del extra.</td>
                         </tr>
                         <tr>
-                            <td>Programación relacionada</td>
-                            <td>Si es continuación de otra (renovación autorización con nº administrativo diferente).</td>
+                            <td>Km.Según destino o Población/Población</td>
+                            <td>Kilómetros calculados según las poblaciones de origen y destino. GAM los recalcula al grabar.</td>
                         </tr>
                         <tr>
-                            <td>Km según destino / manuales / teóricos</td>
-                            <td>Automáticos por poblaciones, manuales, o desde navegador GPS/GAMRUTA.</td>
+                            <td>Km.Manuales</td>
+                            <td>Kilómetros introducidos a mano.</td>
                         </tr>
                         <tr>
-                            <td>Bloque</td>
-                            <td>Orden dentro de Ruta. Ej: Ruta AAA con 20 pacientes, 4 son primeros → Bloque 1.</td>
+                            <td>Km.Teóricos Dirección/Dirección</td>
+                            <td>Kilómetros calculados entre las dos direcciones.</td>
+                        </tr>
+                        <tr>
+                            <td>Estado de revisión de los km</td>
+                            <td>Desplegable junto a los kilómetros que indica el estado de revisión de los km. Clic derecho: marca los km para volver a calcularlos (ayuda emergente «Botón derecho para volver a calcular KM»).</td>
+                        </tr>
+                        <tr>
+                            <td>Calidad de la georeferencia en direcciones</td>
+                            <td>Resultado de la georreferenciación de las direcciones. GAM lo cambia automáticamente cuando se modifica la dirección de origen o de destino.</td>
                         </tr>
                         <tr>
                             <td>Individual/Colectivo</td>
-                            <td>Paciente solo o comparte vehículo.</td>
+                            <td>Si el paciente va solo o comparte vehículo. Al crear la programación, GAM propone Colectivo.</td>
+                        </tr>
+                        <tr>
+                            <td>Motivo cambio Individual/Colectivo</td>
+                            <td>Motivo del cambio (Error en prescripción, Cambio características paciente, Cambio tipo vehículo, Motivo organizativo…).</td>
                         </tr>
                         <tr>
                             <td>Justificación transporte</td>
-                            <td>Aislamiento, Impedimento motor, Impedimento cognitivo, Otros.</td>
+                            <td>Aislamiento, Impedimento motor, Impedimento cognitivo u Otros. Al crear la programación, GAM propone Otros.</td>
                         </tr>
                         <tr>
-                            <td>Minutos en recoge / dejar</td>
-                            <td>Tiempo aproximado de recogida/entrega. Importante para GAMRUTA y cálculo de rutas.</td>
+                            <td>Programación relacionada</td>
+                            <td>Programación anterior de la que esta es continuación (por ejemplo, renovación de una autorización con otro número). Doble clic: abre esa programación.</td>
+                        </tr>
+                        <tr>
+                            <td>Minutos en recoger / dejar domicilio</td>
+                            <td>Tiempo aproximado de recogida y de entrega. Importante para GamRuta y para el cálculo de rutas.</td>
+                        </tr>
+                        <tr>
+                            <td>Bloque</td>
+                            <td>Orden dentro de la ruta. Ejemplo: en una ruta con 20 pacientes, los 4 primeros van en el bloque 1.</td>
+                        </tr>
+                        <tr>
+                            <td>Revisado</td>
+                            <td>Hasta cinco casillas de revisión. Su texto lo define cada empresa y solo aparecen las que tiene configuradas.</td>
+                        </tr>
+                        <tr>
+                            <td>Numerico 1 / 2 / 3</td>
+                            <td>Campos numéricos libres.</td>
                         </tr>
                     </tbody>
                 </table>
 
-                <h2>PESTAÑA INCIDENCIAS</h2>
+                <h3>Pestaña Incidencias</h3>
 
-                <p>Registra incidencias puntuales para servicios futuros (cambio de hora, recogida en otro lugar, anulaciones de un día concreto...).</p>
+                <p>Lista las incidencias puntuales registradas para días concretos de la programación: cambio de hora, recogida en otro lugar, anulación de un día, ruta diferente o simple aviso. Columnas: fecha de registro, fecha de la incidencia, dirección y población de origen, horas, observaciones, ida, vuelta y usuario.</p>
 
-                <h3>Ventana de alta de incidencia</h3>
-
-                <p>Se abre con el icono de la estrella en la barra de herramientas . Permite definir una incidencia para un día específico:</p>
-
-                <figure>
-                    <img src="assets/capturas/0302 - ficha_programados.png" alt="0302 - ficha_programados.png" class="screenshot">
-                    <figcaption>Recogida de datos incidencias programados</figcaption>
-                </figure>
-
-                <h3>Opciones de incidencia</h3>
-
-                <p>Al abrir la ventana se selecciona una de las 5 opciones mediante radio buttons:</p>
-
-                <ul>
-                    <li>Anular servicio del día: Anula la ida, la vuelta, o ambas para ese día concreto. No afecta al resto de días.</li>
-                    <li>Cambio hora del servicio: Modifica cualquiera de las horas de ida y/o vuelta para ese día. Útil cuando la cita se adelanta o retrasa.</li>
-                    <li>Recoger en otro lugar: El paciente ese día no estará en su domicilio. Ejemplo: tiene hora en el CAP antes de la rehabilitación, se recoge allí.</li>
-                    <li>No cambia nada, pero...: No modifica el servicio pero añade una nota/aviso. Ejemplo: "Ese día irá acompañado", "Lleva documentación especial".</li>
-                    <li>Ruta diferente para ese día: Cambia la ruta asignada solo para ese día concreto. Útil para reorganizaciones puntuales.</li>
-                </ul>
-
-                <p>Tras seleccionar la opción, se indica:</p>
-
-                <ul>
-                    <li>Día incidencia: Fecha concreta en que aplica la incidencia</li>
-                    <li>Check Ida / Vuelta: A qué servicio afecta (solo ida, solo vuelta, o ambos)</li>
-                    <li>Observaciones: Campo libre para detallar la incidencia</li>
-                </ul>
-
-                <h3>Cómo funcionan las incidencias</h3>
-
-                <ul>
-                    <li>Las incidencias quedan registradas en la Pestaña Incidencias de la programación en estado "En espera"</li>
-                    <li>Cuando se ejecuta la Generación automática de servicios , GAM lee las incidencias pendientes</li>
-                    <li>Si hay una incidencia para un día que se está generando, GAM aplica automáticamente el cambio/anulación/aviso</li>
-                    <li>La incidencia pasa de "En espera" a "Aplicada"</li>
-                </ul>
+                <p>Las incidencias se dan de alta con el icono Incidencias programados, que abre -Incidencias Programados-. La explicación de cada tipo de incidencia está en esa ventana.</p>
 
                 <div class="alert-box">
                     <div class="box-title">Importante</div>
-                    <p>Las incidencias solo pueden modificarse o borrarse ANTES de la generación de servicios. Una vez los servicios ya se han generado, las modificaciones deben hacerse directamente sobre el servicio del día en el Mantenimiento de servicios .</p>
+                    <p>Las incidencias se aplican al generar los servicios. GAM no deja crear una incidencia para un día cuyo servicio ya está generado: en ese caso, el cambio se hace directamente sobre el servicio en -Mantenimiento de Servicios-.</p>
                 </div>
 
-                <figure>
-                    <img src="assets/capturas/0302 - ficha programados (8).png" alt="0302 - ficha programados (8).png" class="screenshot">
-                    <figcaption>Pestaña Incidencias mostrando el listado de incidencias registradas:</figcaption>
-                </figure>
+                <h3>Pestaña Histórico</h3>
 
-                <h2>PESTAÑA HISTÓRICO</h2>
-
-                <p>Muestra el histórico de peticiones que llegan por GAMweb referentes a esta programación.</p>
-
-                <p>Cuando un paciente o un centro solicita modificaciones de su programación a través de GAMweb (cambio de hora, anulación de un día, nueva dirección...), quedan registradas aquí con:</p>
+                <p>Muestra la trayectoria de la programación por la lista de espera y otras anotaciones, como la validación ("Validado por" y el usuario). Columnas: Fecha, Descripción, Estado, Estado de la programación y Duración del tratamiento.</p>
 
                 <ul>
-                    <li>Fecha y hora de la petición</li>
-                    <li>Usuario o entidad que la realizó</li>
-                    <li>Tipo de petición (modificación, anulación, nueva solicitud...)</li>
-                    <li>Estado de la petición (pendiente, procesada, rechazada)</li>
+                    <li>La columna Estado tiene un desplegable. Al cambiarlo, el cambio se guarda en esa línea.</li>
                 </ul>
 
-                <figure>
-                    <img src="assets/capturas/0302 - ficha programados (9).png" alt="0302 - ficha programados (9).png" class="screenshot">
-                    <figcaption>Pestaña de historicos en ficha de programados</figcaption>
-                </figure>
+                <h3>Pestaña Documentos</h3>
 
-                <h2>PESTAÑA DOCUMENTOS</h2>
+                <p>Permite adjuntar documentos de la programación: autorizaciones de mutuas, informes médicos, partes de accidente, prescripciones… Columnas: Fecha, Descripción y Documento (ruta del archivo).</p>
 
-                <p>Permite adjuntar documentos relacionados con la programación: autorizaciones de mutuas, informes médicos, partes de accidente, prescripciones...</p>
+                <h3>Pestaña Servicios</h3>
 
-                <figure>
-                    <img src="assets/capturas/0302 - ficha programados (10).png" alt="0302 - ficha programados (10).png" class="screenshot">
-                    <figcaption>opción para añadir archivos adjuntos a una programación</figcaption>
-                </figure>
+                <p>Muestra los servicios generados de la programación: es el histórico completo de ejecución del tratamiento. Columnas: fecha del servicio, origen, destino, número de servicio (la vuelta aparece con el mismo número de servicio marcado con una V) y estado (Pendiente, Adjudicación, Finalizado, Facturado o Anulado).</p>
 
-                <h3>Añadir un documento</h3>
+                <p>Desde aquí se puede comprobar el estado de cada servicio, verificar que la generación funciona correctamente y detectar servicios anulados.</p>
 
-                <ul>
-                    <li>Clic en el icono de añadir documento (+ o icono de carpeta)</li>
-                    <li>Rellenar los datos del documento: Nombre, Tipo, Descripción</li>
-                    <li>En la columna "Documento", clic derecho → muestra la ruta de búsqueda para seleccionar el archivo</li>
-                    <li>Grabar</li>
-                </ul>
-
-                <h3>Abrir un documento</h3>
-
-                <p>Doble clic sobre el documento en el listado → se abre con la aplicación asociada al tipo de archivo.</p>
-
-                <h2>PESTAÑA SERVICIOS</h2>
-
-                <p>Muestra todos los servicios que se han generado asociados a esta programación. Es el histórico completo de ejecución del tratamiento.</p>
-
-                <figure>
-                    <img src="assets/capturas/0302 - ficha programados (11).png" alt="0302 - ficha programados (11).png" class="screenshot">
-                    <figcaption>Pestaña para consultar historicos de servicios en programaciones</figcaption>
-                </figure>
-
-                <p>Columnas visibles:</p>
-
-                <ul>
-                    <li>Número de servicio (el sufijo V indica que es una vuelta)</li>
-                    <li>Fecha del servicio</li>
-                    <li>Origen y Destino</li>
-                    <li>Motivo traslado</li>
-                    <li>Estado (Pendiente, Adjudicado, Finalizado, Anulado)</li>
-                    <li>Validado (check de control administrativo)</li>
-                    <li>Procedencia (PAC, MED, AUT...)</li>
-                </ul>
-
-                <p>Desde aquí se puede:</p>
-
-                <ul>
-                    <li>Consultar el estado de cada servicio generado</li>
-                    <li>Verificar que la generación automática funciona correctamente</li>
-                    <li>Detectar servicios anulados o con incidencias</li>
-                    <li>Hacer doble clic sobre un servicio para abrirlo en el Mantenimiento de servicios (0411)</li>
-                </ul>
-
-                <h2>PESTAÑA OBSERVACIONES</h2>
-
-                <p>Tres campos de texto libre para registrar información adicional de la programación.</p>
+                <h3>Pestaña Observaciones</h3>
 
                 <table class="table-manual">
                     <thead>
@@ -6623,457 +6691,400 @@ Puede diferir del habitual si, por programación, se ha ajustado la dotación pa
                     <tbody>
                     <tbody>
                         <tr>
+                            <td>Observaciones programado</td>
+                            <td>Las mismas observaciones de la pestaña General.</td>
+                        </tr>
+                        <tr>
                             <td>Observaciones internas</td>
-                            <td>Notas administrativas internas. NO llegan a la dotación del vehículo. Uso: gestiones con mutuas, notas de facturación, recordatorios internos.</td>
+                            <td>Campo de texto para notas internas de la programación.</td>
                         </tr>
                         <tr>
-                            <td>Funcionamiento habitual</td>
-                            <td>Descripción del funcionamiento normal del tratamiento. Ejemplo: "Problema con dotación de puenteviejo, La silla no cabe en la A345".</td>
-                        </tr>
-                        <tr>
-                            <td>Campo de observaciones (sin límite)</td>
-                            <td>Campo libre ilimitado para apuntar incidencias del tratamiento tanto administrativas como operativas. Se va rellenando durante todo el tratamiento como un diario.</td>
+                            <td>Observaciones generales (Ilimitado)</td>
+                            <td>Campo libre sin límite para ir anotando, como un diario, las incidencias administrativas y operativas del tratamiento.</td>
                         </tr>
                     </tbody>
                 </table>
 
-                <figure>
-                    <img src="assets/capturas/0302-ficha_programados (9).png" alt="0302-ficha_programados (9).png" class="screenshot">
-                    <figcaption>Pestaña de observaciones en Ficha de programados</figcaption>
-                </figure>
+                <h3>Pestaña Notificaciones</h3>
 
-                <h2>PESTAÑA NOTIFICACIONES</h2>
+                <p>Muestra los registros de comunicaciones de esta programación: fecha, tipo, estado, referencia, error, texto enviado y vehículo. Es la misma información que se consulta en -Histórico Errores Administración-.</p>
 
-                <p>ACABAR DE ESPECIFICAR FUNCIONAMIENTO CON SOPORTE</p>
+                <h2>Funcionalidades especiales</h2>
 
-                <h2>ICONOGRAFÍA</h2>
+                <h3>Búsqueda del paciente al escribir el nombre</h3>
 
-                <p>La barra de herramientas de la Ficha Programados contiene los iconos habituales de GAM más funciones específicas de programaciones.</p>
+                <p>Al escribir los apellidos y el nombre:</p>
 
-                <h3>Iconos estándar</h3>
+                <ul>
+                    <li>Si hay un único paciente con ese nombre y coincide el CIP, el NASS o el DNI (o ninguno de los dos tiene documentos), GAM carga sus datos directamente.</li>
+                    <li>Si hay un paciente con el mismo nombre pero los documentos no coinciden, GAM avisa: "Existe un paciente con el mismo nombre y apellidos pero no coinciden el CIP, NASS y DNI".</li>
+                    <li>En los demás casos se abre una ventana para escoger el paciente.</li>
+                </ul>
+
+                <p>Si cambia el código de paciente de una programación, GAM pregunta "Ha cambiado el código de paciente. Se refrescarán los datos según ficha paciente. Correcto?" antes de sustituir los datos.</p>
+
+                <h3>Actualización de los servicios pendientes al grabar</h3>
+
+                <p>Al grabar cambios en una programación que ya tiene servicios generados y pendientes, GAM pregunta "Este programado tiene servicios pendientes, ¿quiere actualizarlos?". Si responde que sí, traslada los cambios (datos del servicio, horarios de cada día, vehículos y vehículo de la ruta) a esos servicios pendientes. Si responde que no, los servicios ya generados conservan los datos antiguos.</p>
+
+                <h3>Generar al grabar</h3>
+
+                <p>Si al grabar cambios la programación empieza hoy o mañana y todavía no tiene servicios pendientes, GAM pregunta "¿Quiere generar los servicios?". Si responde que sí, se abre la generación para esta programación.</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Esta pregunta aparece al grabar cambios en una programación ya creada, no en la primera grabación. Si acaba de crear una programación que empieza mañana, use el icono Genera su programación para un día concreto.</p>
+                </div>
+
+                <h3>Baja con servicios pendientes</h3>
+
+                <p>Si marca Baja en una programación que tiene servicios pendientes, al grabar GAM pregunta "Quiere dar de baja una ficha de progración que tiene servicios pendientes. ¿Quiere anularlos?". Si responde que sí, pide el motivo de anulación y anula esos servicios.</p>
+
+                <h3>Control de duración y días</h3>
+
+                <p>Si la duración del tratamiento es inferior a una semana y hay horarios en días que quedan fuera de las fechas, GAM avisa "La duración del programado no coincide con los días informados. Rectifique por favor." y no graba.</p>
+
+                <h3>Servicios autorizados y fecha prevista de finalización</h3>
+
+                <p>El botón Pendientes de la pestaña Datos muestra los servicios que faltan por generar y calcula la Fecha prevista finalización. Esa fecha la usa después el icono Copiar programación: si la programación no tiene fecha final, la copia empieza el día siguiente a la fecha prevista.</p>
+
+                <h3>Copiar arrastrando los horarios</h3>
+
+                <p>En la pestaña Horarios, configure completamente la línea del lunes o del martes y, con el botón izquierdo del ratón, arrastre su Hora recogida de la ida hasta la Hora recogida de la ida de otro día. GAM copia todas las horas, las casillas de ida y vuelta, las rutas, los vehículos y las casillas de semana par/impar.</p>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>El arrastre solo funciona desde el lunes o el martes. El martes solo acepta lo que se arrastra desde el lunes.</p>
+                </div>
+
+                <h3>Copiar y duplicar una programación</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Acción</th>
+                            <th>Qué hace</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Copiar programación (clic izquierdo)</td>
+                            <td>Crea una programación nueva con todos los datos. Si la original tiene fecha final, la copia empieza el día siguiente y queda sin fecha final; si no tiene, empieza el día siguiente a la fecha prevista de finalización (si se ha calculado). Limpia la programación relacionada, el código externo, la anulación, la baja, Ignorar y la suspensión.</td>
+                        </tr>
+                        <tr>
+                            <td>Copiar programación con histórico (clic derecho)</td>
+                            <td>Crea una programación nueva con la misma regla de fecha de inicio y copia también las líneas de la pestaña Histórico. A diferencia de la copia normal, mantiene la baja, Ignorar y las fechas de suspensión de la original.</td>
+                        </tr>
+                        <tr>
+                            <td>Duplicar programación</td>
+                            <td>Crea una programación nueva que empieza hoy, sin fecha final ni suspensión, en el bloque 1 y sin baja ni Ignorar. La graba al momento.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>Copiar es el procedimiento habitual al renovar una autorización: la programación nueva continúa donde termina la anterior. Después, marque Baja en la antigua si procede.</p>
+                </div>
+
+                <h3>Programaciones de integración PANDORA</h3>
+
+                <p>En las empresas con integración PANDORA, las programaciones de lotes de PANDORA tienen restricciones propias: no se pueden borrar, duplicar ni dar de alta servicios relacionados desde ellas ("Programado de Pandora"), varios campos quedan bloqueados cuando tienen código externo, el motivo de traslado debe ser válido para PANDORA y la baja o la suspensión exigen un motivo de anulación permitido.</p>
+
+                <h2>Iconografía y acciones</h2>
 
                 <table class="table-manual">
                     <thead>
                         <tr>
                             <th>Icono</th>
                             <th>Función</th>
-                            <th>Atajo</th>
+                            <th>Descripción/Atajo</th>
                         </tr>
                     </thead>
                     <tbody>
                     <tbody>
                         <tr>
                             <td><img src="assets/iconos/icon_nuevo_f2.png" alt="icon_nuevo_f2.png" class="icon-inline"></td>
-                            <td>Nuevo: Crear una nueva incidencia (código + descripción + tipo + email)</td>
-                            <td>F2</td>
+                            <td>Nuevo</td>
+                            <td>F2. Abre una programación en blanco con la empresa del usuario, Colectivo, Justificación transporte Otros y la zona por defecto del usuario.</td>
                         </tr>
                         <tr>
                             <td><img src="assets/iconos/icon_guardar_f5.png" alt="icon_guardar_f5.png" class="icon-inline"></td>
-                            <td>Guardar: Si el registro “ya existe”, GAM avisa, pero finalmente lo guarda. Esto nos sirve por si queremos generar una misma incidencia para varios usos. Tendremos que tener en cuenta vigilar en no duplicar una incidencia y que esté asignada a diferentes usos</td>
-                            <td>F5</td>
+                            <td>Grabar</td>
+                            <td>F5. Valida y guarda la programación. GAM asigna el número de programación al grabarla por primera vez.</td>
                         </tr>
                         <tr>
                             <td><img src="assets/iconos/Icon_F4_Eliminar.png" alt="Icon_F4_Eliminar.png" class="icon-inline"></td>
-                            <td>Eliminar: No hay “Inactivo” en esta ventana, la única manera de que no salga en listado es borrar.Pero el borrado sigue el comportamiento habitual: en el histórico queda el código, pero la descripción puede quedar en blanco. Si se quiere una trazabilidad de los datos se recomienda no borrar nada.</td>
-                            <td>F4</td>
-                        </tr>
-                        <tr>
-                            <td><img src="assets/iconos/Icon_historico_de_cambios.png" alt="Icon_historico_de_cambios.png" class="icon-inline"></td>
-                            <td>Registro de cambios realizados en la ficha</td>
-                            <td>–</td>
+                            <td>Eliminar</td>
+                            <td>F4. Borra la programación. Si tiene servicios generados, GAM no deja borrarla: "Programado con servicios, no se puede eliminar".</td>
                         </tr>
                         <tr>
                             <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
-                            <td>Refrescar: Actualiza listado según filtro</td>
-                            <td>F7</td>
+                            <td>Refrescar</td>
+                            <td>F7. Actualiza el listado según los filtros.</td>
                         </tr>
                         <tr>
-                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
-                            <td>Imprimir/Exportar: Imprime en pdf o papel /exporta a excel o otros formatos</td>
-                            <td>F11</td>
+                            <td>(-icono icon_historial_de_cambios.png-)</td>
+                            <td>Registro de cambios</td>
+                            <td>Muestra los cambios realizados en la ficha.</td>
                         </tr>
-                        <tr>
-                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
-                            <td>Cerrar: Cierra la ventana actual</td>
-                            <td>F12</td>
-                        </tr>
-                    </tbody>
-                </table>
-
-                <h3>Iconos específicos de Programados</h3>
-
-                <table class="table-manual">
-                    <thead>
-                        <tr>
-                            <th>Icono</th>
-                            <th>Nombre</th>
-                            <th>Teclado</th>
-                            <th>Descripción</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                    <tbody>
                         <tr>
                             <td><img src="assets/iconos/icon_incidencias.png" alt="icon_incidencias.png" class="icon-inline"></td>
-                            <td>Incidencias</td>
-                            <td>—</td>
-                            <td>Abre ventana para registrar incidencia puntual (cambio hora, anulación día, otra dirección...).</td>
+                            <td>Incidencias programados</td>
+                            <td>Abre -Incidencias Programados- para registrar una incidencia de un día concreto.</td>
                         </tr>
                         <tr>
                             <td><img src="assets/iconos/icon_normal.png" alt="icon_normal.png" class="icon-inline"></td>
-                            <td>Servicio Normal</td>
-                            <td>—</td>
-                            <td>Atajo para dar de alta un servicio Normal/Esporádico que afecta al paciente pero NO relacionado con esta programación.</td>
+                            <td>Alta servicio normal</td>
+                            <td>Da de alta un servicio normal del paciente no vinculado a la programación.</td>
                         </tr>
                         <tr>
-                            <td><img src="assets/iconos/icon-sin-nombre.png" alt="icon-sin-nombre.png" class="icon-inline"></td>
-                            <td>Servicio relacionado</td>
-                            <td>—</td>
-                            <td>Da de alta un servicio que queda vinculado a la programación (aparece en pestaña Servicios).</td>
+                            <td><img src="assets/iconos/icon_relacionado.png" alt="icon_relacionado.png" class="icon-inline"></td>
+                            <td>Alta servicio relacionado</td>
+                            <td>Da de alta un servicio vinculado a la programación, con sus datos copiados. Aparece en la pestaña Servicios.</td>
                         </tr>
                         <tr>
-                            <td><img src="assets/iconos/icon_duplicar_programacion.png" alt="icon_duplicar_programacion.png" class="icon-inline"></td>
+                            <td><img src="assets/iconos/icon_duplicar_programación.png" alt="icon_duplicar_programación.png" class="icon-inline"></td>
                             <td>Duplicar programación</td>
-                            <td>—</td>
-                            <td>Crea copia exacta de la programación actual (mismo paciente, horarios, datos).</td>
+                            <td>Crea una programación nueva igual que empieza hoy.</td>
                         </tr>
                         <tr>
-                            <td><img src="assets/iconos/icon_programacion_historico" alt="icon_programacion_historico" class="icon-inline"></td>
-                            <td>Copiar con histórico</td>
-                            <td>Clic derecho</td>
-                            <td>Copia programación CON histórico en nueva (renovación autorización con seguimiento).</td>
+                            <td><img src="assets/iconos/icon_alta_de_programacion_sin_historial.png" alt="icon_alta_de_programacion_sin_historial.png" class="icon-inline"></td>
+                            <td>Copiar programación</td>
+                            <td>Clic izquierdo: copia la programación. Clic derecho: copia la programación con histórico.</td>
                         </tr>
                         <tr>
                             <td><img src="assets/iconos/icon_generar.png" alt="icon_generar.png" class="icon-inline"></td>
-                            <td>Generar un día</td>
-                            <td>—</td>
-                            <td>Genera servicios para UN SOLO DÍA sin esperar generación masiva (explicado más adelante).</td>
+                            <td>Genera su programación para un día concreto</td>
+                            <td>Abre -Genera Servicios Programados y Colectivos- con esta programación y la fecha de hoy.</td>
                         </tr>
                         <tr>
                             <td><img src="assets/iconos/icon_parte_accidente.png" alt="icon_parte_accidente.png" class="icon-inline"></td>
-                            <td>Parte accidente</td>
-                            <td>—</td>
-                            <td>Abre formulario para recoger datos de accidente laboral/tráfico/vía pública.</td>
+                            <td>Partes de accidentes</td>
+                            <td>Abre -Partes de Accidente- para esta programación. Clic derecho: va a la pestaña Datos.</td>
                         </tr>
                         <tr>
                             <td><img src="assets/iconos/icon_sms.png" alt="icon_sms.png" class="icon-inline"></td>
                             <td>SMS</td>
-                            <td>—</td>
-                            <td>Envío de SMS al paciente. Ver módulo envíos SMS/WhatsApp.</td>
+                            <td>Envío de SMS a los registros seleccionados.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime o exporta el listado.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Cerrar</td>
+                            <td>F12. Cierra la ventana.</td>
                         </tr>
                     </tbody>
                 </table>
 
-                <h2>PARTE DE ACCIDENTE</h2>
-
-                <figure>
-                    <img src="assets/capturas/0302-ficha_programados (13).png" alt="0302-ficha_programados (13).png" class="screenshot">
-                    <figcaption>Ventana de Parte de accidentes</figcaption>
-                </figure>
-
-                <p>Cuando un tratamiento ha sido propiciado por un accidente (laboral, tráfico, vía pública), se debe rellenar el formulario de Parte de accidente para recoger toda la información necesaria para facturación y gestión con mutuas/aseguradoras.</p>
-
-                <h3>Acceso</h3>
-
-                <p>Desde la Ficha Programados, clic en el icono Parte de accidente (icono de coche) en la barra de herramientas.</p>
-
-                <p>También podemos acceder desde la pestaña de facturación</p>
-
-                <h3>Información recogida</h3>
-
-                <ul>
-                    <li>Tipo de accidente: Laboral, Tráfico, Vía pública (atropello peatón)</li>
-                    <li>Fecha y hora del accidente</li>
-                    <li>Lugar del accidente (dirección, población, provincia)</li>
-                    <li>Descripción de lo ocurrido</li>
-                    <li>Datos del vehículo implicado (si aplica): matrícula, modelo, aseguradora</li>
-                    <li>Datos de testigos</li>
-                    <li>Parte de lesiones</li>
-                    <li>Compañía de seguros responsable</li>
-                    <li>Número de expediente del seguro</li>
-                </ul>
-
                 <div class="note-box">
                     <div class="box-title">Nota</div>
-                    <p>Esta información es crítica para la correcta facturación. Los tratamientos derivados de accidentes tienen un circuito de facturación diferente y requieren documentación adicional.</p>
+                    <p>Los iconos que trabajan sobre una programación se desactivan si el listado está vacío.</p>
                 </div>
 
-                <h2>GENERACIÓN DE SERVICIOS PARA UN SOLO DÍA</h2>
-
-                <p>Situación habitual: Ya se han generado todos los servicios del dia posterior/semana/mes (Decisión de cada empresa depende del volumen de servicios, se recomienda generación diaria para evitar estar manipulando servicios para incidencias) mediante la Generación automática masiva . De repente entra una programación nueva (una rehabilitación que empieza mañana, una diálisis urgente...) y es necesario generar los servicios de esa programación SOLO para los próximos días, sin tener que regenerar todo el lote.</p>
+                <h2>Proceso recomendado</h2>
 
                 <div class="steps-box">
                     <div class="box-title">Pasos</div>
+                    <p>Alta de una programación</p>
                 <ul>
-                    <li>Cerrar todas las ventanas de GAM (requisito técnico para que la generación funcione correctamente)</li>
-                    <li>Ir a la Ficha Programados de la programación que se quiere generar</li>
-                    <li>Clic en el icono Generar un día   <img src="assets/iconos/icon_generar.png" alt="icon_generar.png" class="icon-inline">    en la barra de herramientas</li>
-                    <li>Se abre ventana con los datos de la programación. Verificar que todo es correcto</li>
-                    <li>Clic en el icono Ejecutar  <img src="assets/iconos/icon_ejecutar.png" alt="icon_ejecutar.png" class="icon-inline"></li>
-                    <li>GAM genera los servicios SOLO para esa programación según sus horarios configurados </li>
+                    <li>Acceda a -Pacientes-, busque al paciente y selecciónelo en el listado.</li>
+                    <li>Compruebe que en la parte inferior aparecen los datos del paciente y pulse el icono de programados: se abre una programación nueva con los datos de su ficha.</li>
+                    <li>Pestaña General: verifique los datos del paciente, indique el Lote/Mutua, el Motivo traslado, el Tipo traslado y el Tipo vehículo, y revise la movilidad, las empresas y las zonas.</li>
+                    <li>Pestaña Datos: indique la fecha Desde y, si se conoce, la fecha Hasta (en blanco si es indefinido). Revise la dirección de origen y escoja el destino (mejor con un código de dirección estándar). Indique las fechas de suspensión si se conocen y los Servicios autorizados si la mutua los limita.</li>
+                    <li>Pestaña Horarios: rellene las horas de ida y vuelta de cada día de tratamiento. Arrastre el lunes a los demás días si son iguales. Marque Semana Par o Impar si corresponde y asigne la ruta (recomendado) o el vehículo.</li>
+                    <li>Pestaña Extras: indique los extras, Individual/Colectivo, la Justificación transporte y los minutos en recoger y dejar.</li>
+                    <li>Pulse Grabar (F5). GAM asigna el número de programación.</li>
+                    <li>Si la programación tiene que empezar ya, pulse Genera su programación para un día concreto.</li>
+                </ul>
+
+                </div>
+
+                <div class="alert-box">
+                    <div class="box-title">Importante</div>
+                    <p>Para grabar son obligatorios el Paciente, la fecha Desde, la Emp.Genera, la Emp.Factura, el Lote/Mutua y el Motivo traslado. Si falta alguno, GAM muestra "Faltan datos por rellenar", abre la pestaña y sitúa el cursor en el campo que falta. Según la configuración de su empresa, también pueden ser obligatorias las zonas de servicio de ida y vuelta, el tipo de traslado, el tipo de vehículo y la procedencia de la llamada.</p>
+                </div>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Generar los servicios de una programación nueva</p>
+                <ul>
+                    <li>Abra la programación en -Ficha Programados-.</li>
+                    <li>Pulse Genera su programación para un día concreto.</li>
+                    <li>En la ventana de generación, compruebe los datos y el rango de fechas (desde y hasta) que quiere generar.</li>
+                    <li>Pulse Ejecutar. GAM genera los servicios solo de esta programación, según sus días y horarios.</li>
                 </ul>
 
                 </div>
 
                 <div class="note-box">
                     <div class="box-title">Nota</div>
-                    <p>Esta función genera servicios para UN RANGO DE FECHAS específico, puede ser un dia o varios días seguidos   (seguiría la rueda que hemos reflejado en su ficha) En la ventana de generación se indica desde qué fecha hasta qué fecha se quieren generar los servicios. Habitualmente se usa para generar la semana siguiente o el mes siguiente de una programación nueva.</p>
+                    <p>La generación se hace para un rango de fechas: puede ser un día o varios seguidos, siguiendo los días que tiene la programación. Permite generar los próximos días de una programación nueva sin esperar a la generación general.</p>
                 </div>
 
                 <p>Cuándo usar esta función:</p>
 
                 <ul>
-                    <li>Programación nueva que empieza inmediatamente y no puede esperar a la siguiente generación masiva</li>
-                    <li>Programación que se reactivó tras una suspensión y faltan servicios por generar</li>
-                    <li>Corrección de una programación: se borraron servicios por error y hay que regenerarlos</li>
+                    <li>Programación nueva que empieza inmediatamente.</li>
+                    <li>Programación reactivada tras una suspensión a la que le faltan servicios.</li>
+                    <li>Servicios borrados por error que hay que volver a generar.</li>
                 </ul>
 
                 <div class="alert-box">
                     <div class="box-title">Importante</div>
-                    <p>Un error muy común es intentar generar un servicio para un día que el paciente no tiene reflejado en su ficha de programaciones. (ver ejemplo práctico final del tema)</p>
+                    <p>Un error habitual es intentar generar un día que la programación no tiene en su horario: la generación no crea el servicio. Para un día fuera del horario, use Alta servicio relacionado (ver Casos de uso).</p>
                 </div>
 
-                <h2>PROCESO PASO A PASO: ALTA DE PROGRAMACIÓN</h2>
-
-                <div class="steps-box">
-                    <div class="box-title">Pasos</div>
-                </div>
-
-                <h7>PASO 1 - Acceder a la ficha del paciente</h7>
+                <h2>Acciones habituales</h2>
 
                 <ul>
-                    <li>Ir a Programados &gt; Pacientes</li>
-                    <li>Buscar el paciente con el filtro para que salga en el listado</li>
-                    <li>En el listado de resultados seleccionamos al paciente deseado.</li>
+                    <li>Suspender temporalmente: pestaña Datos → Suspensión, con fecha de inicio y de final (ambos días incluidos). Al terminar, la programación vuelve a generar sola.</li>
+                    <li>Suspender indefinidamente: marque Ignorar/Suspender. Para reactivarla, desmárquela.</li>
+                    <li>Finalizar el tratamiento: marque Baja o indique un motivo de Anulación. Si hay servicios pendientes, GAM ofrece anularlos.</li>
+                    <li>Anular un solo día: registre una incidencia con Incidencias programados.</li>
+                    <li>Renovar una autorización: use Copiar programación y dé de baja la antigua si procede.</li>
+                    <li>Ver los servicios generados: pestaña Servicios.</li>
+                    <li>Validar una programación de internet: desmarque Pendiente de validar y grabe.</li>
                 </ul>
 
-                <h7>PASO 2 - Crear nueva programación</h7>
+                <h2>Qué NO se hace en esta ventana</h2>
 
                 <ul>
-                    <li>No aseguramos que en la ventana de abajo salen los datos del paciente y hacemos, clic en el botón   Programado  en la barra de herramientas<img src="assets/iconos/icon-sin-nombre.png" alt="icon-sin-nombre.png" class="icon-inline"></li>
-                    <li>Se abre la ventana Ficha Programados vacía solo con los datos que tengamos guardados en la ficha del paciente</li>
+                    <li>No se generan los servicios de todas las programaciones: eso se hace en -Genera Servicios Programados y Colectivos-.</li>
+                    <li>No se adjudican ni se siguen los servicios: eso se hace en -Adjudicación de Servicios- o en -Planificación de Servicios-.</li>
+                    <li>No se modifica un servicio concreto ya generado: eso se hace en -Mantenimiento de Servicios-.</li>
+                    <li>No se borra una programación con servicios generados: márquela de baja.</li>
                 </ul>
 
-                <h7>PASO 3 - Pestaña General</h7>
+                <h2>Notas importantes</h2>
 
                 <ul>
-                    <li>Verificar que los datos del paciente se han cargado correctamente desde la ficha</li>
-                    <li>Seleccionar el Lote/Mutua financiador del tratamiento (campo CRÍTICO)</li>
-                    <li>Indicar Motivo de traslado (Diálisis, Rehabilitación, Hospital de día...)</li>
-                    <li>Configurar Tipo traslado (Sentado, Camilla, Silla) y Tipo vehículo (Colectivo, Individual)</li>
-                    <li>Verificar Movilidad y necesidades especiales (se cargan de la ficha del paciente)</li>
+                    <li>Los cambios de la programación solo llegan a los servicios ya generados si responde que sí a la pregunta de actualizar los servicios pendientes al grabar.</li>
+                    <li>El vehículo de la ruta prevalece sobre el vehículo de la programación al generar los servicios.</li>
+                    <li>El Lote/Mutua es crítico para la facturación: si está inactivo, GAM muestra "Lote/cliente inactivo" y no graba.</li>
+                    <li>Si la población de origen o de destino no existe en GAM, al grabar GAM ofrece darla de alta en -Poblaciones- y no graba hasta que sea válida.</li>
+                    <li>Si su usuario no tiene permiso para modificar, al grabar GAM muestra "No tiene permiso para modificar" y deshace los cambios.</li>
                 </ul>
 
-                <h7>PASO 4 - Pestaña Datos</h7>
+                <h2>Permisos necesarios</h2>
+
+                <p>El alta, la modificación y el borrado de programaciones dependen de los permisos de su usuario. Si los iconos aparecen desactivados o GAM muestra "No tiene permiso para modificar", consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Casos de uso comunes</h2>
+
+                <h3>Diálisis crónica tres días por semana</h3>
+
+                <p>Paciente con insuficiencia renal crónica. Diálisis lunes, miércoles y viernes a las 8:00, duración indefinida, colectivo, ruta D01.</p>
 
                 <ul>
-                    <li>Fecha Desde: primer día del tratamiento</li>
-                    <li>Fecha Hasta: último día del tratamiento. Dejar en blanco si es indefinido</li>
-                    <li>Dirección origen: verificar que es correcta (normalmente el domicilio del paciente)</li>
-                    <li>Dirección destino: seleccionar el hospital/centro médico del desplegable o introducir manualmente</li>
-                    <li>Si hay Suspensión temporal conocida (vacaciones, ingreso...), indicar las fechas</li>
-                    <li>Si hay Servicios autorizados por la mutua, indicar el número (ej: 20 sesiones = 40 servicios), en este caso no hará falta poner fecha de finalización, el tratamiento finalizará cuando realice todas las sesiones.</li>
+                    <li>Pestaña General: Lote/Mutua del tratamiento, Motivo = Diálisis, Tipo traslado = Sentado, Tipo vehículo = Colectivo.</li>
+                    <li>Pestaña Datos: Desde = fecha de inicio, Hasta = en blanco. Origen = domicilio, destino = centro de diálisis.</li>
+                    <li>Pestaña Horarios: lunes, ida recogida 7:15 y cita 8:00; vuelta sale cita 12:00, recogida 12:15 y llegada 13:00; ruta D01. Arrastre el lunes al miércoles y al viernes.</li>
+                    <li>Pestaña Extras: Colectivo, Justificación = Impedimento motor, 5 minutos en recoger y 5 en dejar.</li>
+                    <li>Grabe. Cada generación creará los servicios de lunes, miércoles y viernes de forma indefinida.</li>
                 </ul>
 
-                <h7>PASO 5 - Pestaña Horarios</h7>
+                <h3>Rehabilitación de 20 sesiones con autorización</h3>
+
+                <p>Paciente con fractura. Rehabilitación de lunes a viernes, 20 sesiones autorizadas por la mutua, individual.</p>
 
                 <ul>
-                    <li>Para cada día de la semana que hay tratamiento, rellenar los horarios de IDA</li>
-                    <li>Horario recogida: hora de recogida en domicilio</li>
-                    <li>Hora cita: hora de la cita médica en el centro</li>
-                    <li>Para cada día, rellenar los horarios de VUELTA</li>
-                    <li>Hora sale cita: hora de finalización del tratamiento</li>
-                    <li>Hora recogida: hora de recogida en el centro</li>
-                    <li>Hora llegada: hora estimada de llegada al domicilio</li>
-                    <li>Usar la función de arrastre para copiar horarios de Lunes a otros días si son iguales</li>
-                    <li>Si hay semanas alternas, marcar los checks Semana Par / Impar según corresponda</li>
-                    <li>Asignar Ruta o Vehículo si se conoce (RECOMENDADO: trabajar con Rutas)</li>
+                    <li>Pestaña General: Lote/Mutua = la mutua, Motivo = Rehabilitación, Tipo vehículo = Individual.</li>
+                    <li>Pestaña Datos: Desde = fecha de inicio, sin fecha final, destino = centro de rehabilitación, Servicios autorizados = 40 (20 idas y 20 vueltas).</li>
+                    <li>Pestaña Horarios: lunes a viernes, ida recogida 9:00 y cita 9:30; vuelta sale cita 10:30, recogida 10:45 y llegada 11:15.</li>
+                    <li>Grabe. Con el botón Pendientes verá cuántos servicios quedan y la fecha prevista de finalización. Al generar, GAM avisa de las autorizaciones a punto de agotarse; según la configuración de la empresa, bloquea o no la generación al llegar al límite.</li>
                 </ul>
 
-                <h7>PASO 6 - Pestaña Extras</h7>
+                <h3>Hospital de día con semanas alternas</h3>
+
+                <p>Tratamiento en hospital de día: martes y jueves en semanas pares; lunes y miércoles en semanas impares; tres meses.</p>
 
                 <ul>
-                    <li>Rellenar Extra 1 / Extra 2 si hay costes adicionales (peajes, párking...)</li>
-                    <li>Indicar Individual/Colectivo según el tipo de servicio</li>
-                    <li>Seleccionar Justificación de transporte (Aislamiento, Impedimento motor, Cognitivo, Otros)</li>
-                    <li>Indicar Minutos en recoge / dejar (importante para GAMRUTA)</li>
+                    <li>Pestaña Datos: Desde = 01/02/2026, Hasta = 30/04/2026, destino = hospital.</li>
+                    <li>Pestaña Horarios: martes y jueves con sus horas y la casilla Par; lunes y miércoles con sus horas y la casilla Impar.</li>
+                    <li>Grabe. GAM generará los servicios solo en los días que tocan según el número de semana.</li>
                 </ul>
 
-                <h7>PASO 7 - Grabar</h7>
+                <h3>Cambio de hora de un día</h3>
+
+                <p>Paciente de diálisis los lunes, miércoles y viernes a las 8:00. El próximo miércoles 15/03 la sesión es a las 10:00.</p>
 
                 <ul>
-                    <li>Pulsar F5 o clic en icono Guardar</li>
-                    <li>GAM asigna automáticamente un Número de Programación</li>
-                    <li>La programación queda lista para la siguiente Generación automática de servicios </li>
+                    <li>Abra la programación y pulse Incidencias programados.</li>
+                    <li>Escoja el cambio de hora para el día 15/03/2026 e indique las horas nuevas (recogida 9:15, cita 10:00) y una observación.</li>
+                    <li>Grabe la incidencia. Al generar, el servicio del 15/03 se creará con las horas nuevas; el resto de miércoles mantienen su hora.</li>
                 </ul>
 
-                <h7>PASO 8 (Opcional) - Generar para un día</h7>
+                <h3>El paciente empieza un día que no está en su horario</h3>
+
+                <p>Un miércoles llama un paciente: hará rehabilitación lunes, miércoles y viernes, pero empezará mañana, jueves, para recuperar la sesión perdida hoy.</p>
 
                 <ul>
-                    <li>Si la programación debe empezar inmediatamente y no puede esperar a la generación masiva:</li>
-                    <li>Cerrar todas las ventanas de GAM (desde la barra de herramientas se puede accedes a la pestaña de ventanas para ver las ventanas que tenemos abiertas en ese momento)</li>
-                    <li>Clic en icono Generar un día</li>
-                    <li>Verificar datos y clic en Ejecutar</li>
-                </ul>
-
-                <h2>CASOS DE USO COMUNES</h2>
-
-                <h3>CASO 1: Diálisis crónica 3 veces por semana</h3>
-
-                <p>Situación: Paciente con insuficiencia renal crónica. Diálisis lunes/miércoles/viernes a las 8:00h. Duración indefinida. Colectivo. Ruta D01.</p>
-
-                <ul>
-                    <li>Pestaña General: Lote/Mutua = Seguridad Social. Motivo = Diálisis. Tipo traslado = Sentado. Tipo vehículo = Colectivo.</li>
-                    <li>Pestaña Datos: Desde = fecha inicio. Hasta = EN BLANCO (indefinido). Dirección origen = domicilio. Destino = Centro Diálisis.</li>
-                    <li>Pestaña Horarios:</li>
-                    <li>Lunes: IDA → Horario recogida 7:15, Hora cita 8:00. VUELTA → Hora sale cita 12:00, Hora recogida 12:15, Hora llegada 13:00. Ruta D01.</li>
-                    <li>Arrastrar de Lunes a Miércoles y Viernes.</li>
-                    <li>Pestaña Extras: Individual/Colectivo = Colectivo. Justificación = Impedimento motor. Minutos recoge 5, Minutos dejar 5.</li>
-                    <li>Grabar. La programación generará servicios automáticamente, cuando se realice el proceso, cada lunes/miércoles/viernes indefinidamente.</li>
-                </ul>
-
-                <h3>CASO 2: Rehabilitación 20 sesiones con autorización</h3>
-
-                <p>Situación: Paciente con fractura. Rehabilitación de lunes a viernes durante 4 semanas (20 sesiones). Mutua privada con autorización. Individual.</p>
-
-                <ul>
-                    <li>Pestaña General: Lote/Mutua = ASISA. Motivo = Rehabilitación. Tipo traslado = Sentado. Tipo vehículo = Individual.</li>
-                    <li>Pestaña de Datos: Desde 03/03/2026.  Sin fecha de fin Dirección destino = Centro RHB. Servicios autorizados = 40 (20 idas + 20 vueltas).</li>
-                    <li>Pestaña de Horarios: Lunes a Viernes con horarios. IDA 9:00 recogida, 9:30 cita. VUELTA 10:30 sale, 10:45 recogida, 11:15 llegada.</li>
-                    <li>Grabar. El sistema controlará que sólo se generen 40 servicios y alertará al llegar al límite. o suspenderá el servicio (depende de lo que tengamos seleccionado en la ventana empresa) </li>
+                    <li>Cree y grabe la programación con los días lunes, miércoles y viernes.</li>
+                    <li>Si genera el jueves desde la generación, no se creará ningún servicio, porque la programación no tiene jueves.</li>
+                    <li>En la programación, pulse Alta servicio relacionado: se abre el alta de servicio con los datos copiados. Ajuste el día y grabe. El servicio aparecerá en la pestaña Servicios.</li>
+                    <li>A partir de ahí, genere con normalidad.</li>
                 </ul>
 
                 <div class="note-box">
                     <div class="box-title">Nota</div>
-                    <p>Cuando generamos servicios nos sale un listado de las autorizaciones que están apunto de expirar.</p>
+                    <p>Para cambiar un día por otro se sigue una secuencia parecida: se da de alta el servicio del día nuevo con Alta servicio relacionado y se registra una incidencia para anular el día al que el paciente no irá.</p>
                 </div>
 
-                <h3>CASO 3: Hospital de día con semanas alternas</h3>
+                <h2>Preguntas frecuentes</h2>
 
-                <p>Situación: Tratamiento de quimioterapia. Hospital de día martes/jueves semanas pares. Lunes/miércoles semanas impares. 3 meses.</p>
+                <p>¿Qué diferencia hay entre la Ficha Programados y los servicios esporádicos?</p>
 
-                <ul>
-                    <li>Pestaña de Datos: Desde = 01/02/2026. Hasta = 30/04/2026. Destino = Hospital Oncológico.</li>
-                    <li>Pestaña Horarios:</li>
-                    <li>Martes: horarios + check "Semana Par"</li>
-                    <li>Jueves: horarios + check "Semana Par"</li>
-                    <li>Lunes: horarios + check "Semana Impar"</li>
-                    <li>Miércoles: horarios + check "Semana Impar"</li>
-                    <li>Grabar. GAM generará servicios solo en los días correctos según el número de semana del calendario.</li>
-                </ul>
+                <p>La Ficha Programados es para tratamientos periódicos: se crea una sola vez y GAM genera los servicios según su periodicidad. Los servicios esporádicos (-Servicios esporádicos-) son puntuales y se dan de alta uno a uno.</p>
 
-                <p>(Ejemplo  Llama paciente un miércoles para decir que va ir lunes miércoles y viernes a rehabilitación, pero que empezará mañana (es Jueves)</p>
+                <p>¿Puedo modificar una programación que ya tiene servicios generados?</p>
 
-                <h3>CASO 4: Incidencia puntual - cambio de hora un día</h3>
+                <p>Sí. Al grabar, si hay servicios pendientes, GAM pregunta si quiere actualizarlos. Si responde que sí, los cambios pasan a los servicios pendientes; si responde que no, solo afectarán a los servicios que se generen a partir de ahora.</p>
 
-                <p>Situación: Paciente con diálisis L/M/V a las 8:00h. El próximo miércoles 15/03 tiene la sesión a las 10:00h (cambio excepcional del centro).</p>
+                <p>¿Cómo anulo un solo día sin afectar al resto?</p>
 
-                <ul>
-                    <li>Abrir la Ficha Programados del paciente</li>
-                    <li>Clic en icono Incidencias (estrella roja)</li>
-                    <li>Día incidencia: 15/03/2026</li>
-                    <li>Opción: "Cambio hora del servicio"</li>
-                    <li>Modificar: IDA → Horario recogida 9:15, Hora cita 10:00</li>
-                    <li>Observaciones: "Sesión a las 10h por mantenimiento sala"</li>
-                    <li>Grabar incidencia</li>
-                    <li>Cuando se ejecute la Generación automática, el servicio del 15/03 se creará con las horas modificadas. El resto del miércoles mantienen su hora habitual.</li>
-                </ul>
+                <p>Con el icono Incidencias programados, escogiendo la anulación del servicio del día e indicando si afecta a la ida, a la vuelta o a las dos. Ese día no se generará.</p>
 
-                <h3>CASO 5: Generación de un servicio para el dia siguiente (o cambio de dia)</h3>
+                <p>¿Qué pasa cuando se agotan los servicios autorizados?</p>
 
-                <p>Situación:  Llama paciente un miércoles para decir que va ir lunes, miércoles y viernes a rehabilitación, pero que empezará mañana (Jueves)  para recuperar la sesión que ha perdido hoy.</p>
+                <p>Depende de la configuración de la empresa. Si en -Empresas- está marcada la opción de bloquear la generación al terminar las sesiones, GAM deja de generar. Si no, sigue generando y hay que acordarse de pedir la renovación. En los dos casos, al generar sale un listado con las autorizaciones a punto de caducar.</p>
 
-                <ul>
-                    <li>Generamos y grabamos la programación con los pasos anteriormente explicados.</li>
-                    <li>Si vamos a generación de servicios aunque le pongamos generar mañana (jueves) no lo generará, porque en su ficha pone que va L.X.V y no los Jueves como pretendemos generar.</li>
-                    <li>Por lo tanto iremos a la ficha de la programación correspondiente y clicaremos           <img src="assets/iconos/icon-sin-nombre.png" alt="icon-sin-nombre.png" class="icon-inline"></li>
-                </ul>
+                <p>¿Cómo suspendo temporalmente una programación?</p>
 
-                <p>el icono de generar servicio relacionado con esta programación</p>
+                <p>Con fechas de Suspensión en la pestaña Datos (ambos días incluidos): al terminar se reactiva sola. O con la casilla Ignorar/Suspender, que suspende de forma indefinida hasta que se desmarca.</p>
 
-                <ul>
-                    <li>Se nos abrirá una ficha de alta de servicio con todos los datos copiados, tan solo tendremos que ajustar el día y grabar el servicio. Si miramos la ficha de la programación en la pestaña de Servicios, veremos este servicio reflejado. </li>
-                    <li>A partir de aquí ya podremos a generar los servicios con normalidad a no ser que haya un nuevo cambio.</li>
-                </ul>
+                <p>¿Es mejor trabajar con rutas o con vehículos?</p>
 
-                <div class="note-box">
-                    <div class="box-title">Nota</div>
-                    <p>Esta secuencia es parecida a la que tenemos que seguir para generar un cambio de dia. Generaremos un servicio con el icono de Servicio relacionado y abriremos una incidencia con el icono de la estrella para anular el día que el paciente no irá.</p>
-                </div>
+                <p>Con rutas: un cambio de vehículo se hace una sola vez en la ruta y afecta a todos sus pacientes. Asignar el vehículo solo tiene sentido si el paciente debe ir siempre en la misma ambulancia, el servicio es siempre individual o se quiere mantener la relación conductor-paciente.</p>
 
-                <h2>PREGUNTAS FRECUENTES</h2>
+                <p>¿Dónde veo los servicios generados de una programación?</p>
 
-                <h3>¿Cuál es la diferencia entre Ficha Programados y Servicios Esporádicos?</h3>
+                <p>En la pestaña Servicios, con la fecha, el origen, el destino, el número de servicio y el estado.</p>
 
-                <ul>
-                    <li>Ficha Programados: para tratamientos PERIÓDICOS (diálisis, rehabilitación, hospital de día...). Se crea UNA SOLA VEZ la programación y GAM genera automáticamente los servicios según su periodicidad.</li>
-                    <li>Servicios Esporádicos: para servicios PUNTUALES sin periodicidad (una consulta externa, un traslado de urgencia, un servicio aislado). Se da de alta servicio por servicio manualmente.</li>
-                </ul>
+                <p>Me sale "Faltan datos por rellenar" al grabar.</p>
 
-                <h3>¿Puedo modificar una programación después de que se hayan generado servicios?</h3>
+                <p>Falta un dato obligatorio. GAM abre la pestaña y sitúa el cursor en el campo que falta.</p>
 
-                <p>Sí, pero con matices:</p>
+                <p>Me sale "Falta el INE de la población".</p>
 
-                <ul>
-                    <li>Servicios futuros NO generados: se pueden modificar todos los datos de la programación. Los cambios se aplicarán a los servicios que se generen a partir de ahora.</li>
-                    <li>Servicios ya generados: NO se modifican automáticamente. Si cambias horarios en la programación, los servicios que ya están generados mantienen sus horarios antiguos. Para cambiarlos hay que ir al Mantenimiento de servicios servicio por servicio.</li>
-                </ul>
+                <p>La población no tiene código INE en -Poblaciones-. Complételo allí o escoja una población correcta.</p>
 
-                <h3>¿Cómo anulo un solo día de una programación sin afectar al resto?</h3>
+                <p>No puedo borrar una programación.</p>
 
-                <p>Usar la pestaña Incidencias:</p>
+                <p>Si tiene servicios generados, GAM no deja borrarla ("Programado con servicios, no se puede eliminar"). Márquela de baja.</p>
 
-                <ul>
-                    <li>Clic en icono Incidencias (estrella)</li>
-                    <li>Seleccionar opción "Anular servicio del día"</li>
-                    <li>Indicar el día concreto y si es ida, vuelta o ambas</li>
-                    <li>Grabar la incidencia</li>
-                    <li>En la próxima Generación automática, ese día NO se generará. El resto de días sí.</li>
-                </ul>
+                <p>¿Por qué al escribir la hora aparece una ruta que no he puesto?</p>
 
-                <h3>¿Qué pasa cuando se agotan los servicios autorizados?</h3>
+                <p>Porque la población de origen tiene una ruta por defecto en -Poblaciones-. Puede cambiarla.</p>
 
-                <p>Depende de la configuración de GAM en cada empresa:</p>
+                <h2>Enlaces recomendados</h2>
 
-                <ul>
-                    <li>Opción 1: El sistema BLOQUEA la generación automática, dias antes de que esto suceda, cuando se generan los servicios, al final se genera un PDF con las autorizaciones a punto de caducar.</li>
-                    <li>Opción 2: Si en la ventana “Empresa”, no tenemos el check marcado de Bloquear generación de servicios Fin sesione, el sistema GENERA servicios, nos tendremos que acordar de solicitar la renovación al centro prescriptor. Al igual que en la anterior opción, se nos irá generando el PDF de aviso de renovaciones.</li>
-                </ul>
-
-                <h3>¿Cómo suspendo temporalmente una programación?</h3>
-
-                <p>Dos opciones:</p>
-
-                <ul>
-                    <li>Suspensión con fechas : Pestaña Datos &gt; campo Suspensión &gt; indicar fecha inicio y fin. Durante ese período (Ambos días inclusive) NO se generan servicios. Al terminar la suspensión, se reactiva automáticamente.</li>
-                    <li>Check "Ignorar": Pestaña Datos &gt; marcar check "Ignorar". Suspende indefinidamente. Para reactivar hay que desmarcar manualmente.</li>
-                </ul>
-
-                <h3>¿Es mejor trabajar con Rutas o con Vehículos asignados?</h3>
-
-                <p>RECOMENDADO: Rutas. Permiten gestionar múltiples programaciones de forma ágil. Se puede cambiar el vehículo asignado a toda una ruta de golpe sin tocar las programaciones. Las rutas facilitan la optimización logística y el trabajo con GAMRUTA.</p>
-
-                <p>Asignar vehículos directamente solo tiene sentido cuando:</p>
-
-                <ul>
-                    <li>El paciente DEBE ir siempre en la misma ambulancia por necesidades especiales</li>
-                    <li>El servicio es 100% individual y nunca comparte vehículo</li>
-                    <li>Hay una relación especial conductor-paciente que se quiere mantener</li>
-                </ul>
-
-                <h3>¿Dónde veo todos los servicios que se han generado de una programación?</h3>
-
-                <p>Pestaña Servicios de la Ficha Programados. Muestra el histórico completo con número de servicio, fecha, origen, destino, estado y validación.</p>
-
-                <h3>He creado una programación nueva que empieza mañana. ¿Cómo genero los servicios sin esperar a la generación masiva?</h3>
-
-                <ul>
-                    <li>Cerrar todas las ventanas de GAM</li>
-                    <li>Abrir la Ficha Programados de esa programación</li>
-                    <li>Clic en icono "Generar un día" (el saco)</li>
-                    <li>Verificar datos y clic en Ejecutar</li>
-                    <li>Se generan servicios solo para esa programación en el rango de fechas indicado</li>
-                </ul>
+                <p>-Pacientes- · -Genera Servicios Programados y Colectivos- · -Incidencias Programados- · -Rutas- · -Asignación Vehículo a Rutas- · -Lista de Espera- · -Planificación de Servicios- · -Mantenimiento de Servicios- · -Partes de Accidente-</p>
             <!-- GAM:FIN:prog-302-ficha-programados -->
             </section>
 
@@ -43109,10 +43120,6 @@ Puede diferir del habitual si, por programación, se ha ajustado la dotación pa
             <!-- GAM:INICIO:telco-1002-configuracion-vehiculos -->
 <h1>Configuración de vehículos en GamDroid</h1>
 
-                <p>(-imagen ventana-)</p>
-
-                <p class="figcaption-orphan">Figura 1 - Ventana Alta GamDroid en tablas de configuración</p>
-
                 <h2>¿Qué permite esta ventana?</h2>
 
                 <p>Permite dar de alta un vehículo en la configuración de GamDroid copiando la configuración de otro vehículo que ya funciona. En pantalla aparece con el título "Alta GamDroid en tablas de configuración". Desde esta ventana se puede:</p>
@@ -43410,10 +43417,6 @@ Puede diferir del habitual si, por programación, se ha ajustado la dotación pa
 <section class="content-section" id="content-telco-1006-recepcion-datos-de-terminales">
             <!-- GAM:INICIO:telco-1006-recepcion-datos-de-terminales -->
 <h1>Recepción de datos de terminales</h1>
-
-                <p>(-imagen ventana-)</p>
-
-                <p class="figcaption-orphan">Figura 1 - Ventana Datos telemáticos</p>
 
                 <h2>¿Qué permite esta ventana?</h2>
 
@@ -53145,10 +53148,6 @@ Puede diferir del habitual si, por programación, se ha ajustado la dotación pa
             <!-- GAM:INICIO:pbi-1301-cuadro-de-mando-coordinacion -->
 <h1>Cuadro de mando Coordinación</h1>
 
-                <p>(-imagen ventana-)</p>
-
-                <p class="figcaption-orphan">Figura 1 - Cuadro de mando Coordinación en el navegador</p>
-
                 <h2>¿Qué permite esta ventana?</h2>
 
                 <p>No es una ventana de GAM: es un acceso directo al cuadro de mando de Power BI de coordinación de su empresa. Al pulsar la opción, GAM abre en el navegador la dirección configurada para ese cuadro de mando, donde se consultan los indicadores y gráficos preparados a partir de los datos de GAM.</p>
@@ -53237,10 +53236,6 @@ Puede diferir del habitual si, por programación, se ha ajustado la dotación pa
             <!-- GAM:INICIO:pbi-1302-cuadro-de-mando-rrhh -->
 <h1>Cuadro de mando RRHH</h1>
 
-                <p>(-imagen ventana-)</p>
-
-                <p class="figcaption-orphan">Figura 1 - Cuadro de mando RRHH en el navegador</p>
-
                 <h2>¿Qué permite esta ventana?</h2>
 
                 <p>No es una ventana de GAM: es un acceso directo al cuadro de mando de Power BI de recursos humanos de su empresa. Al pulsar la opción, GAM abre en el navegador la dirección configurada para ese cuadro de mando, donde se consultan los indicadores y gráficos preparados a partir de los datos de GAM.</p>
@@ -53328,10 +53323,6 @@ Puede diferir del habitual si, por programación, se ha ajustado la dotación pa
 <section class="content-section" id="content-pbi-1303-cuadro-de-mando-stock">
             <!-- GAM:INICIO:pbi-1303-cuadro-de-mando-stock -->
 <h1>Cuadro de mando Stock</h1>
-
-                <p>(-imagen ventana-)</p>
-
-                <p class="figcaption-orphan">Figura 1 - Cuadro de mando Stock en el navegador</p>
 
                 <h2>¿Qué permite esta ventana?</h2>
 
