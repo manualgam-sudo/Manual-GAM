@@ -34730,24 +34730,281 @@ Puede diferir del habitual si, por programación, se ha ajustado la dotación pa
 
 <section class="content-section" id="content-tall-710-historico-comidas-vehiculo">
             <!-- GAM:INICIO:tall-710-historico-comidas-vehiculo -->
-                <h1>Histórico comidas vehículo</h1>
-                <div class="construction">
-                    <h3>🔲 Histórico comidas vehículo <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>TALLER</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>- Histórico Comidas Vehículo</h1>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Esta opción del menú Taller abre la misma ventana que -Histórico Comidas Dotaciones- del módulo Coordinación. Los campos, filtros, botones y el modo de uso son los mismos y se explican en esa página.</p>
+
+                <p>Desde Taller lo habitual es consultar las comidas por vehículo.</p>
+
+                <div class="note-box">
+                    <div class="box-title">Nota</div>
+                    <p>La ventana es única: se abra desde Coordinación o desde Taller, funciona igual y muestra los mismos datos.</p>
                 </div>
-                        <!-- GAM:FIN:tall-710-historico-comidas-vehiculo -->
+
+                <h2>Enlaces recomendados</h2>
+
+                <ul>
+                    <li>-Histórico Comidas Dotaciones-</li>
+                </ul>
+            <!-- GAM:FIN:tall-710-historico-comidas-vehiculo -->
             </section>
 
 <section class="content-section" id="content-tall-711-historico-ot">
             <!-- GAM:INICIO:tall-711-historico-ot -->
-                <h1>Histórico OT</h1>
-                <div class="construction">
-                    <h3>🔲 Histórico OT <span style="font-size:11px;font-weight:400;color:#999">· Pendiente</span></h3>
-                    <p>Módulo: <strong>TALLER</strong></p>
-                    <p>Esta sección se actualizará cuando el temario esté redactado.</p>
+<h1>Histórico de órdenes de trabajo</h1>
+
+                <figure>
+                    <img src="assets/capturas/0711 - Histórico OT.png" alt="0711 - Histórico OT.png" class="screenshot">
+                    <figcaption>Figura 1 - Ventana Histórico O.T.</figcaption>
+                </figure>
+
+                <h2>¿Qué permite esta ventana?</h2>
+
+                <p>Muestra las órdenes de trabajo (OT) de taller de un periodo, con su vehículo, taller, kilómetros, estado e importe. Desde aquí se puede:</p>
+
+                <ul>
+                    <li>Consultar las OT por fecha de alta, fecha de inicio prevista y fecha de inicio real.</li>
+                    <li>Filtrar por vehículo, base, modelo, marca, trabajador, mecánico, taller y tipo (programada o urgente).</li>
+                    <li>Ordenar la consulta por fecha, taller, importe o estado.</li>
+                    <li>Abrir con doble clic la orden de trabajo.</li>
+                    <li>Imprimir la lista.</li>
+                </ul>
+
+                <h2>¿Dónde se utiliza?</h2>
+
+                <ul>
+                    <li>La usa el responsable de taller para revisar el historial de reparaciones y mantenimientos y su coste.</li>
+                    <li>Se abre desde el menú de Taller y desde el botón Histórico OT de -Ficha Vehículo-; en ese caso se abre filtrada por el vehículo y carga la lista directamente.</li>
+                </ul>
+
+                <h2>Relaciones con otras ventanas</h2>
+
+                <p>Esta ventana es de consulta: las órdenes se crean en -Órdenes Trabajo-.</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Ventana</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>-Ficha Vehículo-</td>
+                            <td>Filtros por vehículo, marca y modelo.</td>
+                        </tr>
+                        <tr>
+                            <td>-Bases-</td>
+                            <td>Filtro por base.</td>
+                        </tr>
+                        <tr>
+                            <td>-Personal-</td>
+                            <td>Filtros por trabajador y mecánico.</td>
+                        </tr>
+                        <tr>
+                            <td>-Taller-</td>
+                            <td>Filtro por taller.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Ventanas que se abren desde aquí:</p>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Módulo</th>
+                            <th>Ventana</th>
+                            <th>Uso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Taller</td>
+                            <td>-Órdenes Trabajo-</td>
+                            <td>Doble clic sobre una orden para abrirla.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Descripción de la pantalla</h2>
+
+                <p>La parte superior es la lista de órdenes. Debajo están los filtros y los botones.</p>
+
+                <h3>Filtros de selección</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Fecha alta (desde / hasta)</td>
+                            <td>Fecha de alta de la OT. Al abrir la ventana se propone desde hace 60 días hasta mañana.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha inicio prevista (desde / hasta)</td>
+                            <td>Fecha prevista de inicio. Mismo periodo por defecto.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha inicio real (desde / hasta)</td>
+                            <td>Fecha real de inicio. Mismo periodo por defecto. Solo se tiene en cuenta si está marcada la casilla que hay junto a la etiqueta.</td>
+                        </tr>
+                        <tr>
+                            <td>Vehículo / Base / Modelo</td>
+                            <td>Muestra solo las OT de ese vehículo, base o modelo de vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Marca</td>
+                            <td>Muestra las OT de los vehículos cuya marca contiene el texto escrito.</td>
+                        </tr>
+                        <tr>
+                            <td>Trabajador / Mecánico / Taller</td>
+                            <td>Muestra solo las OT de ese trabajador, mecánico o taller.</td>
+                        </tr>
+                        <tr>
+                            <td>Programado / Urgente</td>
+                            <td>Muestra solo las OT programadas o solo las urgentes.</td>
+                        </tr>
+                        <tr>
+                            <td>Orden</td>
+                            <td>Orden de la consulta: Fecha, Taller, Importe o Estado.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Lista de órdenes</h3>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td>Vehículo</td>
+                            <td>Código del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Fecha</td>
+                            <td>Fecha de la OT.</td>
+                        </tr>
+                        <tr>
+                            <td>Descripción</td>
+                            <td>Descripción del trabajo.</td>
+                        </tr>
+                        <tr>
+                            <td>Taller / Km</td>
+                            <td>Taller que hace el trabajo y kilómetros del vehículo.</td>
+                        </tr>
+                        <tr>
+                            <td>Estado</td>
+                            <td>Estado de la OT.</td>
+                        </tr>
+                        <tr>
+                            <td>Importe</td>
+                            <td>Importe total.</td>
+                        </tr>
+                        <tr>
+                            <td>Programado/Urgente</td>
+                            <td>P (programada) o U (urgente).</td>
+                        </tr>
+                        <tr>
+                            <td>Base</td>
+                            <td>Base de la OT.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Haga clic en el título de una columna para ordenar la lista por esa columna; con Ctrl + clic se ordena de forma descendente.</p>
+
+                <h2>Iconografía y acciones</h2>
+
+                <table class="table-manual">
+                    <thead>
+                        <tr>
+                            <th>Icono</th>
+                            <th>Función</th>
+                            <th>Descripción/Atajo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr>
+                            <td><img src="assets/iconos/icon_refrescar_f7.png" alt="icon_refrescar_f7.png" class="icon-inline"></td>
+                            <td>Selección</td>
+                            <td>F7. Carga la lista con los filtros indicados.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_imprimir_f11.png" alt="icon_imprimir_f11.png" class="icon-inline"></td>
+                            <td>Imprimir</td>
+                            <td>F11. Imprime la lista.</td>
+                        </tr>
+                        <tr>
+                            <td><img src="assets/iconos/icon_cerrar_f12.png" alt="icon_cerrar_f12.png" class="icon-inline"></td>
+                            <td>Salir</td>
+                            <td>F12. Cierra la ventana.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2>Proceso recomendado</h2>
+
+                <div class="steps-box">
+                    <div class="box-title">Pasos</div>
+                    <p>Revisar las reparaciones de un vehículo</p>
+                <ul>
+                    <li>Abra la ventana desde el botón Histórico OT de -Ficha Vehículo-, o desde el menú e indique el vehículo.</li>
+                    <li>Ajuste las fechas (por defecto, los últimos 60 días).</li>
+                    <li>Si quiere, filtre por taller o por tipo (programado o urgente).</li>
+                    <li>Pulse Selección (F7).</li>
+                    <li>Haga doble clic en una orden para ver su detalle en -Órdenes Trabajo-.</li>
+                </ul>
+
                 </div>
-                        <!-- GAM:FIN:tall-711-historico-ot -->
+
+                <h2>Qué NO se hace en esta ventana</h2>
+
+                <ul>
+                    <li>No se crean ni se modifican órdenes de trabajo: se hace en -Órdenes Trabajo-.</li>
+                    <li>No se dan de alta talleres: se hace en -Taller-.</li>
+                </ul>
+
+                <h2>Notas importantes</h2>
+
+                <ul>
+                    <li>Las tres parejas de fechas se aplican a la vez (la de inicio real, solo si su casilla está marcada). Si no encuentra una OT, amplíe todas las fechas.</li>
+                </ul>
+
+                <h2>Permisos necesarios</h2>
+
+                <p>Si no puede abrir la ventana, consulte con el administrador del sistema de su empresa (Utilidades → -Permiso de Usuarios-).</p>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>No aparece una OT antigua.</p>
+
+                <p>Por defecto las fechas abarcan los últimos 60 días. Amplíe la fecha de alta y la de inicio prevista y pulse Selección (F7).</p>
+
+                <p>¿Qué significan P y U?</p>
+
+                <p>P es una orden programada y U una orden urgente.</p>
+
+                <h2>Enlaces recomendados</h2>
+
+                <p>-Órdenes Trabajo- · -Taller- · -Tipos O Trabajo- · -Ficha Vehículo- · -Histórico Entregas Material-</p>
+            <!-- GAM:FIN:tall-711-historico-ot -->
             </section>
 
 <section class="content-section" id="content-tall-712-historico-siniestros">
